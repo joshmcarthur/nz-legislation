@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3708238deb9f105e1514f66fb8c67a36bf782722/secondary-legislation/pco-drafted/2013/121-crown-minerals-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c1c820e99472b34930e57ac42c1c6d8d57b3e2d/secondary-legislation/pco-drafted/2013/121-crown-minerals-amendment-act-2013-commencement-order-2013.md) | first version |  |

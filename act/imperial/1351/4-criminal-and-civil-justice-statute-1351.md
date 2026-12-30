@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80bc229f4030761e95f96a5721014f4a15a1874a/act/imperial/1351/4-criminal-and-civil-justice-statute-1351.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a0eaa5678d60826e66f111f6b53ff070964ef42/act/imperial/1351/4-criminal-and-civil-justice-statute-1351.md) | first version |  |

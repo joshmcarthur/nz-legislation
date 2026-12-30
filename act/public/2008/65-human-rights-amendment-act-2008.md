@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/955d4132c62f19a50fe0ce205467bff4ba36f253/act/public/2008/65-human-rights-amendment-act-2008.md) | first version |  |
+| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65f56d81668095cbc0fc556fb05721748db9fc9e/act/public/2008/65-human-rights-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2008: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c47adca49c9dfa45eb7322369d3b1365d9d218da))
+- 10 September 2008: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a851e2c1c2c6bbe8a51f7493b95e101988b50d55))

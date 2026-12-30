@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e346889abe6b91e34a7dba47bc3c94b36236178/secondary-legislation/pco-drafted/2024/100-supreme-court-criminal-fees-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6df984e6f46a455bd19f21cb2798abeb4e6767a/secondary-legislation/pco-drafted/2024/100-supreme-court-criminal-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Supreme Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99a95be2b142f496eea623dd1a7da821eef3483d))
+- 1 July 2024: [Supreme Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8619ff2701f9c4d553f055db222a25f9297a775))

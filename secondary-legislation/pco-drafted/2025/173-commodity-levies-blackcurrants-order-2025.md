@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3defdf7b25d44b63fe9cab7cca89f6682a320435/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3defdf7b25d44b63fe9cab7cca89f6682a320435) |  |
-| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f1d93a8773abedec103359b3c7966650281fe8/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16895b2cf831379efaaa0c4dc68e1729b47865ef..f5d1ef3a930d7fed3d6a0ea448d7eafc0440ea71) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d89555c1efb79e9d5f869dd5f5465801bdb944ba/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d89555c1efb79e9d5f869dd5f5465801bdb944ba) |  |
+| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87bbe8d2dbf484a71ec0455f753c074b4c3a87ab/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5c1bb915faf36d205bf2a9b5521edca58bdcbb7..0ac59416b23899bd47ebc6a0739c3e977dedd013) |
 
 ## What this law changed (1)
 
-- 30 September 2025: [Commodity Levies (Blackcurrants) Order 2019](../../../secondary-legislation/pco-drafted/2019/213-commodity-levies-blackcurrants-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b8b59a6c562e33c3ac0f88aacebd137e8288eb9))
+- 30 September 2025: [Commodity Levies (Blackcurrants) Order 2019](../../../secondary-legislation/pco-drafted/2019/213-commodity-levies-blackcurrants-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c32ff78446750d7c3007d3981c93969c8841c13a))

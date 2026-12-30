@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49be22e4896203a26ee4d3f67a59896377c396d2/act/public/2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e801fb4d4dc2423ad0fa8bd6b61bad75fb188e97/act/public/2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 20 April 2010: [Ministry of Agriculture and Fisheries (Restructuring) Act 1995](../../../act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb1a501e2519ce7c7b2d382421dba43464b6fc8e))
-- 20 April 2010: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58dff4012a2a0db52981d6a0eb7bee129ba28307))
-- 20 April 2010: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de39a9c8cb31a45123b50ee8fc6d96976961b382))
+- 20 April 2010: [Ministry of Agriculture and Fisheries (Restructuring) Act 1995](../../../act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/491feb8a386903e304a9a8947b8bab60ed798d78))
+- 20 April 2010: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47e0f4235a53fab45bb73bfb0938c520adadc887))
+- 20 April 2010: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d7c3b788e5432650a4b51129d18db0a106517d8))

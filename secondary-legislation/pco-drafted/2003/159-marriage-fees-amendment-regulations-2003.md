@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc65d9e0c5866433fecac096cb7a460cbed578fc/secondary-legislation/pco-drafted/2003/159-marriage-fees-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e6b4ee979fda68fa30f36713c07f20caf36b7b/secondary-legislation/pco-drafted/2003/159-marriage-fees-amendment-regulations-2003.md) | first version |  |

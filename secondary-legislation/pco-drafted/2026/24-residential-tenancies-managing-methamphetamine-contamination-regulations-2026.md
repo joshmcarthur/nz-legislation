@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8250d285ed21bc80b2992645c780d1089bcffa2f/secondary-legislation/pco-drafted/2026/24-residential-tenancies-managing-methamphetamine-contamination-regulations-2026.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c84f36d771fb2017fcfa30f93499503ff5cfc7e/secondary-legislation/pco-drafted/2026/24-residential-tenancies-managing-methamphetamine-contamination-regulations-2026.md) | first version |  |

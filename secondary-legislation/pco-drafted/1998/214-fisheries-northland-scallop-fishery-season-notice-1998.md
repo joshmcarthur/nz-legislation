@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3ed69a523f4707ffa44f79995c8235dccae9fe1/secondary-legislation/pco-drafted/1998/214-fisheries-northland-scallop-fishery-season-notice-1998.md) | first version |  |
+| 25 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab88eb8ad620545e0c7ae4a556f357c1e736b34e/secondary-legislation/pco-drafted/1998/214-fisheries-northland-scallop-fishery-season-notice-1998.md) | first version |  |

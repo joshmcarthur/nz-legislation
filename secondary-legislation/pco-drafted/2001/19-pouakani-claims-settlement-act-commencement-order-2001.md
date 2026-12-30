@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/829c845a33c9757153f03a325cb4720d18d21a66/secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb768a0a686e21754d622e2e57f437a0980220e0/secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f18a9b81d66ccff98a3a39bc35b059a3fabacab/secondary-legislation/pco-drafted/2009/130-criminal-disclosure-act-commencement-order-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e303e39afa8b30d2a460bf9abeb15d33d0ef97b/secondary-legislation/pco-drafted/2009/130-criminal-disclosure-act-commencement-order-2009.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af29f4eea537ce9e29629f1aec049ab69ee40ee1/secondary-legislation/pco-drafted/2013/134-road-user-charges-classes-of-ruc-vehicles-exemption-amendment-order-2013.md) | first version |  |
+| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97585ab0f722bf9663540abc66b1c8133dfd1a54/secondary-legislation/pco-drafted/2013/134-road-user-charges-classes-of-ruc-vehicles-exemption-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2013: [Road User Charges (Classes of RUC Vehicles) Exemption Order 2012](../../../secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8d5c18a1741800ef935d3110e7b07324f725fe7))
+- 1 June 2013: [Road User Charges (Classes of RUC Vehicles) Exemption Order 2012](../../../secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c69afbd3dc5af9b9173a49fd8944a60d507c5d2f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a461ba4254308f9b875e272f21ddb5916336ae94/secondary-legislation/pco-drafted/2003/139-united-nations-sanctions-iraq-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e0d66c8c478cabecfd1e5c76f709dd2e4897c36/secondary-legislation/pco-drafted/2003/139-united-nations-sanctions-iraq-amendment-regulations-2003.md) | first version |  |

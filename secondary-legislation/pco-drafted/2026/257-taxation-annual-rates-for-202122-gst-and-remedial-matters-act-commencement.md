@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba86f828f77ce1f7d323e64d443b64a6230d0696/secondary-legislation/pco-drafted/2026/257-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-commencement.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48bef5b7673cec8b6799fce0dd063c38ecf69491/secondary-legislation/pco-drafted/2026/257-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-commencement.md) | first version |  |

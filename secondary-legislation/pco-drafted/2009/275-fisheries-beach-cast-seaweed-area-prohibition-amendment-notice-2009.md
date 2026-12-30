@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/237e2033bd52773ccd9554646bc0f347f181cb33/secondary-legislation/pco-drafted/2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md) | first version |  |
+| 23 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/857e98abbf73b690e38ffe9e522001abb3ff3b61/secondary-legislation/pco-drafted/2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 October 2009: [Fisheries (Beach Cast Seaweed Area Prohibition) Notice 2002](../../../secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bc3d588947ce9bcb76f6826189f17b6ee032f08))
+- 26 October 2009: [Fisheries (Beach Cast Seaweed Area Prohibition) Notice 2002](../../../secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b751a3864e88259d1ce4280754d82d13daa3394b))

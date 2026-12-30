@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96324aba8b96c5250caea9f4718c701700cf8800/secondary-legislation/pco-drafted/2018/113-fire-and-emergency-new-zealand-local-advisory-committees-regulations-2018.md) | first version |  |
+| 2 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/574b6a0c25c5d70b567fd34e450cbd602ad56cd3/secondary-legislation/pco-drafted/2018/113-fire-and-emergency-new-zealand-local-advisory-committees-regulations-2018.md) | first version |  |

@@ -1,6 +1,6 @@
 # State Sector (Employee Provisions Applied to Transfer of Functions from Department of Internal Affairs to Department of Building and Housing) Order 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a4b579006cbef293131636ad34476d9d0c9f00e/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/151/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/074333005911c0b000b23dbfb237eae390853a93/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/151/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/151** · Ended on 7 August 2020. Not on `main` · State Services Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a4b579006cbef293131636ad34476d9d0c9f00e/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c71422a82e251ff0619c8bf42d23f2bca683c3b1) |  |
-| 10 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7356c653232914afc437d598da385cf75b39237/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1822986915aa5946c1b42bb51a0736decd45e18..6a4b579006cbef293131636ad34476d9d0c9f00e) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/074333005911c0b000b23dbfb237eae390853a93/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d3c5043fa8ec16dd439a74982c254d08abe1b83) |  |
+| 10 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cebb14501c0532c0ad8fbcfec8183967610adb7/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2cb9509a08c57546637f3b03f4d6c36cb7d61427..074333005911c0b000b23dbfb237eae390853a93) |

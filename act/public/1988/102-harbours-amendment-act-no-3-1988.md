@@ -1,6 +1,6 @@
 # Harbours Amendment Act (No 3) 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9dbd15561f9a41ddcf13fb2fd265ae7e7daea093/102-harbours-amendment-act-no-3-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/102-harbours-amendment-act-no-3-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b28372c0c5c3e1857e4566994650c4e54e4d8bdc/102-harbours-amendment-act-no-3-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/102-harbours-amendment-act-no-3-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/102/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b5ce08685142da8d996d4429bb5511ef2c2d3d6/act/public/1988/102-harbours-amendment-act-no-3-1988.md) | first version |  |
+| 30 June 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8687dffa0a2c0b8d131f96935bf886851ffc6a68/act/public/1988/102-harbours-amendment-act-no-3-1988.md) | first version |  |

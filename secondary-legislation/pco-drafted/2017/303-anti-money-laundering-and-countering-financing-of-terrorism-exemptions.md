@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29ad95fbf63161d4979f351b30c7d9a1d96d0cee/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5327ffc91c558b78b24568a59990286834e412f/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1620b57995618b48973919888a83a68be85ca1f))
-- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0f87b348f0b11847fe6bcb9387cc90559ba7dc4))
+- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d74027890446870423668c818ad7c83c7ea5b48e))
+- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8b004f6ee44a5cff949f00d384db797073a11e1))

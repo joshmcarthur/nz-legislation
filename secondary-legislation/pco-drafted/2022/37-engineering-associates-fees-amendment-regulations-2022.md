@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fb8813ab4620d8ce2015b3cd4463df6f19cceb8/secondary-legislation/pco-drafted/2022/37-engineering-associates-fees-amendment-regulations-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b92b8a77b4a680a8c3ee99f8c214b93663eef672/secondary-legislation/pco-drafted/2022/37-engineering-associates-fees-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Engineering Associates Fees Regulations 2002](../../../secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0da5a8c3b4b913442d28d13f6135df00bc79a633))
+- 1 April 2022: [Engineering Associates Fees Regulations 2002](../../../secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/537f481910eba0955df33a6843f1152153aad0d9))

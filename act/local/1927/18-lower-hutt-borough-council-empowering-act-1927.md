@@ -1,6 +1,6 @@
 # Lower Hutt Borough Council Empowering Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2421d8e05799995e2f1212aa3d5d0eae6e723fc/18-lower-hutt-borough-council-empowering-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/18-lower-hutt-borough-council-empowering-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28e2d1e2179b175f79484a100f9047cc7c454993/18-lower-hutt-borough-council-empowering-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/18-lower-hutt-borough-council-empowering-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/18/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8512532aec6e5cf3e36148814450576b70c2510/act/local/1927/18-lower-hutt-borough-council-empowering-act-1927.md) | first version |  |
+| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86e574c6e47e9484828c7b322834d41ca87fd608/act/local/1927/18-lower-hutt-borough-council-empowering-act-1927.md) | first version |  |

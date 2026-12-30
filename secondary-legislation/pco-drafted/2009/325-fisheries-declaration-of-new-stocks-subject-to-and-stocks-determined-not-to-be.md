@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f349b1ebc753a606751a47786c04e249c588a26a/secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md) | first version |  |
+| 20 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec2bad08d7cc386ed10a07bebaa449efb261c6f3/secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19968a5849e88f99b8c9be4f942adfb53337d40c))
+- 1 October 2010: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280bc1292e4cba27828d89b1d20d526cf8d5bf05))

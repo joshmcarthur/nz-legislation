@@ -1,6 +1,6 @@
 # Public Revenues Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b2b1ff7c106552209a65044c7731f83bdd6b2af/123-public-revenues-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/123-public-revenues-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/123/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7f3a40502c5e5a2334a47443725e5654b7bc868/123-public-revenues-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/123-public-revenues-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/123/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 123** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c20cf6abc6ace435b63e19706601b2c59a029cf/act/public/1971/123-public-revenues-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92da21a037956d5368a2ec28a6055c07a750672f/act/public/1971/123-public-revenues-amendment-act-1971.md) | first version |  |

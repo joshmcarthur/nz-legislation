@@ -1,6 +1,6 @@
 # Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Surgeons—MALT System) Notice 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6e6697bf7a6c21bff214faa2183ee397e500fa1d/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/155/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/240894856770ba3d2443997130ff6ed8cfba1a6a/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/155/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/155** · Ended on 5 May 2021. Not on `main` · Ministry of Health
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e6697bf7a6c21bff214faa2183ee397e500fa1d/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a62053dea5e9cc337f61c2183e0f1e4d52be328) |  |
-| 23 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78a263df22ffa90d703cfa485e2ad0183a248d85/secondary-legislation/pco-drafted/2016/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b24a75ecf7ab18300699304e0481e33e50b81ed..6e6697bf7a6c21bff214faa2183ee397e500fa1d) |
+| 5 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/240894856770ba3d2443997130ff6ed8cfba1a6a/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90c3c07cc5065a98bfb1a984debfe9c6fb0d39be) |  |
+| 23 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d0900ccd76d9b6c25e853147140126a362fa90d/secondary-legislation/pco-drafted/2016/155-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27b8f885a46937b8b5117da5193788d409dd526a..240894856770ba3d2443997130ff6ed8cfba1a6a) |

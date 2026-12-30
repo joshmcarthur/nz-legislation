@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1ea762a49ffe558d11bd81e776b3a6c59d2811a/secondary-legislation/pco-drafted/2001/234-income-tax-determinations-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02ebd395a8aecbee95f882610e575f536913ec2e/secondary-legislation/pco-drafted/2001/234-income-tax-determinations-amendment-regulations-2001.md) | first version |  |

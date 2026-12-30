@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/187ce883b5fd6c83188adf8e8bb8712ad8482d0f/act/public/2011/86-criminal-disclosure-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/187ce883b5fd6c83188adf8e8bb8712ad8482d0f) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04126cdd71772c30bbc4ef16ba7a6f716e8b8b82/act/public/2011/86-criminal-disclosure-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/211c37b3933ea872af764bbdb74e5d257064e4df..cef91adcfa5a5539d1611682d2f9adb3dd1d2a9b) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c5efdff1d25bcd6e06d295660e681e2189e69fc/act/public/2011/86-criminal-disclosure-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c5efdff1d25bcd6e06d295660e681e2189e69fc) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8ee496450620d681fe6e806834ec67797b436a6/act/public/2011/86-criminal-disclosure-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b79c842f7f8aa50d26ef2941cf7ee9f6c84760e2..fc06e22e34cfde38cf6341fcaff29a6f77d24185) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/baddf222b3327b443f315b6c374bf81862b580d6))
+- 1 July 2013: [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f89f5d8cfb4ef7616d8befdb0559534ac9a417e))

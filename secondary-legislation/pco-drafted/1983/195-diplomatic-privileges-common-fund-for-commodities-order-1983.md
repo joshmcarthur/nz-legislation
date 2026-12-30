@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da4fc369503cc496d3c8c8219fbb0131d4f6b267/secondary-legislation/pco-drafted/1983/195-diplomatic-privileges-common-fund-for-commodities-order-1983.md) | first version |  |
+| 30 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01a09b6a90860a7c495fc62867dc227a1c791ec0/secondary-legislation/pco-drafted/1983/195-diplomatic-privileges-common-fund-for-commodities-order-1983.md) | first version |  |

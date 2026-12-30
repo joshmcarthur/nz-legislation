@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/710a8d9b148f3982c1dc4255c02ce2fc555128fc/act/imperial/1863/23-new-zealand-boundaries-act-1863.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4de9d07f4892e3c5950b90f406c8673827721fa8/act/imperial/1863/23-new-zealand-boundaries-act-1863.md) | first version |  |

@@ -1,6 +1,6 @@
 # Licensing Trusts Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fa07eaea24b180d4c884cd36f88a8b73f7ba0450/107-licensing-trusts-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/107-licensing-trusts-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/107/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d89a66394fc410a1ac7fe4e5396a0a318cb9aef9/107-licensing-trusts-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/107-licensing-trusts-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/107/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 107** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75ca31c8a00ecaff8ff949ab2f3bcefe70c5f810/act/public/1971/107-licensing-trusts-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e75cc6f9732af589295cb4f2514bc2d54913e6f1/act/public/1971/107-licensing-trusts-amendment-act-1971.md) | first version |  |

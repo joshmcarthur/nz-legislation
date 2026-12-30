@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17da567a90b931a746bfec39c09a730ea1b65dd7/secondary-legislation/pco-drafted/2015/300-tax-administration-information-sharing-with-accident-compensation-corporation.md) | first version |  |
+| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4394cc9fb7699670457fd242ff74d23f3a677b47/secondary-legislation/pco-drafted/2015/300-tax-administration-information-sharing-with-accident-compensation-corporation.md) | first version |  |

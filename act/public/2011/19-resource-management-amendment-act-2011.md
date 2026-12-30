@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | Resource Management Amendment Act 2011 Commencement Order 2011 (SR 2011/197) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d35a0a49fefbf94ceed94a187a2e063ebcbc05d/act/public/2011/19-resource-management-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d35a0a49fefbf94ceed94a187a2e063ebcbc05d) |  |
-| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a918a69a1aef792a65e0bf7e726c5ddfac2428eb/act/public/2011/19-resource-management-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c7f0675e1edffc3f2d55058dd21e2a5d5a42785..d246323d72a03007a6dc2f473d95447e3d3dbc2d) |
+| 1 July 2011 | Resource Management Amendment Act 2011 Commencement Order 2011 (SR 2011/197) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d594917eacb58f8743ea9bae7f4c57be9c0704/act/public/2011/19-resource-management-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2d594917eacb58f8743ea9bae7f4c57be9c0704) |  |
+| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccc6e349170110f6a9ecc9d2667b0ac827732512/act/public/2011/19-resource-management-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3522ee27db6a898a2544377f11838439726f9450..d187f96d114de85843d423384330d05a450bd060) |
 
 ## What this law changed (2)
 
-- 1 July 2011: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b30049b48f7b7fa4b465145823da740353430ca))
-- 1 July 2011: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b30049b48f7b7fa4b465145823da740353430ca))
+- 1 July 2011: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b1b85a48f8b85b7e7f9eb14992a9a56bd4b6619))
+- 1 July 2011: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b1b85a48f8b85b7e7f9eb14992a9a56bd4b6619))

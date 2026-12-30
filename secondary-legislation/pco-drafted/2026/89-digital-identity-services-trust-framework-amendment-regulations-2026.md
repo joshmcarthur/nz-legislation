@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e36c44b159d3630bc4c0c83d2f1f0e1a2b867d2/secondary-legislation/pco-drafted/2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md) | first version |  |
+| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3582ead245c49628b43e0b75c33f6e5f24c1c44/secondary-legislation/pco-drafted/2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2026: [Digital Identity Services Trust Framework Regulations 2024](../../../secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b97cb545aadb40cb6465f1845cf3b8feccb8496))
+- 28 May 2026: [Digital Identity Services Trust Framework Regulations 2024](../../../secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d9cc511ae8e9bae27a2f65e62e4257fb17a081a))

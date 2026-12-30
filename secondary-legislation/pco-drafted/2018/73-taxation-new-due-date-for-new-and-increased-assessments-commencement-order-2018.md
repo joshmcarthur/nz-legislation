@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef232cb9f982ac99a9652246c31efa505459835a/secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md) | first version |  |
+| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/572b19b5cfafde7490f5998a937693ed33471467/secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 June 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b06c60400764449c704749d9af6aa05fa933c974))
+- 18 June 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c7e2fea465534a3ecace7e485e89613113529ba))

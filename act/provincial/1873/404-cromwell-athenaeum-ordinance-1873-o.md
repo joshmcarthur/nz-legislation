@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f73813ce7fd7dbe4642550f728b41d02b23e3082/act/provincial/1873/404-cromwell-athenaeum-ordinance-1873-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/088783804d73a95b1f97b93b6aca67ba68361f83/act/provincial/1873/404-cromwell-athenaeum-ordinance-1873-o.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38abe5793c565dc97040add0707b5be9ccb8841d/secondary-legislation/pco-drafted/2007/136-personal-property-securities-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3897849146c658a70f4319d5ad3a7722130a98a2/secondary-legislation/pco-drafted/2007/136-personal-property-securities-amendment-regulations-2007.md) | first version |  |

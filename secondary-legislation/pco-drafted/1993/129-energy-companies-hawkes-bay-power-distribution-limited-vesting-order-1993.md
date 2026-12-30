@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6814386880e4a66b4bbd97997b2221dbf52af24c/secondary-legislation/pco-drafted/1993/129-energy-companies-hawkes-bay-power-distribution-limited-vesting-order-1993.md) | first version |  |
+| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03aa676269e33261c83038aa106c6d803f050db9/secondary-legislation/pco-drafted/1993/129-energy-companies-hawkes-bay-power-distribution-limited-vesting-order-1993.md) | first version |  |

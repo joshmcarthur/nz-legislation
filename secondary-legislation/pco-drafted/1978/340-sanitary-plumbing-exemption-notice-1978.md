@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0188130c124af27791a56c0b739e5f5c75c73a51/secondary-legislation/pco-drafted/1978/340-sanitary-plumbing-exemption-notice-1978.md) | first version |  |
+| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cbaa151aaf0e244a7f9046e7329d2b13dfb81f7/secondary-legislation/pco-drafted/1978/340-sanitary-plumbing-exemption-notice-1978.md) | first version |  |

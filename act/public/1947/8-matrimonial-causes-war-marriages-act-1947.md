@@ -1,6 +1,6 @@
 # Matrimonial Causes (War Marriages) Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7cff389e9f045589874e6fdf4518a5f211c2d23a/8-matrimonial-causes-war-marriages-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/8-matrimonial-causes-war-marriages-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92d27157dab031158ce48c58d14c3daec9182bd4/8-matrimonial-causes-war-marriages-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/8-matrimonial-causes-war-marriages-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/8/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e3ebd23d758417132271eaf583630c096ecf4e/act/public/1947/8-matrimonial-causes-war-marriages-act-1947.md) | first version |  |
+| 25 August 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf9485eeefb5caa24a1db853c43706acc906d6f8/act/public/1947/8-matrimonial-causes-war-marriages-act-1947.md) | first version |  |

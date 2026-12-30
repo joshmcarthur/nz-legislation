@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cda36e620fd5d5b2d79f9101ca73d4c92e42a52/act/local/1879/11-west-clive-public-hall-site-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8cda36e620fd5d5b2d79f9101ca73d4c92e42a52) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf862c401644411e47e01842717a95e26f8d3811/act/local/1879/11-west-clive-public-hall-site-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b452d1196d5f730fb64dbac4fdba85d3fe31e537..cea3a30de1186329436a4103419f0fcc50b72dcc) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f1ab9794093602a1e800f93a8c7a4acc4b94f4d/act/local/1879/11-west-clive-public-hall-site-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f1ab9794093602a1e800f93a8c7a4acc4b94f4d) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bb88b40f8d32363d653f2bfe92cbdcd4a6776ff/act/local/1879/11-west-clive-public-hall-site-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2febfc10a696da2a94dce4342ce9928e5ff3b9f1..903e436abc1e440c3e005e1ff04217c47700d42f) |

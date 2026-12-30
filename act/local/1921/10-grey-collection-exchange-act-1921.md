@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f532d7ee3c69ecde29d9a5f6397313c8308d0f6f/act/local/1921/10-grey-collection-exchange-act-1921.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f532d7ee3c69ecde29d9a5f6397313c8308d0f6f) |  |
-| 22 December 1921 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1199bdb246077a3dafe12bb986f6ac2a2d5bb4c7/act/local/1921/10-grey-collection-exchange-act-1921.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42d2dedcb3c9e6b89c91e8ac451b7d5ade633bf4..ae2368b8a59ca4d10bfa90fcf5680ec2cc02c411) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ad0c4449a845246491ac3e04404718c383d1ac/act/local/1921/10-grey-collection-exchange-act-1921.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95ad0c4449a845246491ac3e04404718c383d1ac) |  |
+| 22 December 1921 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3691fafe0c3536235a12fe7d55c2159a05933287/act/local/1921/10-grey-collection-exchange-act-1921.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84763e787f15f2eab9563d65172a0346d57b778b..d42245bc6813ed1246ee031394444db1b615edcf) |

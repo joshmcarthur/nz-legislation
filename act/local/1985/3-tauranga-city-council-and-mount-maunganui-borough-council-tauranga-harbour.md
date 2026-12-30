@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3db9a6a558cf9ecb766e3972b47e85331184bae6/act/local/1985/3-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3db9a6a558cf9ecb766e3972b47e85331184bae6) |  |
-| 4 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03f92e1afdc23e620c716f4d1d2f33a2f08796e2/act/local/1985/3-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cc84dee7b1d635dae4fabacbd99c89e34244904..a5d310d5fb86231ac1ff7ac9ba3bc1c8d6ebf9f1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfc893777bd9e74d5cded67ad36022f8116992d0/act/local/1985/3-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dfc893777bd9e74d5cded67ad36022f8116992d0) |  |
+| 4 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6396f362a010b58b16730e6747d6d06f1e84be93/act/local/1985/3-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9610fa753c75e3417174e510b40e2a73d78bb111..6ff715f9112c17af56fb4d61b9f14857dfbaf73d) |
 
 ## What this law changed (1)
 
-- 4 April 1985: [Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972](../../../act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/faef8f947e742d2be1d1d23f48201b2df3608423))
+- 4 April 1985: [Tauranga City Council and Mount Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972](../../../act/local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee0c99e861d1083d831f6d42f5b579943606fd88))

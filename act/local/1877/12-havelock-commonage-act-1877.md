@@ -1,6 +1,6 @@
 # Havelock Commonage Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c57df684c6c050b16e6f4bc26e58af19a338fd62/12-havelock-commonage-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/12-havelock-commonage-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3084675df69f67209a5574bed285361165ddf85e/12-havelock-commonage-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/12-havelock-commonage-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/12/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700237af8927e6b275b17bba79e4b0adc114480f/act/local/1877/12-havelock-commonage-act-1877.md) | first version |  |
+| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b085119f52c17ece4a1dd1289ebd531f9e15a45/act/local/1877/12-havelock-commonage-act-1877.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a643a930c525889b68f8c9c5ae7002a3eeaeea2f/secondary-legislation/pco-drafted/2026/279-privacy-act-schedule-4-order-2026.md) | first version |  |
+| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cb7f46894f28684b583fa93b218d3d1d49d5430/secondary-legislation/pco-drafted/2026/279-privacy-act-schedule-4-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 September 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ad35362740c48451691b8b508f7c4ccec4fc326))
+- 23 September 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f923591a39be3ee2b7bc3c0794c1c7fadc1d08e6))

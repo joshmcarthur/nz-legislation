@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec3603b26562a27337e384e6e4153da9742800f/secondary-legislation/pco-drafted/1995/246-new-zealand-general-service-medal-cambodia-regulations-1995.md) | first version |  |
+| 7 November 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03518d80495c74b13d20c91e467ceec1c23b6baa/secondary-legislation/pco-drafted/1995/246-new-zealand-general-service-medal-cambodia-regulations-1995.md) | first version |  |

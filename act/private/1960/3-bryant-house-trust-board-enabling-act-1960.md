@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b93b320dddc3c2e348fda501f01eecdfc70e760/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b93b320dddc3c2e348fda501f01eecdfc70e760) |  |
-| 7 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8dd0501d60bc8b393238959f79a9e129fa7c4b/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d197ce7a969b6ec7198d8ff91cecae8e0f821cc..16c070198321bcb4d9257d6b804b9449750dc51e) |
+| 8 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1dafb71378c181e5e5c55cf75e7c11199675660/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1dafb71378c181e5e5c55cf75e7c11199675660) |  |
+| 7 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57cd7c9dedff528d05a7f52bca043da0deac08af/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03360a69c9203b247a249dddf7a6b1c6214d5798..f5f9995b665506d19a93c132187966b063e298fe) |

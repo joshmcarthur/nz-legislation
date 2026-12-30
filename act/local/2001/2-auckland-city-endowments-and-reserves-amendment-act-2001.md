@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34aeb3c79fb5fc817f864607a2ed160f1c2b42e7/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34aeb3c79fb5fc817f864607a2ed160f1c2b42e7) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/808009500554fa420b51b7143b34fe98861c8659/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/808009500554fa420b51b7143b34fe98861c8659) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5263caadae3afa1657b7fdecc3a48232522791c3..b5594c921e97f1838a0a13c63f565c5c97f74a3c) |
-| 8 October 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43e203a4ebe16f55e0fb1916c2158fe9858ed0ec/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d37dc78e7893d5032466941d2499527e61c75831..b5594c921e97f1838a0a13c63f565c5c97f74a3c) |
+| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50c62252f8bc9a55f6745bcf29561a1a4b362a7a/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/50c62252f8bc9a55f6745bcf29561a1a4b362a7a) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ac477ea16514cdc967e98faadbbe58b0e251c5/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95ac477ea16514cdc967e98faadbbe58b0e251c5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8c64c375b07062441b4a144ae13e99f82de8244..f3608db24f9c236eb4f27638cd1bf309673ed985) |
+| 8 October 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9fdb6df586dbb0078799b04214271e0eb4c9d29/act/local/2001/2-auckland-city-endowments-and-reserves-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/39a8be39e1cd83430d849727257402a5982e11c5..f3608db24f9c236eb4f27638cd1bf309673ed985) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland City Endowments and Reserves Act 1875](../../../act/public/1875/34-auckland-city-endowments-and-reserves-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/baddd982add71266a702ce1fc417bb32cd9ab559))
+- 3 September 2007: [Auckland City Endowments and Reserves Act 1875](../../../act/public/1875/34-auckland-city-endowments-and-reserves-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/021ac5240244d916fda78cbc834bc4a223160a0d))

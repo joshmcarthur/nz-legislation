@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99c0c9d75ee446acd28676df1053d5bdd1d42319/secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md) | first version |  |
+| 9 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81a0f42f75b89ed46c46cb395de90cd7deb4c86f/secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md) | first version |  |

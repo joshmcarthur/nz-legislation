@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55edf3c6371ad5c724e0f55fe46d5203d8aa94bb/secondary-legislation/pco-drafted/1996/231-excise-duty-amendment-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370327fedd0787b57d79e4db8259a5e3458ff938/secondary-legislation/pco-drafted/1996/231-excise-duty-amendment-order-1996.md) | first version |  |

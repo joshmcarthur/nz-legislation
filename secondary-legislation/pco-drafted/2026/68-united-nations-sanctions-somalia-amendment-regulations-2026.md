@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30f81adc04e632c6143e0c71f008e3c477bfce7d/secondary-legislation/pco-drafted/2026/68-united-nations-sanctions-somalia-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11279194c8a6df102d7029fb3faef674c6ff0329/secondary-legislation/pco-drafted/2026/68-united-nations-sanctions-somalia-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Somalia) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cc2215ce8d098b1f7eb496cbbbbe760554f4720))
+- 7 May 2026: [United Nations Sanctions (Somalia) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1ad00561b2e42a631f2f9febeff18987f897c9d))

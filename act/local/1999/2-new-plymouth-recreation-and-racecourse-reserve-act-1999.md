@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e68acd43e90f948e919fa9a27b271d27e0465e6/act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7e68acd43e90f948e919fa9a27b271d27e0465e6) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f8dfdf8f47d09a731e11c38c5f3b75b9f96a75b/act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f407e97ab30b60c0f408c4cb996f9bedd2022a3..be5659e50a3c647631a5b60a5437d4f2424f0842) |
+| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/340318b7fbbe931b22891fa1189e4e8b6383ac57/act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/340318b7fbbe931b22891fa1189e4e8b6383ac57) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1ccdfe408b80d0a1f75e8347609537ce44e01d6/act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25a073c7aead3a09f50fdfd1c03f0621600026be..eb594756ed7754685c91605515b7415f672f8e2b) |

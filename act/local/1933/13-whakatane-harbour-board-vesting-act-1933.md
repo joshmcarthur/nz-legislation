@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75b41f1ba42873014759afb5351c1b1c1d15e0af/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/75b41f1ba42873014759afb5351c1b1c1d15e0af) |  |
-| 20 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55218778a399ff3df921c29acf30ef1bc4ed6206/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4c3c49ff630839a660706a4911ebaefdbb92f67..df34e76f531f0aca61febc19d6c553e4d009a390) |
+| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e098fff37127be4adc6cd4afbddee805649e5de0/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e098fff37127be4adc6cd4afbddee805649e5de0) |  |
+| 20 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ad8bd633947c0aaab56f083b32b0c462871f741/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7259ca8d7c0f88b7742ad6d7ea454a4cba4dcba4..9249347cd25d08374b357fafcc2ac4cb7b38ea0e) |

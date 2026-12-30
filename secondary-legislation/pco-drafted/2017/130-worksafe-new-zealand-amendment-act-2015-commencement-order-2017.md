@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7659d17c116dfb4674757ce5a50265351d730d19/secondary-legislation/pco-drafted/2017/130-worksafe-new-zealand-amendment-act-2015-commencement-order-2017.md) | first version |  |
+| 26 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e2f576c5840f2de7142d173f3adf16d08972d53/secondary-legislation/pco-drafted/2017/130-worksafe-new-zealand-amendment-act-2015-commencement-order-2017.md) | first version |  |

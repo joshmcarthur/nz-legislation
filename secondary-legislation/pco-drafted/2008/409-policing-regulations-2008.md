@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02c0a78b94cb43d087c27c3bf68ac959f8cfbb52/secondary-legislation/pco-drafted/2008/409-policing-regulations-2008.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7d3174b8a5af0fc355a410b0d2e959d3f60d48c/secondary-legislation/pco-drafted/2008/409-policing-regulations-2008.md) | first version |  |

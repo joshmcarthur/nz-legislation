@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa053c49899416a70c1b497e63f6ab13acd10031/act/public/2026/66-summary-offences-move-on-orders-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa053c49899416a70c1b497e63f6ab13acd10031) |  |
-| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/105ab377ef32a46c9e759766f8f48f72626145c0/act/public/2026/66-summary-offences-move-on-orders-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46d1b816e8ee330b0e85d5ab3fd95430d0826b96..8464435a3bd91e81af6594e06dae75fde419ce7d) |
+| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/665e4ddd814658caeb1c9ae1054a003d82f9aef8/act/public/2026/66-summary-offences-move-on-orders-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/665e4ddd814658caeb1c9ae1054a003d82f9aef8) |  |
+| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07d33ed8337eb546dbe7bb7852634a6c2a50c863/act/public/2026/66-summary-offences-move-on-orders-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30e05cda18653aa8146c951a94d16db0d781c6e7..c9f6060aa868a6e34954c7246cbd7da0fb673f12) |
 
 ## What this law changed (1)
 
-- 25 October 2026: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53057a6684d4bdd4df6c7555d4c04725296e72b0))
+- 25 October 2026: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9e41331fe049ec82f6bf4025e0cc7b38b2f6f9d))

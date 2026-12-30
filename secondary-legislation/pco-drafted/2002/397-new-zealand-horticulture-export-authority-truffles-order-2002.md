@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3be495bf3be68f7f01ef6f01705dc686d781d026/secondary-legislation/pco-drafted/2002/397-new-zealand-horticulture-export-authority-truffles-order-2002.md) | first version |  |
+| 13 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3df27d30a99473a9a9f987d7b57ffa5735ab4bcb/secondary-legislation/pco-drafted/2002/397-new-zealand-horticulture-export-authority-truffles-order-2002.md) | first version |  |

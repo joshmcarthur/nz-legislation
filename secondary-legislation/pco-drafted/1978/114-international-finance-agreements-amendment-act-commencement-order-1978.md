@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9883711d03b13603503c3c36a54ea11c992c5a29/secondary-legislation/pco-drafted/1978/114-international-finance-agreements-amendment-act-commencement-order-1978.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5555086f30fb6f512db46e334c1b7216f8da99b9/secondary-legislation/pco-drafted/1978/114-international-finance-agreements-amendment-act-commencement-order-1978.md) | first version |  |

@@ -1,6 +1,6 @@
 # Appropriation Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69f149d150a0d65d9c6d3477ffebd9eb4e2b687f/92-appropriation-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/92-appropriation-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d05089015b5b26fe2a8d0fae4485afc2bc10b0d/92-appropriation-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/92-appropriation-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/92/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 92** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8317d360bb4a6711e0637e1674baac21de103ab/act/public/1867/92-appropriation-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2860554a0190cff0255aaeefdb5bc2b20544dc6/act/public/1867/92-appropriation-act-1867.md) | first version |  |

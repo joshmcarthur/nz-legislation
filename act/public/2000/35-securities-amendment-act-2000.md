@@ -1,6 +1,6 @@
 # Securities Amendment Act 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4148ff62407f0ea7471da4bd8f740f5b742e3ed1/35-securities-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/35-securities-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0700fd0c3015ea5686e681293a96613e4119759/35-securities-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/35-securities-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/35/en/latest/) · [All legislation](../../../README.md)
 
 **2000 No 35** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4148ff62407f0ea7471da4bd8f740f5b742e3ed1/35-securities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f6068f36e77c9593895083eaff3d570411423b00) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0d020959f32a9f9759a6e0706b45161dcb3a40/act/public/2000/35-securities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d0d020959f32a9f9759a6e0706b45161dcb3a40) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4abeb16cb9a8a9dd6bdeacb7b9642b835130aada..4148ff62407f0ea7471da4bd8f740f5b742e3ed1) |
-| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f467eb059755b0c3f1380f7de565b9761902f9bc/act/public/2000/35-securities-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ac0403437106ca69dade08b39bc9072229ccf69..4148ff62407f0ea7471da4bd8f740f5b742e3ed1) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0700fd0c3015ea5686e681293a96613e4119759/35-securities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f094b3d102c07085084adc4248b7df165b54ca7a) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e6403ed7e4d70a8826c6b36e8ad6bc5d9fe29e8/act/public/2000/35-securities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e6403ed7e4d70a8826c6b36e8ad6bc5d9fe29e8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbba838dda29f6a22579b0dd8f13b23d2874f439..d0700fd0c3015ea5686e681293a96613e4119759) |
+| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04190bc86f51fdc6ddcde251eba1170447cf78c9/act/public/2000/35-securities-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a999e7ac31d351f6da96fbfb0e6ff9e546e16bff..d0700fd0c3015ea5686e681293a96613e4119759) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/988e86248e1b908d2f55f3a4bc36b760f9ec1edd))
+- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/264562da793034d42ffb5a3240cfbb618ffb6c4a))

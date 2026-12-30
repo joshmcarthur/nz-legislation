@@ -1,6 +1,6 @@
 # Domestic Violence Amendment Act 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/853178a34d123903dade66395633600cc3c697c4/77-domestic-violence-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/77-domestic-violence-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ee887ebcfea738db4e5b48bf24842e704e69e0d/77-domestic-violence-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/77-domestic-violence-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/77/en/latest/) · [All legislation](../../../README.md)
 
 **2013 No 77** · Ended on 1 July 2019. Not on `main` · Ministry of Justice
 
@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 | [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/853178a34d123903dade66395633600cc3c697c4/77-domestic-violence-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e63e107dbbe750e71664974c88fb0de6c6d8e063) |  |
-| 31 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/431c318373dbf118d57bea66c46baee7c81a1403/act/public/2013/77-domestic-violence-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/431c318373dbf118d57bea66c46baee7c81a1403) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2be9d0c5060bfbbd8a6c7627e001347a8368ccfa..853178a34d123903dade66395633600cc3c697c4) |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce97734da3688aac68eb2bcfc76c40a021a83ce2/act/public/2013/77-domestic-violence-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01500e0b69e1f326cb14c05461f87a9cf54c85d1..853178a34d123903dade66395633600cc3c697c4) |
+| 1 July 2019 | [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ee887ebcfea738db4e5b48bf24842e704e69e0d/77-domestic-violence-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43bafbfa02034d70725f8efdd8dea828053695ab) |  |
+| 31 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/927c1c22025dcbb896c5b649462a453dfe89bf10/act/public/2013/77-domestic-violence-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/927c1c22025dcbb896c5b649462a453dfe89bf10) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78115b0cc17ee43812cd5c873b73d46e7e072fa0..4ee887ebcfea738db4e5b48bf24842e704e69e0d) |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda0b3839dfa78976fe64dd77d0288b4a2d365b8/act/public/2013/77-domestic-violence-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c9d373773051c042183e755a935c8f5ea36d9a2..4ee887ebcfea738db4e5b48bf24842e704e69e0d) |
 
 ## What this law changed (3)
 
-- 25 September 2013: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8af98c548e4c5ecb33296553a9c7208be2a95056))
-- 31 March 2014: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca710d5e542bb65d36d25153545ec2007ef27e3e))
-- 1 October 2014: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bef995ef181cd4f5c5900511eefcdb30b0f9bff))
+- 25 September 2013: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b19235d0c541bef38023e6e071d8045635645de))
+- 31 March 2014: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/526ed746f4a56db166930754af00f49ee67553a2))
+- 1 October 2014: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50ae6a180a887dd8ca11daa6580ccfe4c54f13a7))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/516a0861f23c83d00dbf80074e70c19d90eb6eb0/act/public/1875/7-otago-university-site-exchange-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/516a0861f23c83d00dbf80074e70c19d90eb6eb0) |  |
-| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77e487833593919028c522f641fa1ab883fa23a1/act/public/1875/7-otago-university-site-exchange-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b630d1060d497fc47929563ac2135d6e8886f80e..bb69d4ec685d2ddbfed38302584aa9b33281fdd1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44843dd85a5d87dd7947075ca4450eb7caddb306/act/public/1875/7-otago-university-site-exchange-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44843dd85a5d87dd7947075ca4450eb7caddb306) |  |
+| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e480ae89ae049733d097e518e3cb9c7410c45722/act/public/1875/7-otago-university-site-exchange-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b3698869cfa4ed3877caf6f09f95636542369d5..82ef60135024169eaf3aaacda9c30bc884abc573) |

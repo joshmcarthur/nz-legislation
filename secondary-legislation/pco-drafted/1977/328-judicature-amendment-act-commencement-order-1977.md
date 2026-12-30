@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4354071aadb9a5c79f318414a97135f559c859c4/secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9e5dc4fb8d1d051e211db17c8f9c76c38223ade/secondary-legislation/pco-drafted/1977/328-judicature-amendment-act-commencement-order-1977.md) | first version |  |

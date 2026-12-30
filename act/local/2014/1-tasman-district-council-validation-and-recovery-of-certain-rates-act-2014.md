@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03b34db20996e4a9b0fd7da787772581cf3f5d51/act/local/2014/1-tasman-district-council-validation-and-recovery-of-certain-rates-act-2014.md) | first version |  |
+| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de1d8281d22204f665ad5897d4058c04d679cb66/act/local/2014/1-tasman-district-council-validation-and-recovery-of-certain-rates-act-2014.md) | first version |  |

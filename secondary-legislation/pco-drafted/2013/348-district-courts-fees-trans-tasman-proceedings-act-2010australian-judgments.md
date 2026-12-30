@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db8538c124ca886304e8f04e27fded01528f07ef/secondary-legislation/pco-drafted/2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8dbeb7230a013dfb2dde4aea57b2d2dd9a5c478/secondary-legislation/pco-drafted/2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 October 2013: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4528bd85b91c2f9f3f553083686e1da3f7fbbdaf))
+- 11 October 2013: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/584999fca5e0ebd3907a5984863fa72cef5af031))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d917587bdf963445272b07fd1553392dc90bf9/secondary-legislation/pco-drafted/2008/192-law-practitioners-new-south-wales-barristers-order-revocation-order-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4167b52cd289f0c54544ae2960c3a9536305b7b4/secondary-legislation/pco-drafted/2008/192-law-practitioners-new-south-wales-barristers-order-revocation-order-2008.md) | first version |  |

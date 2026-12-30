@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df9b461172a4fc7b67643e39d4b9d5ba13c4366/secondary-legislation/pco-drafted/2011/19-immigration-advisers-licensing-partial-removal-of-exemption-regulations-2011.md) | first version |  |
+| 21 February 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eea37fda3fd96c715dfb1d43a13af8dc83cc7b0/secondary-legislation/pco-drafted/2011/19-immigration-advisers-licensing-partial-removal-of-exemption-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2011: [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b9e723f776cd3e244a0ed78a171f80c5fda5b3c))
+- 25 February 2011: [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d921e7b0fa4419e964c87a19fdb805b6c0cbf90))

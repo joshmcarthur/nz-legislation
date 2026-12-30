@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27e3673ba8309c1e191c568fdf13de2c0e491b5d/secondary-legislation/pco-drafted/1998/424-double-taxation-relief-thailand-order-1998.md) | first version |  |
+| 4 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5b0e1c2279c7631bcc9a457004749e265da0b18/secondary-legislation/pco-drafted/1998/424-double-taxation-relief-thailand-order-1998.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/807efa99bb8f437ec41787e007186cf7b70c4cba/act/public/2023/9-foreign-affairs-consular-loans-amendment-act-2023.md) | first version |  |
+| 4 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb036a9e305d51674b0ae58e38b15418e2d365ea/act/public/2023/9-foreign-affairs-consular-loans-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 April 2023: [Foreign Affairs Act 1988](../../../act/public/1988/159-external-relations-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0511d06fe3ee1e244e9106205c5a3fac8dee97))
+- 5 April 2023: [Foreign Affairs Act 1988](../../../act/public/1988/159-external-relations-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15ced442e0c26e3cf94ab0a724fd887d6b271ca3))

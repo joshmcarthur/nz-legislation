@@ -1,6 +1,6 @@
 # Takeovers Code (Wellington Drive Technologies Limited) Exemption Notice 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/51926d39491ef6170468c8b01b3ba7d667ddf10a/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/339/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4bd8ffec63ecc90e2dee8aaa11bcc257e1d2770/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/339/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/339** · Ended on 1 January 2010. Not on `main` · Takeovers Panel
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51926d39491ef6170468c8b01b3ba7d667ddf10a/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e93e8d75e17c13c749e05a6b670816508c185be) |  |
-| 10 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ba031b8913112408e73d396e072335cf9c80a2/secondary-legislation/pco-drafted/2006/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5801553a0ed6a2a9acd1f93189d3d9616878f85..51926d39491ef6170468c8b01b3ba7d667ddf10a) |
+| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4bd8ffec63ecc90e2dee8aaa11bcc257e1d2770/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7495a3d61fa0aad26a80eadfd2ca1dfeff9b8ff) |  |
+| 10 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd3e6c1b699d083b2f88595529ae828e668399d/secondary-legislation/pco-drafted/2006/339-takeovers-code-wellington-drive-technologies-limited-exemption-notice-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e66d1a9bdd781b1cf0dd74df23939b2a051465d4..c4bd8ffec63ecc90e2dee8aaa11bcc257e1d2770) |

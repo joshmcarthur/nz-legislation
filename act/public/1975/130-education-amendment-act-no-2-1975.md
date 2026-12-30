@@ -1,6 +1,6 @@
 # Education Amendment Act (No 2) 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2bcd3dcaf12f2b10f6c50c641fec363db1638ce3/130-education-amendment-act-no-2-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/130-education-amendment-act-no-2-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b073aa3e9dbf0c3dcfbf67591424909d5d13a44/130-education-amendment-act-no-2-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/130-education-amendment-act-no-2-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/130/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 130** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7d7014f28542dab924fe1541767d0685dc26232/act/public/1975/130-education-amendment-act-no-2-1975.md) | first version |  |
+| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69fabebc5233a36921886bc5775770ce53eaaaa2/act/public/1975/130-education-amendment-act-no-2-1975.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Education Act 1964](../../../act/public/1964/135-education-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ba3142ec1ae9f0b0160d2acb83dfdc58fb5771d))
-- 3 September 2007: [Education Amendment Act 1972](../../../act/public/1972/34-education-amendment-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aff84200f7873105bc403083b7f661b1c52a08cd))
+- 3 September 2007: [Education Act 1964](../../../act/public/1964/135-education-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73f07e670516b16917221bf3d783be9a825496c8))
+- 3 September 2007: [Education Amendment Act 1972](../../../act/public/1972/34-education-amendment-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a1f1f185b8c13e39367c878efb97fb4a9e6eb64))

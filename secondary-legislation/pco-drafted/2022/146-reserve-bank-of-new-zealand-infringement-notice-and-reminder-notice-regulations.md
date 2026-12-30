@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e5b80e16874f6d696d106b53a7fb8192b15826a/secondary-legislation/pco-drafted/2022/146-reserve-bank-of-new-zealand-infringement-notice-and-reminder-notice-regulations.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/211d6af7bf9765086ba175ef6c44e818caef699d/secondary-legislation/pco-drafted/2022/146-reserve-bank-of-new-zealand-infringement-notice-and-reminder-notice-regulations.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b65214b6934ca7bdc0763f02732e919020b57918/secondary-legislation/pco-drafted/1999/154-patents-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a1985580e6ef1a5f59fda9f526db254d7ce0d92/secondary-legislation/pco-drafted/1999/154-patents-amendment-regulations-1999.md) | first version |  |

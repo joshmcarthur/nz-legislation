@@ -1,6 +1,6 @@
 # Waikato Confiscated Lands Act 1882
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4325c1a1d8cf3fc89b53748528e2ad07465195aa/6-waikato-confiscated-lands-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1882/6-waikato-confiscated-lands-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/public/1882/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9ef88fa79a25cd7037c96e9803ca7be3cdb10eb9/6-waikato-confiscated-lands-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1882/6-waikato-confiscated-lands-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/public/1882/6/en/latest/) · [All legislation](../../../README.md)
 
 **1882 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3fbb8fa0ff77f1e1526c41fd6ecb1c4e306417/act/public/1882/6-waikato-confiscated-lands-act-1882.md) | first version |  |
+| 1 July 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17c1c5b1321ee77dbe926087451492e42654e73c/act/public/1882/6-waikato-confiscated-lands-act-1882.md) | first version |  |

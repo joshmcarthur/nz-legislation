@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ade8c685c2db6f6bc196743eca52bb8579c92a64/secondary-legislation/pco-drafted/2023/108-united-kingdom-free-trade-agreement-legislation-act-commencement-order-2023.md) | first version |  |
+| 29 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee65be8d8ef9c97f2394c708289946cac75152df/secondary-legislation/pco-drafted/2023/108-united-kingdom-free-trade-agreement-legislation-act-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 May 2023: [United Kingdom Free Trade Agreement Legislation Act 2022](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edca68c136bbce00c5542a73d0620c9d8281832e))
+- 31 May 2023: [United Kingdom Free Trade Agreement Legislation Act 2022](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14f6567f1254b73dd62d91680f79c256f48ec430))

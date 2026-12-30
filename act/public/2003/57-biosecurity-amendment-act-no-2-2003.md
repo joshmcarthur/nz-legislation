@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fadef2d5ad831ffa18fa55014dd7f4c1298a1a3a/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fadef2d5ad831ffa18fa55014dd7f4c1298a1a3a) |  |
-| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f09e77f558e76f895b28bb37e1841f6fc20914be/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a31e3b789b8b9ec7ccd10f2209de79b4601b1e70..6a807fdb96181c0931d180232ba0cec6632c5aa7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9de398f8ca9dd36b80863c83fd587c64232f4e26/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9de398f8ca9dd36b80863c83fd587c64232f4e26) |  |
+| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3251a912cbfda80b8eb951222be8e82abd40a28/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02a5c3423ed7c3f4d99ae2eb007d46011912b84e..b9e38e67044eafe63383caf092312af611535816) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/635758889003701381cdd56d560a285bc9798570))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1db1a064db8978c0e1531f1793d1dc81fc8425f))

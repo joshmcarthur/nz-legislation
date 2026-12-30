@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11a87042d9d6dc3fca8534c58c9e7a7f6d614b34/secondary-legislation/pco-drafted/2026/351-local-government-elected-members-2026-27-amendment-determination-no-2-2026.md) | first version |  |
+| 4 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5ebedd197c3a41de248dea018419dfc34253361/secondary-legislation/pco-drafted/2026/351-local-government-elected-members-2026-27-amendment-determination-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 December 2026: [Local Government Elected Members (2026/27) Determination 2026](../../../secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8710db05f2757326a647ba6d13eea110461fdc4))
+- 4 December 2026: [Local Government Elected Members (2026/27) Determination 2026](../../../secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ef4df3b8b711d92fc2338f50200ffc84ac400ed))

@@ -1,6 +1,6 @@
 # Appeals from Provincial Rating Act 1871
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af802acee8b980d7c9fcc7d138db03813ad506d1/11-appeals-from-provincial-rating-act-1871.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1871/11-appeals-from-provincial-rating-act-1871.md) · [Official version](https://www.legislation.govt.nz/act/public/1871/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e4f2a6c6506654e2015a40233efa744bd7fdbdb/11-appeals-from-provincial-rating-act-1871.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1871/11-appeals-from-provincial-rating-act-1871.md) · [Official version](https://www.legislation.govt.nz/act/public/1871/11/en/latest/) · [All legislation](../../../README.md)
 
 **1871 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1871 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d141289411d6b124af1db96f26c04e1c248c93b9/act/public/1871/11-appeals-from-provincial-rating-act-1871.md) | first version |  |
+| 14 November 1871 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79256d78d5795560b63185b19e5cc6e6f8dbbc4b/act/public/1871/11-appeals-from-provincial-rating-act-1871.md) | first version |  |

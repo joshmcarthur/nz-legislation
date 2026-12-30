@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ecd95a5079c779c13d1c33d49594ec0f71cdef7/act/public/2015/22-local-government-auckland-council-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f2dcc5daffe9ef5205263db9689f9b5a09fd1e2/act/public/2015/22-local-government-auckland-council-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b000e2def996c0ff0cffad8eb6c534ad0d40989e))
+- 26 March 2015: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f1fd8ae01fb0a8a1e35816c24889519127449c5))

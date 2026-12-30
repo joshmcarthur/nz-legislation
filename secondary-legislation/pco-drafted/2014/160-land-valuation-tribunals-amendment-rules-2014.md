@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/766a77ab02d46d9d64bc4ced6be7f71a9e74a3f7/secondary-legislation/pco-drafted/2014/160-land-valuation-tribunals-amendment-rules-2014.md) | first version |  |
+| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b526472280e2ae20c487225ebc013d003412f289/secondary-legislation/pco-drafted/2014/160-land-valuation-tribunals-amendment-rules-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2014: [Land Valuation Tribunals Rules 1977](../../../secondary-legislation/pco-drafted/1977/227-land-valuation-tribunals-rules-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/009114d8c76c66978252a26d70c404150c39d87d))
+- 1 July 2014: [Land Valuation Tribunals Rules 1977](../../../secondary-legislation/pco-drafted/1977/227-land-valuation-tribunals-rules-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01f0b8ecfb22ae7e7221f366dd6883d48634654f))

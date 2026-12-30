@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/503eb0fa4a48c7761c51968583532be6f518b22d/secondary-legislation/pco-drafted/2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md) | first version |  |
+| 20 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c046666045728a8f0a291bc0b7254f928bb7e9b/secondary-legislation/pco-drafted/2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 February 2018: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dce4fb2385669d4c26fa1ccda7b731cad03d8323))
+- 26 February 2018: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d544148820a76e8a48afcd39fb9d7529a956237a))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bad84ba64c160bc17e6f2e97e521aa106817000/secondary-legislation/pco-drafted/2016/41-international-finance-agreements-amendment-act-2013-commencement-order-2016.md) | first version |  |
+| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49e9d820b1a10552f0ff4ffcd3aa93be0cc1a2f9/secondary-legislation/pco-drafted/2016/41-international-finance-agreements-amendment-act-2013-commencement-order-2016.md) | first version |  |

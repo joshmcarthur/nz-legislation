@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/961ba3c2ab51958bd0ef9166247911857cede814/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/961ba3c2ab51958bd0ef9166247911857cede814) |  |
-| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bcbe85ec6f34993af3734f48d0df6f405cf1242/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/adab67d014945ea8b3a31bd72ff84b2bb304597c..1fd5de820cd63a5450a3303319e770be233aaa59) |
+| 15 August 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5471cbc99daddee29cea517298f4db096b2a8b8/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5471cbc99daddee29cea517298f4db096b2a8b8) |  |
+| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae5d3f3e93cf64a726f497829177f45b8634a6eb/act/public/2022/41-firearms-prohibition-orders-legislation-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdd69ccd6657047da0ee6c8805adcde309533142..4d42f410de21083622a3f9bb32207bb576cd7fcc) |
 
 ## What this law changed (5)
 
-- 15 November 2022: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c1484baca48b7184b09d658b5616876a83bb7e9))
-- 15 November 2022: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b5cfeb10d102760a2d07cc4a9efcba4f28c6236))
-- 15 November 2022: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12b5fb7f5d6ff55c61e95de9c6b0d1a555b72748))
-- 15 November 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec4533b455c807cbf635a78e6b875f74d383860e))
-- 15 November 2022: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d472f295971c004dfc1be2fe599edf80c2315e4))
+- 15 November 2022: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13bb03a676472f40c78fb578b843e0a3292cf9bd))
+- 15 November 2022: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c5cd6d63aa182c95c8cafa599f6ccbea7c4a8d3))
+- 15 November 2022: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3427ae07754371e673d9528b4730d2c8fbe9ef5f))
+- 15 November 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9cc1b711583ddd3d62680e634ac61f7383f6e96))
+- 15 November 2022: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16504d4ab61802a109152b1de7ef73ff0140537e))

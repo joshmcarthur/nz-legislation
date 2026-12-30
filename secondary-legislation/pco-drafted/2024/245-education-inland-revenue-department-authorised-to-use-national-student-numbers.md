@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb3e878781a8e1c413f85048f4a316d79ab7d9f7/secondary-legislation/pco-drafted/2024/245-education-inland-revenue-department-authorised-to-use-national-student-numbers.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0f3c25d6ae2d002481fa2cbed822fc7ec918d72/secondary-legislation/pco-drafted/2024/245-education-inland-revenue-department-authorised-to-use-national-student-numbers.md) | first version |  |

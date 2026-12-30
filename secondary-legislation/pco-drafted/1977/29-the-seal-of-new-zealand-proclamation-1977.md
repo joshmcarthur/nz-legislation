@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a6ddefce7f62a61eed21d841625a2101292372b/secondary-legislation/pco-drafted/1977/29-the-seal-of-new-zealand-proclamation-1977.md) | first version |  |
+| 2 March 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ab5d90d76e7ed7c2859563e622a471704cff668/secondary-legislation/pco-drafted/1977/29-the-seal-of-new-zealand-proclamation-1977.md) | first version |  |

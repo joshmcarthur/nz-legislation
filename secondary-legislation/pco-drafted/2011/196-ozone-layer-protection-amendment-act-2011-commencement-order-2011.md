@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9bdcf20b920cc8da0c4e42844e586c231e5f4b/secondary-legislation/pco-drafted/2011/196-ozone-layer-protection-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/285f5bc5c5e05b7ff486aa19e817578ecd671ad1/secondary-legislation/pco-drafted/2011/196-ozone-layer-protection-amendment-act-2011-commencement-order-2011.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8ee4f3d6ac67f24a1d003aed42f4b9586bc4399/act/public/1924/23-seddon-family-burial-ground-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8ee4f3d6ac67f24a1d003aed42f4b9586bc4399) |  |
-| 18 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7b2c653396bc4c4517752ac363a4363a0f3eb3/act/public/1924/23-seddon-family-burial-ground-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd3bef152e3c28828df1dd057b478c6f204acacf..14a23cc12307e8a31f0f3d2bbd28c12303b23646) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a922325ae773d54861bdabf389618145ac1ed4bc/act/public/1924/23-seddon-family-burial-ground-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a922325ae773d54861bdabf389618145ac1ed4bc) |  |
+| 18 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18343279c7d25690b9cba7095efd8f776395ea01/act/public/1924/23-seddon-family-burial-ground-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01787b3dd40cf940bf1810c17fed4dbc6e6b352e..467afe15642fdd40487c314ee51c042143a9d132) |

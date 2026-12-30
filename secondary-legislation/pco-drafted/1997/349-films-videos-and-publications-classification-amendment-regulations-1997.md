@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8326fc25c185cee5b049da1545697bd310e11d4f/secondary-legislation/pco-drafted/1997/349-films-videos-and-publications-classification-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddd3d7efda1abaf20c3d1bd16729f9289ddc8350/secondary-legislation/pco-drafted/1997/349-films-videos-and-publications-classification-amendment-regulations-1997.md) | first version |  |

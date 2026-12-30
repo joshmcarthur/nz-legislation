@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93dc2ded5b273e7caff0751d57301105f82eb366/act/provincial/1855/4-christs-college-ordinance-1855-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c2756621656264e5e2ecde7323c6fc76041f7ee/act/provincial/1855/4-christs-college-ordinance-1855-c.md) | first version |  |

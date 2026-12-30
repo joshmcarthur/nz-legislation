@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f42dbb59fac85b7abdd5c1c19c3059251993cb7/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f42dbb59fac85b7abdd5c1c19c3059251993cb7) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e2a37d126b7b161c6eca008f9e0998610f2d599/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6880e1f55f596af457726d1d48c4989776104ea..3dbab44d50d529d46ceb335daecd7854119558eb) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d30b4e5b212010530b311d56669ade6554ae94e/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d30b4e5b212010530b311d56669ade6554ae94e) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ce0bd6764a51e309f439de9ae24d96a3a65cc6a/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/804b14cb7a57119d7b6d204869d55371691c1afb..8f0a90a61140c95e0759f6c00defe59b1a79445b) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edbb539ad78b32c82b5f0396c9ca670264713b69))
+- 18 May 2009: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0c9f61c81145999b8b690710e266e0357b9b773))

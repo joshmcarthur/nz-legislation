@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a3054ad598e8a462104f010a1bb7425e9ba347/secondary-legislation/pco-drafted/2010/269-international-finance-agreements-amendment-act-1998-commencement-order-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f94687c11ef081d1efc3263b3379fe472d9578ef/secondary-legislation/pco-drafted/2010/269-international-finance-agreements-amendment-act-1998-commencement-order-2010.md) | first version |  |

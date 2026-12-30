@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d59d00dea9541cbfe1346a2d7e143c3efc3b7439/secondary-legislation/pco-drafted/1999/155-designs-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4644e448cbbe8951785bf30eb40ee1306ae46dc5/secondary-legislation/pco-drafted/1999/155-designs-amendment-regulations-1999.md) | first version |  |

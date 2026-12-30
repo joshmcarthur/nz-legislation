@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e3205b19772e7d9fbd7f7a7a85d1b89b0efbfdb/secondary-legislation/pco-drafted/2025/143-health-hairdressers-regulations-revocation-order-2025.md) | first version |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f3c2680aada2a5a7314fe8213f3e2bf386d23b9/secondary-legislation/pco-drafted/2025/143-health-hairdressers-regulations-revocation-order-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 July 2025: [Health (Hairdressers) Regulations 1980](../../../secondary-legislation/pco-drafted/1980/143-health-hairdressers-regulations-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dd8c3b80708d48014cdafcb119c2f857f979e7e))
-- 31 July 2025: [Health (Hairdressers) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/164-health-hairdressers-amendment-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e23a2e8b0ba5a6dc69aba2fe6eb9258becee1044))
+- 31 July 2025: [Health (Hairdressers) Regulations 1980](../../../secondary-legislation/pco-drafted/1980/143-health-hairdressers-regulations-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/066425eeb40ba2b25e0e3ddf35532eceed6d7ebd))
+- 31 July 2025: [Health (Hairdressers) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/164-health-hairdressers-amendment-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f9aa5d5ec3dcb7e00326e0687e85b4342ad7d12))

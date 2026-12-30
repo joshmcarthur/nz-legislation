@@ -1,6 +1,6 @@
 # Animals Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbf1ea6986a6198562b9043e44397da83ccdde0c/95-animals-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/95-animals-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/837a5ac177bbcb9dd75d5a821a6cf21ddd286f0d/95-animals-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/95-animals-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/95/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 95** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d2b9fd7022fb11662ce40176e15dc3bc0bbfb2d/act/public/1991/95-animals-amendment-act-1991.md) | first version |  |
+| 8 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99654b7d10b2750cd4a51781b605ab652e54461f/act/public/1991/95-animals-amendment-act-1991.md) | first version |  |

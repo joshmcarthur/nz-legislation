@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a032f6ae2cbf36157cfaf1d79cc54960fa5bf4d3/act/public/2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md) | first version |  |
+| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4f79e4e1f29e7f3c2228fc966857fb4eaf8ce08/act/public/2022/13-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 April 2022: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/678780337e0d1041a87547a86b694f90a69323f9))
+- 12 April 2022: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/162efc0f9bb320082fe89f4d4a93fa9b3483a5a5))

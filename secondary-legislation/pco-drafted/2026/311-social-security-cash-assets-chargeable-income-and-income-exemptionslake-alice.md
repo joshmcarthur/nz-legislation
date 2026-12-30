@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f34dfef5afcfe41c975aa699bd023cd9762d3b17/secondary-legislation/pco-drafted/2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/471570bdb5430a52f90e013487a9395407fed417/secondary-legislation/pco-drafted/2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 December 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efe6770d503d5ccad7e066aff6473d21c05891e4))
+- 7 December 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c3b48e208b6b06b820955eb223af31dd8937796))

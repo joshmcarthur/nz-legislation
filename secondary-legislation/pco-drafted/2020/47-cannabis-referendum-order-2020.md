@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e156cf15e5b2ec080ea92a6d3af1f492838b927/secondary-legislation/pco-drafted/2020/47-cannabis-referendum-order-2020.md) | first version |  |
+| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf02786fc0dbbb75c0c0b181fada2cf1b64d5621/secondary-legislation/pco-drafted/2020/47-cannabis-referendum-order-2020.md) | first version |  |

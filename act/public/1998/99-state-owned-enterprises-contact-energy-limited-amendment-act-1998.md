@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8c4e45f3485de3cc79c2f426b7d5f0984d77fb7/act/public/1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8c4e45f3485de3cc79c2f426b7d5f0984d77fb7) |  |
-| 6 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40b0820b4b9f41df2f36c337fe081d1f76630f4c/act/public/1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdc825311e72880369b47bd3bafb9f6421075fbf..8b1648d47b11afe2700ef042e12ec5a5959969ef) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9732f7876e59db6127a0e9fd68efa54d473e075/act/public/1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9732f7876e59db6127a0e9fd68efa54d473e075) |  |
+| 6 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9321f0f4bbfe605933fbe3490c88a6346c577834/act/public/1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbc7004bfad0757653142b004fd415242261954a..c92a186403a5db60927c518ad0638b53a3a50a63) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/901c4ceaab90e53e3fa0e6c3fc815930b4c7a48a))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))

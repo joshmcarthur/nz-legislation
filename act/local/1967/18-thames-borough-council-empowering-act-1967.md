@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ea78e937d37b0e490eee433f6d087fb14463977/act/local/1967/18-thames-borough-council-empowering-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ea78e937d37b0e490eee433f6d087fb14463977) |  |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2008e8007c9d3c43f54dee91f5f148a66fb1cbbe/act/local/1967/18-thames-borough-council-empowering-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9086459d6fada1a99e029800ead1fde1734b7faa..8aa7beebbc2761a58b85428174903541fdd34e78) |
+| 25 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/763e2798462d30de935113705e1021bf00dc8c8c/act/local/1967/18-thames-borough-council-empowering-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/763e2798462d30de935113705e1021bf00dc8c8c) |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a74baf14dea815c82006309ea866c53ee7442f67/act/local/1967/18-thames-borough-council-empowering-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0343ddbeb74cbc273cedf6592b762f997fa5dc2d..5d0a18e3f595eadc8a4c07c388a0511782655c4e) |

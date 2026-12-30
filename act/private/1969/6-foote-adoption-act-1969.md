@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0cb9cbaa30a4cb57a1ec66762aa98f3de07ecde/act/private/1969/6-foote-adoption-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0cb9cbaa30a4cb57a1ec66762aa98f3de07ecde) |  |
-| 24 October 1969 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d71cdfd5d3a6d98fb62c32a139df2b8a19af200c/act/private/1969/6-foote-adoption-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/001f4abeac57ef6fa37b5f698a3dab191b95fa60..e76bb04a65551bc292255da6fc438927e1983e6a) |
+| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9bf93131773bdf2af4a6b19c4a5a7930ebdd5f1/act/private/1969/6-foote-adoption-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9bf93131773bdf2af4a6b19c4a5a7930ebdd5f1) |  |
+| 24 October 1969 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7991840d5d8f9688d20a4df16b6d270cfc9fb62a/act/private/1969/6-foote-adoption-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6a3cbd90b0f575b7278fe3b3dce9cfb38c24f29..05c04447ad2a29ed1ac74e5504b08012986ed57d) |

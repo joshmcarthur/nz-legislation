@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa1a3d8e66fa10f87b35baaf3627e9d04433ad88/secondary-legislation/pco-drafted/2008/234-court-martial-appeals-amendment-act-2007-commencement-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d93902b8b993d730dcf970a91f726e09272e886/secondary-legislation/pco-drafted/2008/234-court-martial-appeals-amendment-act-2007-commencement-order-2008.md) | first version |  |

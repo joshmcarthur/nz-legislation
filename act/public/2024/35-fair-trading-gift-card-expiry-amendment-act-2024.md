@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fa8afc7575980af9d40d1bc55ba05d74b5f2017/act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md) | first version |  |
+| 16 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/064e5469eed1b73036759e3d8079840d4e402354/act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 March 2026: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eac298556d30c3b7efb2c6d8dce4fb21c9c1f87))
-- 16 March 2026: [Fair Trading (Infringement Offences) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a409451f190cf7915937718c95c6642b20dfca56))
+- 16 March 2026: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/844cac610adb5d6700f973cae9476d28da77f5b2))
+- 16 March 2026: [Fair Trading (Infringement Offences) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18079150df85bea16c814d625e5abed44a759193))

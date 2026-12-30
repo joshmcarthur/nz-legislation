@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bc130cb27603f60ea718119e27c0748620d7c74/act/public/2014/24-psychoactive-substances-amendment-act-2014.md) | first version |  |
+| 7 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1efe72847e681de01bc7cdcf5a4ad400cf2111c/act/public/2014/24-psychoactive-substances-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 May 2014: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa35cf3cec290abd4d711f018ff5663e5305d620))
+- 8 May 2014: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46cc42ed8334ab4ad6946fc608b514835d1005a6))

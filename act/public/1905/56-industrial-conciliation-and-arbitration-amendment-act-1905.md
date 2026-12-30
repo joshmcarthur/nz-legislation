@@ -1,6 +1,6 @@
 # Industrial Conciliation and Arbitration Amendment Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d99b708f0a9bd43e908e2cf1559f5ededc79d13/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0399331347cc6fd84e75f4de55aff3cdfc4c5cdb/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/56/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c290ae7b1fd927f77a8b7305bdca1f16f0d5773b/act/public/1905/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) | first version |  |
+| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b578b4401ecc7172865c59b60954be1a37d2ba0/act/public/1905/56-industrial-conciliation-and-arbitration-amendment-act-1905.md) | first version |  |

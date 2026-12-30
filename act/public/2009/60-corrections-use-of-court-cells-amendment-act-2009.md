@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d78459b543ccfdfb42d388aa744566099361f41f/act/public/2009/60-corrections-use-of-court-cells-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d4aea32279c1f1aa9c7108b923bb8273b9df54/act/public/2009/60-corrections-use-of-court-cells-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 December 2009: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd77e07cae28f97545560416ac386bf744bea629))
-- 8 December 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98edadf8304b177ffe696f038f805814af473c76))
+- 8 December 2009: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55e4521f5baff1e1f416a5667301aa8e666ba5fe))
+- 8 December 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa92e21be8fa5037c80c749a6c7c311b08769309))

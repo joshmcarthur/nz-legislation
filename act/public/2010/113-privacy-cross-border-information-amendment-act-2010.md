@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a42a70307d54d8afd1baef0d5cd9a93c6c36f30b/act/public/2010/113-privacy-cross-border-information-amendment-act-2010.md) | first version |  |
+| 7 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9211536607adbca85376df4b2cb27153965a5f9c/act/public/2010/113-privacy-cross-border-information-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 September 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0eed9ad71bfe70d75fc0a3220305a73fce027fc5))
-- 8 September 2010: [Adoption (Intercountry) Act 1997](../../../act/public/1997/109-adoption-intercountry-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13ff2dd48871c788daeaf39691d06600ec2c741e))
+- 8 September 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0c93cf9f0a3a0b1828c23b35d8818ac90321014))
+- 8 September 2010: [Adoption (Intercountry) Act 1997](../../../act/public/1997/109-adoption-intercountry-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/771ed7d34a4f8635d6cf113b73dd2c4db0dfb29f))

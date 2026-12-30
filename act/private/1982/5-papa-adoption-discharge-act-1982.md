@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e657984835b06b3c24a4dde4baf45526e4147bd1/act/private/1982/5-papa-adoption-discharge-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e657984835b06b3c24a4dde4baf45526e4147bd1) |  |
-| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42e1c681a806b5e6326fba91a3d12595a411d7f9/act/private/1982/5-papa-adoption-discharge-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c97ff12d9dd30593e6154cf2f91bcaa250d4816..d3cd249e0d955d193feb544bb43bedee8c8b7080) |
+| 18 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c0d774a8b53febcecd8a245ccfc2dc9edee4d2e/act/private/1982/5-papa-adoption-discharge-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5c0d774a8b53febcecd8a245ccfc2dc9edee4d2e) |  |
+| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcab1a99a17efcb18843e447eb2bacb39b5e426e/act/private/1982/5-papa-adoption-discharge-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d58c4e93e19df090bb2304024108eba22435833..ccbc856d46fc1188d5fc69f1eca048a0e311083d) |

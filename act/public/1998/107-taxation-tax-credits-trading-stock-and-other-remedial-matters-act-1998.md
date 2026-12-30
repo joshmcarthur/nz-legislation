@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7155e44ea41755ab06b62f5179d7c6a9ee7eb8f8/act/public/1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7155e44ea41755ab06b62f5179d7c6a9ee7eb8f8) |  |
-| 26 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0219e0c1847975766612dbf204b6094407bcc004/act/public/1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe3eb2c244ecdbdbb58d638cbec395cf8a026ff3..f8a1685013846db8f12f6d81ae139a8558ca6550) |
+| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e4099206857f293b87a14845218bb953de15c0/act/public/1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34e4099206857f293b87a14845218bb953de15c0) |  |
+| 26 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e05f593be48548dee4111abe70f3e7f33259bd0c/act/public/1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb2acff988d1b6f41750c9d494d6b66ce7303bef..b82dc24ef4047edce302f8d275558a02906f8beb) |
 
 ## What this law changed (2)
 
-- 1 April 2005: [Taxation (Remedial Provisions) Act 1996](../../../act/public/1996/159-taxation-remedial-provisions-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc3b530f9c75d1cc76e1e3ef78f006e48d60a93))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 1 April 2005: [Taxation (Remedial Provisions) Act 1996](../../../act/public/1996/159-taxation-remedial-provisions-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dadd26c124b1363ba9df859d9f7fa192f724824))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

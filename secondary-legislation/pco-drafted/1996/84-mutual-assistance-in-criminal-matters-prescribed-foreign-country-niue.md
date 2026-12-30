@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700461e08350704cedb90e617ba2e4ff39abf58c/secondary-legislation/pco-drafted/1996/84-mutual-assistance-in-criminal-matters-prescribed-foreign-country-niue.md) | first version |  |
+| 3 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbeb0ec2becdba6b4fe2e8f5775bd72a690d16a7/secondary-legislation/pco-drafted/1996/84-mutual-assistance-in-criminal-matters-prescribed-foreign-country-niue.md) | first version |  |

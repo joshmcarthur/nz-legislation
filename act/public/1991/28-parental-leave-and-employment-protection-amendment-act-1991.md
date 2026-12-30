@@ -1,6 +1,6 @@
 # Parental Leave and Employment Protection Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eeb920689af5b2da957a5a3dfc28bccd72ec5694/28-parental-leave-and-employment-protection-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/28-parental-leave-and-employment-protection-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a0c6ffe1b8ab8e6a6d0467df3d07d93b987f061/28-parental-leave-and-employment-protection-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/28-parental-leave-and-employment-protection-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/28/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 28** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49cbc59786495e21d7db8eaf37142cbd04c3056c/act/public/1991/28-parental-leave-and-employment-protection-amendment-act-1991.md) | first version |  |
+| 7 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c02265fb5c0dd5ba9e050cb129138b8b83a04ab/act/public/1991/28-parental-leave-and-employment-protection-amendment-act-1991.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d5fd73bb87ec4af69f4c21a6d8292ab91610365))
-- 3 September 2007: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/015c9d6308790bc90d52679f349564a176cc0019))
+- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f22493f955cddfc28bc600a7ce56a3148286e00c))
+- 3 September 2007: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29fd34596f0463e518215c23207310d2db9e752c))

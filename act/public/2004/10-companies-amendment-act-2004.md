@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08e658443ed417b99ecf4dbec5a35ade16328496/act/public/2004/10-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/08e658443ed417b99ecf4dbec5a35ade16328496) |  |
-| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ca5827328108124fb9bfe738510885d75ea998b/act/public/2004/10-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a65fe1313cb18aa16fa4ef822b6e24228752cf24..b187e53bcafda8835dda9d82b1de5d54e1e2ee42) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e568e8ba7be1a7ed020fb8c732147ed19c4a818f/act/public/2004/10-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e568e8ba7be1a7ed020fb8c732147ed19c4a818f) |  |
+| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d6374ee6a7387aed376bdca2f28ba925bdc96f5/act/public/2004/10-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35ecb488346e59fa108537019445fbdb6c942b07..a2c2b6a7761903d17351eb637ce916ed00c2e257) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caf4209af41b4c0a20a8dd18a6dbd67c1eed5318))

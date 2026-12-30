@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c6a798479ebfa4a72307d36201b1f960aab5cb7/secondary-legislation/pco-drafted/2006/392-marine-protection-offences-amendment-regulations-no-3-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fcf04e0a6fec1c77f729a7660d5a1487e71cb22/secondary-legislation/pco-drafted/2006/392-marine-protection-offences-amendment-regulations-no-3-2006.md) | first version |  |

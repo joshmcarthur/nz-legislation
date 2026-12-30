@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce7c581e87320aee6f988ad7ffbb944328cf8bb0/act/public/1993/103-maori-purposes-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c581e87320aee6f988ad7ffbb944328cf8bb0) |  |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b665ec0d363090ae584caeb2b2d547308c1f38c0/act/public/1993/103-maori-purposes-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e032ec82e5c45f18ea2e9d1cc46573f45d5d220a..3522fd033ae22f6d677fc9a1157e3c044c78a031) |
+| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e8f84a99335837ce16237d6e676b908b0082441/act/public/1993/103-maori-purposes-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e8f84a99335837ce16237d6e676b908b0082441) |  |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dfc2bb69b7a7791160c221ce104f2f214d9fd68/act/public/1993/103-maori-purposes-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5876ab5ba3e619e5588026d826aa60344f5049c..f591348aa988f8cab7fe08fb3670f05e65af9f17) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Affairs Restructuring Act 1989](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67a4fb9b587be27bf5b4437a9c3b1d4544b29270))
+- 3 September 2007: [Maori Affairs Restructuring Act 1989](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8355e4c0b36b8f7daee68a249bfc7947c520ef33))

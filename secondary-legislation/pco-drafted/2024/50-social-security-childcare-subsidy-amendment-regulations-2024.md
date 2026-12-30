@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f84840535b2f2daafe84942af5d7bd3052b24fb/secondary-legislation/pco-drafted/2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md) | first version |  |
+| 29 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daeea9927c0d756877bca823158f573761bdfa2d/secondary-legislation/pco-drafted/2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 June 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd343ae06057fd6e08c64c1eafabfb89e3d4ff80))
+- 3 June 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36cf9e57691d778b42324d6e5cb12e6f8397e9c1))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c6e40a4621da184b6a8bd5ed07edc28a1702988/act/private/2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md) | first version |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23c9f81d33d187cef16e6d6d67d54a0d8f7a9518/act/private/2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 November 2016: [Papawai and Kaikokirikiri Trusts Act 1943](../../../act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93db405475192cad5cf36dc66faa1831b36ba930))
+- 16 November 2016: [Papawai and Kaikokirikiri Trusts Act 1943](../../../act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34457e5b779a68bd901c582fc31a02d94f593ca5))

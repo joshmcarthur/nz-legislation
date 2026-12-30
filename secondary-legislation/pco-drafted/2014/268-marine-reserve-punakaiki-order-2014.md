@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90336af47701f01990a370fb4a16a1e59d4efb24/secondary-legislation/pco-drafted/2014/268-marine-reserve-punakaiki-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/962b64493bf2373247ae7dd8861e8a74617fa7b3/secondary-legislation/pco-drafted/2014/268-marine-reserve-punakaiki-order-2014.md) | first version |  |

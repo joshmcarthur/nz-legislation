@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c544445f95ffed801a69169312c56a899759e1c4/secondary-legislation/pco-drafted/2021/107-resource-management-national-environmental-standards-for-storing-tyres-outdoors.md) | first version |  |
+| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d148dbe384483a4b821b450d7b60e26e9b00892/secondary-legislation/pco-drafted/2021/107-resource-management-national-environmental-standards-for-storing-tyres-outdoors.md) | first version |  |

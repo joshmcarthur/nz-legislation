@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ab75c4832caf4c64f38729f91d6e938e4a50f0/secondary-legislation/pco-drafted/2021/280-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77e3e678ad8f0aeab00b7aaafda351318b6218b7/secondary-legislation/pco-drafted/2021/280-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2021: [Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7023cb78aebf22f84b953bb8df2ce0e3d9a19bb8))
+- 30 September 2021: [Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5b839c3b488c757c22a2c377bb5c55d067345c5))

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7e00fb84806b959ab24b7bbcbffc4dacd9bbdaf/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7e00fb84806b959ab24b7bbcbffc4dacd9bbdaf) |  |
-| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfe5d719e741629adda8d30237f2e67e9f741262/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa6d72c71388e11a1806274ff176fc3e4dbefab2..5c47e90a41a6cd11a3e0d766670cbcd78430fc5e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f46e41f1795e9419f29532ba0b3862157bf392ed/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f46e41f1795e9419f29532ba0b3862157bf392ed) |  |
+| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4071f2edded39ff95a2a74aa4d02c3dc6f7bad/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f0608bbddacb5d2c50b679c572e9238cde6d087..04859becc4a2e1a1cdf475b8483789b1aa7b47ac) |
 
 ## What this law changed (2)
 
-- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fadce82c7f4f0aca1666530e5f98db6e283134e1))
-- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cea5e4a545cfe40c272d05f43c80701db5babe))
+- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50df7fb87aa84ccc63013dfd50afee420c79a996))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ababe4dc2333ea38b384c24ad0a446b20729e5d7))

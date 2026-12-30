@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26abee8fc3dc15abdb3d0815d3af215c762f5c8e/secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd26a254cdcaa7edd549c22c496fa4aad41f78b1/secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md) | first version |  |

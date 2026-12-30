@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb24514295a03bdd8037faf7ed4ebc2a72856f8b/secondary-legislation/pco-drafted/2003/158-citizenship-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b06340c32f45c0dc563036c73075904c4f769d5b/secondary-legislation/pco-drafted/2003/158-citizenship-amendment-regulations-2003.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba21378903982f0824e67720e82b3a7ccde2fc1/secondary-legislation/pco-drafted/2022/212-maritime-charges-amendment-regulations-2022.md) | first version |  |
+| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3375bbbf62971aea71d8c426285b2580a4cff9c7/secondary-legislation/pco-drafted/2022/212-maritime-charges-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 August 2022: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab140f47b11f3585109c82b58065fd7068a74001))
+- 26 August 2022: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3270a41f1d65eb2dcca943befcc3afc6aba5836b))

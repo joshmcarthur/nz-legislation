@@ -1,6 +1,6 @@
 # Gisborne Harbour Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e976371f26c0284204ded583b7ec2cd19f2aac3/1-gisborne-harbour-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1910/1-gisborne-harbour-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/local/1910/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a5f51d24f15947eb93043f4c1c65b9767d09e91/1-gisborne-harbour-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1910/1-gisborne-harbour-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/local/1910/1/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c0a9c73357ccd49550a8cd742fc98f69816a8b4/act/local/1910/1-gisborne-harbour-amendment-act-1910.md) | first version |  |
+| 17 September 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c939dc0e25388ee3ea35dec8d7cd7546c19377a6/act/local/1910/1-gisborne-harbour-amendment-act-1910.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16e3f994a06519b4b7f314683275af34742df5f/secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a178a9140764c0444d9d97e3a3159ba5d825e5b7/secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Courts Amendment Act 2000](../../../act/public/2000/65-family-courts-amendment-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b6311be9ca88d7229143c563d78e41a4696de23))
+- 3 September 2007: [Family Courts Amendment Act 2000](../../../act/public/2000/65-family-courts-amendment-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07ebd5f2dfc8c8fe59f26f4086aa43432c157b57))

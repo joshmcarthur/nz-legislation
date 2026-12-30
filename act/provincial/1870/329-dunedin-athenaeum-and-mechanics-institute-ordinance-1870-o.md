@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/378101e6ff7d690403dc98caf0329c77554cc5ef/act/provincial/1870/329-dunedin-athenaeum-and-mechanics-institute-ordinance-1870-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee684bd0b0dd4e975a5fcce80a365471e882f9a4/act/provincial/1870/329-dunedin-athenaeum-and-mechanics-institute-ordinance-1870-o.md) | first version |  |

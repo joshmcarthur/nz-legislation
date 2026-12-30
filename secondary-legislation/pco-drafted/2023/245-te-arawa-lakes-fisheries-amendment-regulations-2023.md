@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95bc018726a2e3300bc195616fa6c88419db1499/secondary-legislation/pco-drafted/2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f41cbaf37d50f182d5782f3cfeec4d2a7a012b8/secondary-legislation/pco-drafted/2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 October 2023: [Te Arawa Lakes (Fisheries) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef373f6988231fccab33b4ede25e3b60cb5df3ce))
+- 6 October 2023: [Te Arawa Lakes (Fisheries) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc7cabcb9f752746844e8b27c0d123b94f1795e7))

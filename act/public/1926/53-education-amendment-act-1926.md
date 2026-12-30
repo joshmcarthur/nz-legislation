@@ -1,6 +1,6 @@
 # Education Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44a618153e8eb7d4ae0f89f07372ebf93ca94996/53-education-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/53-education-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd96139cb41ff1e0146902ece24a338ea4327854/53-education-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/53-education-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/53/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8de86d6bf8702a8de7f560a3e410db3cd0ee63fa/act/public/1926/53-education-amendment-act-1926.md) | first version |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e508711422ad8aa79c04edc7c1af6e2a61cb8595/act/public/1926/53-education-amendment-act-1926.md) | first version |  |

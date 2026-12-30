@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d12308beba731291fd11bf880c25225c5c5df50/secondary-legislation/pco-drafted/1994/302-patents-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/457393349d92f918b7dd338152efd9909919ca45/secondary-legislation/pco-drafted/1994/302-patents-amendment-act-commencement-order-1994.md) | first version |  |

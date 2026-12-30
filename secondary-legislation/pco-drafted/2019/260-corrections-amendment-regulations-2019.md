@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddb3ca7591dd599fbd3cede17430f591b1784352/secondary-legislation/pco-drafted/2019/260-corrections-amendment-regulations-2019.md) | first version |  |
+| 4 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa9c6857e7f60f894f4b732a2530bb7528bde96e/secondary-legislation/pco-drafted/2019/260-corrections-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 December 2019: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2573837ed1d071c996f9fbc4cfc366ec7ffa279d))
+- 6 December 2019: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a45e59a378191ca608e9333e01029156b38b9b2))

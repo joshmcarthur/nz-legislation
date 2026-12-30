@@ -1,6 +1,6 @@
 # Fisheries Amendment Act 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18bb4af8432c319de350ba8b3814c0cb256790c8/21-fisheries-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/21-fisheries-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a070a0d206c7311ff745ed921debe1d2fe2fb6a7/21-fisheries-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/21-fisheries-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/21/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 21** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90ffed982b018de287c03bd4f6cd944785810475/act/public/1945/21-fisheries-amendment-act-1945.md) | first version |  |
+| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70829b35c7015356243d2c05e299dd42f740f04a/act/public/1945/21-fisheries-amendment-act-1945.md) | first version |  |

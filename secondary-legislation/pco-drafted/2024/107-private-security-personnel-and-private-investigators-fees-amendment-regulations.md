@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9c3753de7f663a163dcc77d8c1de4232b9f1cd/secondary-legislation/pco-drafted/2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08d6a1ef4a7da2fdca1e084e0e1e81962bd9c55d/secondary-legislation/pco-drafted/2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Private Security Personnel and Private Investigators (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72337baad2b6750617e8583476d85f05dab2429b))
+- 1 July 2024: [Private Security Personnel and Private Investigators (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87c399b2ae75bb23ed5882c91e67442f651098b5))

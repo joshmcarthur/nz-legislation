@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b02f0b72b44ee19892c9b8e4bb8db0417519a42d/secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md) | first version |  |
+| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78a43815150ef9ed1e52c757492d1801185add9c/secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md) | first version |  |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/901c4ceaab90e53e3fa0e6c3fc815930b4c7a48a))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))

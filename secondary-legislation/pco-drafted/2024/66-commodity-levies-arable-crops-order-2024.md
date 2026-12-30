@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1d6ee29691336f51d0b1f0c2f6cbe51d810b7c8/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1d6ee29691336f51d0b1f0c2f6cbe51d810b7c8) |  |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d27d8eee4fc71363d4d8f2f60a5c79199c5fb4a/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24cfc1a079b22306c87ff127231284a3346a9a2a..fd44b89c91fd3c6c8c91803d7bced1afdf35910b) |
+| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c12df73e3736a3e69ea11ba0de00acbdbe9a1d3f/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c12df73e3736a3e69ea11ba0de00acbdbe9a1d3f) |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbe37b1c029c7f6e7e7d71e0ca2aa231fb5be1fe/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df5c3ca166c41ee3068a6ee3ffc19b872f33390e..69586babd3fb7648407e491d453ac696e787569b) |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Commodity Levies (Arable Crops) Order 2018](../../../secondary-legislation/pco-drafted/2018/81-commodity-levies-arable-crops-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ecb5d68aa1f185db59e66d4afb9628d63f8d2a5))
+- 1 July 2024: [Commodity Levies (Arable Crops) Order 2018](../../../secondary-legislation/pco-drafted/2018/81-commodity-levies-arable-crops-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d3a61a08ec2bc921685eb8c51156402a11ebc42))

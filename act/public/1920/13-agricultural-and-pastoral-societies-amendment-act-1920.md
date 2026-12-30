@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dd2718395f15d188bbd341f3f33cc0a57e66215/act/public/1920/13-agricultural-and-pastoral-societies-amendment-act-1920.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2dd2718395f15d188bbd341f3f33cc0a57e66215) |  |
-| 3 September 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40782da85d9ce54f3f3aaedb4fb8c669d17fd90/act/public/1920/13-agricultural-and-pastoral-societies-amendment-act-1920.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f6fcd577ed088693a7bf81565a4c0c9d98be810..1ac75f4610ba08aa2afbd9fab1eb1e4f7fc9496b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f07054dfc8133b5fc0e57945d3afbdde2d37b01f/act/public/1920/13-agricultural-and-pastoral-societies-amendment-act-1920.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f07054dfc8133b5fc0e57945d3afbdde2d37b01f) |  |
+| 3 September 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9664e7979ae4e7f18b07ffc4d5a6ff74a05206a4/act/public/1920/13-agricultural-and-pastoral-societies-amendment-act-1920.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb21b3d6d9f48d616ce6e8dfbd48f1aec1ac9218..11708ce1b28e558a81c995274364caf413418fcb) |

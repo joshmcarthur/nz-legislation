@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10d804b2a68828581304f89e553e5093fe46d1d4/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10d804b2a68828581304f89e553e5093fe46d1d4) |  |
-| 16 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a44020d57e100752afa2b31d9301318c12d617d/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8d4d97a48168590966352b63f9fc4f0f14087e45..9fcea2b6102a40713cc650991d4286e34d1fcc65) |
+| 17 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1858fb964b84cfc06e1e0b6d469b3d96625e0381/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1858fb964b84cfc06e1e0b6d469b3d96625e0381) |  |
+| 16 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c204566ffd27d92b76f4f54f0626c08514dcfd/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f91b5c3c9f7340e7216833d3b9dc0a08471cbea6..9c2d7cee7a7cb3ca0764c5e5bae5e7209837fd81) |

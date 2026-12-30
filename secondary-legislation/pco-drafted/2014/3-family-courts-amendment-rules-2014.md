@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b173d2b18f768a22e31721421da4c2587d54c6/secondary-legislation/pco-drafted/2014/3-family-courts-amendment-rules-2014.md) | first version |  |
+| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfed5d57b24a3a6a2e7bef295b4f329b0c1edc42/secondary-legislation/pco-drafted/2014/3-family-courts-amendment-rules-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a23d50c5ca5b5e6ab1ac3567b82bfb817dd8254a))
+- 1 March 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da466a08a8a4ae5185e15b11bdcf43472fffc0a9))

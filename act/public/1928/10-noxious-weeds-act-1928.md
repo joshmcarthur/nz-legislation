@@ -1,6 +1,6 @@
 # Noxious Weeds Act 1928
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/88e0cf366d6e52511de7eef2f12f9d43e430ffdb/10-noxious-weeds-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/10-noxious-weeds-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/374a25044ce0eaf9ce9b957b22daf14f9eb3944e/10-noxious-weeds-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/10-noxious-weeds-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/10/en/latest/) · [All legislation](../../../README.md)
 
 **1928 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89be0c8c1ea8713ee6c88d5e7d50246ccceb613/act/public/1928/10-noxious-weeds-act-1928.md) | first version |  |
+| 13 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f13f33649b7692f923d3cd45103a4e41178c97b/act/public/1928/10-noxious-weeds-act-1928.md) | first version |  |

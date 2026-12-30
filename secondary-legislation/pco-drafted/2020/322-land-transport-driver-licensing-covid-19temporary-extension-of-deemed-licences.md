@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b94f5a0d6e672240cb4929766080661a02b6b27/secondary-legislation/pco-drafted/2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60661d18bab1855c80f55cfdd9a2d3a85db980b6/secondary-legislation/pco-drafted/2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2020: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4d37098bf27cdf6221436396b354a333534f4bc))
+- 18 December 2020: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/613af2257ea146a0956de024e94d282263da9a80))

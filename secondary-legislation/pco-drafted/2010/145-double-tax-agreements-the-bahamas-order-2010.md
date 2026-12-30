@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ae8e6ec78d96ea1212019dce90c58387330d74b/secondary-legislation/pco-drafted/2010/145-double-tax-agreements-the-bahamas-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3699963134fa20d7862e4066eb0abb97fd8b00d4/secondary-legislation/pco-drafted/2010/145-double-tax-agreements-the-bahamas-order-2010.md) | first version |  |

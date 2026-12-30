@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af1e4a38e84414ee9d3e0c05ca3b6fef8d7b073c/secondary-legislation/pco-drafted/1980/64-tokelau-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1980.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83eb49fe4d1e379d97a5d78214a77eb4f8a4cc4f/secondary-legislation/pco-drafted/1980/64-tokelau-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1980.md) | first version |  |

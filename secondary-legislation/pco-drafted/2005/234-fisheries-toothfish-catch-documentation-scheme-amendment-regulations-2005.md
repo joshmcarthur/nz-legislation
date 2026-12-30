@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad06e2b7bc93e4557ddaf0b92fd35cc96e73f2d6/secondary-legislation/pco-drafted/2005/234-fisheries-toothfish-catch-documentation-scheme-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bffecb17b79380898f06270da41df058fd955b9/secondary-legislation/pco-drafted/2005/234-fisheries-toothfish-catch-documentation-scheme-amendment-regulations-2005.md) | first version |  |

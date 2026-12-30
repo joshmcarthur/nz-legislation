@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1988 | [Dunedin City Council Endowment Lands Act 1988](../../../act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2721b9b5d7be93270cf55bf0edba69225aca877b/act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2721b9b5d7be93270cf55bf0edba69225aca877b) |  |
-| 20 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b88f4c17d20a421fca7ced62304b265c12e821e/act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcfe3bf8178bd9b6a68388d72fe219025c5f25fd..0198468425f1a35b3dd8655997e40253c8a29367) |
+| 19 September 1988 | [Dunedin City Council Endowment Lands Act 1988](../../../act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7640ad33ee9afc066c23b7e776f43086105c55b4/act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7640ad33ee9afc066c23b7e776f43086105c55b4) |  |
+| 20 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05cd0426033b19537d16cc991a6d96d9c9f56d57/act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcd989e5405ac19992fae8ad177f8010f70eab66..e7a28aa7b72cbcc3b512a5db16f6a188327c2bcd) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Special Powers and Contracts Act 1886](../../../act/local/1886/16-special-powers-and-contracts-act-1886.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eef52ce33320ea8ade0df792e8aed3e3c9c90d13))
-- 3 September 2007: [Auckland Education Reserves Act 1912](../../../act/local/1912/5-auckland-education-reserves-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d470c8e46da1e88465bb4afcc10188ff7edb3d13))
+- 3 September 2007: [Special Powers and Contracts Act 1886](../../../act/local/1886/16-special-powers-and-contracts-act-1886.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0f7d36740ae19ffce5459a91855ce0e4819579f))
+- 3 September 2007: [Auckland Education Reserves Act 1912](../../../act/local/1912/5-auckland-education-reserves-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/547e102acd3c246b95c81d501a2bf001e98cf616))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e68c2dbc6bbff515dd3fdb220cf9efa011ec4ef6/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e68c2dbc6bbff515dd3fdb220cf9efa011ec4ef6) |  |
-| 29 August 1958 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe7db52f16a0963ab95661a7736d2f9ec8e1f84e/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/faa87c241f20f5ec355a80154f42344623772b1f..ed31d6b2dddfb88657bdedcd87625893bc77651c) |
+| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d86d7f2ef17c034e50d195d4bceeafb7d10fe7b1/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d86d7f2ef17c034e50d195d4bceeafb7d10fe7b1) |  |
+| 29 August 1958 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a3408f21307d4bd76c4c5a7b837b6d792afd235/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6633e1357013a4b2f45282759c08eb32d3e1dfad..b5b705a44b10d08735993331f7ab49cc8b241ea7) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3c1c001e8a91eb835f2d59bc65cb33289950cda/secondary-legislation/pco-drafted/2021/117-racing-industry-act-commencement-order-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f5e6421941e88b287beb0d87515a553d00dcc22/secondary-legislation/pco-drafted/2021/117-racing-industry-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2021: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33a6418777c73a09e1d87ef25090ce9d0293380c))
+- 1 July 2021: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2525c28763aab9a68fed462c2af1b618541fa3ce))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | Legal Services Amendment Act (No 2) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/015968c1d5d8c4a9871597ee078761fea72340af/act/public/2013/81-legal-services-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/015968c1d5d8c4a9871597ee078761fea72340af) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/435a7d166f3ce0b46c9a2f9b15ed256cffd53e03/act/public/2013/81-legal-services-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b1a0ed1b6f2c44371c8c9b504cb1799b8a8a241..a9b63e4c6a41ec34f7d08407f9720836ad6944e8) |
+| 31 March 2014 | Legal Services Amendment Act (No 2) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ca16219e99927f8b68878b84f28f4ac392d1e8d/act/public/2013/81-legal-services-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ca16219e99927f8b68878b84f28f4ac392d1e8d) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9bf6bcf60dde26ead2c4aaf909b8571b833776/act/public/2013/81-legal-services-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7ba0c4b6c72ff75dcc4ef5ba85ae53586f68060..fb60eee51d96010bb192bf02439be65b9552e087) |
 
 ## What this law changed (1)
 
-- 31 March 2014: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2ce87847c4157f8a7a0062a960571c1eaa61d74))
+- 31 March 2014: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1e237e1e0f5295f3479fb2140b9f4242ac35705))

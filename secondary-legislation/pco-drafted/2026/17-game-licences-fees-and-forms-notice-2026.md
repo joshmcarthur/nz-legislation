@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d257b7d0aac499084e512c3564a7c5c49838bdf/secondary-legislation/pco-drafted/2026/17-game-licences-fees-and-forms-notice-2026.md) | first version |  |
+| 10 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9686dbfe29615a0b50411fc3b1751fecdbadce0/secondary-legislation/pco-drafted/2026/17-game-licences-fees-and-forms-notice-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 May 2026: [Game Licences, Fees, and Forms Notice 2025](../../../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d9f0d4548b24fffcd19b8f401df2e623512a652))
+- 2 May 2026: [Game Licences, Fees, and Forms Notice 2025](../../../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d4a883e4d1a6385e2ef4f29d213155281e3b999))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/623f1f80560c9005f8f3b640c4e70b11ae13d1f1/secondary-legislation/pco-drafted/2026/8-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/755afa17f61cb655a0c00e272819ccfc4c7bf05a/secondary-legislation/pco-drafted/2026/8-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../../../secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d01df7380ad21140766b48b282665aa628785b3f))
+- 1 July 2026: [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../../../secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee5a9eaf6129e8def93c0cd735331d123aa8564a))

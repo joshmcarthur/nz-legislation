@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afd5ab86bea01052ee4fa1457cac8ac69abd3ba1/secondary-legislation/pco-drafted/2008/323-major-events-management-fifa-u-17-womens-world-cup-2008-order-2008.md) | first version |  |
+| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9434a8bdab904da7ee5623d0691dcfef1aaabba1/secondary-legislation/pco-drafted/2008/323-major-events-management-fifa-u-17-womens-world-cup-2008-order-2008.md) | first version |  |

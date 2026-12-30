@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1676be7be619010dc58ee665476653a8d8decbb3/secondary-legislation/pco-drafted/2026/144-local-government-water-services-form-of-funding-impact-statements-regulations.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88393aa1a8e7c431eaf6e7bf6bd97b067c65e8e0/secondary-legislation/pco-drafted/2026/144-local-government-water-services-form-of-funding-impact-statements-regulations.md) | first version |  |

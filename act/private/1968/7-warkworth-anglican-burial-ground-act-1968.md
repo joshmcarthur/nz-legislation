@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a963f7264cf4d117b5076e258ede8ed9557be43e/act/private/1968/7-warkworth-anglican-burial-ground-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a963f7264cf4d117b5076e258ede8ed9557be43e) |  |
-| 18 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e95d9cd9b4b4c5376a0fb513f717032268079e7/act/private/1968/7-warkworth-anglican-burial-ground-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7065343f4bad2cde18988d9034e4b57b818be6bc..0519831f85222b1a3effebfcf326d36d0e343449) |
+| 19 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a4f5b3c84137ef9ef48424ca92c1f27b8c26ba/act/private/1968/7-warkworth-anglican-burial-ground-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3a4f5b3c84137ef9ef48424ca92c1f27b8c26ba) |  |
+| 18 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2061d387d7d6eacf8ab5e468780bbe1fa58d2774/act/private/1968/7-warkworth-anglican-burial-ground-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bdec843cb32d9593d52228dfd138c7111da5fbab..624f3ee5a6b0580c3368eba9425d86d83e2f689b) |

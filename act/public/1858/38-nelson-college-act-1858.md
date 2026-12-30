@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/45d80de1b3d141605d7d6f4b4191264c41536f6a/act/public/1858/38-nelson-college-act-1858.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/45d80de1b3d141605d7d6f4b4191264c41536f6a) |  |
-| 4 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/498d8a1aa4902a949fd5e6332dfcac4d38dbeba2/act/public/1858/38-nelson-college-act-1858.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a9ccce29f20ec444dc5209ff00b670d9e6f9330..0659ee1f60b729919ceb72330f6dee01b85c38fe) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d68e0fe504b14ba1b4a1205af314671f1177eb78/act/public/1858/38-nelson-college-act-1858.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d68e0fe504b14ba1b4a1205af314671f1177eb78) |  |
+| 4 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d45cf7d29903609ab37b2b65a4a4c90f975804/act/public/1858/38-nelson-college-act-1858.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e18a497af6e9c35a851674b05ab340e1c4145337..4ac56d588f5a09400da70bdb8fcf463469177e1f) |

@@ -1,6 +1,6 @@
 # Dairy Board Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e16bd3cbbb75bec095e0e49b52fc92fe0c011864/93-dairy-board-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/93-dairy-board-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/93/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b8b372e74a657ad84520e19fd047a5cbfe5719a0/93-dairy-board-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/93-dairy-board-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/93/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 93** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/476c8031876a4dc308d868316f5a68fb2c132f57/act/public/1971/93-dairy-board-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/485ed1466fc9de7a6860424ac9e424c17ffb33d7/act/public/1971/93-dairy-board-amendment-act-1971.md) | first version |  |

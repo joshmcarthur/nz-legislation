@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be0ad41067dd0afed4338db1e663105f31c7d915/act/private/1930/3-managers-of-the-saint-pauls-presbyterian-congregation-oamaru-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be0ad41067dd0afed4338db1e663105f31c7d915) |  |
-| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cc0446f4e0ee527db5cd9c79e40cc4d7d2d9e6d/act/private/1930/3-managers-of-the-saint-pauls-presbyterian-congregation-oamaru-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d0f240deaa769bc8f944132ccb969b2a5e3320f..42dd4191f3e21cf03338215a15d66b989454c609) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d9e1e53aca240f218d530868bc0c8c900fbad2f/act/private/1930/3-managers-of-the-saint-pauls-presbyterian-congregation-oamaru-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d9e1e53aca240f218d530868bc0c8c900fbad2f) |  |
+| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cd48a75210eebbb010becb0ba665d6b73d7e70a/act/private/1930/3-managers-of-the-saint-pauls-presbyterian-congregation-oamaru-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1ddacd39080d297d96301233619fc71975278e1..cec54ddcd51d1f87df0b3f471d1b97fbf56fea1a) |

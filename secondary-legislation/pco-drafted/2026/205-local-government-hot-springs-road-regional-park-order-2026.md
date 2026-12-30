@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb18fead547c937df1d7f625219610385499c260/secondary-legislation/pco-drafted/2026/205-local-government-hot-springs-road-regional-park-order-2026.md) | first version |  |
+| 29 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8c95fe0d5ca4a2d9b571aa9f444c6337a2a70a3/secondary-legislation/pco-drafted/2026/205-local-government-hot-springs-road-regional-park-order-2026.md) | first version |  |

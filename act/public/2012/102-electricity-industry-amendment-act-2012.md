@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e0b10c469e7a6ba2e79820583583c58d254a352/act/public/2012/102-electricity-industry-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/383ac3b062506bf29e09038f4839030c4b246ae9/act/public/2012/102-electricity-industry-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0039e804bb073b2f0cce9526da434b918f857453))
+- 12 December 2012: [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/063e9ffa0734f4cf67dbb141a8db4a999e641a27))

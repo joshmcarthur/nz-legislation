@@ -1,6 +1,6 @@
 # Joint Family Homes Amendment Act 1952
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b58f19bf73212771a47444ad0529ba0b342dcd8b/77-joint-family-homes-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/77-joint-family-homes-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/744ee8952328066da1535fc7f522c1ee33aa413b/77-joint-family-homes-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/77-joint-family-homes-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/77/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2c65f5e23dcc6a385ec0b1c187c0b4060bebe13/act/public/1952/77-joint-family-homes-amendment-act-1952.md) | first version |  |
+| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa8db091f613306b53a0fd9250477d6a9368f1c2/act/public/1952/77-joint-family-homes-amendment-act-1952.md) | first version |  |

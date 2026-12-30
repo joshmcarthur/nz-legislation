@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a37dab8f09272545c05810050864e664feb5d978/act/public/2006/54-radiocommunications-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a37dab8f09272545c05810050864e664feb5d978) |  |
-| 30 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f8623733eaa11508c7e43d6f1fcf42b16371231/act/public/2006/54-radiocommunications-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62e839f12f0e1bdeb5d044598e7624050ea92ec8..53ac9f2157df0cde43df654bac0ff2cf59a54cc1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a73cfb80217bd6efbdc584092f93a738929d7fba/act/public/2006/54-radiocommunications-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a73cfb80217bd6efbdc584092f93a738929d7fba) |  |
+| 30 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9ad0b8621020375c5d9f15c7183e2f44797b7b6/act/public/2006/54-radiocommunications-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac0e7baf29c7b4eb34282fb0df7f3afed6e9ec8e..edd909227e409a376503200278d5f83f9fab32ff) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4106d23c9884dfef63c39b593b7c2f93cf47daf5))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e461945119cbd3e4c686c98aec1b27e4bd2e99c8))

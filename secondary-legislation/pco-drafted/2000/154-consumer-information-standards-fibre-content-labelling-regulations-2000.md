@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5fbd52f0f27147b8ae3aaf8ce215c6446e85050/secondary-legislation/pco-drafted/2000/154-consumer-information-standards-fibre-content-labelling-regulations-2000.md) | first version |  |
+| 18 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ffcf745fb445affa06d3fd4319aaa115dfe09cd/secondary-legislation/pco-drafted/2000/154-consumer-information-standards-fibre-content-labelling-regulations-2000.md) | first version |  |

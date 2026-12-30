@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96d240aa878ff6d70278ac48462f487dcdc6d163/secondary-legislation/pco-drafted/2024/113-copyright-infringing-file-sharing-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a1942a1695109939843543b70d6b5cc81c495e0/secondary-legislation/pco-drafted/2024/113-copyright-infringing-file-sharing-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Copyright (Infringing File Sharing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52aece3372b191bc949028a82832d2194202068e))
+- 1 July 2024: [Copyright (Infringing File Sharing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e38bfa19f6708fe6d65169fb9d06b536a3e74ffd))

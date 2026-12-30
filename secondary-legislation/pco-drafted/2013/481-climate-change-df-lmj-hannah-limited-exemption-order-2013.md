@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a1157e440823e149a657f39a9a35f6769b24f8c/secondary-legislation/pco-drafted/2013/481-climate-change-df-lmj-hannah-limited-exemption-order-2013.md) | first version |  |
+| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2b31445dee690431d2f3dbadc4b30b9cf437c25/secondary-legislation/pco-drafted/2013/481-climate-change-df-lmj-hannah-limited-exemption-order-2013.md) | first version |  |

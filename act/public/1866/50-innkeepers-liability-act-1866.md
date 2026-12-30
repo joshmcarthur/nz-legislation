@@ -1,6 +1,6 @@
 # Innkeepers’ Liability Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75c6daf5568cd9f920500644572946c7d31eb660/50-innkeepers-liability-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/50-innkeepers-liability-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/631f5e5c558a33d5b1b219f2f3c0a1c918c32a1d/50-innkeepers-liability-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/50-innkeepers-liability-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/50/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eb4f889b27ebff0442caa860cb358a69b6a29be/act/public/1866/50-innkeepers-liability-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57e35695add0db228f228c6bcaa5dbecf31c8c35/act/public/1866/50-innkeepers-liability-act-1866.md) | first version |  |

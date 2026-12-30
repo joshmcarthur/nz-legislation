@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d02e961bcabacb2f42f599e734d889198f02c5/act/public/2012/86-fair-trading-international-co-operation-amendment-act-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d55aa87a89f2f2ec6d326d52b6083da0976f83fe/act/public/2012/86-fair-trading-international-co-operation-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2d7a38d9d9f5b13b448a517ed70a66b6d20b7dd))
+- 24 October 2012: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2329fdf44d41759d6b5c8c04b608004694674618))

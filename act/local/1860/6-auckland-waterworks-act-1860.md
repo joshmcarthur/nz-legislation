@@ -1,6 +1,6 @@
 # Auckland Waterworks Act 1860
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af9b8261b00fc96e2f73ba9b79559b9127e81fbe/6-auckland-waterworks-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1860/6-auckland-waterworks-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/local/1860/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7eabd6e18fe20fc84c0325ec8c3780ebcc6f7016/6-auckland-waterworks-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1860/6-auckland-waterworks-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/local/1860/6/en/latest/) · [All legislation](../../../README.md)
 
 **1860 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b29ef6810cc535a24d8addcda3e2da57a9883caf/act/local/1860/6-auckland-waterworks-act-1860.md) | first version |  |
+| 3 November 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67597713e6e2704d230bae066bad285cd2e08851/act/local/1860/6-auckland-waterworks-act-1860.md) | first version |  |

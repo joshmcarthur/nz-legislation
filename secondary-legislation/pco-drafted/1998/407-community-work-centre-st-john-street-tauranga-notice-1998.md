@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2e47885e277e81b3f5dfc820d5dedf35f1565b5/secondary-legislation/pco-drafted/1998/407-community-work-centre-st-john-street-tauranga-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8c5d1eab2187f70a3fc92d88c6742276347c8b6/secondary-legislation/pco-drafted/1998/407-community-work-centre-st-john-street-tauranga-notice-1998.md) | first version |  |

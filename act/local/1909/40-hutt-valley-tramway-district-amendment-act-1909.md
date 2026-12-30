@@ -1,6 +1,6 @@
 # Hutt Valley Tramway District Amendment Act 1909
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ca9b43eecaec7cca0905aa2ca8f72a453d9a73e/40-hutt-valley-tramway-district-amendment-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/40-hutt-valley-tramway-district-amendment-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/baf90d43e91150152269aa7107442d9c3a5bdfba/40-hutt-valley-tramway-district-amendment-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/40-hutt-valley-tramway-district-amendment-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/40/en/latest/) · [All legislation](../../../README.md)
 
 **1909 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa34e4fd3161da2e750e6379c63216df33752c3c/act/local/1909/40-hutt-valley-tramway-district-amendment-act-1909.md) | first version |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d27ba4d2c6e45f7952c8c65c4321e52e5bd41123/act/local/1909/40-hutt-valley-tramway-district-amendment-act-1909.md) | first version |  |

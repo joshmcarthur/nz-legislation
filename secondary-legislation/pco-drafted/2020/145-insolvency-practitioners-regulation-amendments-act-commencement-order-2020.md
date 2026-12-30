@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/293bc3d97299d6ea7e5c1d45073e1c43f4acb271/secondary-legislation/pco-drafted/2020/145-insolvency-practitioners-regulation-amendments-act-commencement-order-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b448386c1c308d45b52cc35d4b67ade4306feda7/secondary-legislation/pco-drafted/2020/145-insolvency-practitioners-regulation-amendments-act-commencement-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2020: [Insolvency Practitioners Regulation (Amendments) Act 2019](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/231026c936737712fec09d28659bac4ec91398e7))
+- 1 September 2020: [Insolvency Practitioners Regulation (Amendments) Act 2019](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72f9e8d8ef38db458edb1c754705e992284b9ad5))

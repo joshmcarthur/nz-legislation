@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/736604e0f93eff033a2256963e1c1dd8f8fb0b6d/secondary-legislation/pco-drafted/2006/249-litter-infringement-notices-order-2006.md) | first version |  |
+| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/023e6b88b054fafc779aeed358d9b565deed5beb/secondary-legislation/pco-drafted/2006/249-litter-infringement-notices-order-2006.md) | first version |  |

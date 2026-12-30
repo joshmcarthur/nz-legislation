@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa16327fa79f73817e85d39c0415d1b9e7a4f48f/secondary-legislation/pco-drafted/2005/325-territorial-sea-contiguous-zone-and-exclusive-economic-zone-australia-order-2005.md) | first version |  |
+| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/201b98209ba1dbc94b416a395bbd535855f62b97/secondary-legislation/pco-drafted/2005/325-territorial-sea-contiguous-zone-and-exclusive-economic-zone-australia-order-2005.md) | first version |  |

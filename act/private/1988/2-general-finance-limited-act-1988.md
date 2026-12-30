@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1995 | [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f2b427429e79df9e671c482afa0304d6b54be7d/act/private/1988/2-general-finance-limited-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f2b427429e79df9e671c482afa0304d6b54be7d) |  |
-| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097ccdeb9dd8f7ee3a6f50133eee39c285121cb3/act/private/1988/2-general-finance-limited-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ae42e9997a66e2460c2a326137258bc7d2a2b4b..9a12c419c1e483c6b5d211f1126a6ae7b9a16c2c) |
+| 1 April 1995 | [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84e377d01e063dc5c331468453f734b25d537010/act/private/1988/2-general-finance-limited-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84e377d01e063dc5c331468453f734b25d537010) |  |
+| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3accb8a029a9631f84b16af7f7cb0173a37cbc0b/act/private/1988/2-general-finance-limited-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1bba64789b70d74e6396df09fdad49f9b3e719d9..6999b8da615b7d4d5f1775fae7b682cd8d677b72) |

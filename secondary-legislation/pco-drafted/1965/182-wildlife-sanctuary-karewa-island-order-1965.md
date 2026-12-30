@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6ccd678507adb6bc487d25d92c7ade1c9e35db6/secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5146036b67c0595182ee47c498a2c0b9dbeb1342/secondary-legislation/pco-drafted/1965/182-wildlife-sanctuary-karewa-island-order-1965.md) | first version |  |

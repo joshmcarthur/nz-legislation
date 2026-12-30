@@ -1,6 +1,6 @@
 # Canterbury Temporary Mining Reserves Act 1869
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/973242ba5b403a10cb9bad62bfb5c9481c312360/27-canterbury-temporary-mining-reserves-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/27-canterbury-temporary-mining-reserves-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7a0aa6a9e95d79db06b9613e30591062f92b11f/27-canterbury-temporary-mining-reserves-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/27-canterbury-temporary-mining-reserves-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/27/en/latest/) · [All legislation](../../../README.md)
 
 **1869 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0805dc14984030dc3e52b0e08c851f54da8bc51a/act/public/1869/27-canterbury-temporary-mining-reserves-act-1869.md) | first version |  |
+| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fe5b124524b1d26b88bef1f67ea0b4666dd6929/act/public/1869/27-canterbury-temporary-mining-reserves-act-1869.md) | first version |  |

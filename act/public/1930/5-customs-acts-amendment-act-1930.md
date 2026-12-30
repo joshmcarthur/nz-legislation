@@ -1,6 +1,6 @@
 # Customs Acts Amendment Act 1930
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f06f78c6d6899e7e54d02ead2379d22bbf7d49cd/5-customs-acts-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/5-customs-acts-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b641a1739a4453ca8c987fd35d1b5352079477bf/5-customs-acts-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/5-customs-acts-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/5/en/latest/) · [All legislation](../../../README.md)
 
 **1930 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eedc48fe90c5a10b3182ca5431f7a6299b0d8ed6/act/public/1930/5-customs-acts-amendment-act-1930.md) | first version |  |
+| 18 August 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b0dc090f03e16de850e12723ec8af01f9f71abb/act/public/1930/5-customs-acts-amendment-act-1930.md) | first version |  |

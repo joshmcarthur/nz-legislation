@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4614a2183c957e7cdd1a90e654f2c46c45c8519/act/local/1915/5-papakura-beach-vesting-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4614a2183c957e7cdd1a90e654f2c46c45c8519) |  |
-| 1 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c818b55643ed41364056c8fff8b8b2bd1d0ccbab/act/local/1915/5-papakura-beach-vesting-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9abfe27670e2b8cf7968356b63fc6049a409cc6c..185a790f13b92e8ed55ff2da9990e8b0fec56554) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70fcc500ab7663754d592a8141d531f2d101411a/act/local/1915/5-papakura-beach-vesting-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70fcc500ab7663754d592a8141d531f2d101411a) |  |
+| 1 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59c96cd946d94f6ffccb054ba29ce75314806fdb/act/local/1915/5-papakura-beach-vesting-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41203ee4329ef8b386e1b398aacc39dc5459ddbc..c6e645dca4a83d8d1c11f12e83a21efd5ca97ec6) |

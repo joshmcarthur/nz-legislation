@@ -1,6 +1,6 @@
 # Keno Rules 1994, Amendment No 1
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/90bfa0cac3b8272949ec36f359576225373219e0/4-keno-rules-1994-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/322e7cec48ee2f0a34e37e81767373b013edad08/4-keno-rules-1994-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/4/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1997/4** · Ended on 29 September 2025. Not on `main` · New Zealand Lotteries Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2025 | [Keno Rules 2025](../../../secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/90bfa0cac3b8272949ec36f359576225373219e0/4-keno-rules-1994-amendment-no-1.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/669cfa1e4269eb3c26bef6f416c5a518d120c909) |  |
-| 9 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3eda29e5a4de45de9289fc9987eb3aa7e115275/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f11e8e2142be576f0ee9a52a1dfa57db564ebb0..90bfa0cac3b8272949ec36f359576225373219e0) |
+| 29 September 2025 | [Keno Rules 2025](../../../secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/322e7cec48ee2f0a34e37e81767373b013edad08/4-keno-rules-1994-amendment-no-1.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a13b98bb27538c7070c9f0fc8213bb6f07573185) |  |
+| 9 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaad9c3ca8c0c3af1f3612c3bc2e6d2b754d1644/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f04458ce69d82511bce64184b6bf6c33f226c60b..322e7cec48ee2f0a34e37e81767373b013edad08) |

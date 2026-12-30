@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e22cba673b46fb5762f955ccb0c970da8c9d5d7c/act/public/2020/29-public-finance-wellbeing-amendment-act-2020.md) | first version |  |
+| 30 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06ad8f674f2c4764a56c4b4b813bc5415247995c/act/public/2020/29-public-finance-wellbeing-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57e9c63bb194523274581df42d9ff0396cdba3e0))
+- 1 July 2020: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ed88451e0e9e709e68fdc990646549777968574))

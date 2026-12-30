@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2a1db93fc6a86b38d540e8194a738bf576b6c17/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2a1db93fc6a86b38d540e8194a738bf576b6c17) |  |
-| 26 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a1c82540eb482fa3c7f7903dc3909970562f8db/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13f1fa67cf7f103f9a7214b7455fecf69342cb17..c8466f9d8a04bf49bce550d909d32580e4c4648e) |
+| 27 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60eaf6cc41cd0691a7fb389e82b075431ae20d8f/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60eaf6cc41cd0691a7fb389e82b075431ae20d8f) |  |
+| 26 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a46ab332f4929eb3965198b82f3bc542c069ff/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f65d44f85e525cdbe598908f4bf257b970d2fe3..1d48a355ecfb5186bce4d9ec367b932a8b52b254) |

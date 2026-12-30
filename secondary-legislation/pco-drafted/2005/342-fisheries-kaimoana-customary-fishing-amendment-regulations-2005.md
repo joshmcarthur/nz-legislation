@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3de1da2ee91bca3573ea0d0820ba6abd48181396/secondary-legislation/pco-drafted/2005/342-fisheries-kaimoana-customary-fishing-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/942e7a7c3b636701d2458e6f1dcc3b6ef4f0e7d8/secondary-legislation/pco-drafted/2005/342-fisheries-kaimoana-customary-fishing-amendment-regulations-2005.md) | first version |  |

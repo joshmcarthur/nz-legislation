@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59e7a6222432fb3e0d139f29e990f806c57a7db7/secondary-legislation/pco-drafted/2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md) | first version |  |
+| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bc365506041a0a7035c9283d48df6d3d5637fb6/secondary-legislation/pco-drafted/2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2022: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bccc65ad5e58e5a8bdb67edbd895faf019f083d1))
+- 29 November 2022: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fee53fa285396a62a7d216090fd7059b42fed52))

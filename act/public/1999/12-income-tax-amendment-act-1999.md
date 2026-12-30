@@ -1,6 +1,6 @@
 # Income Tax Amendment Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc22cbf94c48457c218e30a349d4b636823a9286/12-income-tax-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/12-income-tax-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f43d148c370fa36374c99d7f0a58a66d64a7e17d/12-income-tax-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/12-income-tax-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/12/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12dcf3cee29ddb68210b2f2f88427ba88b878720/act/public/1999/12-income-tax-amendment-act-1999.md) | first version |  |
+| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9266548ee0c8ca0b78b2e03df42caff0852a0da5/act/public/1999/12-income-tax-amendment-act-1999.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbff6fffa8178d7b8b70adf2e02d366a118e6039/secondary-legislation/pco-drafted/2011/258-big-wednesday-amendment-rules-2011.md) | first version |  |
+| 6 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3c74983c61ab9b4c642292da7101093d655db34/secondary-legislation/pco-drafted/2011/258-big-wednesday-amendment-rules-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2011: [Big Wednesday Rules 2005](../../../secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8491d5844346f843938f493d221cc56ae1bd7bb))
+- 8 September 2011: [Big Wednesday Rules 2005](../../../secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00cccf343b51d6d154fcad3d1fd87b4c99ecbcf4))

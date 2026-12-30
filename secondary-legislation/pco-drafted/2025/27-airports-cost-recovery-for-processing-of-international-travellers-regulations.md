@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6eff4748bc9d55e6da1bb8331e67279e6593a71/secondary-legislation/pco-drafted/2025/27-airports-cost-recovery-for-processing-of-international-travellers-regulations.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6a7226788fccadca96943e916b38a697010b2ba/secondary-legislation/pco-drafted/2025/27-airports-cost-recovery-for-processing-of-international-travellers-regulations.md) | first version |  |

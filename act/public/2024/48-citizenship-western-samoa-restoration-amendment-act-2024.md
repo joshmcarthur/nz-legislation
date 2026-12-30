@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77784d8d073adadcfd22acd64a5cdd18ff222724/act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62736ea25229407ad9f86f35c2122a4e0ed32357/act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (4)
 
-- 26 November 2024: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f87b3972f0f2cbbf2542ef9b2512e29236ab572f))
-- 26 November 2024: [Citizenship (Western Samoa) Act 1982](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49d174c5eeffc7014f5f24d5b36c6206f0ea9976))
-- 26 November 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a68725d521456c61d1229ef3e5c1d16f143fad31))
-- 26 November 2024: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d70e06377689298a08d1c818da09301e272cb23))
+- 26 November 2024: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f25746d7ed914f785d6f7889b38127a89c14bfba))
+- 26 November 2024: [Citizenship (Western Samoa) Act 1982](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9766e75820b5c7adc4f3bd6714f64b8905d08f4a))
+- 26 November 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46b197eb8d0b8a513463e7467d88d4fdc0ff18f8))
+- 26 November 2024: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62ba5a47785f6c822899845579cd7463bad10a0d))

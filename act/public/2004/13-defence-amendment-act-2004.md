@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54a9ede35318f7af3006c87393dedd835791c66b/act/public/2004/13-defence-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54a9ede35318f7af3006c87393dedd835791c66b) |  |
-| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2014a6ad835e27dc4cf3c24f239711394a1ed6fd/act/public/2004/13-defence-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4c58990b09c31f71cbf166990607e47df93f432..3ff89c284d7a5ed5afcf970263445ace1a5a4004) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a35ecbf12d9172f9df3e54173e29f3ae42ba9146/act/public/2004/13-defence-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a35ecbf12d9172f9df3e54173e29f3ae42ba9146) |  |
+| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d82d5bc37c59cea992231c915c327ef65420bd88/act/public/2004/13-defence-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c6bfcea04be25a01fb07bc29e86edf760d139e35..1b5ae15e47553ecafe4f8bfc4fae1182bbeea528) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51f1e7b3b186458e96899906b964cbc941d6d586))
-- 3 September 2007: [Defence Amendment Act 1997](../../../act/public/1997/41-defence-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6160bbf10c3c022c4eb505ced98eecdb4263bc23))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df356271570683a26b80ad943d54738a883929cd))
+- 3 September 2007: [Defence Amendment Act 1997](../../../act/public/1997/41-defence-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39491558b10f83fc924ab6d1aec75a44c0bc0c6d))

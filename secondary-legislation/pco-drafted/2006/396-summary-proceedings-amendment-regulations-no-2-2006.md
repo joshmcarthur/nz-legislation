@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/581bda639c1af7f3d7d7cb2b3c9958fe9e624654/secondary-legislation/pco-drafted/2006/396-summary-proceedings-amendment-regulations-no-2-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c6c4310b29d88b2852c30f439062b44f938028/secondary-legislation/pco-drafted/2006/396-summary-proceedings-amendment-regulations-no-2-2006.md) | first version |  |

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Fisheries Amendment Act 2001](../../../act/public/2001/65-fisheries-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/176383df0492066f08dfde90edcd8b93bd4f18b7/act/public/2001/33-fisheries-remedial-issues-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/176383df0492066f08dfde90edcd8b93bd4f18b7) |  |
-| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3711f5c1d5ed990eabb57f049ae510d9a8f002a3/act/public/2001/33-fisheries-remedial-issues-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37a7b8801ea47e3dd1fdfb388d067c921130bf52..d653c81aa5b9d6e0e74f1094ec5544e5980bb01d) |
+| 3 September 2007 | [Fisheries Amendment Act 2001](../../../act/public/2001/65-fisheries-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e341b2e853d02adf2fa3a58ff304f79e4e47735/act/public/2001/33-fisheries-remedial-issues-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e341b2e853d02adf2fa3a58ff304f79e4e47735) |  |
+| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f12024a10af21c8ca01de2bd7542cd9eaef7feaa/act/public/2001/33-fisheries-remedial-issues-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/32a77f9e1924336311ed5bbdbf11dd7dc12d7242..456d19d3af2c2e58b82e68731c8f40397d6b511e) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2848d14a03cf9003d6998e9624261afa4055ab96))
-- 3 September 2007: [Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../../../act/public/1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31fbe2dc4ddbf4206a8301ec29e1bc55bfdb7b1d))
-- 3 September 2007: [Fisheries (Remedial Issues) Amendment Act 1998](../../../act/public/1998/67-fisheries-remedial-issues-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/077a79eb2a751e032726dbbc6d416dfbcc326e1f))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ba519cc5ba532ea62271facccfe4b4e68b488d3))
+- 3 September 2007: [Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../../../act/public/1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/870d8f0f9d79b80b146179c8c8814768249e4b58))
+- 3 September 2007: [Fisheries (Remedial Issues) Amendment Act 1998](../../../act/public/1998/67-fisheries-remedial-issues-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ef5f624a226140ad00bc4e8d779bd9a82cde566))

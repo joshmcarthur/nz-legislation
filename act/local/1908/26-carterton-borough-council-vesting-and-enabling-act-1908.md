@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f57ce8913a5e918fd3a58d051d133c5cb99a2d65/act/local/1908/26-carterton-borough-council-vesting-and-enabling-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f57ce8913a5e918fd3a58d051d133c5cb99a2d65) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa5e6791267a93e1ed060bae253bcce88f275fad/act/local/1908/26-carterton-borough-council-vesting-and-enabling-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/353d75ce3055d3d4acfe2b13cd8a24e6f975fb1b..14f17c14c8558d753b81a421b141c72a3e40f894) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c80071ace501c358e46cbdb1ee57f89e2929a4a/act/local/1908/26-carterton-borough-council-vesting-and-enabling-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c80071ace501c358e46cbdb1ee57f89e2929a4a) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9f20492c6d045e7764d5a67cc2f081cb5828fc0/act/local/1908/26-carterton-borough-council-vesting-and-enabling-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/309733219abefdfdda7e8cfb74cbc9387404a744..8010e85c4c305966e8c062e094857a84be8529e7) |

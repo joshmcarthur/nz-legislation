@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1173b7e7feba09c065b4cc0fb442036e1bb2781/secondary-legislation/pco-drafted/2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md) | first version |  |
+| 4 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1a7df6f4ef9f0941968b54b5a18d2f980153478/secondary-legislation/pco-drafted/2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2014: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8052d02f4a6b157d8dfb596377fd33b4bd07e7ca))
+- 4 September 2014: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdbf67bb7b34621773582a7869a9e830e65231ae))

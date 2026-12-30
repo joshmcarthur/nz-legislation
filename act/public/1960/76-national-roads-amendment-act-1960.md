@@ -1,6 +1,6 @@
 # National Roads Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e771925c23c1d7562489896fd71adc02a35a217/76-national-roads-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/76-national-roads-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/738e6f2a6b13b323f59da4aec6f5c72e1ae4a049/76-national-roads-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/76-national-roads-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/76/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 76** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf0c141502943ee7775d9a918de5c7bd2007de58/act/public/1960/76-national-roads-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d482a9274e69ffde2da4edb2b79e5ac0a1a0529/act/public/1960/76-national-roads-amendment-act-1960.md) | first version |  |

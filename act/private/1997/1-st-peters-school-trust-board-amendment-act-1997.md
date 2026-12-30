@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c97aa2f8f8b87c6c23aba2d88cf1e82b9894018/act/private/1997/1-st-peters-school-trust-board-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c97aa2f8f8b87c6c23aba2d88cf1e82b9894018) |  |
-| 22 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64c27dc46f74b64ab1a054423451e633dd8ee698/act/private/1997/1-st-peters-school-trust-board-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/21db187ac3430d3827f5c9b4b4fed103e65d23f0..be40cd5daad3cba9b1acc1a20d13f595529cca85) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d73b6747fa857f3ed04b896cadf3d1ef10ad5104/act/private/1997/1-st-peters-school-trust-board-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d73b6747fa857f3ed04b896cadf3d1ef10ad5104) |  |
+| 22 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd453654646402c503f78097fa50ea51546b428a/act/private/1997/1-st-peters-school-trust-board-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d4ca467461701d2df6213af4f73d0edf988a5b24..11a8ffd9c73c2c7250656f1226179a6ca2192c25) |
 
 ## What this law changed (1)
 
-- 22 May 1997: [St Peter's School Trust Board Act 1985](../../../act/private/1985/3-st-peters-school-trust-board-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00669d21aa948af6f1f4f96042072fc79b914b42))
+- 22 May 1997: [St Peter's School Trust Board Act 1985](../../../act/private/1985/3-st-peters-school-trust-board-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78d9f312e2a141a92fd79b4cc011d35767b734d4))

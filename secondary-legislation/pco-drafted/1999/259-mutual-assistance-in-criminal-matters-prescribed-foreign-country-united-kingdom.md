@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a075b66e8774312a5ad3a62def3c02b0b241ac4/secondary-legislation/pco-drafted/1999/259-mutual-assistance-in-criminal-matters-prescribed-foreign-country-united-kingdom.md) | first version |  |
+| 13 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83cf1ec4d9b1349f6487169b0cbe888a30b84e1e/secondary-legislation/pco-drafted/1999/259-mutual-assistance-in-criminal-matters-prescribed-foreign-country-united-kingdom.md) | first version |  |

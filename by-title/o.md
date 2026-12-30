@@ -131,7 +131,7 @@
 | [Ohinemuri Gold Field Agricultural Leases Validation Act 1876](../act/public/1876/84-ohinemuri-gold-field-agricultural-leases-validation-act-1876.md) | 1876 No 84 | 1 | 1876-10-31 |  |
 | [Ohoka and Eyreton Domain Board Empowering Act 1882](../act/local/1882/22-ohoka-and-eyreton-domain-board-empowering-act-1882.md) | 1882 No 22 | 1 | 1882-09-13 |  |
 | [Ohura County Act 1908](../act/local/1908/33-ohura-county-act-1908.md) | 1908 No 33 | 1 | 1908-10-10 |  |
-| [Oil Fuel Emergency Regulations Revocation Order 1950](../secondary-legislation/pco-drafted/1950/93-oil-fuel-emergency-regulations-revocation-order-1950.md) | SR 1950/93 | 1 | 1954-01-01 |  |
+| [Oil Fuel Emergency Regulations Revocation Order 1950](../secondary-legislation/pco-drafted/1950/93-oil-fuel-emergency-regulations-revocation-order-1950.md) | SR 1950/93 | 2 | 1954-01-01 |  |
 | [Oil in Navigable Waters Act 1965](../act/public/1965/65-oil-in-navigable-waters-act-1965.md) | 1965 No 65 | 1 | 1965-10-22 |  |
 | [Oil in Territorial Waters Act 1926](../act/public/1926/27-oil-in-territorial-waters-act-1926.md) | 1926 No 27 | 1 | 1926-08-31 |  |
 | [Oil Pollution Levies Amendment Order 2004](../secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) | SR 2004/208 | 2 | 2013-07-01 |  |
@@ -463,7 +463,7 @@
 | [Otaki and Porirua Trusts Amendment Act 1946](../act/private/1946/4-otaki-and-porirua-trusts-amendment-act-1946.md) | 1946 No 4 | 1 | 1946-10-09 |  |
 | [Otaki and Porirua Trusts Amendment Act 1969](../act/private/1969/2-otaki-and-porirua-trusts-amendment-act-1969.md) | 1969 No 2 | 1 | 1969-09-10 |  |
 | [Otaki and Porirua Trusts Amendment Act 1977](../act/private/1977/1-otaki-and-porirua-trusts-amendment-act-1977.md) | 1977 No 1 | 1 | 1977-06-30 |  |
-| [Otamatea County Council Wharves Vesting Order 1962](../secondary-legislation/pco-drafted/1962/185-otamatea-county-council-wharves-vesting-order-1962.md) | SR 1962/185 | 1 | 1999-04-29 |  |
+| [Otamatea County Council Wharves Vesting Order 1962](../secondary-legislation/pco-drafted/1962/185-otamatea-county-council-wharves-vesting-order-1962.md) | SR 1962/185 | 2 | 1999-04-29 |  |
 | [Otamatea County Empowering (Community Centres) Act 1961](../act/local/1961/7-otamatea-county-empowering-community-centres-act-1961.md) | 1961 No 7 | 1 | 1961-09-22 |  |
 | [Ōtautahi Community Housing Trust (Trust Variation) Act 2026](../act/private/2026/2-otautahi-community-housing-trust-trust-variation-act-2026.md) | 2026 No 2 | 2 | 2026-09-12 | yes |
 | [Otepopo Athenæum and Public Library Reserve Act 1876](../act/public/1876/78-otepopo-athenum-and-public-library-reserve-act-1876.md) | 1876 No 78 | 1 | 1876-10-30 |  |

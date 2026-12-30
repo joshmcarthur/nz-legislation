@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71b5a044fafcd632bc5cdfaaa0aa9876c97233bb/act/public/2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf0bffd25e5dadc17d352d139bd5d73145357ae/act/public/2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8bd25acd1d5e09b44fdb2d83adb09e0ca68535c))
+- 1 December 2009: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efc8d62bf8729c33db5422159db0a7d733b7c7ad))

@@ -1,6 +1,6 @@
 # Securities Act (HSBC Overseas Banks) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a914e2e7aa68f1175f2046f3ba70844ee5321781/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/295/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ccfdbab079ba868befce9e513dcf591d80a7913a/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/295/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/295** · Ended on 1 October 2014. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a914e2e7aa68f1175f2046f3ba70844ee5321781/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccb488b2f491282a3ea071834eca94655484c49a) |  |
-| 29 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a34dce9caabb31994d1f4eedfe249b981a09ff8c/secondary-legislation/pco-drafted/2009/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4d541d8f217683e23ffd84bef6e95e0490bab03..a914e2e7aa68f1175f2046f3ba70844ee5321781) |
+| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccfdbab079ba868befce9e513dcf591d80a7913a/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcc6f8029ce030091ea76acc21223457c6b55da4) |  |
+| 29 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae490df54d054dec4180e8fdca9ee00327d4e6c/secondary-legislation/pco-drafted/2009/295-securities-act-hsbc-overseas-banks-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ba87f01b303accb6617b19dbe1da07464c81cba..ccfdbab079ba868befce9e513dcf591d80a7913a) |

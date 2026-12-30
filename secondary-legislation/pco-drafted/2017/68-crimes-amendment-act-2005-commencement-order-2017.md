@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85cfbc58c9e2293ecdb2bd9902379cde261fcb5e/secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md) | first version |  |
+| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/917bb2fc29bdd2ca295feec6afc8a8e1100ed4d7/secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2017: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c882b28fb14e035e0b656d2f162d5c93ec6634dc))
+- 1 June 2017: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebb7153ac8746d87b83e5b30194888274da835ae))

@@ -1,6 +1,6 @@
 # State Services Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e468fc41a16e8de08edc27bbd192b2878e1795d/23-state-services-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/23-state-services-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/428d28e5a2405047fa65340009c5a4c7b2a66663/23-state-services-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/23-state-services-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/23/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c74840d4b414b68eed1a29f6112c6208a56bbf03/act/public/1982/23-state-services-amendment-act-1982.md) | first version |  |
+| 12 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fa8a2c37ce8a3210b6f3cc5a2b8313ce2c3b522/act/public/1982/23-state-services-amendment-act-1982.md) | first version |  |

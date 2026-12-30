@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb16d08dfd2ad99ecbd8436cb3cf536bfe3694b/secondary-legislation/pco-drafted/2020/38-registered-architects-amendment-rules-2020.md) | first version |  |
+| 5 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5b279ba7023ba8e4a353f8acb5fc9607d0d86af/secondary-legislation/pco-drafted/2020/38-registered-architects-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0852918902c7f4a5fd373f775179d4a899106e7e))
+- 1 July 2020: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0ce8b199da01f0584b09db95853c1785f133302))

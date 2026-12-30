@@ -1,6 +1,6 @@
 # Superintendent of Taranaki Empowering Act 1873
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45495e2f51638e33ac3d6948e9a30a1b36aff533/13-superintendent-of-taranaki-empowering-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/13-superintendent-of-taranaki-empowering-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/966c21bd6cd4bc6126501ae8a65874cebc01668a/13-superintendent-of-taranaki-empowering-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/13-superintendent-of-taranaki-empowering-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/13/en/latest/) · [All legislation](../../../README.md)
 
 **1873 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f1b042200a2fd434421e2aa23ab7c138ff4e6b0/act/public/1873/13-superintendent-of-taranaki-empowering-act-1873.md) | first version |  |
+| 15 September 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb009a4348f03da400bdbf3ada6522b76b34cbcf/act/public/1873/13-superintendent-of-taranaki-empowering-act-1873.md) | first version |  |

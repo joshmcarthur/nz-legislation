@@ -1,6 +1,6 @@
 # Health and Disability Services Act 1993
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb64a2b10166eaed6f37838f58b39b192a2876bc/22-health-and-disability-services-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/22-health-and-disability-services-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aa27bbff1b2da7e752e6ead12637fb519fdc2241/22-health-and-disability-services-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/22-health-and-disability-services-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/22/en/latest/) · [All legislation](../../../README.md)
 
 **1993 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a5c149451beb67ec529ed74cd727e2ca50eebb6/act/public/1993/22-health-and-disability-services-act-1993.md) | first version |  |
+| 10 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f57106590e9763ccfdbac91f32038c36192d6a77/act/public/1993/22-health-and-disability-services-act-1993.md) | first version |  |

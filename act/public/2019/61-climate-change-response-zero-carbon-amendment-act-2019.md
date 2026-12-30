@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b7ae426eafd1ceac3bbda68c309ad9c01fbbe6f/act/public/2019/61-climate-change-response-zero-carbon-amendment-act-2019.md) | first version |  |
+| 13 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f946d575c3ff537868b187a21f291ea75137236f/act/public/2019/61-climate-change-response-zero-carbon-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (4)
 
-- 14 November 2019: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c8585f21f070577d69c75cea0331ec8d57ad5f5))
-- 14 November 2019: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71d22d4179703d02628cb2ca46955566ef067947))
-- 14 November 2019: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68547bc642c777e8bedb25e08a9b5c3862089555))
-- 14 November 2019: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3658ab4a775d662a48f3c9de35ebd13b7b4ad499))
+- 14 November 2019: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c44a6fb2ce0e7cd076fc82f4541abc2b12e4cb6e))
+- 14 November 2019: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdb81e1f94e9c0f9aaaf7d839f1423c88bda5061))
+- 14 November 2019: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c60c350722ef66c40f65691b023b8b0ad0108a7))
+- 14 November 2019: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f42eb839af3fb02f7b0563e2c53588903975389a))

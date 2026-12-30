@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/927b61adaebeeda666ac45335671cadc2c8d2aa8/secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c92be8162be5ef3547f21c01bf72436959091a4/secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 October 2008: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30243b64d4080a7d7db7d392d157c5cb5e2ae07c))
-- 30 October 2008: [Friendly Societies and Credit Unions Order 1998](../../../secondary-legislation/pco-drafted/1998/41-friendly-societies-and-credit-unions-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cc323873422c182d9db22ec9ccc722775a0d46e))
+- 30 October 2008: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a7bcb06c16a5021fff9cf2e7cba8f0c1e631d41))
+- 30 October 2008: [Friendly Societies and Credit Unions Order 1998](../../../secondary-legislation/pco-drafted/1998/41-friendly-societies-and-credit-unions-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26846516b18a235cba3d1470199d74e164cd7db6))

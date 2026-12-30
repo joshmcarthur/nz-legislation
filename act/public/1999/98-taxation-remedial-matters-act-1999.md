@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b20c53bdd127d5ff6404c812a6f049026fde082/act/public/1999/98-taxation-remedial-matters-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b20c53bdd127d5ff6404c812a6f049026fde082) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c658867799659651b7750ca54776f44cadbe70dc/act/public/1999/98-taxation-remedial-matters-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a4dc1c7031a6bee995ddb962468287df69fc2a08..bcec67f855691d6a7b72a806c900e1d2315e05e2) |
+| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/33e4f9de1de8dc3563a0a8f100bc9dd4a14ff21d/act/public/1999/98-taxation-remedial-matters-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33e4f9de1de8dc3563a0a8f100bc9dd4a14ff21d) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8e0b29e45c0c65c80ddf17df458bf228a450f6/act/public/1999/98-taxation-remedial-matters-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca489384423b288885fa2ea6355055877284d2ef..66d59a5fe613db499ba307371d37663746188d5d) |
 
 ## What this law changed (5)
 
-- 1 April 2005: [Taxation (Accrual Rules and Other Remedial Matters) Act 1999](../../../act/public/1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f8d81b6a7376f4f4efb49420ca916e249c5ca54))
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48339cae04f4efa4bc76938026bfc8d479e5ade9))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd947a182bafef30f2e81705c1fb95c26dc4f9c7))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63e82bf55eb4e85b01d74ef7c6f2b82e856d6cce))
+- 1 April 2005: [Taxation (Accrual Rules and Other Remedial Matters) Act 1999](../../../act/public/1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ebb8079041b5863a23101bbc84fa34925daca47))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/150218a506416a18d9eb9d7db8eef976bbcb5abe))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2594782d8a7f00ba017f3d954cc37eabbc4664d))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c858685a1ed27c303d23c06ad5a3f934a4256655))

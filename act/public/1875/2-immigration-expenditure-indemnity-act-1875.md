@@ -1,6 +1,6 @@
 # Immigration Expenditure Indemnity Act 1875
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/230362517d0384fe20c172e443e44792ea412bfc/2-immigration-expenditure-indemnity-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/2-immigration-expenditure-indemnity-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35d33dcb6023de5d5fbe682ea3623d3d27d9e914/2-immigration-expenditure-indemnity-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/2-immigration-expenditure-indemnity-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/2/en/latest/) · [All legislation](../../../README.md)
 
 **1875 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1ca3bf3663662f5dbcb5b832610f84b60d73dc2/act/public/1875/2-immigration-expenditure-indemnity-act-1875.md) | first version |  |
+| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa3cf21d5744c4f2b5481130e6d954fd5aabd4f/act/public/1875/2-immigration-expenditure-indemnity-act-1875.md) | first version |  |

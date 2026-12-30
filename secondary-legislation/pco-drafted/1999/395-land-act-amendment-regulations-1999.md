@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe44ff670ad72e84b5b93a4781ab466ff6d88e63/secondary-legislation/pco-drafted/1999/395-land-act-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ada793e455e7f15903a4d90552c7f956b20f5d0/secondary-legislation/pco-drafted/1999/395-land-act-amendment-regulations-1999.md) | first version |  |

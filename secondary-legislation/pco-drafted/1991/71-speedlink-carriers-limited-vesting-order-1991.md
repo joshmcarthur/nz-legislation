@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60d2d54898cefe2507ac6871aab567a59157467d/secondary-legislation/pco-drafted/1991/71-speedlink-carriers-limited-vesting-order-1991.md) | first version |  |
+| 9 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30c2397b02cd76638711fa11207beae1dfad17f6/secondary-legislation/pco-drafted/1991/71-speedlink-carriers-limited-vesting-order-1991.md) | first version |  |

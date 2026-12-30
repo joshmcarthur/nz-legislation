@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4710c0e81e3e38f24e1ffa2e73c84479d5800b81/secondary-legislation/pco-drafted/2003/15-general-harbour-nautical-and-miscellaneous-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64242b0b743c4be35003a2f4a8fc4c90413f674c/secondary-legislation/pco-drafted/2003/15-general-harbour-nautical-and-miscellaneous-amendment-regulations-2003.md) | first version |  |

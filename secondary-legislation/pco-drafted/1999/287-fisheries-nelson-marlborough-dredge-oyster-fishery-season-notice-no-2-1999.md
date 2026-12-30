@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95bac5946a199cec699e751fb5ddbce8d5f8db3f/secondary-legislation/pco-drafted/1999/287-fisheries-nelson-marlborough-dredge-oyster-fishery-season-notice-no-2-1999.md) | first version |  |
+| 27 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d24ef2a373d951bcc8d7a732f2a0b23d3e2df5c/secondary-legislation/pco-drafted/1999/287-fisheries-nelson-marlborough-dredge-oyster-fishery-season-notice-no-2-1999.md) | first version |  |

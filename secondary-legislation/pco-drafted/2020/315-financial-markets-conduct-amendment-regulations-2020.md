@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/badfdad0c2432ec0454b0432ef2c5dbeebff4801/secondary-legislation/pco-drafted/2020/315-financial-markets-conduct-amendment-regulations-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac2c60f1590afdf37536caa1d1b89d081a3acc92/secondary-legislation/pco-drafted/2020/315-financial-markets-conduct-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (6)
 
-- 18 January 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdfb3fea6bf103d44996db5265e122bdff6d869f))
-- 30 January 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c590cd13e1c03278ba7987b3d198afc015d1efe8))
-- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d775d7793f8c99406df5c6a1264b71ac7ca0d6d))
-- 15 March 2021: [Financial Markets Conduct (Unlisted Market) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/253-financial-markets-conduct-unlisted-market-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a96da7955d090668999b0add2608c449603b06c))
-- 15 March 2021: [Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7c657db64afe546caeacc9d59720af9035bf463))
-- 15 March 2024: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/351d4b7b2b4f6044ecd6a4ff5a9dc66f44e71744))
+- 18 January 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/479e5de9a9cc5d1aeef5eef705daeca7cf1b8055))
+- 30 January 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55bde2f328235fcbb761790710c5f7751bb9f3d4))
+- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/554399407a2279bd6634e18930fa89e57a334820))
+- 15 March 2021: [Financial Markets Conduct (Unlisted Market) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/253-financial-markets-conduct-unlisted-market-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c6251d52794562709c18126e33cf8f74e926c9d))
+- 15 March 2021: [Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ab4edd1a7b2c2dbd4af44d426790726656f7989))
+- 15 March 2024: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55415bac6c1012ce4fe631d9eb66e72531b530b4))

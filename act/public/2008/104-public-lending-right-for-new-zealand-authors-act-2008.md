@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b9d0d7b1c6d58b207f85e26efe38f7be6e15ffa/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b9d0d7b1c6d58b207f85e26efe38f7be6e15ffa) |  |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcec9b21106ba78d6a1a50038809e19550a857e6/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2256720fec802aea1613de4b2958f8816859d83d..852a85da27f438587e90f0fe0cefc12769e00fd9) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea14d57f0f8e98b2fdbec7e526739723dfd5ae18/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea14d57f0f8e98b2fdbec7e526739723dfd5ae18) |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7e85f662c1e46fa86eb4077d19045fb9b6dedab/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0268aee460937626627f5827e54a5fe0292746df..95dc9e402bf9a3b87b3448d1c7e07a31e77b7d14) |
 
 ## What this law changed (1)
 
-- 1 January 2009: [Arts Council of New Zealand Toi Aotearoa Act 1994](../../../act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32d5fe259fa757b79c0542b7d64b89e6ff793f9c))
+- 1 January 2009: [Arts Council of New Zealand Toi Aotearoa Act 1994](../../../act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/267afc5962524dc1f685894fac720667af86c3e7))

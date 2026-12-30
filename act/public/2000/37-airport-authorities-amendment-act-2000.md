@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/908d79fb99914a2bf9b8cf6799976b23c78a7047/act/public/2000/37-airport-authorities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/908d79fb99914a2bf9b8cf6799976b23c78a7047) |  |
-| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25c070b14e3d99b884c60563f6556c4ddc2eb407/act/public/2000/37-airport-authorities-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c79e0defb6e2fa5e06e679be1e5419d46f81cf94..050f4a75fd95800d29d064c7625c0e624a11e332) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a74165ce9159732ae55a18eafe8f43ee36c2e664/act/public/2000/37-airport-authorities-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a74165ce9159732ae55a18eafe8f43ee36c2e664) |  |
+| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3b73f1934b62cbe2eb467c85e63079f2f578013/act/public/2000/37-airport-authorities-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f32e9e3ea5e2ac949b493dedcdde16420e4aed4..1f5a8b4f89370f8b10d95d06e27d346c131b8c7b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5b8117d58b8b094581e992ef79b115467737b2e))
+- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1a752bf30eb78a0a6fb9e6e7a40f32426d7ed0))

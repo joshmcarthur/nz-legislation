@@ -1,6 +1,6 @@
 # Rehabilitation Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4958db710a2cf1dc552bd9d7deddaccf4325fd18/78-rehabilitation-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/78-rehabilitation-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4beb73861dee2e3ea380dd4efa27320d9382b8a8/78-rehabilitation-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/78-rehabilitation-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/78/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 78** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaea07d04c280d571a910d0d40f47d49c9f8d98f/act/public/1955/78-rehabilitation-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1b0e2fd68e5228127ee6578f750028d215c3f2/act/public/1955/78-rehabilitation-amendment-act-1955.md) | first version |  |

@@ -1,6 +1,6 @@
 # Dietitians Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b3bb56489ddb5ab0b134bfecea9f65c327361a89/44-dietitians-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/44-dietitians-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b33acac50c7909a88e97706e4b85f412d15f14cc/44-dietitians-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/44-dietitians-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/44/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deb2d4a7ffca25c0fe7aba1df4b470c3117c8252/act/public/1950/44-dietitians-act-1950.md) | first version |  |
+| 9 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9019aa0a4fe95d00988aaa469e60c3ca7ef893b3/act/public/1950/44-dietitians-act-1950.md) | first version |  |

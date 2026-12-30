@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2025 | [Resource Management (Consenting and Other System Changes) Amendment Act 2025](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2a4cacb20345ae573a8221a068feafcf53ddf49/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2a4cacb20345ae573a8221a068feafcf53ddf49) |  |
-| 1 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da61cb2e27d564cbda2b83d91b5b5d834e1c67f5/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30549dd318fb2c176f49a88f981276849626f936..70998f2c1587d3d7e45dbde4b1b628d25eb9cae4) |
+| 21 August 2025 | [Resource Management (Consenting and Other System Changes) Amendment Act 2025](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b84624dbea3482c34f5e62a89e681394090dafc/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b84624dbea3482c34f5e62a89e681394090dafc) |  |
+| 1 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ddacf6434999913c5bbea17e5a6b7da4f57b1e3/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/723774c421d034ba9bba61ac91af919f09b23a91..4a2a36af4f360d995fbed63f7486319153ad341f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d624ba3ceed10d556f9eb70cc625ebc1585bba3))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd72cad1bc07650bc34f7c32c6c5435408fbf61d))

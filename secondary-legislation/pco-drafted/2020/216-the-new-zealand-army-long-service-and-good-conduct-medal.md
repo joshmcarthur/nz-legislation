@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6b3cc976059b06ff5c39508b0c3bd56e7832386/secondary-legislation/pco-drafted/2020/216-the-new-zealand-army-long-service-and-good-conduct-medal.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd20e995865dbb6a838f174257d931a44b4a0775/secondary-legislation/pco-drafted/2020/216-the-new-zealand-army-long-service-and-good-conduct-medal.md) | first version |  |

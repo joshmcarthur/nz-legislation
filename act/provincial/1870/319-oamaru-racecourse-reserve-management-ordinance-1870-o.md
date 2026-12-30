@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b5b95b842ea7d8549f869d024c0043485de530a/act/provincial/1870/319-oamaru-racecourse-reserve-management-ordinance-1870-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/682fe29e3efada570e430078a6dd53f634c3ceb3/act/provincial/1870/319-oamaru-racecourse-reserve-management-ordinance-1870-o.md) | first version |  |

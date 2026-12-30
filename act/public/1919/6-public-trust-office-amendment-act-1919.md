@@ -1,6 +1,6 @@
 # Public Trust Office Amendment Act 1919
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e841e617dfe46bd61ef6dd4c7cf538604cefffe/6-public-trust-office-amendment-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/6-public-trust-office-amendment-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a9419a61948aab7ac5362a54b75268ccbfaf606/6-public-trust-office-amendment-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/6-public-trust-office-amendment-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/6/en/latest/) · [All legislation](../../../README.md)
 
 **1919 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b276b6e15a465d7f1d035217c78bc19d651d165e/act/public/1919/6-public-trust-office-amendment-act-1919.md) | first version |  |
+| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c36fae441e665941cd5aae572c0c4b5dc5cbc0b4/act/public/1919/6-public-trust-office-amendment-act-1919.md) | first version |  |

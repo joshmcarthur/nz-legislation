@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a961a086f1e66b73d28f10dc38cc9a7f6ad98d34/secondary-legislation/pco-drafted/2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
+| 27 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f397ce8d9cd19af600ee39220cd94f3e3f0d9fe2/secondary-legislation/pco-drafted/2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2013: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/447a11911acee31714389ea5445982cd190fc3ab))
+- 30 June 2013: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f29abf9c35bdd59b6a1999eb883e77780e08e9d3))

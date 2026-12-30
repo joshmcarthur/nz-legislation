@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dff0a0845864d67edce810cf2603c6857e30af0/secondary-legislation/pco-drafted/2025/222-united-nations-sanctions-iran-regulations-2025.md) | first version |  |
+| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/713b76b840c15748410e256ea4946d0621363d66/secondary-legislation/pco-drafted/2025/222-united-nations-sanctions-iran-regulations-2025.md) | first version |  |

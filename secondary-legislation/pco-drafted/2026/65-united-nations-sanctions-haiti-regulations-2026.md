@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb5bae8e28bb645dd51a37d1023ed4327449b683/secondary-legislation/pco-drafted/2026/65-united-nations-sanctions-haiti-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3cf68b34481eb56185e3be223e2c1ad4d22be35/secondary-legislation/pco-drafted/2026/65-united-nations-sanctions-haiti-regulations-2026.md) | first version |  |

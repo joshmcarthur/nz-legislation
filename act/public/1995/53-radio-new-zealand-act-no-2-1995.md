@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d091da4245c139118eb53d6723571a4a7abfa7d/act/public/1995/53-radio-new-zealand-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d091da4245c139118eb53d6723571a4a7abfa7d) |  |
-| 25 September 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c66e8f996406a65c4b115d3b3501f156f725976d/act/public/1995/53-radio-new-zealand-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f89d183a9d4aabb2dd17757b30bdc803b1f24f57..010cea34166a65579b69e051d17f808467a14966) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/05927618352b7588d56ce52c553e13bcba436453/act/public/1995/53-radio-new-zealand-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05927618352b7588d56ce52c553e13bcba436453) |  |
+| 25 September 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5006cea53d366eecadcbb1ac26f4811e3e2cddb9/act/public/1995/53-radio-new-zealand-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ab2241eeea0745d8e9bbe8931de673c7a04a6a3..ae0241fd2d6f4f81ce56dc673880131a2013bbf8) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
-- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d79814969e89ca4a1a3daec27fe08a326e0d7358))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/901c4ceaab90e53e3fa0e6c3fc815930b4c7a48a))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3430e7b9da8f67c90e80109e36a347c7c25534a))

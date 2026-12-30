@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e91a6b02b85fb9c43866c5f2723d1657132edb71/act/imperial/1875/66-statute-law-revision-act-1875.md) | first version |  |
+| 11 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4ca4965240c0f99a7589694e68407c7733c3967/act/imperial/1875/66-statute-law-revision-act-1875.md) | first version |  |

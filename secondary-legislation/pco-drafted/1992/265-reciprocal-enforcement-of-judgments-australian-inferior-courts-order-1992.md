@@ -1,6 +1,6 @@
 # Reciprocal Enforcement of Judgments (Australian Inferior Courts) Order 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/908bb725a1969d3a10c7aa6e1962cb701a7ae8e9/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/265/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6379ed950a9613b0273a236f932385948fd3f58a/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/265/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1992/265** · Ended on 11 October 2013. Not on `main` · Ministry of Justice
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 2013 | [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/908bb725a1969d3a10c7aa6e1962cb701a7ae8e9/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be5ab633016bbbc402555dfb64101e366ca0aa73) |  |
-| 18 September 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5daec4bd5ec73e038447d6f1c2afde75414880e7/secondary-legislation/pco-drafted/1992/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6f42f0624f50fc80752f604c55937bb22ba0ead..908bb725a1969d3a10c7aa6e1962cb701a7ae8e9) |
+| 11 October 2013 | [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6379ed950a9613b0273a236f932385948fd3f58a/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17f5b6e5828e8c0f4ba8641099166de52164bcc4) |  |
+| 18 September 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8dfaa4cc2417eb5258bba70fc64dba72974582/secondary-legislation/pco-drafted/1992/265-reciprocal-enforcement-of-judgments-australian-inferior-courts-order-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fa495ed2bd8f629c1357bd5a554f708ff83eab8..6379ed950a9613b0273a236f932385948fd3f58a) |

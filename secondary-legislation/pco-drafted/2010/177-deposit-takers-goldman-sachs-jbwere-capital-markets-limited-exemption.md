@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75f377f35ab7641e9db29f2c44ee165615470d60/secondary-legislation/pco-drafted/2010/177-deposit-takers-goldman-sachs-jbwere-capital-markets-limited-exemption.md) | first version |  |
+| 16 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0289a0ee5993c28ec1513e1709eb9d8ee7e8e575/secondary-legislation/pco-drafted/2010/177-deposit-takers-goldman-sachs-jbwere-capital-markets-limited-exemption.md) | first version |  |

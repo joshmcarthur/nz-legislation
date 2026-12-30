@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2024 | [Building (Levy) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/29-building-levy-amendment-regulations-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb53acec85981cd87e51ffcae261ffadc3fd552f/secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb53acec85981cd87e51ffcae261ffadc3fd552f) |  |
-| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1803bde2cac5121306f5282b67e3cc78d3f631ea/secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c01929700a333defbc4387cab46c9f1df03f52fa..da6d77c6a8833282a429c9dd0ae100fbacc08f84) |
+| 1 July 2024 | [Building (Levy) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/29-building-levy-amendment-regulations-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b072eafde37f027587f336da4a88bde1ddb5185/secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b072eafde37f027587f336da4a88bde1ddb5185) |  |
+| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85edb7c54b9ff115c391f54f7eea7f0e8eabb957/secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3ec5876f8e25351927a64ff7e0f6401acb3c682..ab511109a1bcb59bd0839fafe4fc88fcc90fa2a2) |
 
 ## What this law changed (1)
 
-- 10 January 2020: [Building Levy Order 2005](../../../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/728f88712b25bdc6473e1e247697489f744bfffc))
+- 10 January 2020: [Building Levy Order 2005](../../../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03f8415db5bd24aba0b81019176a9b455edcff81))

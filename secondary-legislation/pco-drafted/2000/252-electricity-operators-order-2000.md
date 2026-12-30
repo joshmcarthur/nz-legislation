@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68d33529b3231858dfa46f622ba5ad6e06220140/secondary-legislation/pco-drafted/2000/252-electricity-operators-order-2000.md) | first version |  |
+| 1 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/116bce0539ec48c578b2cf9ed6d672fb2edd5255/secondary-legislation/pco-drafted/2000/252-electricity-operators-order-2000.md) | first version |  |

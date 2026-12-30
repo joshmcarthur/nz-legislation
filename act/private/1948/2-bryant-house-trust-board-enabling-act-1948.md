@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/744fc576bf6663a5f27a416aded56a0c55cedb72/act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/744fc576bf6663a5f27a416aded56a0c55cedb72) |  |
-| 22 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1e841c1d3612d84f6aab80e23d98b1b68b8add/act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a64dae9c6f9bbf466d40c3d75300b063c864b9d6..eea9ae831e7e88ff7a080b4f2ca4115a0c82a9a9) |
+| 23 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa1fd4804695e26f9d96b905eb5a6d9557788c50/act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa1fd4804695e26f9d96b905eb5a6d9557788c50) |  |
+| 22 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9ca6132e1a9876401e75f8fd004a16625efc6f1/act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d60d56ee3a07027701a2e6ad5813079676de865c..56cca6176c755b5a65fb7ebcf831ffba9f6e91cc) |

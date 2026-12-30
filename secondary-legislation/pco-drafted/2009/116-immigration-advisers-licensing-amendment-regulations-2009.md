@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e808b68fc589c43b0868f9f86361f0762383cc95/secondary-legislation/pco-drafted/2009/116-immigration-advisers-licensing-amendment-regulations-2009.md) | first version |  |
+| 4 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8afe51d43af435441611222dc29388c24a2a708/secondary-legislation/pco-drafted/2009/116-immigration-advisers-licensing-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2009: [Immigration Advisers Licensing Regulations 2008](../../../secondary-legislation/pco-drafted/2008/82-immigration-advisers-licensing-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/098896477b3eb05cde68e16de093f93a88d1926f))
+- 11 June 2009: [Immigration Advisers Licensing Regulations 2008](../../../secondary-legislation/pco-drafted/2008/82-immigration-advisers-licensing-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d916ad2024aaa3d8cf4ac50049bb5c837e3c24e))

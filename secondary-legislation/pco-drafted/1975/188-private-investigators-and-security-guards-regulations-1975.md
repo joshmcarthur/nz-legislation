@@ -1,6 +1,6 @@
 # Private Investigators and Security Guards Regulations 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00c9bd567bb7707797d4509c77c9f9c618211eca/188-private-investigators-and-security-guards-regulations-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/188/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dabd5c968993cc6319e8376e278ec270a3c35262/188-private-investigators-and-security-guards-regulations-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/188/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1975/188** · Ended on 1 April 2011. Not on `main` · Ministry of Justice
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00c9bd567bb7707797d4509c77c9f9c618211eca/188-private-investigators-and-security-guards-regulations-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aade71892a775bd96ca3b604309d00bc3f628ad4) |  |
-| 1 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fc1abde9f41c716a3374b8a8787fdc59bd420fa/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f7413bca06e413c005c6de468b03480396c7f27..00c9bd567bb7707797d4509c77c9f9c618211eca) |
+| 1 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dabd5c968993cc6319e8376e278ec270a3c35262/188-private-investigators-and-security-guards-regulations-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/75956734503919b2cf1078ff1eeaaffaf7ee43e3) |  |
+| 1 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71eb51935d2bb3cbdc4669f1809ab9f6c41377be/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b86adf9b49e448b777d4556be397a32a3929b4a1..dabd5c968993cc6319e8376e278ec270a3c35262) |

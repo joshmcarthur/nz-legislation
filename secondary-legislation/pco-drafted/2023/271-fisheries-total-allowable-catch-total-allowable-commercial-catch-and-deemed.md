@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd89ea20579dc28b4a54bdbc1ea38324f991383d/secondary-legislation/pco-drafted/2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfd1394ad0dd1630ea8e0f36bd9312c121d51f11/secondary-legislation/pco-drafted/2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2023: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/629cfc936f312de62068fc91a49889d549fa22f7))
+- 30 September 2023: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/307bff9c74fca3f47760125c717a732aa363d6c4))

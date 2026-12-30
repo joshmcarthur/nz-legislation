@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c530181c69a5ecc0757e3d8199e85c34c25bc850/secondary-legislation/pco-drafted/1998/68-diplomatic-privileges-joint-accreditation-system-of-australia-and-new-zealand.md) | first version |  |
+| 10 April 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cf42a9a50de49965bcfefb86631256fbee2371f/secondary-legislation/pco-drafted/1998/68-diplomatic-privileges-joint-accreditation-system-of-australia-and-new-zealand.md) | first version |  |

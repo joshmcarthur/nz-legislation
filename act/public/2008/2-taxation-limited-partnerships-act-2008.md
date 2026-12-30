@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ca90cb17cfa3fed8419dd9f8d9532051251ef7/act/public/2008/2-taxation-limited-partnerships-act-2008.md) | first version |  |
+| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bbf908699c906e020353a24c30eb8fec707cc9e/act/public/2008/2-taxation-limited-partnerships-act-2008.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 April 2008: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cced0cc523299fb8449c300b327837f972fe28f))
-- 1 April 2008: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae3da1036d63f039a70d652979fd07fd99d484d1))
-- 1 April 2008: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a4cda965f8985f8d24fbb5e5252ccad6ddd0c4))
+- 1 April 2008: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/324296e78fd71f02ccb944d3e48a9cc448f69a14))
+- 1 April 2008: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38c4f0e069631e8b8475dcb975e0d9e95a46d568))
+- 1 April 2008: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d163155b6cd03fa7ac7155c03732e62f12ce7995))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90c5152439fc7a443b81aa5eb99fd22c66a68a75/secondary-legislation/pco-drafted/2002/182-summary-proceedings-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa20827a080605c84b09b8649c12ddc51f61b7b3/secondary-legislation/pco-drafted/2002/182-summary-proceedings-amendment-regulations-2002.md) | first version |  |

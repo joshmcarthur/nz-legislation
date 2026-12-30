@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea835bd6d512e51b01e08b7398cb514e281724f7/secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/862ba86865b531f59cf3e827677f251e9c1efbeb/secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6ea17baa1e90821970c997be3b734c8f883d276/secondary-legislation/pco-drafted/2007/5-heavy-motor-vehicle-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3db10714f946bd5ca6a892a2f5565efd0e1e8971/secondary-legislation/pco-drafted/2007/5-heavy-motor-vehicle-amendment-regulations-2007.md) | first version |  |

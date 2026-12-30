@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/695f7bbd3a5509783a4a155f4e693568ec785ba6/act/public/2007/112-broadcasting-amendment-act-no-2-2007.md) | first version |  |
+| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0de31e3ef1a53bba4abbdbe051623003bf122c4f/act/public/2007/112-broadcasting-amendment-act-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/130a441f5d7f94e797a5ffde721e5b2af2a15917))
+- 20 December 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1529b0a9f0463199a3c60457b3426dde0f61126e))

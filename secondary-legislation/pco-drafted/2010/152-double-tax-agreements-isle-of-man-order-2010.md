@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ee856a01ddd5fa8ce5b0f067fd6859f89036373/secondary-legislation/pco-drafted/2010/152-double-tax-agreements-isle-of-man-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2af7b6c448f792187c9be33159704a5b0ed2fecd/secondary-legislation/pco-drafted/2010/152-double-tax-agreements-isle-of-man-order-2010.md) | first version |  |

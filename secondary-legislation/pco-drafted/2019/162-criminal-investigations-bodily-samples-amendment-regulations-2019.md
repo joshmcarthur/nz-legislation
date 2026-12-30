@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cc25af14f5ac44c987f1cfa88f11a0e73e4ea04/secondary-legislation/pco-drafted/2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be8c1d013b0ee16d244b32761cbd46ecb8b5ff44/secondary-legislation/pco-drafted/2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2019: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cc7aaa01b1efeaacf4374945095b3445347d0d1))
+- 1 September 2019: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/564d0da97598b0e7b59b44304e448c9a1399db30))

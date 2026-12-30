@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04d6dfc41151a039bc431dbd4c98f44ae23c2a6c/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04d6dfc41151a039bc431dbd4c98f44ae23c2a6c) |  |
-| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bc6b331a4a9b19a2dbaa792217a3262bbd30ed9/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27d3d78b1d29b43c14cffc9ec453e2cc5f7fefb1..11915599f807591ab991edb37247d544ac01d2e5) |
+| 2 September 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de3fc54bd19803b830d6027090b51b15c4576c11/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de3fc54bd19803b830d6027090b51b15c4576c11) |  |
+| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55753c0a087e2232cdbed6e5467e300cbb3367b4/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f80e1552144ff2a99c2fd229632f32388fe81cfd..1667d26654ccdac48e883784db8e1b449c4845ce) |
 
 ## What this law changed (3)
 
-- 2 March 2025: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f43bff69a0fd724c853841307964eb3f89495ab9))
-- 2 March 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e7eccec530c9618eadc10237b419c9bdf626274))
-- 2 March 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b64e784fb739b728c9bfe70044489109c662f4d6))
+- 2 March 2025: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f606a9ff8c4ecd3a8240b50360aea7fda63448))
+- 2 March 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e28b72eb56203938d045d6f284d32513d9e8a99a))
+- 2 March 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d7ddba1a5663a6f6a06d1a780c9206bb9ce669b))

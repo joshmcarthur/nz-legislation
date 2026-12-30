@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d593c275c42609049930536c851a5d886d75f998/secondary-legislation/pco-drafted/2018/236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cb4c984b465f42bd16ff4ff675c01a63b9a4003/secondary-legislation/pco-drafted/2018/236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 November 2018: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13ab6e019a4459a776d266e5babce35dc68bab98))
+- 30 November 2018: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6439102922dacab20801c75d008d9d2ce042e920))

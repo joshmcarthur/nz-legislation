@@ -1,6 +1,6 @@
 # War Pensions and Allowances (Mercantile Marine) Amendment Act 1949
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d84d360f7fe5e6760eab9664eab820a37f1f3929/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e7db71f0ebbb289d8273a9190d502a4ea6fc0c06/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/26/en/latest/) · [All legislation](../../../README.md)
 
 **1949 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23724104b2529f39a987cfcacf99256ef24bdd49/act/public/1949/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) | first version |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03dd1b116c71a033a885ac2d3ae1fcd7a4c07d35/act/public/1949/26-war-pensions-and-allowances-mercantile-marine-amendment-act-1949.md) | first version |  |

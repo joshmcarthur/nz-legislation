@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f557a3d923063d91ff2da625e099b7a93602a5e1/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f557a3d923063d91ff2da625e099b7a93602a5e1) |  |
-| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d21c150009b67c46d31ed6948a7d7fc38d0a97a1/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58425bd31c849cce86745cfd782fed9eec9f22d8..f34ba0594e7250e8663b6bcd2b660b110edf16e9) |
+| 15 November 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/492a97b44930aee8ea49a83c4f8404efde100eef/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/492a97b44930aee8ea49a83c4f8404efde100eef) |  |
+| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f08e4e89c6e9a2f25ec6d56dc286433a0fbf61a1/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78efec6cb476766fdd9d8837a84908f01c4a4615..71058f7057c1ed37baaa274aa51c1702de1c04c1) |
 
 ## What this law changed (2)
 
-- 16 November 2024: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4837a8719067d50192452f3a3fff1a1ae709524d))
-- 7 April 2025: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/615374b54958aa8d82509f5ee530a0566f172edf))
+- 16 November 2024: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f03c068b7c507fb885a808ffb519de2a6f92716))
+- 7 April 2025: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/621e8f06c89805ad4e958998f2d60587a96c8970))

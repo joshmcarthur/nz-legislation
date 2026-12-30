@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a233598f0a86f49b459c6bb67f1c8649695425db/secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md) | first version |  |
+| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d46e19c7fcce1f8971b1c1e5f0875161d23f34d0/secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 December 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aced6925aca0aae52b858591ed3322af5b531757))
+- 9 December 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f61dfd392c88d40127809891147591b090216c4))

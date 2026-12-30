@@ -1,6 +1,6 @@
 # Land Transfer Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/61f0cc7a3936c97e964351f602bbfd6145719663/37-land-transfer-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/37-land-transfer-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/37/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c11c4090a300b93101976f2951d81b76343b1ba/37-land-transfer-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/37-land-transfer-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/37/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 37** · Ended on 12 November 2018. Not on `main` · Ministry of Justice
 
@@ -10,6 +10,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/61f0cc7a3936c97e964351f602bbfd6145719663/37-land-transfer-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0157ee7ef21c6555a94f6d64002dad0023c5458) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0641bee94766500cbe8fa235b50668ee7b7bcbe/act/public/1966/37-land-transfer-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0641bee94766500cbe8fa235b50668ee7b7bcbe) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17aa77b58b1fbf162b01c9ac20dd762a4c03e6fa..61f0cc7a3936c97e964351f602bbfd6145719663) |
-| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a15e501f0460c93e379f496c1dba71d17b925c/act/public/1966/37-land-transfer-amendment-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/226e5236725e6787351c048d9c46e097055fb890..61f0cc7a3936c97e964351f602bbfd6145719663) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c11c4090a300b93101976f2951d81b76343b1ba/37-land-transfer-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1605f87ae330b351f9477487b8a4a2c3731a3372) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/441f262287c655d2d656c0c0ae3c63d3352728b3/act/public/1966/37-land-transfer-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/441f262287c655d2d656c0c0ae3c63d3352728b3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a6bd459166101b4ac49f1d2ef93f312a0fdde9d..5c11c4090a300b93101976f2951d81b76343b1ba) |
+| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79a70e8c589ad6df4106e04e0a38635493273b8c/act/public/1966/37-land-transfer-amendment-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c1692230da930f52f89107b6144349863ce2109..5c11c4090a300b93101976f2951d81b76343b1ba) |

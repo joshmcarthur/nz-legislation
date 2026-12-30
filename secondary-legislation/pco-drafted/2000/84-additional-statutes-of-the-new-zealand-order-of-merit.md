@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccb3170f72f200ae188a2547e3a8eac43e0c50e4/secondary-legislation/pco-drafted/2000/84-additional-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |
+| 26 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8f91258043a062fd02d75e74f14fd9c3fd9413c/secondary-legislation/pco-drafted/2000/84-additional-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b826db059a09dddd30abe0324dd2144dbe64c73/secondary-legislation/pco-drafted/2013/344-trans-tasman-proceedings-regulatory-regime-criminal-fines-order-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fefbff07768755f261b9c86cf3c02eafe3ba4dbd/secondary-legislation/pco-drafted/2013/344-trans-tasman-proceedings-regulatory-regime-criminal-fines-order-2013.md) | first version |  |

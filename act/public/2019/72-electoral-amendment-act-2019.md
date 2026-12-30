@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6d3e819d5da04a9174affb75471a7a478a0be50/act/public/2019/72-electoral-amendment-act-2019.md) | first version |  |
+| 6 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7586a4193e7aefe403a1380718fb9f41b401ecb/act/public/2019/72-electoral-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e31bee4cb2233de7b3a78e78aaca5b86bcbd9e7e))
-- 1 April 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd231b60217230ceecbce734d50392708100b37c))
+- 1 January 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62e96cc801975465f8144cacc6c4a19a86c12259))
+- 1 April 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e877e06e3711d04d7096b80f7e6d565439d1dff))

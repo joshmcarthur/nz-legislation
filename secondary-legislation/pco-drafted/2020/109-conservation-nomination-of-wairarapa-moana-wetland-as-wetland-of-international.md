@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca35fb623ede2d279d3c4c52ef1cbc0e90edd524/secondary-legislation/pco-drafted/2020/109-conservation-nomination-of-wairarapa-moana-wetland-as-wetland-of-international.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc374f437a8d1c2d38ced3bbbcdb8074bfcab4da/secondary-legislation/pco-drafted/2020/109-conservation-nomination-of-wairarapa-moana-wetland-as-wetland-of-international.md) | first version |  |

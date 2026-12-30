@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27cd90feed994323137d61819133aa1063ef0265/act/private/1955/1-church-of-england-missionary-dioceses-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/27cd90feed994323137d61819133aa1063ef0265) |  |
-| 5 September 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c7348c018d3cd1c854ee61fc5c9b7e193687e48/act/private/1955/1-church-of-england-missionary-dioceses-act-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d32a83682aa067abd47b7c076d855885a23414f5..812a209fbbcee4f99806d03e9482a109a96c8c85) |
+| 6 September 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed9bb88c2d3851f8402838628f4656be8b5994fd/act/private/1955/1-church-of-england-missionary-dioceses-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9bb88c2d3851f8402838628f4656be8b5994fd) |  |
+| 5 September 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fb49b6ccf59d25aebab7a916ec6d2ee5a29a99f/act/private/1955/1-church-of-england-missionary-dioceses-act-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d7895e1183ef18b9411503874e8d5217ba16d82..b6f858ea20b02e19c191a1614aed166ed70d55c6) |

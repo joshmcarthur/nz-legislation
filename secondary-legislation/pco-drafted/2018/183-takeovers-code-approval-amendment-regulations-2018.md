@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf4375b1f2e99dfdbd4eb4feb04b672382beefe1/secondary-legislation/pco-drafted/2018/183-takeovers-code-approval-amendment-regulations-2018.md) | first version |  |
+| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17c47b2cafff4e5440f7c15bdf59d5b39ac1ab83/secondary-legislation/pco-drafted/2018/183-takeovers-code-approval-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (3)
 
-- 29 October 2018: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d4bb7c112c8d5996d87934bf76402c0cec9ce68))
-- 29 October 2018: [Takeovers (Fees) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb09b8a752b842ab80b9b6539a4b37fabe324dc8))
-- 29 October 2018: [Takeovers (Fees) Amendment Regulations 2001](../../../secondary-legislation/pco-drafted/2001/390-takeovers-fees-amendment-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9828560d3324a06a27cafe8349c97f74bb2d07d))
+- 29 October 2018: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfdd67bc082aa5bfb796ea37ceb7c5e9ce3bafc))
+- 29 October 2018: [Takeovers (Fees) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62c3ab3f83ac252ae28b633d842d40edba5fbdbd))
+- 29 October 2018: [Takeovers (Fees) Amendment Regulations 2001](../../../secondary-legislation/pco-drafted/2001/390-takeovers-fees-amendment-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eea6dadc4407ac62e69272aa3f851d6c37f6153))

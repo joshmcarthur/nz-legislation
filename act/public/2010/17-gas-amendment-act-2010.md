@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db7184dc5dedec5bafe10e9b019eae56b061d844/act/public/2010/17-gas-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f8302d5682249abd6c868a21556088cc30b056b/act/public/2010/17-gas-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 April 2010: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/096eff9e03bba97a8c808c6b251b19632e8a2a60))
+- 20 April 2010: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f3aa4e3f7d2a5a4df0b9803c5515825a76f0635))

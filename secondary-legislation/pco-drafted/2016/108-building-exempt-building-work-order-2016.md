@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/320ec8cf92ea4cba2a30ccd99a9b51707b3e539e/secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md) | first version |  |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78dcb93af1de3d6731a4d47b77c5fffaac40a365/secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2016: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b41e9fa1badba9d8972c8167574d00010fd1d5e5))
+- 30 June 2016: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fd4684d4156be8a92247eba8eaa591ad2d617ca))

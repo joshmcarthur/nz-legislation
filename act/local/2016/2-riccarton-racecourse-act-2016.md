@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bb7a939f7bcd0be36040fe8846a0bcd41a1c09a/act/local/2016/2-riccarton-racecourse-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bb7a939f7bcd0be36040fe8846a0bcd41a1c09a) |  |
-| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35c72bfaee417a7fcc761fa8e477213eceb8cb0c/act/local/2016/2-riccarton-racecourse-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34ac1c437b1402478917c997d76823102087a215..d91caa11e1e56d1971c6f70639b9665ada3bade9) |
+| 16 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68c3dae74c3ffe22b9937766a412bb6831bc648d/act/local/2016/2-riccarton-racecourse-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68c3dae74c3ffe22b9937766a412bb6831bc648d) |  |
+| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7acf684d3f4f6ae77601e4c064465616041be636/act/local/2016/2-riccarton-racecourse-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f3c12758909c65c26b5f332bdb859ce08105584..7fc9462b76b991ed25fb84d6702289c8d52efd2a) |
 
 ## What this law changed (1)
 
-- 16 May 2017: [Christchurch Racecourse Reserve Act 1878](../../../act/local/1878/29-christchurch-racecourse-reserve-act-1878.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58cc14f88536beae3883fb99fc815d8d5dcd9934))
+- 16 May 2017: [Christchurch Racecourse Reserve Act 1878](../../../act/local/1878/29-christchurch-racecourse-reserve-act-1878.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b86dd22c1a0be3f01abb40030cc25c1648336129))

@@ -1,6 +1,6 @@
 # Shearers' Accommodation Act 1919
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ee2b70ba1bd0f5eb37a9101a2ff12f876c6ab95/50-shearers-accommodation-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/50-shearers-accommodation-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/29e617498cac675bcbff491cd88f76595c54c8d2/50-shearers-accommodation-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/50-shearers-accommodation-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/50/en/latest/) · [All legislation](../../../README.md)
 
 **1919 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c37e0732c76418ca88efcd3342e8b463539fbfa/act/public/1919/50-shearers-accommodation-act-1919.md) | first version |  |
+| 5 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c8233a083b5e9fda502074fe53aa60d1e86040f/act/public/1919/50-shearers-accommodation-act-1919.md) | first version |  |

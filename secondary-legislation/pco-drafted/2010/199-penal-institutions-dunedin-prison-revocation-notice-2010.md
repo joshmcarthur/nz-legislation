@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f3bc0710bf3a9bf531b75136618e5dc7fb3de69/secondary-legislation/pco-drafted/2010/199-penal-institutions-dunedin-prison-revocation-notice-2010.md) | first version |  |
+| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/773304c900b75b169ba6f8f351161b6c1b7c5f38/secondary-legislation/pco-drafted/2010/199-penal-institutions-dunedin-prison-revocation-notice-2010.md) | first version |  |

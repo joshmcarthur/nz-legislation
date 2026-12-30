@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/937f4ccaf6b4c967cbe088bc7bc2ea90c5fc6f66/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/937f4ccaf6b4c967cbe088bc7bc2ea90c5fc6f66) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85ecafb6da396cea9d6e8ec8ec04af8024d503ea/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/262cf026c738f7fef48613c449a70c84c0a516dc..c43d86b59854f4ee1d28269fd0b76006aba4cfec) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a61e2acaf33278ba67ac86c1e372370c82698d62/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a61e2acaf33278ba67ac86c1e372370c82698d62) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a511b728a3096aaf96196d76c26ad58ed96dde52/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17cc59ff39333a2beba1e749f4742f59aad1218b..7e301f819809e749f9a5bf1b29cd9934f6c33212) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d28a1a97b473a28d0920681479f00d480e99af04))
+- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fafc39a54c9e5eff4c6750acb482e224207fefc7))

@@ -1,6 +1,6 @@
 # Transport (Approved Vehicle Surveillance Equipment) Notice 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a03e0730bdcbef1b5a927843e2d1560c63f84d46/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/202/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce588471ed4abb9f017283080961d6effc1a5941/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/202/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1994/202** · Ended on 1 November 2023. Not on `main` · New Zealand Police
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2023 | [Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023](../../../secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a03e0730bdcbef1b5a927843e2d1560c63f84d46/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df5df71a1e00057860d3e3b0cb744b2070a3c627) |  |
-| 1 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd34a7071f4b6a292d90fbf7f8a5491772639642/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c70b45a240c5ef0ba6c5f530b245ec2f84f06ff7..a03e0730bdcbef1b5a927843e2d1560c63f84d46) |
+| 1 November 2023 | [Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023](../../../secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce588471ed4abb9f017283080961d6effc1a5941/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51772775983a17869a82080971044c3d9d86c85b) |  |
+| 1 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c190ac7c424a76d8dc54bd6c9b86d80c9a11c421/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b99bf58f3dfa80001119ffd95e09b11b3e88c4ed..ce588471ed4abb9f017283080961d6effc1a5941) |

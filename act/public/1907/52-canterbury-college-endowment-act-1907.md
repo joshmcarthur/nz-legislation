@@ -1,6 +1,6 @@
 # Canterbury College Endowment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8603cc48bf54b71ab266c15194d2821f158c0e2e/52-canterbury-college-endowment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/52-canterbury-college-endowment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43c7a70e3aeb118e035335db30921364d22c2947/52-canterbury-college-endowment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/52-canterbury-college-endowment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/52/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/855691a78e999d38942722921fe67992d1e03b4d/act/public/1907/52-canterbury-college-endowment-act-1907.md) | first version |  |
+| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91bf43d1c45d347e160784771e2e214104785af7/act/public/1907/52-canterbury-college-endowment-act-1907.md) | first version |  |

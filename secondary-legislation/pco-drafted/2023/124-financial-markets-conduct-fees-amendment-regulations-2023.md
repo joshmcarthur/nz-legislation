@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40baa1c291c65f6e1f3b4ab15d86792d49c65b5d/secondary-legislation/pco-drafted/2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ccc175e50959a4c4d125e62b1ec475e8ea8d5c/secondary-legislation/pco-drafted/2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 July 2023: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ab7d4d1f682b12f94179333e88b8627db630f1b))
+- 25 July 2023: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d33d63bb61001910f0e5568df18ddb4497ba2b3))

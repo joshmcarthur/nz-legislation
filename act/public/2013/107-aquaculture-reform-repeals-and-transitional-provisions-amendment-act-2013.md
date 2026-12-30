@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7120425b07b6272f14a4d588368056a0294fc061/act/public/2013/107-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33f69e6995ad84344051be3f00031458c3ff168b/act/public/2013/107-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d3d4d7a812ee53841d20bab8df5c6dd29c6b967))
+- 5 December 2013: [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c21f5fca0918f2a4af29c2beb12593ca7344455b))

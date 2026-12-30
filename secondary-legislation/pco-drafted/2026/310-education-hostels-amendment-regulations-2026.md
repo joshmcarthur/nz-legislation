@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db00e5493409359b4e31cb279e08d6b767c05fc2/secondary-legislation/pco-drafted/2026/310-education-hostels-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61831c1a8b88cad406d0a0adf85fd6bb96761779/secondary-legislation/pco-drafted/2026/310-education-hostels-amendment-regulations-2026.md) | first version |  |

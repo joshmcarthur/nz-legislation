@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7f13b1ac76fa06b4d28e0f9af9218ce872af822/act/public/2014/18-haka-ka-mate-attribution-act-2014.md) | first version |  |
+| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/862403c90c7f5d4997e330ca8dec5606d508aa76/act/public/2014/18-haka-ka-mate-attribution-act-2014.md) | first version |  |

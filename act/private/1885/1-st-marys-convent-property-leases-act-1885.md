@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8fc38c95a611798c5b0d3a3691ae6656420fd36/act/private/1885/1-st-marys-convent-property-leases-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8fc38c95a611798c5b0d3a3691ae6656420fd36) |  |
-| 10 August 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d76b3a2b059f8441b1a5edbbb6d843d5a6236fb/act/private/1885/1-st-marys-convent-property-leases-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3193b8986cd7e3e49a752a15514384d1909da90..5134bbb535d37009b74df8af85bec1692ed90716) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86f18236dad4eb6f6a0e86b2b3350df265547763/act/private/1885/1-st-marys-convent-property-leases-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86f18236dad4eb6f6a0e86b2b3350df265547763) |  |
+| 10 August 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a18a1b9f35c7edc3b9b1bcd0c16d01f0b618da/act/private/1885/1-st-marys-convent-property-leases-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e16a4226e319c9ae1da680f28ed6c1fdf2271972..25e9f532a8996e37a4fa1f3893d76040b9183abb) |

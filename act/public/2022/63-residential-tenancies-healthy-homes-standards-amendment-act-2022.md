@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ada8f9463d8917e55714b3c7d2fa667ee8d031a/act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md) | first version |  |
+| 25 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c64bde0feb33cd432ae7f38c6cf56dca73533967/act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 26 November 2022: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/435cd93e4c44cf3f622961b31eb8faa3a10f14c1))
-- 26 November 2022: [Residential Tenancies (Smoke Alarms) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/360341f0c1aa60f031d8db7567ec385d8406b642))
-- 26 November 2022: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaf254bcdbadb6569e7f73d44f42fb9b48afa158))
+- 26 November 2022: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1b109503eaaef664b6639b9e750d41903c09e8d))
+- 26 November 2022: [Residential Tenancies (Smoke Alarms) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efd6e5046bed5b2b30975444c70eacea31da223d))
+- 26 November 2022: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/801bf92e87f4d799a099ca17cb995fe967ce4222))

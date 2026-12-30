@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2012 | Crimes Amendment Act (No 2) 2011 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6800ebe98b3c5dacefd2d17dff6d384d2631b6bb/act/public/2011/34-crimes-amendment-act-no-2-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6800ebe98b3c5dacefd2d17dff6d384d2631b6bb) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6600a8bfbe813e8d931bc34619042a9acd9e96e2/act/public/2011/34-crimes-amendment-act-no-2-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79e2fc40a3ec0b7cc99bbbd3c0bb7bb81c6533fb..eff27237689eca2c85c469b2be1f3639e2c04b4d) |
+| 13 February 2012 | Crimes Amendment Act (No 2) 2011 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/36fd9422a9cf2d2ab86ece853c02f9613343def1/act/public/2011/34-crimes-amendment-act-no-2-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/36fd9422a9cf2d2ab86ece853c02f9613343def1) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52868fb83e5cdf9755ee5566458e68fd2ad227aa/act/public/2011/34-crimes-amendment-act-no-2-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9962677846b0c9d47daaf05e200e3b0abcfe7b1f..afb63ee9ab499124f37e6b5333622aede32106d5) |
 
 ## What this law changed (1)
 
-- 13 February 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f6feb76b8e2105f78a9b97a2688ab1c384b8e2e))
+- 13 February 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ca91966c6ddfb3ddb3b8bb593df0c4a7dc2382))

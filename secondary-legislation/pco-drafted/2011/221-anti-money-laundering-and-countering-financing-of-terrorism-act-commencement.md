@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d6f64363121340e374806e9a455a9b0f4e5cbe/secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md) | first version |  |
+| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0e7a8234b55a4320b4e425c88179a03b1830688/secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 June 2011: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33aaeb8f08a523c33f7b11c7d315297f59b07b2))
-- 30 June 2013: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6477c306539179a7b2c9fd80368ecfa1c5cf3f9d))
+- 30 June 2011: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2050986fefac5dd0908f8f353d581110efca6eec))
+- 30 June 2013: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3191ce0391455354cade405f561f791940c76ecc))

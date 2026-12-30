@@ -1,6 +1,6 @@
 # Housing Corporation Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93649a9430be4cd0c07b224664fe1e03e170b626/58-housing-corporation-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/58-housing-corporation-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ac2502790963581e5e21da10ca07de4a8e0b2aa5/58-housing-corporation-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/58-housing-corporation-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/58/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 58** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/727849bab60df9838d87a07a2bb6a4af012e9ee9/act/public/1986/58-housing-corporation-amendment-act-1986.md) | first version |  |
+| 14 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71586c5ca3fd2838c5fb07149b661e202c98dc87/act/public/1986/58-housing-corporation-amendment-act-1986.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b4c440460f42804abb2a57e77eb545b10569e3c))
+- 3 September 2007: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/425f27ac16a4e8dd5e52f718cc199e38f46e3970))

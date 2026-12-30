@@ -1,6 +1,6 @@
 # Soil Conservation and Rivers Control Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bfca471e0e83efc7553ec9931c8ce540e27a66a3/125-soil-conservation-and-rivers-control-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/125-soil-conservation-and-rivers-control-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/125/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35fef54ae618b920d694991d53f50261a2203cd6/125-soil-conservation-and-rivers-control-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/125-soil-conservation-and-rivers-control-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/125/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 125** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dff4147d09452323a9c63e05eab9471b3f045de0/act/public/1962/125-soil-conservation-and-rivers-control-amendment-act-1962.md) | first version |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fa082a46366c21b6780dd02d8943c820d426c84/act/public/1962/125-soil-conservation-and-rivers-control-amendment-act-1962.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bce6a610955806fc0eabecc8c96ded1157d2bc3f))
-- 3 September 2007: [Statutes Amendment Act 1945](../../../act/public/1945/40-statutes-amendment-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d05cbdb952ff812ab84c8003ebf9eede269a751))
+- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fac5546f22a752de4767cb3dea2ae83987833189))
+- 3 September 2007: [Statutes Amendment Act 1945](../../../act/public/1945/40-statutes-amendment-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8760f0b1fa49f50920a27e8e59d901292326fed9))

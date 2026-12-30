@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e26688ccc7ce0469932311a98a79d7ed1e129e3f/secondary-legislation/pco-drafted/2024/128-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |
+| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb1ab784c9261f20bbb91611dcd8c96a96471625/secondary-legislation/pco-drafted/2024/128-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 July 2024: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/893955ba7efa8cb3cefa1144e8452d5e3ad2fb2e))
+- 4 July 2024: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9ee479ef1850ed2040676c2659aa88ae2b07890))

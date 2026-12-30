@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9def1262181275412c00db1182b3c21172e5d1c2/secondary-legislation/pco-drafted/1956/79-reciprocal-enforcement-of-judgments-order-1956.md) | first version |  |
+| 1 June 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaa43b03094fbb7277a452aa3b2d2fa3a336aa72/secondary-legislation/pco-drafted/1956/79-reciprocal-enforcement-of-judgments-order-1956.md) | first version |  |

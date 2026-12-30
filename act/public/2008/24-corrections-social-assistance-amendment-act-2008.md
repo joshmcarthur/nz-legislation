@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e321f4c8e95040b69ddcd41ea6e71621e3b3e18c/act/public/2008/24-corrections-social-assistance-amendment-act-2008.md) | first version |  |
+| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9da604233b61c545936545fa14be0802ca717e79/act/public/2008/24-corrections-social-assistance-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 9 April 2008: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6fcb7fe5f2829bdc89cdea6409c131745eb8e04))
-- 9 April 2008: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a504956da87710c096ee57063190ae8460142ced))
+- 9 April 2008: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf4297635b7fb0d0f43857cd55c486bb6e1664c3))
+- 9 April 2008: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a65e7b125cd8d5d7a9b0fe945cb4b7436e272251))

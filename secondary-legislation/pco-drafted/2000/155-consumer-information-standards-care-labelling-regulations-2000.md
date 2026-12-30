@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7fdd951f4536b6652d81370bfa92d9affc3944e/secondary-legislation/pco-drafted/2000/155-consumer-information-standards-care-labelling-regulations-2000.md) | first version |  |
+| 18 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbb1445ccc6b7312817f80cc8307cedf5a4078db/secondary-legislation/pco-drafted/2000/155-consumer-information-standards-care-labelling-regulations-2000.md) | first version |  |

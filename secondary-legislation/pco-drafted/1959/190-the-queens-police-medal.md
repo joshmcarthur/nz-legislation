@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34df27abf0408c588e42e2aa960a94be2081c436/secondary-legislation/pco-drafted/1959/190-the-queens-police-medal.md) | first version |  |
+| 8 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0e3e58d8571bbcf3c37e7d2bfd927cc2bf473eb/secondary-legislation/pco-drafted/1959/190-the-queens-police-medal.md) | first version |  |

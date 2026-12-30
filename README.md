@@ -2,7 +2,7 @@
 
 [How to use this repository](https://github.com/joshmcarthur/nz-legislation#readme) · A program writes this branch, so don't edit it by hand.
 
-29,351 works, 56,467 versions, 9,838 works on `main`. Newest version: 16 December 2026.
+29,351 works, 56,569 versions, 9,838 works on `main`. Newest version: 16 December 2026.
 
 ## By title
 

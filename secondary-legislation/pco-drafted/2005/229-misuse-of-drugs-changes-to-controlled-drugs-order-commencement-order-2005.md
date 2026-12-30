@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f656bf897a1354f7dcec95251a57db608bdda06/secondary-legislation/pco-drafted/2005/229-misuse-of-drugs-changes-to-controlled-drugs-order-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3c543c0c455dfe4b6940a3858c66e620a23d0a2/secondary-legislation/pco-drafted/2005/229-misuse-of-drugs-changes-to-controlled-drugs-order-commencement-order-2005.md) | first version |  |

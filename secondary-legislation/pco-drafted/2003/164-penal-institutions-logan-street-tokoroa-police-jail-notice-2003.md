@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a7d4834d655ace63a73f9c23e693c738f920120/secondary-legislation/pco-drafted/2003/164-penal-institutions-logan-street-tokoroa-police-jail-notice-2003.md) | first version |  |
+| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77e54f554537b96bdf88d9664675704eff1df37f/secondary-legislation/pco-drafted/2003/164-penal-institutions-logan-street-tokoroa-police-jail-notice-2003.md) | first version |  |

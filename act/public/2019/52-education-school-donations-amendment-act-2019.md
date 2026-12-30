@@ -1,6 +1,6 @@
 # Education (School Donations) Amendment Act 2019
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82a4d5d9041e1f59c3f9661d7c7720488b285b7d/52-education-school-donations-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/52-education-school-donations-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f49fa11592c9790aa95a4e05531e3b5b8071bdf/52-education-school-donations-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/52-education-school-donations-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/52/en/latest/) · [All legislation](../../../README.md)
 
 **2019 No 52** · Ended on 1 August 2020. Not on `main` · Ministry of Education
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/82a4d5d9041e1f59c3f9661d7c7720488b285b7d/52-education-school-donations-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b55926183fc11589a1dc97af6e78d97b9a557633) |  |
-| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17db2824d056730ce49d7d2b96d668637d291557/act/public/2019/52-education-school-donations-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4cbb61170c4e160f1ce0f34d6cb1172ddb63013..82a4d5d9041e1f59c3f9661d7c7720488b285b7d) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f49fa11592c9790aa95a4e05531e3b5b8071bdf/52-education-school-donations-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/013c263adcaa78fb1e720bb233d2761bb8bdf6c9) |  |
+| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8c3847dee746b2c05a80432598b839b2396ceeb/act/public/2019/52-education-school-donations-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a7f1d42926fe35473f1f2e9c894249eabcd5b87..2f49fa11592c9790aa95a4e05531e3b5b8071bdf) |
 
 ## What this law changed (1)
 
-- 22 October 2019: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc66016baa1103b4d4d4683b1748ddfe73e853c2))
+- 22 October 2019: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1da4a5e73dd442c3ffea18f4c20c1996c222c962))

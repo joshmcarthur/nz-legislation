@@ -1,6 +1,6 @@
 # Oamaru Reserves Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5d53882fdb02fc1298410c896f43b48f2252871/2-oamaru-reserves-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1908/2-oamaru-reserves-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/local/1908/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b28d989e1262b59efcbe44753c5ecbe2a9ecd2c4/2-oamaru-reserves-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1908/2-oamaru-reserves-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/local/1908/2/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d135567a6c100cda3e120c920850827ef17ef12b/act/local/1908/2-oamaru-reserves-act-1908.md) | first version |  |
+| 15 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/811e34825b91b038cd87f9a07b54b9e97215c08c/act/local/1908/2-oamaru-reserves-act-1908.md) | first version |  |

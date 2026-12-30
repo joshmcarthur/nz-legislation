@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/753967d3ce352278029671cdd36727acb9fc1040/act/public/2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3825b608a8c00b08a7bf642535138e2c72ff79d1/act/public/2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2008: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d8787ec678fdf34efea8db7e11891031d4b482f))
-- 1 January 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27d1bf9a6e757bc02ac20cf5d805a2b262c6ad57))
+- 1 January 2008: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44ecbfbcc4bb2befb9e3d07f6f171dbdfa854848))
+- 1 January 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e56d70290f2420c5742c0af664d7ee05894c063))

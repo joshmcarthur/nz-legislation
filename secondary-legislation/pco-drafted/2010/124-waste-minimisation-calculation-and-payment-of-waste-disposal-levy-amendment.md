@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e62f4589f65f4912b2061024553741713a1dd3ef/secondary-legislation/pco-drafted/2010/124-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) | first version |  |
+| 24 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2185a258efbf947c05187f668865a67b22e79efd/secondary-legislation/pco-drafted/2010/124-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 June 2010: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e0522364f18606e1b451edb8693ba9d0ddf7656))
+- 24 June 2010: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3db749fcee2df27da763a91ed53984b376dd58e))

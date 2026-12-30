@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/526340779e977abee472a4e60db5463a0ddf5d51/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/526340779e977abee472a4e60db5463a0ddf5d51) |  |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e66bdb272dc78337a2872abac80f057632c2badb/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/168f34c4581716abf48c02588a474d3243e2f6ca..4c704b5f5dd75a44c52b1c4bdd25e2655eb6a513) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8c68b893442744b876059aff926c08a2d77ae4c/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8c68b893442744b876059aff926c08a2d77ae4c) |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c6d1881d4d1feff0d943d717781a34d3f969db/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dac8ce0ab758e7280bd13c1529cbc19c26916bac..0c8f234e5ab33ab542c9937b1fb880b5ca728183) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaedb3f6b033f0417af86eca7b7acec60c69fe44/secondary-legislation/pco-drafted/2025/114-taxation-review-authorities-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3748cbe502690deb47de83c1be98baeef0ae105a/secondary-legislation/pco-drafted/2025/114-taxation-review-authorities-amendment-regulations-2025.md) | first version |  |

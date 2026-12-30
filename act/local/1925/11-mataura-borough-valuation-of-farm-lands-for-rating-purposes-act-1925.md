@@ -1,6 +1,6 @@
 # Mataura Borough Valuation of Farm Lands for Rating Purposes Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5128a82bad6998873ff44d488145a9a06a51a0c/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1925/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/local/1925/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df56dd925c886c66d46999cb60132dde308087b8/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1925/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/local/1925/11/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/745c331e10b77f8a04bfe708550e34d28dc31b30/act/local/1925/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) | first version |  |
+| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1bf13f4e376e7c35fe12e39834bb489526f4de7/act/local/1925/11-mataura-borough-valuation-of-farm-lands-for-rating-purposes-act-1925.md) | first version |  |

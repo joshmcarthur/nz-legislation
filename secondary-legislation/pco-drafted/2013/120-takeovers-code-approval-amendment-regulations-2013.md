@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b2ab024ecc40fdad2cb7100bd5fb7a6a36204ba/secondary-legislation/pco-drafted/2013/120-takeovers-code-approval-amendment-regulations-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b49164a0c66bf1858d4a79c2b44b4813c2a24d1/secondary-legislation/pco-drafted/2013/120-takeovers-code-approval-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 June 2013: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97479e1a6a206ed36bee60ffe5182a8d99d3fb29))
-- 1 June 2013: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/666f519488312514b2133078057cff729bf0c5e8))
-- 1 June 2013: [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](../../../secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebc4caab5489dc038d5583a563be6d819f7a49bd))
+- 1 June 2013: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4208000a01c57d02665f8b81178c6f74c6944699))
+- 1 June 2013: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9264ebce9ea54faf67acaa0716c27a7ffd739709))
+- 1 June 2013: [Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](../../../secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c770eb933d83cb8a5f0f8174fb376e29a2e61895))

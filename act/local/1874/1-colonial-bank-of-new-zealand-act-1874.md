@@ -1,6 +1,6 @@
 # Colonial Bank of New Zealand Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/41a16c4279e83b85a58ca10c5678e2eb5471d8b2/1-colonial-bank-of-new-zealand-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1874/1-colonial-bank-of-new-zealand-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/local/1874/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a59494ae0bb6ecee254d646d2c870ec6381fd06f/1-colonial-bank-of-new-zealand-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1874/1-colonial-bank-of-new-zealand-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/local/1874/1/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d69eb21a5a50563a31dad1d6bdd0de10bdd15fb8/act/local/1874/1-colonial-bank-of-new-zealand-act-1874.md) | first version |  |
+| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47f17c10cb5e417d8327132638363c8687d8ff2b/act/local/1874/1-colonial-bank-of-new-zealand-act-1874.md) | first version |  |

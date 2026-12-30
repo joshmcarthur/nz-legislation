@@ -1,6 +1,6 @@
 # Arms Amendment Regulations 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cae4cfdd2a7c7f888197bf8346ada74e64fa8477/373-arms-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/373/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b67596495b46d83a57dadd827550360077e8ce7/373-arms-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/373/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/373** · Ended on 23 September 2026. Not on `main` · Ministry of Justice
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2026 | [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cae4cfdd2a7c7f888197bf8346ada74e64fa8477/373-arms-amendment-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22cbfac90a3e3c3511e3ba1b3b42f650a48a957b) |  |
-| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a2a1ea24aaa45c2a67fb54257242e5ec898e6ff/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49ffce9e43c27ab9f5a0ea2426aaec44ccf086e2..cae4cfdd2a7c7f888197bf8346ada74e64fa8477) |
+| 23 September 2026 | [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b67596495b46d83a57dadd827550360077e8ce7/373-arms-amendment-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/957e522e539e0dbc33f035cd6042e0e16d75ed90) |  |
+| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1521745f57c8ac9fe84c5db9851383f1b2378d9c/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a66523ee02116761359b130471f3379aeffaf945..8b67596495b46d83a57dadd827550360077e8ce7) |
 
 ## What this law changed (1)
 
-- 1 January 2010: [Arms Regulations 1992](../../../secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5766fb3e7f0737a4a5f70a2322470cd04fc145e))
+- 1 January 2010: [Arms Regulations 1992](../../../secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb76782e571d68f3fcfa7cdaacf17a8e74be4212))

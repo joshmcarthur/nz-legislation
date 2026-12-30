@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9604ddf3fb76969408d491dc576d6a90fa0e18d6/act/local/2013/2-south-taranaki-district-council-cold-creek-rural-water-supply-act-2013.md) | first version |  |
+| 18 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2684af2febdb9247b6312e9efa7ca5c2dd7494a3/act/local/2013/2-south-taranaki-district-council-cold-creek-rural-water-supply-act-2013.md) | first version |  |

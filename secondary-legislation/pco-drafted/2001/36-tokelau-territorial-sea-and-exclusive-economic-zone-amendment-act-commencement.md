@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1856ab88485f9a26e2e3ce79c8f97247686b88fd/secondary-legislation/pco-drafted/2001/36-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-commencement.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4409b0007cbf84fa4bed9981675c3fd19ebe491b/secondary-legislation/pco-drafted/2001/36-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999](../../../act/public/1999/106-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3eddad5d90e9f6458d9d7e26ace1f8dac7b5dc77))
+- 3 September 2007: [Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999](../../../act/public/1999/106-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a13376ab7e5fa34fcc9748e74be6230121f5317))

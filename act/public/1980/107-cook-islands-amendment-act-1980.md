@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69ecc82c5e18f557799272163c4f268daac5535d/act/public/1980/107-cook-islands-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69ecc82c5e18f557799272163c4f268daac5535d) |  |
-| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d259790ade0fc139f4cd1c662976a6c91c5f5285/act/public/1980/107-cook-islands-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c212b546191b266f1d074c820a84a1f1c47fb27..6e7fea1b0f1379af55561d0d2e375ff31efe445e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcfe69db572ef7cab27d968398d5fe7e00f4e51d/act/public/1980/107-cook-islands-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcfe69db572ef7cab27d968398d5fe7e00f4e51d) |  |
+| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/766869d33847536a981dfb78141da0c46d13f765/act/public/1980/107-cook-islands-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c7a3dc7eeb5a092a19b1fb5b11b4812a8abd27c..04efa913282e39a9183a795b4b4efc7edf245812) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Cook Islands Act 1915](../../../act/public/1915/40-cook-islands-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb79fc3935ace3e05af91dff1ff39e4d6f6804ef))
+- 3 September 2007: [Cook Islands Act 1915](../../../act/public/1915/40-cook-islands-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e05c0fdd655b8dcb5a159b1f7156f06794e632c))

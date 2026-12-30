@@ -1,6 +1,6 @@
 # Public Service Investment Society Management Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b826373dcecf14106b62f3e722c0e7e24eaf9489/8-public-service-investment-society-management-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/8-public-service-investment-society-management-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8a16314a0ba85e866ba0bb50bea1a57a2be3279/8-public-service-investment-society-management-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/8-public-service-investment-society-management-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/8/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e0f6dcb400a119b42b12980f28f5c161dcbcb81/act/public/1979/8-public-service-investment-society-management-act-1979.md) | first version |  |
+| 28 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c69b94d2e190191f240917a9169cbe6fe27beff/act/public/1979/8-public-service-investment-society-management-act-1979.md) | first version |  |

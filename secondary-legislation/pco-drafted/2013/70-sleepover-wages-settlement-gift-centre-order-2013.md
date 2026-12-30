@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (GIFT Centre) Order 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c5dd3a36458f86537b2bafbbbc3e7d4c201d7b2b/70-sleepover-wages-settlement-gift-centre-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/70-sleepover-wages-settlement-gift-centre-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d1ed6c01837b85ed8c2faac1b45f1fa2e0be18f7/70-sleepover-wages-settlement-gift-centre-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/70-sleepover-wages-settlement-gift-centre-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/70/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/70** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 | [Sleepover Wages (Settlement) Act 2011](../../../act/public/2011/98-sleepover-wages-settlement-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5dd3a36458f86537b2bafbbbc3e7d4c201d7b2b/70-sleepover-wages-settlement-gift-centre-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e319d12963058922d3af734f3f60a9756a533e14) |  |
-| 2 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcb892c41ce78416242693d53f15d0123a20e3f7/secondary-legislation/pco-drafted/2013/70-sleepover-wages-settlement-gift-centre-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7430d72e58193c5bf23333cdf4ff4aef68e52917..c5dd3a36458f86537b2bafbbbc3e7d4c201d7b2b) |
+| 19 October 2016 | [Sleepover Wages (Settlement) Act 2011](../../../act/public/2011/98-sleepover-wages-settlement-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ed6c01837b85ed8c2faac1b45f1fa2e0be18f7/70-sleepover-wages-settlement-gift-centre-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c077081d13026cfa945e390b7d511e59963e10a7) |  |
+| 2 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3c899e888c1ccd7942bf6b3c4ebbb3fd3269361/secondary-legislation/pco-drafted/2013/70-sleepover-wages-settlement-gift-centre-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be31345f4e8cd16fb30386643817a6165cdc15eb..d1ed6c01837b85ed8c2faac1b45f1fa2e0be18f7) |

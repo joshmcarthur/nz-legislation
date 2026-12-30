@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/492a03b95d61de2665a99beb3addae1b523fed50/secondary-legislation/pco-drafted/2012/119-companies-act-1993-amendment-regulations-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33d16a7e03a5c5ea996dbb2c067dba1653460dec/secondary-legislation/pco-drafted/2012/119-companies-act-1993-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8446959b8eb41444b49a5031d00f276780ccd136))
+- 1 August 2012: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e0dfbd67d04305d65626a9475fe8d0e141bce80))

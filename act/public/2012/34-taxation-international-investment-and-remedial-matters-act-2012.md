@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1fb6887d5fe80477c95545730232c365f2eed9f/act/public/2012/34-taxation-international-investment-and-remedial-matters-act-2012.md) | first version |  |
+| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4506dc7bfed891c8da8a4150766ed3792946daeb/act/public/2012/34-taxation-international-investment-and-remedial-matters-act-2012.md) | first version |  |
 
 ## What this law changed (6)
 
-- 7 May 2012: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53ca871d08debbdfa4325faf52e690d731944052))
-- 7 May 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af6052ae92a2d0940dc794efb3f4d0491e437f9c))
-- 7 May 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/001d218ec22298ba006e3dc7117768f0dc44ab18))
-- 1 July 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eff7e2dc1c90ad032783bcb2d8bad9ec7c09d551))
-- 1 July 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26a91cfa57149f63ab522872527e86c1daf73449))
-- 1 October 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ecb0a174fdedd520c8e94299865de908958095d))
+- 7 May 2012: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/937923c162afe4696db3e5accae202316ea931e7))
+- 7 May 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa7e6e03873d29acb7154d098320969ec740792b))
+- 7 May 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/392ddcd9679bd9cac4625275124adc9b497aab63))
+- 1 July 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/918265a9131c620b85ba1b7cbcda6a374397115a))
+- 1 July 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dda08d7adbdf6b55a31d3eaff0bf9d68d570aaa0))
+- 1 October 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c13e054d8448ab1d97aac11bd9a5f139feee6b46))

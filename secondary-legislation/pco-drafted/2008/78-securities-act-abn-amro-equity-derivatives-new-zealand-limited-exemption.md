@@ -1,6 +1,6 @@
 # Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Amendment Notice 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9126df952d97d7afe0cc4dc4f31cbd720a36dcb9/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84e6da5434b2013ad2ead215504a3afc48d524de/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/78/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/78** · Ended on 1 April 2010. Not on `main` · Securities Commission
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2010 | [Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005](../../../secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9126df952d97d7afe0cc4dc4f31cbd720a36dcb9/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a642d0f83784f32460b14b22d6d24ce2b147b215) |  |
-| 18 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/173e609e4643019c8cc55cf516e75e5193fdc2c5/secondary-legislation/pco-drafted/2008/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1456081b508d3fe3917844c2e6923fc04115378f..9126df952d97d7afe0cc4dc4f31cbd720a36dcb9) |
+| 1 April 2010 | [Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005](../../../secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84e6da5434b2013ad2ead215504a3afc48d524de/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79bf92550fc5d605575b05c12e6cd7bdb2c091f3) |  |
+| 18 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce5b8b5c94160d3eaf665e2cfdb3a083821a6f4a/secondary-legislation/pco-drafted/2008/78-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/470dca0d0f085cf56ade4f60e264338985eb8fed..84e6da5434b2013ad2ead215504a3afc48d524de) |
 
 ## What this law changed (1)
 
-- 31 March 2008: [Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005](../../../secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd1c7eae0a1ef90b097df648b09e4db82eaf178d))
+- 31 March 2008: [Securities Act (ABN AMRO Equity Derivatives New Zealand Limited) Exemption Notice 2005](../../../secondary-legislation/pco-drafted/2005/85-securities-act-abn-amro-equity-derivatives-new-zealand-limited-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2e686e9dbd98e3c602ae42124229a89aa8c131a))

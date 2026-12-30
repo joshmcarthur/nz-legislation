@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1f51fa251b0fb89da1c9be345c732668b30e5a7/secondary-legislation/pco-drafted/2025/212-climate-change-unit-register-amendment-regulations-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3063ece93fb4d7359e5a80532d4818242fad993b/secondary-legislation/pco-drafted/2025/212-climate-change-unit-register-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a098f9ae5469895d78aa03661e50ad53bfcd7ae1))
+- 1 January 2026: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cfc78a8fea5c3545487b46be27585dc01992230))

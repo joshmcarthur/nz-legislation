@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aac0857f2606ac7111c4a12e6f2dda54ebb0528e/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aac0857f2606ac7111c4a12e6f2dda54ebb0528e) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d86710d3a8ebb999c5e90640f23c303dde7a9d69/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3580a5846378a56842fd36d34c173433ef3fe702..89c0373dc4255ca5f8226fadf2f8c7ee882ac694) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b267d6a1254e35cd4b2fbf2c72f850e0419c8824/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b267d6a1254e35cd4b2fbf2c72f850e0419c8824) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07af15f13a99c2b163061d196b14af60e733da15/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e948da6b1ac40e924b4a19cfbf210ae7c8cf66e2..d048e4a80d11844da2c197aafadbf36d850a4573) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Finance Act 1987](../../../act/public/1987/200-finance-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5959deec5c69eb82e07760f9f217724e3a1dbb6a))
-- 3 September 2007: [Superannuation Schemes Act 1989](../../../act/public/1989/10-superannuation-schemes-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0ce2d8c05ebb75fbfa13549734cc62fc1afeace))
+- 3 September 2007: [Finance Act 1987](../../../act/public/1987/200-finance-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cb1504df7f3695a720a9c24d3dbafa814bdfc40))
+- 3 September 2007: [Superannuation Schemes Act 1989](../../../act/public/1989/10-superannuation-schemes-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba224f3418d6a4d73ce9a383a6aed5b3eae9c04b))

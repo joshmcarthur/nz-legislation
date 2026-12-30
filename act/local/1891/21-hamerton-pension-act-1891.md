@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218ae704d10663898331d3344a42b25b496591eb/act/local/1891/21-hamerton-pension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/218ae704d10663898331d3344a42b25b496591eb) |  |
-| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb714f2792b7899c41fd188fda03aee9a28d8f34/act/local/1891/21-hamerton-pension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe3af8add9113aba0686596e851c0e0751259193..9c289e2cc9f2a4baadc2e068f46a55c001002327) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07d31bc9706c1f01f243c4ff5038aa54f4984e47/act/local/1891/21-hamerton-pension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07d31bc9706c1f01f243c4ff5038aa54f4984e47) |  |
+| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ed00a2e79b3254b8091eb40532dd009771be8a7/act/local/1891/21-hamerton-pension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c12f0739bf6d3714c6637b1daefbf1acf12cc6b4..5356857c49d58f28f24925bd6407c7be38857d25) |

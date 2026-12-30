@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8053579013c98310be6238e280a2e5005ea0c77e/secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5363c69e9c8e952c5f3f0c8df1391cd6d24845f9/secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md) | first version |  |

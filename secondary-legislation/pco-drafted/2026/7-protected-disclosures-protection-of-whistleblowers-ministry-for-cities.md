@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71941dd671fe559cb94742dc3f7ba3e4d5f63f4b/secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17b3ccb90a89d9447a39269cb615a8a5358a38ad/secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Protected Disclosures (Protection of Whistleblowers) Act 2022](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8432a74ce5bd48712ad15609a734c20f8d337d56))
+- 1 July 2026: [Protected Disclosures (Protection of Whistleblowers) Act 2022](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff29a31e32ca85bc0ccdc1f4ba0a38dc394c21e7))

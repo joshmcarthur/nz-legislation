@@ -1,6 +1,6 @@
 # Companies Reregistration Regulations 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3f88a72882f60432049766c990b175cf4e4449f/120-companies-reregistration-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/25081e1d240eee0845522c3f096021fcd2f0c52b/120-companies-reregistration-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/120/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1994/120** · Ended on 5 December 2013. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3f88a72882f60432049766c990b175cf4e4449f/120-companies-reregistration-regulations-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4e893cf82dd2b02eb424972ea898317aab892f04) |  |
-| 1 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf68035051f6e7613f640c1818c730b0b49a035/secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01f76205d32bf51cb23f7195b90234688edef8af..f3f88a72882f60432049766c990b175cf4e4449f) |
+| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/25081e1d240eee0845522c3f096021fcd2f0c52b/120-companies-reregistration-regulations-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ab25ff77c0d3b024f4b805ed2a2a9e1f4eac88a) |  |
+| 1 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a5d3075b7b9a0b3da1c0bf8bf29ce8a05b92a50/secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6dfcfa0f4d5c2292ee129e59af29867c8901e9f..25081e1d240eee0845522c3f096021fcd2f0c52b) |

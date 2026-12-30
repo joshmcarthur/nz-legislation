@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af08c643b1a4eed367043b44b275b63b0eb0c80d/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af08c643b1a4eed367043b44b275b63b0eb0c80d) |  |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccc46cbe5ae9a8813722dd03e0c64ce52292eb26/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05c54587fa056144e78b0d8305cd95439bb3046e..1ebf774a97f40883d20ce071bd37bdd8315e7eb8) |
+| 28 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f78d8c7e2cbcc020fb20fc26985094378561bb02/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f78d8c7e2cbcc020fb20fc26985094378561bb02) |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f7f03cf8c83262b9adbb4403651e25d1bccd58c/secondary-legislation/pco-drafted/2025/235-russia-sanctions-amendment-regulations-no-5-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e034554b9464765f46c1dee7aba0ae49394e07a8..5e6c3fdbb293b9479d37b0322bf08a5b541b8cf0) |
 
 ## What this law changed (1)
 
-- 30 October 2025: [Russia Sanctions Regulations 2022](../../../secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c27cc7be73a89cc3e3d0ab6aa9dd3ec770905d9))
+- 30 October 2025: [Russia Sanctions Regulations 2022](../../../secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39272b9d087ea58ecac8c5088f51ad6b01d7bd3a))

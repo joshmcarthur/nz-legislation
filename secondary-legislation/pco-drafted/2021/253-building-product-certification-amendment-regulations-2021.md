@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4914c7f380b0c627d67c6f16977d881ab9475b1f/secondary-legislation/pco-drafted/2021/253-building-product-certification-amendment-regulations-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f68bcfe54ec3fbb99c0227fdd2bdb56724e1a6d/secondary-legislation/pco-drafted/2021/253-building-product-certification-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 October 2021: [Building (Product Certification) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c34c07340e28c298a7b2f3295763d1f789f5e0e3))
+- 14 October 2021: [Building (Product Certification) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db33be4e3766b617ed4f8ed63cfcaff55586ced0))

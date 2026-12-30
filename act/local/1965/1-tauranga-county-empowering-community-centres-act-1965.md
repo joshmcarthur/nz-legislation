@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d26b09235a6d864b24cae3a3f40b18792af0e03e/act/local/1965/1-tauranga-county-empowering-community-centres-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d26b09235a6d864b24cae3a3f40b18792af0e03e) |  |
-| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f6d2358bcd08e34d19334f51f2a683d92adf8a/act/local/1965/1-tauranga-county-empowering-community-centres-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee77ad8c24030ea5e9dfa0e63448495f7f9840a6..c99ff3698d22614f41abacacee7a3794ec29a843) |
+| 7 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba03c736230ee4bac5ea2499fd578e3f11fcd080/act/local/1965/1-tauranga-county-empowering-community-centres-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba03c736230ee4bac5ea2499fd578e3f11fcd080) |  |
+| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d6be3bc8dfcbfa768439034cb1dd2b7cee55327/act/local/1965/1-tauranga-county-empowering-community-centres-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b78cad62e1a5d5b218f5ea7e2a6a0a1ef5846864..0a730c9114812347d548f0de3855c9605af49816) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d66b9e7cc779d23181c71ff04cac32331f2ddc/act/public/2021/32-fair-trading-amendment-act-2021.md) | first version |  |
+| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c52945c237aa4c23f393fff6db365d936c0a2c8d/act/public/2021/32-fair-trading-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 17 August 2021: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a6d07b5005c1893604ed8eb1297fd27abc3a03c))
-- 16 August 2022: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d47804ea9cb35e471b88c1ce08645ea053bf0953))
+- 17 August 2021: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7c0355024dc578e5f1560bbdd3f664fa5a6ff7f))
+- 16 August 2022: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a42d6744f22cb544a3bb6eabfaf05515b62d064))

@@ -1,6 +1,6 @@
 # Sharebrokers Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1127af1f33816a395f0b738b38dc59c0001855ad/71-sharebrokers-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/71-sharebrokers-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/36433ddcf4697ce3d0544b055dfade5175eca10d/71-sharebrokers-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/71-sharebrokers-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/71/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 71** · Ended on 1 July 2011. Not on `main` · Department of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Financial Advisers Act 2008](../../../act/public/2008/91-financial-advisers-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1127af1f33816a395f0b738b38dc59c0001855ad/71-sharebrokers-amendment-act-1957.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a456750cdc53158700655ec3b198b522469f17a) |  |
-| 3 September 2007 | [Sharebrokers Amendment Act 1981](../../../act/public/1981/43-sharebrokers-amendment-act-1981.md)<br>[District Courts Amendment Act 1979](../../../act/public/1979/125-district-courts-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/947a2d590cd1a623ad6a7a698a978d3ac0a0c3bb/act/public/1957/71-sharebrokers-amendment-act-1957.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/947a2d590cd1a623ad6a7a698a978d3ac0a0c3bb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81abfc37d6b832f5aee8d51ab9734b7b797e6179..1127af1f33816a395f0b738b38dc59c0001855ad) |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/917b02a5e7d3b98d218d50bcf35f8cde35f07d91/act/public/1957/71-sharebrokers-amendment-act-1957.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a996eca4026278be64062361eda623551eed257c..1127af1f33816a395f0b738b38dc59c0001855ad) |
+| 1 July 2011 | [Financial Advisers Act 2008](../../../act/public/2008/91-financial-advisers-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/36433ddcf4697ce3d0544b055dfade5175eca10d/71-sharebrokers-amendment-act-1957.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97aea28e1833c43359fd0483ecfe110053f6d930) |  |
+| 3 September 2007 | [Sharebrokers Amendment Act 1981](../../../act/public/1981/43-sharebrokers-amendment-act-1981.md)<br>[District Courts Amendment Act 1979](../../../act/public/1979/125-district-courts-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5edc780fb3959c3fcaf2ada39dec53143296171/act/public/1957/71-sharebrokers-amendment-act-1957.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5edc780fb3959c3fcaf2ada39dec53143296171) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/407401b39b2170eb3ea329e61e1a78c18268d14e..36433ddcf4697ce3d0544b055dfade5175eca10d) |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c1da66c342ecacdbe1a43c7d5b44d54c3ac97ba/act/public/1957/71-sharebrokers-amendment-act-1957.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cbd14c14f6c10a37422d9c30fbdfdcc6e53f4fa..36433ddcf4697ce3d0544b055dfade5175eca10d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Sharebrokers Act 1908](../../../act/public/1908/176-sharebrokers-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f06e8b3f410e0647d23da9283f04a4b1a064859))
+- 3 September 2007: [Sharebrokers Act 1908](../../../act/public/1908/176-sharebrokers-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e796c80c930aaeebe362e9ead4809395765633e))

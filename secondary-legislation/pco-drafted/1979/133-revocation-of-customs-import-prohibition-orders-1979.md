@@ -1,6 +1,6 @@
 # Revocation of Customs Import Prohibition Orders 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e85a3bb725bdc14f5b6c0005a9c18801f723a9aa/133-revocation-of-customs-import-prohibition-orders-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/133-revocation-of-customs-import-prohibition-orders-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/133/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd79602fe083ebc4ebea2fdf34d4147130b92f8c/133-revocation-of-customs-import-prohibition-orders-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/133-revocation-of-customs-import-prohibition-orders-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/133/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1979/133** · Ended on 12 May 2011. Not on `main`
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e85a3bb725bdc14f5b6c0005a9c18801f723a9aa/133-revocation-of-customs-import-prohibition-orders-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1369f2eaff9800988b35071f0fc1e17f2c866850) |  |
-| 28 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7380caa0ff73e3f1fc6a4e324414fd17cfb9d847/secondary-legislation/pco-drafted/1979/133-revocation-of-customs-import-prohibition-orders-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ee83e883dc6bfaea3d00b6c5c41de2320bc2aed..e85a3bb725bdc14f5b6c0005a9c18801f723a9aa) |
+| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd79602fe083ebc4ebea2fdf34d4147130b92f8c/133-revocation-of-customs-import-prohibition-orders-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd66473745a1d7edc6d265229b3ba4ca34d56950) |  |
+| 28 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa336d37b1c52a0be2b5bfe125698919c76c6ce9/secondary-legislation/pco-drafted/1979/133-revocation-of-customs-import-prohibition-orders-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7308dab93bc4e58ff7342fbe49d20ca707ffdad9..fd79602fe083ebc4ebea2fdf34d4147130b92f8c) |

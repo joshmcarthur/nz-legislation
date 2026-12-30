@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07c7d7cd438febde3c54b8728657ff72584cd34a/secondary-legislation/pco-drafted/2026/57-engine-fuel-specifications-amendment-regulations-2026.md) | first version |  |
+| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c70bf96309b3ef0491f6b4d00ccdf58928d6714/secondary-legislation/pco-drafted/2026/57-engine-fuel-specifications-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2026: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4455e94f51470908ad909fbae68672975e916157))
+- 31 March 2026: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/272805a68ca59e7557e69d4e198a5b06856d1f8f))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee0fa9dfeadad89c8a6c83e729928893c1dc9570/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee0fa9dfeadad89c8a6c83e729928893c1dc9570) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32546c36be1a8fb50465698231ada4914e1efb8b/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0269eb8f3f4b887b2aced2e4fa0201e72fd65706..ffa768fe804b86bb6e3dc78d208a50783a2a7ec9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fa4b6d9cb1a8d796f2d373400d72bccc90a0ee8/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fa4b6d9cb1a8d796f2d373400d72bccc90a0ee8) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1c6d151ad894e79bc6e2e865a7c5b428f21e30e/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f3f4b4ffedad5157cd917622bec4acab4101fdc3..9c36bd332c9754d1f4c19ed2d1cd97c56892caa5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d146fe1b1a3392916b646c71995ac2105904aab))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f970a61892afa5971e47b8ca9cbca2157ea7ad4))

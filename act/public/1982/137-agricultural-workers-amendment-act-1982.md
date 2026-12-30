@@ -1,6 +1,6 @@
 # Agricultural Workers Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/224d50b8122ad6387517f4296009b18f494856ef/137-agricultural-workers-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/137-agricultural-workers-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ce595564dec6b96788d53a6af452511b08528d4/137-agricultural-workers-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/137-agricultural-workers-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/137/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 137** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de587f751ef9ec31a724c1713ef83e2be3571feb/act/public/1982/137-agricultural-workers-amendment-act-1982.md) | first version |  |
+| 16 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62a07ff49dc00c605c6f81ea0d5c061e753c3cec/act/public/1982/137-agricultural-workers-amendment-act-1982.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d82e68c37d8e5555d12a5de9d9512a76ed232ae7/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d82e68c37d8e5555d12a5de9d9512a76ed232ae7) |  |
-| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75579f02b79116edd9658a9867a1f7d2b9971b81/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f07bd7b7611d2a24ddd4f452b79099c7af440ba..c7d8a8e06cda3fdeabcb4f153d9e7e4c06c22806) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e916c5ef3f804f73f82ab659c4b106082af9a10/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4e916c5ef3f804f73f82ab659c4b106082af9a10) |  |
+| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e3696f634d4157912727a708c6b21154573bd31/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/293b64f05a63fff128f8803ae751860ededdbdc0..741c61e7a7fcffec080c8d8ac9dde2e195e960b2) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d146fe1b1a3392916b646c71995ac2105904aab))
-- 14 September 2007: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7fc0f48ef114e5cadc72b01dbd371d5ec60e195))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f970a61892afa5971e47b8ca9cbca2157ea7ad4))
+- 14 September 2007: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c79e5aacc5ce3cc206317ce7e700e8d717f7759))

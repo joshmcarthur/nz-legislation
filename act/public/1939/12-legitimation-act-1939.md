@@ -1,6 +1,6 @@
 # Legitimation Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54e0c95c9c16590292fa02c61b0b870a3fc42d0d/12-legitimation-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/12-legitimation-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abc61e74c245142fefad3fdcd7a24163e763e8cf/12-legitimation-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/12-legitimation-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/12/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96cb8807543a788d47322a7e3be2e287ed36d0ce/act/public/1939/12-legitimation-act-1939.md) | first version |  |
+| 22 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c7db810686fc263c640bd3f68256f84074666ac/act/public/1939/12-legitimation-act-1939.md) | first version |  |

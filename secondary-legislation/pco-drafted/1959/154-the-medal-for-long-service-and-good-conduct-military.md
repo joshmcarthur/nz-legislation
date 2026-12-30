@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2019bc44955ae4d7b716309df1bc08caed3148c5/secondary-legislation/pco-drafted/1959/154-the-medal-for-long-service-and-good-conduct-military.md) | first version |  |
+| 9 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/722c96b3d14987802a17b8a84260078a54fbb0c3/secondary-legislation/pco-drafted/1959/154-the-medal-for-long-service-and-good-conduct-military.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/006876906b1b26ea7554d4254c23366cd822e728/act/public/2013/17-reserves-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/006876906b1b26ea7554d4254c23366cd822e728) |  |
-| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a78f6189a16c532b7ad6da683debc5164ec6dd8/act/public/2013/17-reserves-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5280cda57ccfe9d5f84b491d06088c7364a68470..58bb362d6b9d9647d4703a005bbe4f09d2f7286a) |
+| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4a35f1d680624e8a3de0c060a9e5572c6b4f56b/act/public/2013/17-reserves-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4a35f1d680624e8a3de0c060a9e5572c6b4f56b) |  |
+| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c5af62313fe47909b1e882f03c79ef423ca5464/act/public/2013/17-reserves-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/084259eca3d1c5a7944b8c569267b1654ee55ef4..030c49aa37bb32b10217207f423f8edfbd5b29b2) |
 
 ## What this law changed (1)
 
-- 24 May 2013: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/404caa1ae12af1f80681fa11a359b8271cd0368a))
+- 24 May 2013: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e13d3de60888f3a059aff68e4361bb86b5c52afc))

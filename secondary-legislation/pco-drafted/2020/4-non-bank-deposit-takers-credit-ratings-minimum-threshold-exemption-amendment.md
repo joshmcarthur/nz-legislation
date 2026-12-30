@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a626592994b304a9c5cf03e9c240d7d8ed1dbaef/secondary-legislation/pco-drafted/2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md) | first version |  |
+| 14 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0625aad5dff353fb7e0f56c89ec5c60cc9cad92/secondary-legislation/pco-drafted/2020/4-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 February 2020: [Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2016](../../../secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f419299823f09ee0c1718025b0b4e0415c7558bf))
+- 28 February 2020: [Non-bank Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2016](../../../secondary-legislation/pco-drafted/2016/3-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b24d1c9fd5cdb8d63512925e3ce5346e0d710d9c))

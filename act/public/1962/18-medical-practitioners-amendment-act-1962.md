@@ -1,6 +1,6 @@
 # Medical Practitioners Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/149e6ec578c4fcccb651b48f9b449894c11b822c/18-medical-practitioners-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/18-medical-practitioners-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2528ad2af683aa264693b1d46f68b11126f6cca5/18-medical-practitioners-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/18-medical-practitioners-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/18/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 18** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f06bd202fabba1ca678d2b5d79fe452a8b9e877c/act/public/1962/18-medical-practitioners-amendment-act-1962.md) | first version |  |
+| 30 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/605175f18a65d6c6398f7a11c99897b36b635e25/act/public/1962/18-medical-practitioners-amendment-act-1962.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4d0eae87bf013948b640c4801d661c1718147e5))
+- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5994928b872ba6fd9238743c8135fe7111994be))

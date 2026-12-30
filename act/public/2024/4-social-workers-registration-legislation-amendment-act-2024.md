@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/411ec44f97720268f3ed274df2cdcb36935044bc/act/public/2024/4-social-workers-registration-legislation-amendment-act-2024.md) | first version |  |
+| 21 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bfd326fae36e92852e9534f0d0dbfddbb424b66/act/public/2024/4-social-workers-registration-legislation-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 February 2024: [Social Workers Registration Legislation Act 2019](../../../act/public/2019/3-social-workers-registration-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54df992973dafda6175c486addbe50f3960af106))
+- 22 February 2024: [Social Workers Registration Legislation Act 2019](../../../act/public/2019/3-social-workers-registration-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b1d8aa4408c664671020da52ef6c14b44347fc9))

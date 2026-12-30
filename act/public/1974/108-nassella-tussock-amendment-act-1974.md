@@ -1,6 +1,6 @@
 # Nassella Tussock Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d912a85c841bc51d02078fcff9b9317e8a499594/108-nassella-tussock-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/108-nassella-tussock-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/108/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d313406ec09ec2c6fb1442274c4a51859f3aa3b9/108-nassella-tussock-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/108-nassella-tussock-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/108/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 108** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4736b24188b2b6f9e0fdc1f8f45a3a78d097755c/act/public/1974/108-nassella-tussock-amendment-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2d4b895a98cbecafedc636c2449c4c2269ec87b/act/public/1974/108-nassella-tussock-amendment-act-1974.md) | first version |  |

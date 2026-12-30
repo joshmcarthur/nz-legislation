@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63346abce908699876144e4e1278b06853b70660/secondary-legislation/pco-drafted/2019/24-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-ngati.md) | first version |  |
+| 4 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42c16ae6c67e80efa9b5b41199d5111ed70e8e97/secondary-legislation/pco-drafted/2019/24-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-ngati.md) | first version |  |

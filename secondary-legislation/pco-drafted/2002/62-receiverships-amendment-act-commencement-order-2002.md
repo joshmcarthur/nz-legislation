@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d03d36c8d3524db70a91fa3a3dcb23dc3ffee8ae/secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a62ceb84c145593deeafa2ff4442ab9cff6d65d/secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md) | first version |  |

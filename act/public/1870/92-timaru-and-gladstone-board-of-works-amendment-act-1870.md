@@ -1,6 +1,6 @@
 # Timaru and Gladstone Board of Works Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5692c5903d8a5723dc74d62efd7c5fa2d41f5ee5/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/576df8294d1f606fcb4e921068dd4fcbffc2dcd3/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/92/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 92** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f6fd8ebf6e1fab2cf3683a0eb3bc352c3d21a9f/act/public/1870/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dacd85a7ad06d6fa3886f762eada6c6da614750d/act/public/1870/92-timaru-and-gladstone-board-of-works-amendment-act-1870.md) | first version |  |

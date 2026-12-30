@@ -1,6 +1,6 @@
 # Imprest Supply Act Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d960bee96249eb3994c6b0a75db78904ede405f/2-imprest-supply-act-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/2-imprest-supply-act-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0a8c5345c7186e98f83b624945edbf94bdc1263/2-imprest-supply-act-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/2-imprest-supply-act-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/2/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fc3a176b2b17cfeed040320325ec31e8f445dae/act/public/1870/2-imprest-supply-act-act-1870.md) | first version |  |
+| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c43e11c32cb6f9c2f03c51ddd5b1c8873f4a9095/act/public/1870/2-imprest-supply-act-act-1870.md) | first version |  |

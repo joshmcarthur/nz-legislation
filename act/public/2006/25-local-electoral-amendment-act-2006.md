@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ef2d7d25e8a4c1c48dd91ce6705b144ba13c686/act/public/2006/25-local-electoral-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ef2d7d25e8a4c1c48dd91ce6705b144ba13c686) |  |
-| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee48f13a91d1588e31a1a78ffe2baf608700ef2/act/public/2006/25-local-electoral-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/721e0c4dfbb2aafd1beb970a19afeda72cf19136..cc9d2357e1c14a41cbe7616f8805be32b48eccda) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dee494e233b80e4fbe74f54115430f3f110d416/act/public/2006/25-local-electoral-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7dee494e233b80e4fbe74f54115430f3f110d416) |  |
+| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a59cef842b9a2fdb06ae74012d30dc8c841cba7/act/public/2006/25-local-electoral-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5de17780df4a71c32d2ccddaed49957eb693d85..02cd85970050e1b6c8c72de5dbfd220e6a4adc25) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b0b97aba98da1568f98fb3e0d382b8ab6dcda54))
+- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/239b4197fa108b85d55a8a5a1464fad1c40f0993))

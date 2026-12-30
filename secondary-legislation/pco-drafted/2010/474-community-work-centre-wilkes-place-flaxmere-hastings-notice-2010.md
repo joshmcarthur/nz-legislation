@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/034a9968d30df6538fc072474890410bf28b93e4/secondary-legislation/pco-drafted/2010/474-community-work-centre-wilkes-place-flaxmere-hastings-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4c14daeffc0e16514139e06aa1449674b874ec8/secondary-legislation/pco-drafted/2010/474-community-work-centre-wilkes-place-flaxmere-hastings-notice-2010.md) | first version |  |

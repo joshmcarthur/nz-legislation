@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c95f1a19da34c7f641771a96c2d308099dc36007/secondary-legislation/pco-drafted/2018/139-disputes-tribunal-amendment-rules-2018.md) | first version |  |
+| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea4280dba4f61982b8209bd7a909a54eaf6aa9a6/secondary-legislation/pco-drafted/2018/139-disputes-tribunal-amendment-rules-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2018: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/446e951335d3a1d5edf85ea713795206ec35191b))
+- 14 September 2018: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77d676c124fdeb32bfbe68ea8282289b08b65b2b))

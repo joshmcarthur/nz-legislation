@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/846a23f710d46c9c6c2ae1f94557e9ab26464870/secondary-legislation/pco-drafted/2023/265-climate-change-christchurch-city-council-exemption-order-2023.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fed79c593d36452bf293d99d898244a5eb4c149b/secondary-legislation/pco-drafted/2023/265-climate-change-christchurch-city-council-exemption-order-2023.md) | first version |  |

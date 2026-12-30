@@ -1,6 +1,6 @@
 # Levin Borough Empowering Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5a7025fadcdbf80d27c564a0e4b7fa09fe68ca07/5-levin-borough-empowering-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1968/5-levin-borough-empowering-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/local/1968/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be08b665093c3a75bd149ca846ff10136747be69/5-levin-borough-empowering-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1968/5-levin-borough-empowering-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/local/1968/5/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f2ca3a2bf510da844ef0810b4a352ed215c065/act/local/1968/5-levin-borough-empowering-amendment-act-1968.md) | first version |  |
+| 6 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/652d4126850ce8db1712b96c0a480bcab61e1f47/act/local/1968/5-levin-borough-empowering-amendment-act-1968.md) | first version |  |

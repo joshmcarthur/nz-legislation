@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Otago Dock Trust Merger Amendment Act 1909 | [text](https://github.com/joshmcarthur/nz-legislation/blob/5310ee0b7b6bedb055ecfad049be8f254678ee74/act/local/1908/34-otago-dock-trust-merger-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5310ee0b7b6bedb055ecfad049be8f254678ee74) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/980d539ebc8f4add87daed11eb8c655ca50f44b2/act/local/1908/34-otago-dock-trust-merger-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/212477b8906b0e64741989e8215f2353efe57ed2..846a3a5caf1e75335e6abdebd58684e6d1b92ed5) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Otago Dock Trust Merger Amendment Act 1909 | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c3a9ce6c3e2cbf79cf79aa72d9685e433e22915/act/local/1908/34-otago-dock-trust-merger-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c3a9ce6c3e2cbf79cf79aa72d9685e433e22915) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad882f80a4173b5749ac5ddeff7e8700349f2afc/act/local/1908/34-otago-dock-trust-merger-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74745de679055e60154ee3e38e8c50d01f991fbe..f6a43e95cae1e6ff5bf1aa12013a0b39d5b85b16) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Otago Dock Act 1883](../../../act/local/1883/23-otago-dock-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/309af375e40f296d36dddf4f6cd13532b2547dc0))
+- 3 September 2007: [Otago Dock Act 1883](../../../act/local/1883/23-otago-dock-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb8ae217812a31bcb72e04a730d7300c4f7d6342))

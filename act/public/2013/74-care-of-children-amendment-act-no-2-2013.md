@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e49a8b289599f8ba4db591f512fcc3345c1e09/act/public/2013/74-care-of-children-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2e49a8b289599f8ba4db591f512fcc3345c1e09) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41b6d8c0b2d35ec50c35ecbafb8e2eee3d22f98e/act/public/2013/74-care-of-children-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5301faad9c55dfba91bdcde791b1864eff31e3c..95954141ff87c1c0fea47086cd2cab48b4e6cb41) |
+| 31 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a8e5130dcfaaea9e48200f11599ea74f625811/act/public/2013/74-care-of-children-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a8e5130dcfaaea9e48200f11599ea74f625811) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7afac81a53080a5d4a4429d2c8dae92cef587cf0/act/public/2013/74-care-of-children-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/643162db3b4c9df1c5d07ff47c180c6e099b4281..cd5f0057c17f527f11fccb4fe451cad84860c02d) |
 
 ## What this law changed (2)
 
-- 25 September 2013: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27c8be2b4ed12db7a4784903e7c680e37b74f839))
-- 31 March 2014: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/945eca6e550735d1753e5814b4dba8e6e1b4cc1a))
+- 25 September 2013: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ffab3ec55da1198ee7ba5efffa90b47834c4431))
+- 31 March 2014: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ae1b30afa31cba2f50360b7603fd688136191fc))

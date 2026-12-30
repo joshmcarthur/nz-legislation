@@ -1,6 +1,6 @@
 # District Courts Amendment Act 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/420e5b6a63b62fedea49822633795838f971c135/42-district-courts-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/42-district-courts-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/019a637267929f5a658adc8c013645cace22be04/42-district-courts-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/42-district-courts-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/42/en/latest/) · [All legislation](../../../README.md)
 
 **2004 No 42** · Ended on 1 January 2018. Not on `main` · Ministry of Justice
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/420e5b6a63b62fedea49822633795838f971c135/42-district-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a98577d909cd56fababe61f70232a1f392bc3a0) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/702b93ac75053d817f2162368c6efb7f340773a7/act/public/2004/42-district-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/702b93ac75053d817f2162368c6efb7f340773a7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df8a54718b0b69e84087bd33f8fcc1a64ac9bfcb..420e5b6a63b62fedea49822633795838f971c135) |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a719faa2916e116955d6da12e45fb596ab91a6a8/act/public/2004/42-district-courts-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3c02446e7a684f5d7cf91a5f885b60dcfc7f005..420e5b6a63b62fedea49822633795838f971c135) |
+| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/019a637267929f5a658adc8c013645cace22be04/42-district-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2d487cd85bc0d82f7f9118a8fde28db017196b) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b54131561ba2191acb1d3992ce199ae108a800/act/public/2004/42-district-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80b54131561ba2191acb1d3992ce199ae108a800) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2724bda688ada65f25a77855266df8cedf1263e8..019a637267929f5a658adc8c013645cace22be04) |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/508a78fe7ebfed7a6b387dfbca374df27a2cdaef/act/public/2004/42-district-courts-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d62d22bf29587e26338f1a9a6e57ec723363deee..019a637267929f5a658adc8c013645cace22be04) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c90bf2f353b720a527112aa06de26b509bb9515d))
-- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd5dd8a8c1edcb2c2ba858af272a88ee2b71352))
+- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b4be21246fe13be47b135b1aa9ee12cd90a2152))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67762a39a8c769c7bbf8cdc61c8b71406c1c602a))

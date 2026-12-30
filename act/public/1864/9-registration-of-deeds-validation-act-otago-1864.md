@@ -1,6 +1,6 @@
 # Registration of Deeds Validation Act (Otago) 1864
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d55c8d7b66abc8d4d57f0c31afe45abfd0a0fe0d/9-registration-of-deeds-validation-act-otago-1864.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1864/9-registration-of-deeds-validation-act-otago-1864.md) · [Official version](https://www.legislation.govt.nz/act/public/1864/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0cb6ef54d94c3d5f7b75935f90fbc0549b70dc8a/9-registration-of-deeds-validation-act-otago-1864.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1864/9-registration-of-deeds-validation-act-otago-1864.md) · [Official version](https://www.legislation.govt.nz/act/public/1864/9/en/latest/) · [All legislation](../../../README.md)
 
 **1864 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1864 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3a92b06b19c9a98b7a168f9aa5db06de7b10af8/act/public/1864/9-registration-of-deeds-validation-act-otago-1864.md) | first version |  |
+| 13 December 1864 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e515bf951d6b946ebfa6caab6f98f0ec818f7f/act/public/1864/9-registration-of-deeds-validation-act-otago-1864.md) | first version |  |

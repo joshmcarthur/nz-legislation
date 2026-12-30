@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6868bf0e305c92b88c96ed34bb5735d5deb21388/secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d589b40c614ffc2c51971c17a584fba061314163/secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 October 2011: [Unsolicited Electronic Messages Act 2007](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1374a14dd446f64254cf9bbc354271cbba109d4c))
+- 21 October 2011: [Unsolicited Electronic Messages Act 2007](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8473e10382a91f6911cc0378e5287bd90d8caa6))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc89c0598064c2dc1eace13ff917e291dc1415b1/act/public/2023/43-companies-directors-duties-amendment-act-2023.md) | first version |  |
+| 3 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2926451321d590bd6d944e04e2213d2ddac653a/act/public/2023/43-companies-directors-duties-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 August 2023: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c80480a5edff4a404b9ec84d805c0151d387a23a))
+- 4 August 2023: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a439160a7966a078aef10042f690e8952ab41ea))

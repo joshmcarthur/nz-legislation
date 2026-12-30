@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/259e7faf0a3c43db9e5900bb750b1a714cc30414/act/public/2004/22-building-societies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/259e7faf0a3c43db9e5900bb750b1a714cc30414) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b64bc7877857ba993acb6b7b3bfe1c3fddccb81/act/public/2004/22-building-societies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dda2bfbb05f9e3da4959499e752d97b5fa2a7da8..5df94e954e67a3865c8bb7a23bd6530f8ad53520) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc3af7218bfa5b26de700f6f7cfc0e3f0285b91d/act/public/2004/22-building-societies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc3af7218bfa5b26de700f6f7cfc0e3f0285b91d) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f5cab4f57360868d0d2999edcc56d8528e32762/act/public/2004/22-building-societies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9211576a7fd6a079be6019bd9601a63c63d0b1f8..a813c3a8be2c326754d5787ecf77fe85bb252c3a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac4d3ef5eebb074c2937a906dd882d2d4354953))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40939259bc4a2bc5bf3cf564e125e70c58e51d93))

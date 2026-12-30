@@ -1,6 +1,6 @@
 # Patriotic Funds Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c0f5451177003a42e0ce84a4a50d12e279f2691/58-patriotic-funds-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/58-patriotic-funds-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9f82e205a5f92b096a4c243b02c7e6917185ef2/58-patriotic-funds-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/58-patriotic-funds-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/58/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb2848adfecf572e20a87d7e5a80299b20fc25c/act/public/1903/58-patriotic-funds-act-1903.md) | first version |  |
+| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/193231666ddcfdff40ec90bbe6727cb5d287e5a9/act/public/1903/58-patriotic-funds-act-1903.md) | first version |  |

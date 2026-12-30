@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c729b31727286023edc92c6b29287c99141186d4/secondary-legislation/pco-drafted/1992/328-airport-authorities-marlborough-airport-limited-order-1992.md) | first version |  |
+| 27 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ef7312cdfa05ac7d190209aaea71f321a6bbf72/secondary-legislation/pco-drafted/1992/328-airport-authorities-marlborough-airport-limited-order-1992.md) | first version |  |

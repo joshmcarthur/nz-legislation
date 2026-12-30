@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/438fe250a6bccd71cd535e5313807ca85332f4fc/secondary-legislation/pco-drafted/1980/157-local-government-petroleum-tax-exemption-order-1980.md) | first version |  |
+| 25 July 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/305a6a82d912e66710961ec0f816198cd32612e5/secondary-legislation/pco-drafted/1980/157-local-government-petroleum-tax-exemption-order-1980.md) | first version |  |

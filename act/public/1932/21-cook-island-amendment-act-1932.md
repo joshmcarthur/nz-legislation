@@ -1,6 +1,6 @@
 # Cook Island Amendment Act 1932
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/31d98fb924c0b67637cd89e3d5108144eb1cf679/21-cook-island-amendment-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/21-cook-island-amendment-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a806276b42ec0729b962b956a6a3bc0fbbf5e3ed/21-cook-island-amendment-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/21-cook-island-amendment-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/21/en/latest/) · [All legislation](../../../README.md)
 
 **1932 No 21** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1932 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be511e4d2d44b3d855ac4e3f73c3484f1677ec93/act/public/1932/21-cook-island-amendment-act-1932.md) | first version |  |
+| 9 December 1932 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8db484d8328d157490017b5a30e920a582c5989/act/public/1932/21-cook-island-amendment-act-1932.md) | first version |  |

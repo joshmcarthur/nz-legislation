@@ -1,6 +1,6 @@
 # Coromandal Tunnel Company Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94093aaa96081e175f7d269d21d227c60b97bc53/1-coromandal-tunnel-company-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1872/1-coromandal-tunnel-company-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/local/1872/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/804320f42f16dafd989518a973ec12958fe2b902/1-coromandal-tunnel-company-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1872/1-coromandal-tunnel-company-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/local/1872/1/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1884ddd1ae8babe4388cb799bb1cfd4f3de6a0a/act/local/1872/1-coromandal-tunnel-company-act-1872.md) | first version |  |
+| 5 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/528e8ea68f32f0686ea28019d5e7802135a45caa/act/local/1872/1-coromandal-tunnel-company-act-1872.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a635165f6ef32d5c5c45e336f92430b56c51e560/secondary-legislation/pco-drafted/1998/412-community-work-centre-atirau-road-turangi-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bb8a48481b9efa8530223a59ed6943355d3ae0b/secondary-legislation/pco-drafted/1998/412-community-work-centre-atirau-road-turangi-notice-1998.md) | first version |  |

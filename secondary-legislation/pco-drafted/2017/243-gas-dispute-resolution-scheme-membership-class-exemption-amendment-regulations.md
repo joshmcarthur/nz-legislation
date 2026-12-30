@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d42b1fce3296a73b2aa7ba8a1d6f80ada60beee9/secondary-legislation/pco-drafted/2017/243-gas-dispute-resolution-scheme-membership-class-exemption-amendment-regulations.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9d01cbd7d1208b04e5e20508e187477dfbc8bb/secondary-legislation/pco-drafted/2017/243-gas-dispute-resolution-scheme-membership-class-exemption-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2017: [Gas (Dispute Resolution Scheme Membership) Class Exemption Regulations 2014](../../../secondary-legislation/pco-drafted/2014/230-gas-dispute-resolution-scheme-membership-class-exemption-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb1db90a74607ad9848e74004c3433cc3a70122c))
+- 1 December 2017: [Gas (Dispute Resolution Scheme Membership) Class Exemption Regulations 2014](../../../secondary-legislation/pco-drafted/2014/230-gas-dispute-resolution-scheme-membership-class-exemption-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39491aba3cf80d8520bbb9dab9727db4e034d039))

@@ -1,6 +1,6 @@
 # Dunedin Gaol Street Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a68a1e0163f84f68274d585e5abc971f967035cb/43-dunedin-gaol-street-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/43-dunedin-gaol-street-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a0ff9554add15889427dc0a3eef3218da814bff/43-dunedin-gaol-street-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/43-dunedin-gaol-street-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/43/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7edcf380c42906c556fe7bf5c58a40115c226ee5/act/local/1877/43-dunedin-gaol-street-act-1877.md) | first version |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15be703238b2e2b5ce31fd99af8d62212706f911/act/local/1877/43-dunedin-gaol-street-act-1877.md) | first version |  |

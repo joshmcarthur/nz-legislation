@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/807671449a6aefb8db7b8a8a4b55361fc69a758b/act/private/1952/2-auckland-trades-hall-trust-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/807671449a6aefb8db7b8a8a4b55361fc69a758b) |  |
-| 3 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2b087e25d877f1593de93bc4e3dbf4aa3d314e9/act/private/1952/2-auckland-trades-hall-trust-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d0d0aebf191c8edfc662d78fa58ff8f7f25136f..f672268aa4b3e8b39b16fa4b5a84f80bc17f20b4) |
+| 4 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e799e4f57aba1520e1249035ab817a1ae41276ab/act/private/1952/2-auckland-trades-hall-trust-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e799e4f57aba1520e1249035ab817a1ae41276ab) |  |
+| 3 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceae4e4fef68fedd536706f6c275c70b2671b481/act/private/1952/2-auckland-trades-hall-trust-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c923d6185b9624f1799dfb3898a27902addb72f..e463100c824e21579896dcd9016b54ba08281753) |

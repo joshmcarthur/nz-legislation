@@ -1,6 +1,6 @@
 # Farmers' Mutual Group Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7530b2f05bd7c7399e3578cb15721b6d5b8e068d/4-farmers-mutual-group-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7f4054c43b44215a0f6bcd2827f75d0ccf4c7130/4-farmers-mutual-group-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/4-farmers-mutual-group-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/4/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 4** · Ended on 1 April 2008. Not on `main`
 
@@ -10,6 +10,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 | [Farmers' Mutual Group Act 2007](../../../act/private/2007/1-farmers-mutual-group-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7530b2f05bd7c7399e3578cb15721b6d5b8e068d/4-farmers-mutual-group-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d735db9904f1f00feb902a7483aa9c60cf20a15) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fad50feea9b5f4840192cbec0b8b0e47dc20c76/act/private/1998/4-farmers-mutual-group-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fad50feea9b5f4840192cbec0b8b0e47dc20c76) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6bfcc379fd6ce35732c6c5e8875db6485724514..7530b2f05bd7c7399e3578cb15721b6d5b8e068d) |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28ce38d925903b901ee3150a62341d6725bd6d8f/act/private/1998/4-farmers-mutual-group-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/633c1f1cc16641994e65fda6d0bcf8ace6866823..7530b2f05bd7c7399e3578cb15721b6d5b8e068d) |
+| 1 April 2008 | [Farmers' Mutual Group Act 2007](../../../act/private/2007/1-farmers-mutual-group-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f4054c43b44215a0f6bcd2827f75d0ccf4c7130/4-farmers-mutual-group-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d88cf2c87bc0ec6b03e0c027f7bc0c88d2acbd61) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41413a91bf2c56c5294757cd29d95a02eaa02d8b/act/private/1998/4-farmers-mutual-group-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41413a91bf2c56c5294757cd29d95a02eaa02d8b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b56938cac2c797986bded56a07bb155eda959cfe..7f4054c43b44215a0f6bcd2827f75d0ccf4c7130) |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5afd67efb1d8f6c3ed0c842fd70ad1fe106f904/act/private/1998/4-farmers-mutual-group-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f3306e8a280d68acb7b82e9ff0712b06c060f0b..7f4054c43b44215a0f6bcd2827f75d0ccf4c7130) |

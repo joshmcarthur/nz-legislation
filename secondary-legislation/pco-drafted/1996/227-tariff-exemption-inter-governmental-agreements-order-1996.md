@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a41ab2ed930d20705f388141138cc514ce0fa3d5/secondary-legislation/pco-drafted/1996/227-tariff-exemption-inter-governmental-agreements-order-1996.md) | first version |  |
+| 11 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31e8f00f404bd20a00ab54a30e2e47f9e185fbbf/secondary-legislation/pco-drafted/1996/227-tariff-exemption-inter-governmental-agreements-order-1996.md) | first version |  |

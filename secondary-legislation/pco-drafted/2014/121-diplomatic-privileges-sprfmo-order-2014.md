@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a506ed519f9062f3d7248b71fc86a965d2426db2/secondary-legislation/pco-drafted/2014/121-diplomatic-privileges-sprfmo-order-2014.md) | first version |  |
+| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32254331675552ec38b7d0aa404b63cea7ffacf7/secondary-legislation/pco-drafted/2014/121-diplomatic-privileges-sprfmo-order-2014.md) | first version |  |

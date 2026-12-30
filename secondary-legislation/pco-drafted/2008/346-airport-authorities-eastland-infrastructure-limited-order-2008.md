@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35978253103cb14a081421d4704e36137d4bf802/secondary-legislation/pco-drafted/2008/346-airport-authorities-eastland-infrastructure-limited-order-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9816eb1c8ae946b4cd7a06fe89754e83fd9edcb0/secondary-legislation/pco-drafted/2008/346-airport-authorities-eastland-infrastructure-limited-order-2008.md) | first version |  |

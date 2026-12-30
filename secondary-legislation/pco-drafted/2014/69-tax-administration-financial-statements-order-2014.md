@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdbb13cdd33f6a1d10d21d78cc25d1e171dee9f1/secondary-legislation/pco-drafted/2014/69-tax-administration-financial-statements-order-2014.md) | first version |  |
+| 10 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b770317c0b325903465d81ce45ae48a1e11e4e87/secondary-legislation/pco-drafted/2014/69-tax-administration-financial-statements-order-2014.md) | first version |  |

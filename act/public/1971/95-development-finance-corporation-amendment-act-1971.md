@@ -1,6 +1,6 @@
 # Development Finance Corporation Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/713721c89f2a345a4cf1ab550801d36c737e15ef/95-development-finance-corporation-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/95-development-finance-corporation-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/218b62cfdda7c78fc4ee0c36ae2eff8bcef93b31/95-development-finance-corporation-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/95-development-finance-corporation-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/95/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 95** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bcda5ea34764aa165e8bc895123e105717985e9/act/public/1971/95-development-finance-corporation-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92d93b6a88b8c32e40e613770d02c5f3c5ec7403/act/public/1971/95-development-finance-corporation-amendment-act-1971.md) | first version |  |

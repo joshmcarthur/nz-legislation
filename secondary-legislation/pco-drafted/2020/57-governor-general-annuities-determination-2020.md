@@ -1,6 +1,6 @@
 # Governor-General (Annuities) Determination 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd731d0adab1a0020cc520981af07b38e0d7e047/57-governor-general-annuities-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e47ab419a4da51ec880280153fb31eb367951de3/57-governor-general-annuities-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/57/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/57** · Ended on 1 April 2021. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd731d0adab1a0020cc520981af07b38e0d7e047/57-governor-general-annuities-determination-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b885a4221a322fa7717bef93596d5cc5b69b430) |  |
-| 31 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/909b7184e2e248b45a8624776e430a14ea4845c0/57-governor-general-annuities-determination-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7ee41e61c9ddfe24d508a212ddca4f86c3502b0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/909b7184e2e248b45a8624776e430a14ea4845c0..cd731d0adab1a0020cc520981af07b38e0d7e047) |
-| 7 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c9d6d7a379d1f73d53f592e467d7a274e655ef/secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c556c57de31aab281ec5b56dd36fae4619a19697..cd731d0adab1a0020cc520981af07b38e0d7e047) |
+| 1 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e47ab419a4da51ec880280153fb31eb367951de3/57-governor-general-annuities-determination-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fceef1f520df7898ce5e810f27a52081176dd922) |  |
+| 31 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66d0364aae98aa3e1ba10a9fbfa11899169cf431/57-governor-general-annuities-determination-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be85004338f9537cfb4b1d1ff9b601476b49fe3e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/66d0364aae98aa3e1ba10a9fbfa11899169cf431..e47ab419a4da51ec880280153fb31eb367951de3) |
+| 7 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac8bf7516ea9727c30c4bc9dbde092f037dee91f/secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f715ebd8a13dfe63fe8a4b2f56839d57356645c..e47ab419a4da51ec880280153fb31eb367951de3) |
 
 ## What this law changed (1)
 
-- 9 April 2020: [Governor-General (Annuities) Determination 2019](../../../secondary-legislation/pco-drafted/2019/70-governor-general-annuities-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6e8b3c375806f179b346b955bc8b1d388144785))
+- 9 April 2020: [Governor-General (Annuities) Determination 2019](../../../secondary-legislation/pco-drafted/2019/70-governor-general-annuities-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b676275b6341ed08bea49e5c5bc898c12af9e958))

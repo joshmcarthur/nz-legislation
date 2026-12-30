@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e819c5173d312edf224652d65a8314fa30729c2/secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30586d64df6c3d68401f3918004cf53cb901f70d/secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 June 2011: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d622dfcba63b223c4b5243284d0ebc6a80cf2aab))
+- 9 June 2011: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4765f753cb56d40ed1a4588d17a7e1ea7421ceaf))

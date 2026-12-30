@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53ed97f30000633c9c606b6cb7a0a254ba4f96ad/secondary-legislation/pco-drafted/1997/2-instant-kiwi-instant-game-rules-1992-amendment-no-2.md) | first version |  |
+| 9 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/525ddc58cf9870c339bf91bc9e08cc46278b86d9/secondary-legislation/pco-drafted/1997/2-instant-kiwi-instant-game-rules-1992-amendment-no-2.md) | first version |  |

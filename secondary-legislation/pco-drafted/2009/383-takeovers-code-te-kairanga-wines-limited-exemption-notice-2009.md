@@ -1,6 +1,6 @@
 # Takeovers Code (Te Kairanga Wines Limited) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35f5ec9019fc0e383efc8e0ac9c6056df1c52df2/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/383/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3deb67c987a2ccbc98f65d2f993d73da3cbbc56/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/383/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/383** · Ended on 1 June 2010. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f5ec9019fc0e383efc8e0ac9c6056df1c52df2/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0e5d1255684dd7ced15ddfca05f9e1888ba44e) |  |
-| 8 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/019fbf59beffa43c86a3bfa3ba3b14860fd4dff7/secondary-legislation/pco-drafted/2009/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19e86aa720e67deb9323fa49691e77b79a44bfec..35f5ec9019fc0e383efc8e0ac9c6056df1c52df2) |
+| 1 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3deb67c987a2ccbc98f65d2f993d73da3cbbc56/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ead386bdb24399a5b5dba20678c1b9dcbdf1258a) |  |
+| 8 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8abc3288641526cf3c9b7c5e74182dff84930385/secondary-legislation/pco-drafted/2009/383-takeovers-code-te-kairanga-wines-limited-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d472a5b0a21ccecc8f9f3f4cca644260e0e93a8..c3deb67c987a2ccbc98f65d2f993d73da3cbbc56) |

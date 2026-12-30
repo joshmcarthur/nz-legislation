@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0cfd831d006ffb47571d4de2bf86b8dd0656872/act/public/2010/21-weights-and-measures-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f15ee84cd79d03143f147b51017481ec3bf5ebbe/act/public/2010/21-weights-and-measures-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 April 2010: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51cd08a8120f0b481c68f4902b6a8136475885c5))
+- 20 April 2010: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edfff711983c9814930856d5b07402cf04284683))

@@ -1,6 +1,6 @@
 # Stock-remedies Amendment Act 1946
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/062293e238f1b4341931c8e370b3cadade9d0fc3/9-stock-remedies-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/9-stock-remedies-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/beb2cba6f3d5852b2ae60d0be1c906ac7845b1dd/9-stock-remedies-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/9-stock-remedies-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/9/en/latest/) · [All legislation](../../../README.md)
 
 **1946 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e32c7ba9715480e5ac8a1bee91c844e563708ec/act/public/1946/9-stock-remedies-amendment-act-1946.md) | first version |  |
+| 16 September 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43fbab7cddcac015b771806dfedc0adb1979f5bc/act/public/1946/9-stock-remedies-amendment-act-1946.md) | first version |  |

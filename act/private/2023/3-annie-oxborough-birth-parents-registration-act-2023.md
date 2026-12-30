@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e7bf96a565ce3c30c8002bd9b4c75eb7d0dae8b/act/private/2023/3-annie-oxborough-birth-parents-registration-act-2023.md) | first version |  |
+| 31 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c1ca78b7ccfa2bfb1549a09a95177923fca5552/act/private/2023/3-annie-oxborough-birth-parents-registration-act-2023.md) | first version |  |

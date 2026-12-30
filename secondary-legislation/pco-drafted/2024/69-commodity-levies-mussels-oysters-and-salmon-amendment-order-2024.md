@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6259e3c625261c2f7f27b87ca5149f460e155f1d/secondary-legislation/pco-drafted/2024/69-commodity-levies-mussels-oysters-and-salmon-amendment-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6259e3c625261c2f7f27b87ca5149f460e155f1d) |  |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a8beb72af63c94dc863d84a8154fc50352c2648/secondary-legislation/pco-drafted/2024/69-commodity-levies-mussels-oysters-and-salmon-amendment-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6bfd6ef39294cc85f84edf9cda766b8918e41b3..cad0ff363eda956ff80cfa103e124f5683b497dc) |
+| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f68a0fcd4f096d9b0f1a7bdedba43e9ed5e87b32/secondary-legislation/pco-drafted/2024/69-commodity-levies-mussels-oysters-and-salmon-amendment-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f68a0fcd4f096d9b0f1a7bdedba43e9ed5e87b32) |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dbac6677651534fc52ca902cdc141cf474c63f6/secondary-legislation/pco-drafted/2024/69-commodity-levies-mussels-oysters-and-salmon-amendment-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/68e0e9f8846d34f7b626c4502c2035250b94e390..09b1d45b36fa1eacb71d029531f72cfa6ecbc7dc) |
 
 ## What this law changed (1)
 
-- 13 June 2024: [Commodity Levies (Mussels, Oysters, and Salmon) Order 2019](../../../secondary-legislation/pco-drafted/2019/100-commodity-levies-mussels-oysters-and-salmon-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce3a4a3ad815980871f44f56ba00fd50e9e58ba6))
+- 13 June 2024: [Commodity Levies (Mussels, Oysters, and Salmon) Order 2019](../../../secondary-legislation/pco-drafted/2019/100-commodity-levies-mussels-oysters-and-salmon-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f863ffd8b66647ca78a82bcdb91e0c012b4af80))

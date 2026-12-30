@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28cfd1416865bbe7edea672a1455374133a940f1/secondary-legislation/pco-drafted/2022/78-judicial-officers-superannuation-amendment-determination-2022.md) | first version |  |
+| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/023d6813995d439ca2ec664a47393354da4e15f2/secondary-legislation/pco-drafted/2022/78-judicial-officers-superannuation-amendment-determination-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 March 2022: [Judicial Officers Superannuation Determination 2019](../../../secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3161b5766842947db4eeaea0485aab5c48daef42))
+- 24 March 2022: [Judicial Officers Superannuation Determination 2019](../../../secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3c003430ae54ea1e0b04d81078fe971277fe00a))

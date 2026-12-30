@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88398311ed5457ff44e25449eeb94790afd076f5/secondary-legislation/pco-drafted/2008/191-lawyers-and-conveyancers-act-conveyancing-practitioners-fidelity-fund.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc8aa7ac8c66f55c3e499de7b578a5d3e0cedf65/secondary-legislation/pco-drafted/2008/191-lawyers-and-conveyancers-act-conveyancing-practitioners-fidelity-fund.md) | first version |  |

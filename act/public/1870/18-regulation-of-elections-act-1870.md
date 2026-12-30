@@ -1,6 +1,6 @@
 # Regulation of Elections Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94636297239597c18e34d9e3ef7ab5f8f50bbcb1/18-regulation-of-elections-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/18-regulation-of-elections-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df06661f3a0b5a4d8a11e1319764ddfd43ac6a62/18-regulation-of-elections-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/18-regulation-of-elections-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/18/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5fd14b0fe2764a81f609c16762417a0669eb8fb/act/public/1870/18-regulation-of-elections-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e74ab6e04a43dd41b03ea67354cbcfe82901431/act/public/1870/18-regulation-of-elections-act-1870.md) | first version |  |

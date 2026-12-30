@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16f7ec724cfa187403ae41f46dc65ab1a59a9b13/secondary-legislation/pco-drafted/1998/227-maori-land-court-amendment-rules-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccbbfcad9e8414bfecfc23bfc79f9ad8a75f1fc7/secondary-legislation/pco-drafted/1998/227-maori-land-court-amendment-rules-1998.md) | first version |  |

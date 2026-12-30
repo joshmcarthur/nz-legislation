@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48401954003056772e1b86ad1359ae1c9ff104d7/secondary-legislation/pco-drafted/2011/135-crown-entities-capital-charge-rules-regulations-2011.md) | first version |  |
+| 16 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ab330653b7fb1dc76d5f7f2a482dbc38624f2d3/secondary-legislation/pco-drafted/2011/135-crown-entities-capital-charge-rules-regulations-2011.md) | first version |  |

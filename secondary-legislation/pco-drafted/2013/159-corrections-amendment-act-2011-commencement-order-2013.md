@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49f67f90827b2076b96715cb566b9ad36a793aa8/secondary-legislation/pco-drafted/2013/159-corrections-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c704a08306f5c8dca1ad79280ef722ab1b1453c0/secondary-legislation/pco-drafted/2013/159-corrections-amendment-act-2011-commencement-order-2013.md) | first version |  |

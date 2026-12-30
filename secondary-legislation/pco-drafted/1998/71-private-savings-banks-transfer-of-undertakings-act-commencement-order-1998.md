@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c043bdfc2b344f94a38209660bb1cd8e5a80e126/secondary-legislation/pco-drafted/1998/71-private-savings-banks-transfer-of-undertakings-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aec861262e1d957148b5e3b376723a91c55da05d/secondary-legislation/pco-drafted/1998/71-private-savings-banks-transfer-of-undertakings-act-commencement-order-1998.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Private Savings Banks (Transfer of Undertakings) Act 1992](../../../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a081b59ab828456ee73dba7422ac022b9749b11))
+- 3 September 2007: [Private Savings Banks (Transfer of Undertakings) Act 1992](../../../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/272ab0397c5b50a96eec6c8bb880833ecdde9312))

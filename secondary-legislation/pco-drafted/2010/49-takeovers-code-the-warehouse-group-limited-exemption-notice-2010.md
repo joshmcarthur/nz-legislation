@@ -1,6 +1,6 @@
 # Takeovers Code (The Warehouse Group Limited) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd02c92585ca4e65d47c5d3857daf9d56eca9ed8/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5fe5ec5b7465d03af6591119cd7303d5f75bf2b7/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/49/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/49** · Ended on 1 May 2010. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd02c92585ca4e65d47c5d3857daf9d56eca9ed8/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8dd93491e995fa4ecd86f7153f2a984cb95e6c12) |  |
-| 25 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30633d2d3af5915d6c99cd4e7f3082ed85e7afdc/secondary-legislation/pco-drafted/2010/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4b0455dd1280a6b2ae2ab45c790e6b5db8a4163..cd02c92585ca4e65d47c5d3857daf9d56eca9ed8) |
+| 1 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fe5ec5b7465d03af6591119cd7303d5f75bf2b7/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aadfb5197d24f3314b10894a2e7f201d3698bb14) |  |
+| 25 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91344552f2327a63887e007fd48a69a0cfd33e06/secondary-legislation/pco-drafted/2010/49-takeovers-code-the-warehouse-group-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bad81529c06e3bdcb2ff0cc8cd9d9ec6e4d3f35a..5fe5ec5b7465d03af6591119cd7303d5f75bf2b7) |

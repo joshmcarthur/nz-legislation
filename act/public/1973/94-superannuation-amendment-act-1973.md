@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28d477d6b95df7ae80990c06e00da569313a6a8e/act/public/1973/94-superannuation-amendment-act-1973.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28d477d6b95df7ae80990c06e00da569313a6a8e) |  |
-| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/616bafa0858250c9eac97d58cdd591a094db0784/act/public/1973/94-superannuation-amendment-act-1973.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e75cf4c21da6691dada76e4b6b203bf3cccab435..6d9b46cdf6fc18ec1c2bfad529ff28cbd679c92f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d93d8fe83b16ec6aa7cfaa6234aa8574ee556f1/act/public/1973/94-superannuation-amendment-act-1973.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d93d8fe83b16ec6aa7cfaa6234aa8574ee556f1) |  |
+| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e1a67a8129ee495db28ba1158135888448df24/act/public/1973/94-superannuation-amendment-act-1973.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f9e12a875111f5262565195fad3379158f13157..a560e820678d3073711d4764c976aaadb389b690) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc20c378a4d537ccc415893887aab4f08c5b16c2))
-- 3 September 2007: [Government Superannuation Fund Amendment Act 1970](../../../act/public/1970/116-superannuation-amendment-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17db060191ea0f749bff311839443eda064e5534))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d8e3006c08628a85e5fdc7265d4e2acfb66a1c))
+- 3 September 2007: [Government Superannuation Fund Amendment Act 1970](../../../act/public/1970/116-superannuation-amendment-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8777c45fb4cec6ada0f5cef4fe33c4c2598d6e29))

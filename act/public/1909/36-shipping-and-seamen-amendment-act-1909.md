@@ -1,6 +1,6 @@
 # Shipping and Seamen Amendment Act 1909
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d57d9360f4b044172f302eb397bf78054c0373b/36-shipping-and-seamen-amendment-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/36-shipping-and-seamen-amendment-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d36ce3a3c644f82dc5398d8270c18f28f37bc9b/36-shipping-and-seamen-amendment-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/36-shipping-and-seamen-amendment-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/36/en/latest/) · [All legislation](../../../README.md)
 
 **1909 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 March 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d3ea63c0c83278ee3fdfc31119e5600aa206da0/act/public/1909/36-shipping-and-seamen-amendment-act-1909.md) | first version |  |
+| 28 March 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/312c32cb2c1e67a1d2b169086631ad8c1cdcca46/act/public/1909/36-shipping-and-seamen-amendment-act-1909.md) | first version |  |

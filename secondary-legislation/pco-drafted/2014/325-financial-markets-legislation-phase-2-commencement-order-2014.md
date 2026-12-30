@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4f320e1a8b64fd86f2c66a7170080252329a0c7/secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a55fc6ea40df1f40a6ba96c39f6b70d8fa3d740/secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 December 2014: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc17f3f7254739ee7442a134ae64af6810658d0a))
-- 1 December 2014: [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bec6efeb8ada1e2e0b02e07afc98602f5b06648))
+- 1 December 2014: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1ea695ab0e5e58dc46d41f41ad7b08e5622efea))
+- 1 December 2014: [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78980f8ee372a1ccf220b57401b2187fe234115e))

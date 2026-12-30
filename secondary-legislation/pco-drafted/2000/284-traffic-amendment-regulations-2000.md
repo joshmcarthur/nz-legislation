@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5ea6279063d6f3c977b737fb2902d1ce574640b/secondary-legislation/pco-drafted/2000/284-traffic-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95c889993de09bf9d686f4fb90c9e2d756754b2f/secondary-legislation/pco-drafted/2000/284-traffic-amendment-regulations-2000.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e78c39315a942be004ad34207f6dce8699a4422/act/public/2006/42-child-support-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e78c39315a942be004ad34207f6dce8699a4422) |  |
-| 25 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb57bc016c24b3a02eda055da01d77e221480a8e/act/public/2006/42-child-support-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0296e5a5d0e81ff7f91d0feb8be3ad8b51ba4074..ffd2b52d8a2b5c5da9ff0f812045b774addf8de7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9362872cddefe3747d4d2bbc7d31cc7e0ab961b/act/public/2006/42-child-support-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9362872cddefe3747d4d2bbc7d31cc7e0ab961b) |  |
+| 25 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20bf8a53a19e01bc973b17c283538382e07f7ab9/act/public/2006/42-child-support-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ef13bd131c896a2d0ae1991303ff39fab263a84..212d337cb1d211410dad839a6fd992b45656da11) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfe4a87044d99203abfe0b182877680f3a9e3208))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5f69e0075f1d67de79fd43f05d9f4a431e09bde))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

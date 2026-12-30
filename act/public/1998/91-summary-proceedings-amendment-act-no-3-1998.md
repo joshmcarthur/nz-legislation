@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2af76ed15b96fd16bceceb934548c5838f3424b6/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2af76ed15b96fd16bceceb934548c5838f3424b6) |  |
-| 10 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b2fbb4eeb280d6673071ee017ca92f3025ac54e/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8b435b3b1bac9bd6db0caa2f1cfdbeebe5e99dc..7dd2400ee57f5d9070b882a3aeb2dcff1b26eeb9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a1a83cae71d93769d05ad523b6038031947daa7/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3a1a83cae71d93769d05ad523b6038031947daa7) |  |
+| 10 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3515617514d4c1d4559bc5763374060b1fcf04a/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ebf5682904e5a8cae803c276e1ac45596e74ba4..d006654c87c4c0819e34c9fb43ab5abd8731a78d) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
-- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27183ee8c813778c8e04ef3474eb3302ea11b61))
-- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d79814969e89ca4a1a3daec27fe08a326e0d7358))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fce5c8996ec9fbf2eb289d4af792f58da9f125))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8ace7e1aefe70e75ae3a671c0a2de35d388ff4))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3430e7b9da8f67c90e80109e36a347c7c25534a))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

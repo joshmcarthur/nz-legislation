@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64788708361da6b972cbb8e5a2c8de3a3ae9e725/secondary-legislation/pco-drafted/2006/34-engineering-associates-fees-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef093e4e4972607abc6927cd894c88a8081f7e4/secondary-legislation/pco-drafted/2006/34-engineering-associates-fees-amendment-regulations-2006.md) | first version |  |

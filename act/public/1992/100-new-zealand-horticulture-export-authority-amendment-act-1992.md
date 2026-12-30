@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Apple and Pear Marketing Amendment Act 1993](../../../act/public/1993/153-apple-and-pear-marketing-amendment-act-1993.md)<br>[Apple and Pear Industry Restructuring Act 1999](../../../act/public/1999/96-apple-and-pear-industry-restructuring-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/afd6586ff05817bb1022779b8a9ba66c675c2c90/act/public/1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/afd6586ff05817bb1022779b8a9ba66c675c2c90) |  |
-| 27 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cef2848770f48761463eb855da6fbc4e4de6a0c1/act/public/1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/088815a6c03786bb1ebba31650ef8a2656c5336c..1be76777305765b1c4dd1aca3bdcc13bcb73355a) |
+| 3 September 2007 | [Apple and Pear Marketing Amendment Act 1993](../../../act/public/1993/153-apple-and-pear-marketing-amendment-act-1993.md)<br>[Apple and Pear Industry Restructuring Act 1999](../../../act/public/1999/96-apple-and-pear-industry-restructuring-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b812a0dfc732aa046321c39f2a9cfd716559e60e/act/public/1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b812a0dfc732aa046321c39f2a9cfd716559e60e) |  |
+| 27 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acc65c91ee19910fa5e02eaaf0185916790b7ed6/act/public/1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0afad83ff582c764c2a0ba73441e37e7bbbd7d49..de3189a57241164edb092ac22d6b7c52f9e38d66) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d19f77ad144e384ec1d0601d81613f87eeeb34ad))
+- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7179f82ec6a865e0249347a64f7899c69963ed94))

@@ -1,6 +1,6 @@
 # Securities Act (GH-Midas Fund Limited) Exemption Notice 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f32dfb2297cfa922046188f863804a6fde28e237/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/315/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e26a9820039188b0f8c44621eb6d79d182ec0ba/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/315/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/315** · Ended on 2 October 2011. Not on `main` · Securities Commission
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f32dfb2297cfa922046188f863804a6fde28e237/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d74da80af0a84206f723db6cbee44181309c472) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52c77e6efe8768b159a3436f3b391ccc0a505742/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52c77e6efe8768b159a3436f3b391ccc0a505742) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ce7467ba98b3dca9fb925ef6ba0da94189a9d0e..f32dfb2297cfa922046188f863804a6fde28e237) |
-| 6 April 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a47e798f606dd1aa7c6c102695a532e07090c3f4/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2749f8835773cdbec104750c402e0b916ab380ea..f32dfb2297cfa922046188f863804a6fde28e237) |
+| 2 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e26a9820039188b0f8c44621eb6d79d182ec0ba/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6e6a6c9913da5e854fbfe4bc70b6ef7f07a2728) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5953441b5afaf5461e7366f514af9449da3a4736/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5953441b5afaf5461e7366f514af9449da3a4736) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9a20c5aa046c3738fda70dd12c9307a073a6a7e..9e26a9820039188b0f8c44621eb6d79d182ec0ba) |
+| 6 April 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/678a44a4aa7131f5801ca168925b6bed37f4eb1f/secondary-legislation/pco-drafted/2006/315-securities-act-gh-midas-fund-limited-exemption-notice-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e53bc20b0ffffcbb23a7b81d32eff0193288e60..9e26a9820039188b0f8c44621eb6d79d182ec0ba) |
 
 ## What this law changed (1)
 
-- 2 October 2011: [Securities Act (GH-Midas Fund Limited) Exemption Amendment Notice 2007](../../../secondary-legislation/pco-drafted/2007/91-securities-act-gh-midas-fund-limited-exemption-amendment-notice-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f498e9009104df6acf7183208ff1a7f8d5e5473e))
+- 2 October 2011: [Securities Act (GH-Midas Fund Limited) Exemption Amendment Notice 2007](../../../secondary-legislation/pco-drafted/2007/91-securities-act-gh-midas-fund-limited-exemption-amendment-notice-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d67146e059b1f4901fadbfe6be89f25f3d0d59a))

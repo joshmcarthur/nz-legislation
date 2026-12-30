@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d20eda65ab998e9126c85e31ce840e71b13d705/act/public/2010/52-chatham-islands-council-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f8268f0b17e503afdf1b0c0f2e005db7c2d0569/act/public/2010/52-chatham-islands-council-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Chatham Islands Council Act 1995](../../../act/public/1995/41-chatham-islands-council-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70669593fc92faf9a8dbde618eba48258f607f2f))
+- 7 July 2010: [Chatham Islands Council Act 1995](../../../act/public/1995/41-chatham-islands-council-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eb41645e6a4a9688b71620687413fd8de6b1026))

@@ -1,6 +1,6 @@
 # Statistics Amendment Act 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20cf00f76e50f37abd7f299e7509fc96442d67ad/67-statistics-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/67-statistics-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ca464606088f0281b98c37affc62edae576e4a1/67-statistics-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/67-statistics-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/67/en/latest/) · [All legislation](../../../README.md)
 
 **2012 No 67** · Ended on 1 September 2022. Not on `main` · Statistics New Zealand
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20cf00f76e50f37abd7f299e7509fc96442d67ad/67-statistics-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b23be3511745dcf147e18c05a12b45b052dd05e) |  |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ba653d22f73f9926dab2fa4de6072c1dea1becd/act/public/2012/67-statistics-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1263b1fda3ebfd9990b23032d32f61fdca30097..20cf00f76e50f37abd7f299e7509fc96442d67ad) |
+| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ca464606088f0281b98c37affc62edae576e4a1/67-statistics-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/273816dc264af20074a55a134dbae19ebf3eb055) |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0d58ecd9a3cbc26c6fda9fd29e301ae51b3bdad/act/public/2012/67-statistics-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/299c9be93004a2de13a28f56ba44dd4624a113b3..6ca464606088f0281b98c37affc62edae576e4a1) |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Statistics Act 1975](../../../act/public/1975/1-statistics-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b2c87717d455954bdff2564330c86fae5e37c75))
+- 31 August 2012: [Statistics Act 1975](../../../act/public/1975/1-statistics-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8a8adeeb794735ab4577e4667e19a9decbff27c))

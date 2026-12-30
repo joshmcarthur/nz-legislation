@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf1bc8391c494f4db033d3d73dcff5659917b8dc/secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7af958441658d8e3a76f3c9c1483a3c0b29dc2dd/secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md) | first version |  |
 
 ## What this law changed (3)
 
-- 11 September 2014: [Companies Amendment Act 2014](../../../act/public/2014/46-companies-amendment-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd1be74f10598ec542140f44b6e23de1f586ce23))
-- 1 May 2015: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b7f2e17dde0a47669063512956b34cd7bbce2fa))
-- 1 May 2015: [Companies Amendment Act 2014](../../../act/public/2014/46-companies-amendment-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd1493f190d2cfd43cc54a92cd5071ece4bc0233))
+- 11 September 2014: [Companies Amendment Act 2014](../../../act/public/2014/46-companies-amendment-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd12003c93dc561d8340331685f01f488cc9641))
+- 1 May 2015: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bccd875c952ecc3a5ae664c7eb600c1e72139db))
+- 1 May 2015: [Companies Amendment Act 2014](../../../act/public/2014/46-companies-amendment-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd9867cbe1ce5bb895586ce85b93fcd38b0581c9))

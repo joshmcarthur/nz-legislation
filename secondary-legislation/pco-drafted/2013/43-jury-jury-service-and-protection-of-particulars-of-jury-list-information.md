@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4c48dcb955f0fc630f79600a82a322332f3002b/secondary-legislation/pco-drafted/2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version |  |
+| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f77ab7adb7aeb0ad47ba9f0d51d353e167db39a/secondary-legislation/pco-drafted/2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 April 2013: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dfa6bf234c7928d702fbdcb5691b98c7b51a516))
+- 29 April 2013: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4ba4b21e5b9d0597bf452bd428110dbd50dfdac))

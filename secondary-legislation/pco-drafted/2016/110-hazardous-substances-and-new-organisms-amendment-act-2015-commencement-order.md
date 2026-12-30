@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33bb2161502c5a7f929da565b5bf623dc53f0af0/secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md) | first version |  |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f08486b8811a02490503fdc0de8e1c5af6de1d5/secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md) | first version |  |

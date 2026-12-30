@@ -1,6 +1,6 @@
 # Town Boards Amendment Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5ee9de6d69c2ec41108564f5ffed0f1d9d7b0414/214-town-boards-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/214-town-boards-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/214/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/74eee42e607bfb1b2612166c704333f876fa8fe9/214-town-boards-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/214-town-boards-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/214/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 214** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58fe87cfcf9769f450a2541f7c0596e13a658f75/act/public/1908/214-town-boards-amendment-act-1908.md) | first version |  |
+| 15 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/600fe62264ccad60ac7e8cb9a1291195b1f3d95a/act/public/1908/214-town-boards-amendment-act-1908.md) | first version |  |

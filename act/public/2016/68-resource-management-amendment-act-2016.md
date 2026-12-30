@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83d4b7158e4cd08706f03b0be00dc82ce44a850f/act/public/2016/68-resource-management-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2404b35605b39f63650628e264db41bdc4e7050/act/public/2016/68-resource-management-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4725d9e21cbf9129f140cd64730f4571fce7ab94))
+- 1 March 2017: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/660d1d520f3afca7a984cc6b0cb604a0e07ecb37))

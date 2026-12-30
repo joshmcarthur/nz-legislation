@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50e962e8f33e07632d4419394dc767dd5a6a16e0/secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | first version |  |
+| 14 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4b3f6aca5e117fa70f628bc617a99a58f70bf95/secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | first version |  |
 
 ## What this law changed (5)
 
-- 29 October 2018: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8094da2aa3438f0de0262a053c7296ece9e2f57c))
-- 29 October 2018: [Takeovers Code (Trustee Corporations) Exemption Notice 2001](../../../secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01685c7cb64b2eec40f327e7e73192a11e454dff))
-- 29 October 2018: [Takeovers Code (Unmarketable Parcels) Exemption Notice 2003](../../../secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b77fd55cb8c7c324d045dc1ff882fada9972e9a2))
-- 29 October 2018: [Takeovers Code (Professional Underwriters) Exemption Notice 2004](../../../secondary-legislation/pco-drafted/2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce2f4daf9af51b1b190edc44734a0d3b979ef1b8))
-- 29 October 2018: [Takeovers Code (Small Code Companies) Exemption Notice 2016](../../../secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b4926e908358c4535d301b7532a21205ebf85b8))
+- 29 October 2018: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3bc884a686027133a9ba65b33bde62b44dda2b2))
+- 29 October 2018: [Takeovers Code (Trustee Corporations) Exemption Notice 2001](../../../secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63fdb200c869c6c4fd7c2814559901c49dcda044))
+- 29 October 2018: [Takeovers Code (Unmarketable Parcels) Exemption Notice 2003](../../../secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c196c869eccdbdab86099a68cc37b16cb5a209bd))
+- 29 October 2018: [Takeovers Code (Professional Underwriters) Exemption Notice 2004](../../../secondary-legislation/pco-drafted/2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11428c17ff7683aa21fc6ca4acaef83382517c5f))
+- 29 October 2018: [Takeovers Code (Small Code Companies) Exemption Notice 2016](../../../secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/141a8fc1f69323791a5d715ed6070cb92ab23a90))

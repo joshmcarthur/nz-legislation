@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb98b2c1cb4b79c0a8e130f0f9087e0103cda80b/act/public/2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md) | first version |  |
+| 22 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43d85b9d996d110f1d7f12c1f4d42b5c58c89fce/act/public/2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 March 2021: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/389fbed38b671d1a5e1efbc8963158765e7e2bd7))
+- 23 March 2021: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a413568befb2049dbc94e8e858c0d6dd474e652))

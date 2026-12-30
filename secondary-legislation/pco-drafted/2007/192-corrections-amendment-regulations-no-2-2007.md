@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c181e90af5d5b201270680c03a49a40955cba3de/secondary-legislation/pco-drafted/2007/192-corrections-amendment-regulations-no-2-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bab1ff5540670c782e6b62feda33ce6cbd13281b/secondary-legislation/pco-drafted/2007/192-corrections-amendment-regulations-no-2-2007.md) | first version |  |

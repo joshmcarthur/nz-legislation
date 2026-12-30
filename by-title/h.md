@@ -877,7 +877,7 @@
 | [Himatangi Crown Grants Act 1877](../act/local/1877/37-himatangi-crown-grants-act-1877.md) | 1877 No 37 | 1 | 1877-11-20 |  |
 | [Hineuru Claims Settlement Act 2016](../act/public/2016/33-hineuru-claims-settlement-act-2016.md) | 2016 No 33 | 6 | 2022-04-12 | yes |
 | [Hire Purchase (Domestic Gas Appliance Installation) Notice 1977](../secondary-legislation/pco-drafted/1977/214-hire-purchase-domestic-gas-appliance-installation-notice-1977.md) | SR 1977/214 | 2 | 2008-11-06 |  |
-| [Hire Purchase (Specified Sums) Order 1980](../secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) | SR 1980/270 | 1 | 2005-04-01 |  |
+| [Hire Purchase (Specified Sums) Order 1980](../secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) | SR 1980/270 | 2 | 2005-04-01 |  |
 | [Hire Purchase Act 1971](../act/public/1971/147-hire-purchase-act-1971.md) | 1971 No 147 | 1 | 1971-12-17 |  |
 | [Hire Purchase Agreements Notice 1972](../secondary-legislation/pco-drafted/1972/160-hire-purchase-agreements-notice-1972.md) | SR 1972/160 | 2 | 2011-05-12 |  |
 | [Hire Purchase Amendment Act 1972](../act/public/1972/66-hire-purchase-amendment-act-1972.md) | 1972 No 66 | 1 | 1972-10-20 |  |

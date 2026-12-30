@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5430ce6862d639861803f3813bc7745f861ca3d0/secondary-legislation/pco-drafted/2024/14-student-allowances-amendment-regulations-2024.md) | first version |  |
+| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bd827bb02871e8706b59a82507126b6ac583627/secondary-legislation/pco-drafted/2024/14-student-allowances-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2024: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/537362cf59ef544d598688f1b3c16c9316abf8a7))
+- 1 April 2024: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be8aa11308c0c16b3e9777abe8ef08d28261299d))

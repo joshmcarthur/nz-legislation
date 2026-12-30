@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e4d4e71934d0b8a5f7792faac52573182f0d858/act/public/1993/111-building-societies-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e4d4e71934d0b8a5f7792faac52573182f0d858) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b715b5592ec0555669725a49a8317ccadbb67040/act/public/1993/111-building-societies-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b715b5592ec0555669725a49a8317ccadbb67040) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16656970f96501a3c4946f3c7bd46771ba0c247c..2c75a9dc724e1c38fe18835878e2161aca0e4a05) |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/007c234159f557e1967dca3e1724f2dc69a664bd/act/public/1993/111-building-societies-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/136cd46968d6ade3b4815d652c2fdbddf37f8ed4..2c75a9dc724e1c38fe18835878e2161aca0e4a05) |
+| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e65d85f13e769bafb5545f6699c72f2c4be4be9a/act/public/1993/111-building-societies-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e65d85f13e769bafb5545f6699c72f2c4be4be9a) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b68e832f5558eccbb7f53cd376e31848bfae9299/act/public/1993/111-building-societies-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b68e832f5558eccbb7f53cd376e31848bfae9299) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1b23c340c759daf83450feaea6c1fc93447f4fa..cc8f110f1724460a14b5b1d02c716abb46e4c540) |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/065fc2ac09c0452957fc1a7f43c03367143a19ab/act/public/1993/111-building-societies-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/89bdfd1784c1345f26fae5145286ad36939d784c..cc8f110f1724460a14b5b1d02c716abb46e4c540) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac4d3ef5eebb074c2937a906dd882d2d4354953))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40939259bc4a2bc5bf3cf564e125e70c58e51d93))

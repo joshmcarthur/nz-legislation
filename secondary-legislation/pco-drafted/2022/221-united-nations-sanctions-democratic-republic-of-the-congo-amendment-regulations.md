@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/132fe8f9e5ddf4d74c2bd5a8fea754612fbc471e/secondary-legislation/pco-drafted/2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfb33110ddf08ba94fb0d8740653e8890289b597/secondary-legislation/pco-drafted/2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de92c97ad2f1ae90bf2a03770920bc6c66f542dc))
+- 1 September 2022: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e699f55bd3f5657c386d41e814ae93f4fd756db))

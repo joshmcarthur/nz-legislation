@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/488e091cdda62bae6930374f50acc6524bd036fa/secondary-legislation/pco-drafted/2021/17-social-security-amendment-regulations-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f161f90dec428cf54b0538d08e8ba4061622dd4/secondary-legislation/pco-drafted/2021/17-social-security-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6faac76cc432d9ee40cc310a1a9031165d0d182))
+- 1 April 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f904c97e8b545627824b0489fcc684601b494d0))

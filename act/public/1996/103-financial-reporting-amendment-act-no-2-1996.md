@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d17de256ba3a041b87b500469f2d63f0632dfdc/act/public/1996/103-financial-reporting-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d17de256ba3a041b87b500469f2d63f0632dfdc) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c08a7b93057f2f824caae14f7479ad6e2c32904/act/public/1996/103-financial-reporting-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f654f279735a9b75ed106d1111a1a98a345d758..4b2817ca4ef9ad142274d4325b2b86cbc9ccb3cf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5d6e6994b7b48be264bd71b35bae924bb046a3b/act/public/1996/103-financial-reporting-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5d6e6994b7b48be264bd71b35bae924bb046a3b) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04feae26d05795dad7cab7e718d0cd28f7c21cc2/act/public/1996/103-financial-reporting-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d77a56e3ea48da90d751709cda4556dfb7efe077..248186c8f48c62fd4087903cd49d72c050be3141) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Financial Reporting Act 1993](../../../act/public/1993/106-financial-reporting-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3af10b2d9ad3a7168535775c27c446d9f9c8ffa6))
+- 3 September 2007: [Financial Reporting Act 1993](../../../act/public/1993/106-financial-reporting-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d2b44c0520160036f4675dab233d9246a377804))

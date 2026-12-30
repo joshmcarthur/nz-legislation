@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a28a9431cadf5f4f35f3234bb91d9b6e60044cc9/secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a396de87f9589739011b96dcdd99dde0aa0a1992/secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 December 2025: [Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bf1fbb95b555a3ab9711ff77bff7366daf3cc1a))
+- 25 December 2025: [Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5211abce2c3e25b48fd607aa1d6bd40904b01241))

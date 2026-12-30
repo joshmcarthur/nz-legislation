@@ -1,6 +1,6 @@
 # Penal Institutions (Christchurch Prison) Notice 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c598a6f42ff17265cc4ab331695bb66becf2956b/202-penal-institutions-christchurch-prison-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/202/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5907b4bb2c631e0cbd829b1cf33f320764f70662/202-penal-institutions-christchurch-prison-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/202/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/202** · Ended on 2 June 2014. Not on `main`
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2014 | [Corrections (Christchurch Prison) Notice 2014](../../../secondary-legislation/pco-drafted/2014/131-corrections-christchurch-prison-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c598a6f42ff17265cc4ab331695bb66becf2956b/202-penal-institutions-christchurch-prison-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/793a42a40667aa3ba8634e3246cf420fe9c8b0de) |  |
-| 3 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d8504965a18c99056374712e7ee779b3f48d8d9/secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a576ea766417838185e64ea36c63f54416cf7def..c598a6f42ff17265cc4ab331695bb66becf2956b) |
+| 2 June 2014 | [Corrections (Christchurch Prison) Notice 2014](../../../secondary-legislation/pco-drafted/2014/131-corrections-christchurch-prison-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5907b4bb2c631e0cbd829b1cf33f320764f70662/202-penal-institutions-christchurch-prison-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ae09cfa2e4deb3a8f7aa1832b26583901a1ac2c) |  |
+| 3 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cde343a81fd22faed10c3f947b53712bdc1264e4/secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fc34f1623302ec78fc7367cad8360854918eadf..5907b4bb2c631e0cbd829b1cf33f320764f70662) |

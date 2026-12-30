@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c112be7e323b58b18e268360cf300e2543ebe2ca/secondary-legislation/pco-drafted/1994/298-medicines-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f185b693aeb8c93bc72e79d03fe91662e8a86abe/secondary-legislation/pco-drafted/1994/298-medicines-amendment-act-commencement-order-1994.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7aca110aa4126035a6a601515ee67953747d788))

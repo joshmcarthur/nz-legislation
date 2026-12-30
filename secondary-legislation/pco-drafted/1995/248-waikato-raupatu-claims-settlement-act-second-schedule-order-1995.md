@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e9a953a734a299bf80add66b2df484c2c8dd6b6/secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08f48e055d1831c0598cbc1aeef14e79d7842140/secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Waikato Raupatu Claims Settlement Act 1995](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a6f694930be94fd2b39b1553cffba30c5689d9f))
+- 3 September 2007: [Waikato Raupatu Claims Settlement Act 1995](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4730b7d920d3b0000f6d44cfb61f27407f59b1f8))

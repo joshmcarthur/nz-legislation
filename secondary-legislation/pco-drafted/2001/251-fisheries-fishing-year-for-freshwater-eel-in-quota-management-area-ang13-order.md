@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75ae600b0ce804954ab8f4e3ed77837c821c64d0/secondary-legislation/pco-drafted/2001/251-fisheries-fishing-year-for-freshwater-eel-in-quota-management-area-ang13-order.md) | first version |  |
+| 21 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8023c0147fee60baf9f41da726511bb587a9a63a/secondary-legislation/pco-drafted/2001/251-fisheries-fishing-year-for-freshwater-eel-in-quota-management-area-ang13-order.md) | first version |  |

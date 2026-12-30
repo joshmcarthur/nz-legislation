@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489f52c166734a95ab8a71578f708e14cbbcb112/secondary-legislation/pco-drafted/2008/255-marine-mammals-protection-amendment-regulations-2008.md) | first version |  |
+| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbad0f73c711eba0ece2e76d34709e039a1746de/secondary-legislation/pco-drafted/2008/255-marine-mammals-protection-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 September 2008: [Marine Mammals Protection Regulations 1992](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8211197ed84668a3f58b846dbeab03c4769abe54))
+- 11 September 2008: [Marine Mammals Protection Regulations 1992](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56679ec593cbf04c49a3232a0beba72088afc008))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dd5d42d771adfd32b02e36058e66f78ef311436/secondary-legislation/pco-drafted/2020/56-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md) | first version |  |
+| 7 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aab839615b8f50a7dec17c61e91c070346f4c0b/secondary-legislation/pco-drafted/2020/56-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2020: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/382c7b853d7f523acce786dbe30ad95d88f2046a))
+- 10 April 2020: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/017c02aa76e934d48710c14127878b6f6b94f928))

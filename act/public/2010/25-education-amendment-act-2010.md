@@ -1,6 +1,6 @@
 # Education Amendment Act 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/066cf4eedce74e9e1b0c6049bcec8c1cc6178ac1/25-education-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/25-education-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d7a62acc0e504a6852c2364eb34b41f93f53f7c4/25-education-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/25-education-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/25/en/latest/) · [All legislation](../../../README.md)
 
 **2010 No 25** · Ended on 1 August 2020. Not on `main` · Ministry of Education
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/066cf4eedce74e9e1b0c6049bcec8c1cc6178ac1/25-education-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c905bf7565e9ca1339e2b4ece0a936796177d2d) |  |
-| 19 May 2017 | [Education (Update) Amendment Act 2017](../../../act/public/2017/20-education-update-amendment-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2479293da34bf86ebbb6fdd96d9a1bf2f7af17ed/act/public/2010/25-education-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2479293da34bf86ebbb6fdd96d9a1bf2f7af17ed) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce70ab8d1e767238ade4fd2d50cdd9a7a334c5b7..066cf4eedce74e9e1b0c6049bcec8c1cc6178ac1) |
-| 19 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bd23e349b7de2baeb9d841117026a1fc841d3ef/act/public/2010/25-education-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9fcde9ff95596360c76fca1433a27e83fbf9c36a..066cf4eedce74e9e1b0c6049bcec8c1cc6178ac1) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7a62acc0e504a6852c2364eb34b41f93f53f7c4/25-education-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/680675811dd2cf92a79ee7651d743dd2584d246a) |  |
+| 19 May 2017 | [Education (Update) Amendment Act 2017](../../../act/public/2017/20-education-update-amendment-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/79921e5b695cdcad9fdffa71860e550ab9c6f4f4/act/public/2010/25-education-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79921e5b695cdcad9fdffa71860e550ab9c6f4f4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ca67aacb4865cc761fe1a5fcaa143674576b4ff..d7a62acc0e504a6852c2364eb34b41f93f53f7c4) |
+| 19 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a26957be60b682f84dd6fddb0e24dcb43f32843f/act/public/2010/25-education-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/846fd314d1e15e6942bbdf309487c0361573764a..d7a62acc0e504a6852c2364eb34b41f93f53f7c4) |
 
 ## What this law changed (2)
 
-- 20 May 2010: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c37438ee7fcabf05395eb3fc934b62bd1e1398))
-- 20 May 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b25e7021fc2a45f3419fc2db0e2ace67e3be5ff))
+- 20 May 2010: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a3a20d9e5cc91a7f6bfbc5236dffce8f9d7c345))
+- 20 May 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/946e06e94565a0a8acc1239a477f672ce776571c))

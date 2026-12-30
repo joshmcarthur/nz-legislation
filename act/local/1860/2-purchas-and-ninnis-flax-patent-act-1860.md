@@ -1,6 +1,6 @@
 # Purchas and Ninnis Flax Patent Act 1860
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4941898508ccf47dd6f83c08d8c7630a19cedd2/2-purchas-and-ninnis-flax-patent-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/local/1860/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c23e72024220147946d253a99a06e12b657fb19c/2-purchas-and-ninnis-flax-patent-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/local/1860/2/en/latest/) · [All legislation](../../../README.md)
 
 **1860 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2e1e3a2680a04fd9873234843f231faab119b88/act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) | first version |  |
+| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3317427a5e31d3b1995eff97534db95243b94fa2/act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) | first version |  |

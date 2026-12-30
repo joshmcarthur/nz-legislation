@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/566adedd8df946e7bfdcc0cffe9aeb0c0c2b405d/secondary-legislation/pco-drafted/1989/52-national-water-conservation-manganuioteao-river-order-1989.md) | first version |  |
+| 10 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba6ca80aa83724a8db75ca1bddc54e768c31b61c/secondary-legislation/pco-drafted/1989/52-national-water-conservation-manganuioteao-river-order-1989.md) | first version |  |

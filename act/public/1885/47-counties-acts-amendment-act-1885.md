@@ -1,6 +1,6 @@
 # Counties Acts Amendment Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0b88d599a8ac745d9c32c3e6946a1c02e72bc456/47-counties-acts-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/47-counties-acts-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/17475f99d482d72d052e1b17b8c91f17b61da4ef/47-counties-acts-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/47-counties-acts-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/47/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9425fc5c36edc2107df3dcdceac99fb2b753d3bc/act/public/1885/47-counties-acts-amendment-act-1885.md) | first version |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0ee8dcef763b918c63a288e23b5c7d1e6b6af2b/act/public/1885/47-counties-acts-amendment-act-1885.md) | first version |  |

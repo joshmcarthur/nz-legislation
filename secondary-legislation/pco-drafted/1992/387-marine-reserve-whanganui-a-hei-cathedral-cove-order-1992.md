@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16e4d69d2f9be8bff1505c9fcfa68e488d0da34/secondary-legislation/pco-drafted/1992/387-marine-reserve-whanganui-a-hei-cathedral-cove-order-1992.md) | first version |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cb4e8fcde8c038f45ed6b35375554141415edc7/secondary-legislation/pco-drafted/1992/387-marine-reserve-whanganui-a-hei-cathedral-cove-order-1992.md) | first version |  |

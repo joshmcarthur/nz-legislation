@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bf614290c06cfad5cf5bfa00d5e35fa5eb96890/secondary-legislation/pco-drafted/1994/316-fair-trading-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd6615dcb87b6c6c63bc18f3521a409d50eded6b/secondary-legislation/pco-drafted/1994/316-fair-trading-amendment-act-commencement-order-1994.md) | first version |  |

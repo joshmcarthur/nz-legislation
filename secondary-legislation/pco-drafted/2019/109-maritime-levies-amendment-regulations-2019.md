@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8280484fbc8bda111d7003d58cafca51c8ad02c/secondary-legislation/pco-drafted/2019/109-maritime-levies-amendment-regulations-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57a4de751608f8413943f50ea9bae2c487bdaedd/secondary-legislation/pco-drafted/2019/109-maritime-levies-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Maritime Levies Regulations 2016](../../../secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e243f8c0cb811f9abc005d87916ec0114b528aaf))
+- 1 July 2019: [Maritime Levies Regulations 2016](../../../secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/630eebfec7c0596f2e5179d154ac2a9e26215272))

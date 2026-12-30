@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a308943497757a4ec1dfcdf87d634043762bc72/act/public/1998/24-administration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a308943497757a4ec1dfcdf87d634043762bc72) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5055ff670487fe65616d58b22c2b532850fdf7e4/act/public/1998/24-administration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37d9e50a05aa9e06b9c17b88371e8faaab28a957..e2aa1bb18231adc3cedd1cb465ef6a34a681713f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00dbf22f732b417c7d715b4dd902f3227ba21901/act/public/1998/24-administration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00dbf22f732b417c7d715b4dd902f3227ba21901) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5901803b41cd6d2b5a2e1a16cd0dcb8c9bd8f737/act/public/1998/24-administration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1abee16b9f4c41a48b4bbabbd6203086017abaa..337b6845ef1782aad673b2c99ce9210e1b35f05e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14db6fc9efdbed623cd323f0252348578e459d79))

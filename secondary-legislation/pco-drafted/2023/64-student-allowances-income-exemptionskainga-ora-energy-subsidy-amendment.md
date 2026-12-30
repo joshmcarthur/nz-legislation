@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afbcb1a1f53408d71f493435b2f72b1be4842d93/secondary-legislation/pco-drafted/2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e83e9e85be12669e5e45819f11e2bab92e74de/secondary-legislation/pco-drafted/2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 May 2023: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abd9dc0011b2146000ca8a9498d9ae86860ffa6a))
+- 12 May 2023: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fb62d83a5f55eedc68e0183143ee4a5e0681aae))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1950](../../../act/public/1950/34-harbours-act-1950.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ded44fb3f1a133e82ac649ce0819ba1d0d4e5f8c/act/local/1927/19-napier-foreshore-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ded44fb3f1a133e82ac649ce0819ba1d0d4e5f8c) |  |
-| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a040ab1173c709378a9182c403c5fe7c056a7f22/act/local/1927/19-napier-foreshore-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e0b98b42b4155e6393f47c1738f1eb984dd0b0b..d353f7974dbd6f8e876367f9e8538fab6965bd1f) |
+| 3 September 2007 | [Harbours Act 1950](../../../act/public/1950/34-harbours-act-1950.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc19b2292ded5b6c7b2e72621ee2a979bcb6fb56/act/local/1927/19-napier-foreshore-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc19b2292ded5b6c7b2e72621ee2a979bcb6fb56) |  |
+| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/414cc94581d39106d0989bbfbbf55d3e1bde4274/act/local/1927/19-napier-foreshore-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/524971ccd758158c77aca0398efeb8ada8cc5110..102a58b8db4bf5d10796e6f57fe30aed388834da) |

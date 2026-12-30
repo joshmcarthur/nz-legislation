@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd87157a7f1f3143493e8506e4c53dbb21a9386c/secondary-legislation/pco-drafted/2023/226-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e670969b65c87451e0e81d0d199b01425cfc77/secondary-legislation/pco-drafted/2023/226-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2023: [Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68a0616b41ed9b84fd3db6e8cb2a0949bec26046))
+- 1 October 2023: [Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dee37ed2985c79ad7014aa911beb5e3086c533a0))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4350d1475d6c1f8f5237b7fd8d4ae6d70fc678b/secondary-legislation/pco-drafted/2025/234-hauraki-gulf-tikapa-moana-marine-protection-infringement-offences-regulations.md) | first version |  |
+| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7a5b1bee0e4bbbbaab0a874eef3bd6d113131d6/secondary-legislation/pco-drafted/2025/234-hauraki-gulf-tikapa-moana-marine-protection-infringement-offences-regulations.md) | first version |  |

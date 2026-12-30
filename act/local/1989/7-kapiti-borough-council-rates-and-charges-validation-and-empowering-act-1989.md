@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6db86bddcdfc5c3fe8f1af3a7322a3cd7656a761/act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6db86bddcdfc5c3fe8f1af3a7322a3cd7656a761) |  |
-| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4d703d55b75c7d164ac6890a7c84143c41955d/act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25589dff3e094e9b82c39c877d777db9857f3376..b6d0eb4e15a38183271699fdbf12fbd8d1057cba) |
+| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5425d42fbf1252a95f2b5c449d05813304a4aa74/act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5425d42fbf1252a95f2b5c449d05813304a4aa74) |  |
+| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5119b7deda72a0128778d35da391282715841734/act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cec751b0888c938917c6f1e8521091b6af6748a3..04013fa47eb38e4e5d47a0001e73b16cea970dda) |

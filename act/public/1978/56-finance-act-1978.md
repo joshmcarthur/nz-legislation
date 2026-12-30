@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Finance Act 1979](../../../act/public/1979/31-finance-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9ff5a2f7286157c0746c89b151c72515e971d4e/act/public/1978/56-finance-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9ff5a2f7286157c0746c89b151c72515e971d4e) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22d9458179539c54982f74657550378b3afb66c8/act/public/1978/56-finance-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8853edef1babab4df03c1291797661592e1a088..f2da6a039ad691bdd6fd2d95d281fe31de1cc3da) |
+| 1 July 2003 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Finance Act 1979](../../../act/public/1979/31-finance-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e212c7b558e7122f99eddd56a5930b79a89a8234/act/public/1978/56-finance-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e212c7b558e7122f99eddd56a5930b79a89a8234) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f866268baf9fe38b3f30e6a094f1f834fa6edfe/act/public/1978/56-finance-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9cf9b17f6e8089613bccb31d34fffe5588b90b73..5fa0ec8398ee15a0cff659b690c5dda3b3ae1ed3) |
 
 ## What this law changed (5)
 
-- 1 February 1982: [Finance Act (No 2) 1946](../../../act/public/1946/41-finance-act-no-2-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cec1159c1d3421372255ecdfebeae7eea4eeadb2))
-- 12 December 1989: [Finance Act 1932](../../../act/public/1932/11-finance-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/741dcf2b733437c2d56fadcbde88cbdeb17ba2e5))
-- 25 January 2005: [Finance Act 1977](../../../act/public/1977/75-finance-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8550c3a73f9c20c24b08039c8f6ac0e57b7f95c8))
-- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/883be12a1e83a5ac53067d189e25778aaee6ec38))
-- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0afbf98493d13de28537226dd00493a23a3c1cc0))
+- 1 February 1982: [Finance Act (No 2) 1946](../../../act/public/1946/41-finance-act-no-2-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71a4352c227cfa4ffd290ea263c0018200c851c5))
+- 12 December 1989: [Finance Act 1932](../../../act/public/1932/11-finance-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8503d1889ff63e2d2d7817a286268e723abbe09f))
+- 25 January 2005: [Finance Act 1977](../../../act/public/1977/75-finance-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b00bc04a87cfe5fe89f0ddbd2ea913adc90298e))
+- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ee271df365dd75965e4870092b694e6b2f75864))
+- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd12fb1177f990bbcb50e93f13dfd876ae1b6e96))

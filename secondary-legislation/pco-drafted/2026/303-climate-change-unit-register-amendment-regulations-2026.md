@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dceb5b91b1b85d0e65495bdc2782cd3d3d8f7c6/secondary-legislation/pco-drafted/2026/303-climate-change-unit-register-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4e869ed672c2c86130a4723ec60f3479f3f0126/secondary-legislation/pco-drafted/2026/303-climate-change-unit-register-amendment-regulations-2026.md) | first version |  |

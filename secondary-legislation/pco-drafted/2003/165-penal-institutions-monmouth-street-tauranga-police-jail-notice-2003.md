@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de83d2b194aedf9862b03754af5198510c2cff60/secondary-legislation/pco-drafted/2003/165-penal-institutions-monmouth-street-tauranga-police-jail-notice-2003.md) | first version |  |
+| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d985ad0ef328fdbb8028a6135a9137f703c3eb0/secondary-legislation/pco-drafted/2003/165-penal-institutions-monmouth-street-tauranga-police-jail-notice-2003.md) | first version |  |

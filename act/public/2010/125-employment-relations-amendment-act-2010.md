@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/057fd5530a89ec415b17f45752a45b17f57031f3/act/public/2010/125-employment-relations-amendment-act-2010.md) | first version |  |
+| 26 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31a1f29094879c148927b9c7b881614ff157645c/act/public/2010/125-employment-relations-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 April 2011: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffed2633319cb276c54eb5b28992d61722564349))
-- 1 April 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9a5966999bd399270c5c80768cfdbb6dc3ad663))
-- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed4f1c40affcaf750e0d2035406d328c32effee5))
-- 1 July 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9058bf5bd2d4644a81f490002c6be39b90e4ccd))
+- 1 April 2011: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d51f15f46f2afc1f632e5d0718001c025754ef41))
+- 1 April 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc71e538695de119b9e729ca01d42a56c051b87e))
+- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16467fb1c3bea03ea708a56b0bcd5cae96f7af1a))
+- 1 July 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14e94e6b0a45be1037a620185a6b052768ad9623))

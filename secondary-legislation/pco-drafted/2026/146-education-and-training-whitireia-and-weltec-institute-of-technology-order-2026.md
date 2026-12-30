@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/668cc34ad7e63043cac6f76d5bb086472406be56/secondary-legislation/pco-drafted/2026/146-education-and-training-whitireia-and-weltec-institute-of-technology-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/326c0652b8921cc0d57f48de84dbce58c8a95e42/secondary-legislation/pco-drafted/2026/146-education-and-training-whitireia-and-weltec-institute-of-technology-order-2026.md) | first version |  |

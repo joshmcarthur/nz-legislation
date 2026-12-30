@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4c6938353273b68e86a03d6793172ceb3b82d7a/secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/516561909a3c3dc2ec6d688ecc5925e6b7e70444/secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d219c995243717fa27fa267c8ae8b054c117e793))
+- 1 July 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/559da090e96e5102c89c7b23889c99bbd029a679))

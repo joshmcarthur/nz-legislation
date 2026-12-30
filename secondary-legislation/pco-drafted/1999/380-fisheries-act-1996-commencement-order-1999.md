@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/244896f727b8e0c31ee2658426192ae532dba11f/secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3588fa74880410a407b6ba4f7a40120d548b9c8/secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md) | first version |  |

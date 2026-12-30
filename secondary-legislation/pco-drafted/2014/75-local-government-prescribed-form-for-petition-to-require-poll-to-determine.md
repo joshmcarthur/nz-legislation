@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/515dfd20ef2af6dcb65f1932f6b5953ebcfefa4a/secondary-legislation/pco-drafted/2014/75-local-government-prescribed-form-for-petition-to-require-poll-to-determine.md) | first version |  |
+| 17 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c73f9c238bf2c3cd0c44e1a54afe025cd6e18673/secondary-legislation/pco-drafted/2014/75-local-government-prescribed-form-for-petition-to-require-poll-to-determine.md) | first version |  |

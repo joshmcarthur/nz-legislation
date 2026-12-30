@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b802079975c4fef1172a542a9a25ee4628a5327/secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md) | first version |  |
+| 26 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/850eca2eef75dcfb18d5744d1d8dea95fe4f128a/secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md) | first version |  |

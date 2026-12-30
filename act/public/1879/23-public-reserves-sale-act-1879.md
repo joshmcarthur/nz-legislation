@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Statutes Amendment Act 1907 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9e631c871a374267bfb067b853224b8a7a1f549/act/public/1879/23-public-reserves-sale-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9e631c871a374267bfb067b853224b8a7a1f549) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6798467071a3d38ca3e28aee994912aa457dbc1/act/public/1879/23-public-reserves-sale-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/97949a1188240a8078b3983e7e695e47b02dd6bd..68ad4c877e8a3d4a6b41eea797177fd33dc4b370) |
+| 3 September 2007 | Statutes Amendment Act 1907 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5aa000854299b46fe9da4542832050df4e34daa/act/public/1879/23-public-reserves-sale-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5aa000854299b46fe9da4542832050df4e34daa) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e7aa8a1632b7cacd40c7cb70f02c021d664aca7/act/public/1879/23-public-reserves-sale-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4835087b9ee0d76920efc618ee8e9f3cdde92891..7a3482ea2c39c7a8df3b3603716308b450d49e38) |

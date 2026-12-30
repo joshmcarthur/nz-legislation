@@ -1,6 +1,6 @@
 # Domestic Protection Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a06b22a7c06faa90ce55ced4f1a4d68a91af078/30-domestic-protection-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/30-domestic-protection-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/34626fa059763bb6093b69043ca87eb2a9bbdb31/30-domestic-protection-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/30-domestic-protection-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/30/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51622bdcf6fef26b92077641095ff2e6f4257e28/act/public/1994/30-domestic-protection-amendment-act-1994.md) | first version |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bbbe31e299e34898ebd59c923fb79c743a240a2/act/public/1994/30-domestic-protection-amendment-act-1994.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0620c3727518143a18207b387832b6d30ab6ea14/act/public/2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0620c3727518143a18207b387832b6d30ab6ea14) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99e8523c69c9dafa7d4e6ad506f182bddfa28eb5/act/public/2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a174c45ae066d106ede217b2287e8773443743d0..eb9c149e3d795a95cd59fe94c6b061cad74c5736) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/156798ac5f7f28e4bbdf215641378dd3d131a132/act/public/2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/156798ac5f7f28e4bbdf215641378dd3d131a132) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/153eb7e17825a34322f36dd0cab2763ff5d1a7d8/act/public/2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d09d46911485ee3a912afeaaa001441e0d5677c..72671356e5b2cc50af63c01a9930184d24d40751) |
 
 ## What this law changed (2)
 
-- 1 July 2013: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b88646ccb9a2f912a060223169e94b52d02a5a0))
-- 14 November 2018: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65295cbe729a40028c2fff842f06115dc164c2aa))
+- 1 July 2013: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/219d065f43875535686cccedbe51e065211f07e0))
+- 14 November 2018: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41731b276c41fc0ed987ebb51fd6743fb5160506))

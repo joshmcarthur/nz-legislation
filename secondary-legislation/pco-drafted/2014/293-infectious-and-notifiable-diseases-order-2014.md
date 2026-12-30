@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e519d983911759a6829e1a41b2cf2581115c5159/secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md) | first version |  |
+| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28b04962031e9bf7ae4bfa762a8e6eceb0d3837/secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 September 2014: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9064bc56f159a288eb67f1bd0d374f8ae12e7a4f))
+- 5 September 2014: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f13d959600b2e3c52970d760c045caf02628a152))

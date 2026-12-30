@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/707f9338868c9580155aaf79034bea99f127f878/act/public/1992/38-national-provident-fund-restructuring-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/707f9338868c9580155aaf79034bea99f127f878) |  |
-| 8 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2342c5e41f4fc3aeaba6334bdd8ba2d195f5d2f8/act/public/1992/38-national-provident-fund-restructuring-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d00fa77f2fc4d45dba2e6b32202494c97e313d77..9c36d8ef2c142aac32458cf7a27a8244447430f3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9e90d7b6fd0ba3eec73f81b182e0795f7bedea/act/public/1992/38-national-provident-fund-restructuring-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f9e90d7b6fd0ba3eec73f81b182e0795f7bedea) |  |
+| 8 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/239899b3af7a4833bcb8aa61fee9505247cee7f0/act/public/1992/38-national-provident-fund-restructuring-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad96cec11273fecd8cdb4ae5dd51e1a4a9f6bc1e..d95a68262b5923db923394dfc15ce9f6cfebd121) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68dab86ca69d83ecb3b3d65d6ebc20acb51393e0))
-- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68dab86ca69d83ecb3b3d65d6ebc20acb51393e0))
+- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f17f11044a5c19cd03770d9377834f98705ff134))
+- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f17f11044a5c19cd03770d9377834f98705ff134))

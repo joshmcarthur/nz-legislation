@@ -1,6 +1,6 @@
 # Summary Jurisdiction Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3d0eab3ca5bcc9573004c15210a0d11b5d23f7f/79-summary-jurisdiction-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/79-summary-jurisdiction-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1e07bfe395104d9f68e98224d6e29a1206cbf75/79-summary-jurisdiction-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/79-summary-jurisdiction-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/79/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 79** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6c1072a741366d846cec6a0d8713aafa1fa8ae6/act/public/1955/79-summary-jurisdiction-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0b3b5df0be250be3c4bc21c0e42329dbec88e5/act/public/1955/79-summary-jurisdiction-amendment-act-1955.md) | first version |  |

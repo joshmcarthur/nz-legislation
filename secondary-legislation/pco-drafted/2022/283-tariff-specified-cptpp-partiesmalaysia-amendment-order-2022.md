@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/571cf995c5a4def33b2d8114f42f4708fcbf73b3/secondary-legislation/pco-drafted/2022/283-tariff-specified-cptpp-partiesmalaysia-amendment-order-2022.md) | first version |  |
+| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/885603ae8df1da97fb3a8c580bc3857948233ec5/secondary-legislation/pco-drafted/2022/283-tariff-specified-cptpp-partiesmalaysia-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2022: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4891fecb67e4d9338e37ebc52538ab2e0f33639c))
+- 29 November 2022: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c2aef04f69b7ae40b2b350fe9b06d5179358b51))

@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7508231c06637c7d5d6a879a8c54044b8a67d05/act/public/2023/11-civil-aviation-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7508231c06637c7d5d6a879a8c54044b8a67d05) |  |
-| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6173679f12ab993ef3251029dc3d14c57094f3c/act/public/2023/11-civil-aviation-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5e2f5fb624d1822b6333feb8dbc4a5259673115..abad4a85c43204aead832f84e62ff3639efb0517) |
+| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aae1dedc052647ad9de97bc8dbc950af863a8d9/act/public/2023/11-civil-aviation-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7aae1dedc052647ad9de97bc8dbc950af863a8d9) |  |
+| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10c146c5ea58c37b191174594b1e2dca5b09cd47/act/public/2023/11-civil-aviation-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d888ef171af949c0254561a757e0eac104d3d418..7f1bfdf312aaab26b57128f895f696bc81e189fe) |
 
 ## What this law changed (3)
 
-- 23 July 2026: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4d778e572118b4a10c215278a4d714385c65346))
-- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/859d54b441143a6f874ba54dfd826a4de9711643))
-- 23 July 2026: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5327054e5490596b3eaf8392a11b7bb04b612d57))
+- 23 July 2026: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab57d7bca8f18b0b902b9102c9f20c77637173b))
+- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a38d29a76b21788d9309634f135894a491b0b667))
+- 23 July 2026: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99b64fe0406b4b27741d95eedef0874c342d693a))

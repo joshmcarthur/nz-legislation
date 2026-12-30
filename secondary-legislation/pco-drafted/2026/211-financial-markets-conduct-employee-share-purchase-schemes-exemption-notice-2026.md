@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f8438c5ebd71a9bc111178120932adceec63037/secondary-legislation/pco-drafted/2026/211-financial-markets-conduct-employee-share-purchase-schemes-exemption-notice-2026.md) | first version |  |
+| 20 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c029557e532b7a940dbecb60a71ed00967260650/secondary-legislation/pco-drafted/2026/211-financial-markets-conduct-employee-share-purchase-schemes-exemption-notice-2026.md) | first version |  |

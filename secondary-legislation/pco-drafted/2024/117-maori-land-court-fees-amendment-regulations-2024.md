@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47d73b09e3ce9bf262b35cb2e1ffb42fd0e7980e/secondary-legislation/pco-drafted/2024/117-maori-land-court-fees-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9644afe8809e8dbaa6f360b9f200983f69ddb654/secondary-legislation/pco-drafted/2024/117-maori-land-court-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4a40b88ae297c040edcdf4c1eba35fbbe256a35))
+- 1 July 2024: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0dcb65533346ae12f6ebae1413c91ac40bee502))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89e78c563b826aed5852b4ff8cc7f195b9480660/secondary-legislation/pco-drafted/1979/123-commonwealth-countries-solomon-islands-tuvalu-dominica-and-st-lucia-order-1979.md) | first version |  |
+| 4 June 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c97185e23a7d19ae487a0837f45c8ec149760829/secondary-legislation/pco-drafted/1979/123-commonwealth-countries-solomon-islands-tuvalu-dominica-and-st-lucia-order-1979.md) | first version |  |

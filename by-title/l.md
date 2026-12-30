@@ -20,7 +20,7 @@
 | [Labour Relations Amendment Act 1988](../act/public/1988/27-labour-relations-amendment-act-1988.md) | 1988 No 27 | 1 | 1988-03-30 |  |
 | [Labour Relations Amendment Act 1989](../act/public/1989/94-labour-relations-amendment-act-1989.md) | 1989 No 94 | 1 | 1989-10-25 |  |
 | [Labour Relations Amendment Act 1990](../act/public/1990/110-labour-relations-amendment-act-1990.md) | 1990 No 110 | 1 | 1990-08-31 |  |
-| [Labour Relations Regulations 1987](../secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) | SR 1987/226 | 1 | 1991-05-15 |  |
+| [Labour Relations Regulations 1987](../secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) | SR 1987/226 | 2 | 1991-05-15 |  |
 | [Lake Coleridge Water-power Act 1915](../act/public/1915/65-lake-coleridge-water-power-act-1915.md) | 1915 No 65 | 1 | 1915-10-11 |  |
 | [Lake County Empowering (Community Centres) Act 1970](../act/local/1970/2-lake-county-empowering-community-centres-act-1970.md) | 1970 No 2 | 1 | 1970-08-07 |  |
 | [Lake Forsyth Drainage Act 1894](../act/local/1894/21-lake-forsyth-drainage-act-1894.md) | 1894 No 21 | 1 | 1894-09-29 |  |
@@ -1203,7 +1203,7 @@
 | [Loan Expenditure Confirmation Act 1860](../act/public/1860/39-loan-expenditure-confirmation-act-1860.md) | 1860 No 39 | 1 | 1860-11-05 |  |
 | [Loan Expenditure Indemnity Act 1866](../act/public/1866/34-loan-expenditure-indemnity-act-1866.md) | 1866 No 34 | 1 | 1866-10-08 |  |
 | [Local Authorities (Employment Protection) Act 1963](../act/public/1963/65-local-authorities-employment-protection-act-1963.md) | 1963 No 65 | 1 | 1963-10-23 |  |
-| [Local Authorities (Employment Protection) Order 1971](../secondary-legislation/pco-drafted/1971/110-local-authorities-employment-protection-order-1971.md) | SR 1971/110 | 1 | 1990-11-01 |  |
+| [Local Authorities (Employment Protection) Order 1971](../secondary-legislation/pco-drafted/1971/110-local-authorities-employment-protection-order-1971.md) | SR 1971/110 | 2 | 1990-11-01 |  |
 | [Local Authorities (Employment Protection) Order 1979](../secondary-legislation/pco-drafted/1979/122-local-authorities-employment-protection-order-1979.md) | SR 1979/122 | 1 | 2007-09-03 | yes |
 | [Local Authorities (Members' Contracts) Act 1954](../act/public/1954/49-local-authorities-members-contracts-act-1954.md) | 1954 No 49 | 1 | 1954-09-29 |  |
 | [Local Authorities (Members' Contracts) Amendment Act 1957](../act/public/1957/60-local-authorities-members-contracts-amendment-act-1957.md) | 1957 No 60 | 1 | 1957-10-24 |  |
@@ -1448,7 +1448,7 @@
 | [Local Government (Local Authority Reporting) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md) | SL 2026/315 | 1 | 2026-09-28 | yes |
 | [Local Government (Local Authority Reporting) Regulations 2014](../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) | LI 2014/76 | 7 | 2026-11-01 | yes |
 | [Local Government (Manawatū–Whanganui Regional Council) Order 2019](../secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md) | LI 2019/221 | 1 | 2019-09-16 | yes |
-| [Local Government (Millennium Events) Amendment Act 1999](../act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) | 1999 No 109 | 1 | 2000-04-01 |  |
+| [Local Government (Millennium Events) Amendment Act 1999](../act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) | 1999 No 109 | 2 | 2000-04-01 |  |
 | [Local Government (Museum of Transport and Technology Board) Exemption Order 2005](../secondary-legislation/pco-drafted/2005/121-local-government-museum-of-transport-and-technology-board-exemption-order-2005.md) | SR 2005/121 | 2 | 2011-05-12 |  |
 | [Local Government (Natural Hazard Information in Land Information Memoranda) Regulations 2025](../secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) | SL 2025/68 | 3 | 2026-10-01 | yes |
 | [Local Government (Ōpōtiki District Council) Order 2019](../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md) | LI 2019/331 | 1 | 2019-12-16 | yes |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bae21daf9bfb696cee5ea6d642b91a4775702d29/act/private/2008/2-melanesian-trusts-income-tax-exemption-amendment-act-2008.md) | first version |  |
+| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/449ce065e048adc8d88c81866e41033ca8a7f8c3/act/private/2008/2-melanesian-trusts-income-tax-exemption-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2008: [Melanesian Trusts Act 1974](../../../act/private/1974/4-melanesian-trusts-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/149f320a2edd28a95d38fcc1efd4f2c143c1d43d))
+- 9 April 2008: [Melanesian Trusts Act 1974](../../../act/private/1974/4-melanesian-trusts-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/841774109d0f1ef85d47f173e0259b9c2a57512a))

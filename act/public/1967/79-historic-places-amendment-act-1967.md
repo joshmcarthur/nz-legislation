@@ -1,6 +1,6 @@
 # Historic Places Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7f94c8584722b1a8079de3b294b847be15b931eb/79-historic-places-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/79-historic-places-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/049e6b4e2416ab844bab7173577506a9cdbcce3b/79-historic-places-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/79-historic-places-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/79/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 79** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2f2308c047a65745b05fd61d37cb37324b2c645/act/public/1967/79-historic-places-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37838c1020e1d1f3b0ccd0dac09fce82ed5869c9/act/public/1967/79-historic-places-amendment-act-1967.md) | first version |  |

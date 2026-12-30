@@ -1,6 +1,6 @@
 # Juries Act Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/814a9774f6f663f2f91b3f5b49df9b9f0a407753/22-juries-act-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/22-juries-act-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2823216e35f70b876fd441fad226b08eb9ca7676/22-juries-act-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/22-juries-act-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/22/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d2ce2ed09230b0e3651aae3e1016f3591f8fda6/act/public/1870/22-juries-act-amendment-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75de0e90a376d026f5d34be8964319eccd435dd5/act/public/1870/22-juries-act-amendment-act-1870.md) | first version |  |

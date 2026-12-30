@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb360b99a99753ac72485d91ec8d9a9e1a05405c/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb360b99a99753ac72485d91ec8d9a9e1a05405c) |  |
-| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec1a419031b423e3bfa34e7d1053d0ff7448cc08/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61764ff9e65a936c2b7ae785afa6351d30f75b20..239a13f0fbd71d8c8e8f3819227d3e9d7334c2a8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae16041188251eb63c7161a6d54a3433d4ca9a16/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae16041188251eb63c7161a6d54a3433d4ca9a16) |  |
+| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bb4e819e1723d19dd64453f3365eb7b89245160/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbdf8705cea0bc0ba7df4204496ffec2b4953990..2169c8802721b2ea6234a4b801844a35aa7f2036) |

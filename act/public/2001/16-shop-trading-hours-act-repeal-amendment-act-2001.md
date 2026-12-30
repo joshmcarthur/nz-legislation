@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aefe72e61682ac856f78820ff5ec2c85b571070d/act/public/2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aefe72e61682ac856f78820ff5ec2c85b571070d) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d4e03ddccf464a8d34948fbb2814ec422838409/act/public/2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53a5c8af6d58b0eb334ad498f52cf47a72646c06..30cd2882a041d82e50680982ff0d30eca735839a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c181228ef1634a7f351b4ec6a286025c7f13344/act/public/2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c181228ef1634a7f351b4ec6a286025c7f13344) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c43710f09d445c7a25c55e2286ae8c4c1f98dca/act/public/2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02b8ba5a390787cb460bf94e9888149071b3ddad..2b1f2a02b4ad901939754b60166b2748c7d6d14b) |
 
 ## What this law changed (1)
 
-- 11 April 2001: [Shop Trading Hours Act 1990](../../../act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a54419418ae9b345ed9d45a44924cb43e03f5232))
+- 11 April 2001: [Shop Trading Hours Act 1990](../../../act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca2566dbdf34dd6a093acea07af107afa3e10966))

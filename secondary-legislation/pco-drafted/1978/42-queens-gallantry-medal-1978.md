@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec0ea621d68c4066521701499c461dedc1a15f62/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ec0ea621d68c4066521701499c461dedc1a15f62) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/683111939161fad2f6e0a432ee82acf3296f9833/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b022a54f46c95602fe37bed4c069f3333107e80..7c15ea5f56e372041870a77cb6ae8d8c394411b3) |
+| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca55041c50cca94fd8e9006ac3e79e3ca6bc71ae/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca55041c50cca94fd8e9006ac3e79e3ca6bc71ae) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54eb801886a1f07e846b1350314fff565c941752/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b7679cbe72cfbf8f2bc8c7e4e3c0393fd124b58..82a887d4bbbababd1f08688838f0ac5c1bc9c6fd) |

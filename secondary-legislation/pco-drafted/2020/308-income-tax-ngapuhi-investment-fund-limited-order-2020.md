@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb15235be5910f852a88a81eba0c806af34c49d7/secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/200603760039c2b13c75527c4f06b063b123336d/secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2020: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/491f552733d76def89f93bc68b50158470ad29be))
+- 18 December 2020: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/553f12918ba65ca3084e50e8a51697e89a6da417))

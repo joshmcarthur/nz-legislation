@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08be6e63e3921d1d8ff498859659ebc96cc113a6/secondary-legislation/pco-drafted/2017/290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc336acaf654bc817a1a38d1466f8709ad7c377a/secondary-legislation/pco-drafted/2017/290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 4 January 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5df615ebba93b474d94a10cc4c55e8a79ccfd577))
-- 28 June 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4798a9f37a57d8de36ad66bc15f1edea0b6438aa))
+- 4 January 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0374b841072c575c9f917267568ad16ed1fdb745))
+- 28 June 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef60cfbbc909dce6e9a432e0b99928e47a6a7c55))

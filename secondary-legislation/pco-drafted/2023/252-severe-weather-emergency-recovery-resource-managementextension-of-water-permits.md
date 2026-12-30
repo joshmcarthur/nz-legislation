@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/212ce1fdfb3803c2190a3d6e10230e43d216330e/secondary-legislation/pco-drafted/2023/252-severe-weather-emergency-recovery-resource-managementextension-of-water-permits.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/313b62abb62998fc61ade4c750d0a5f80e43f64b/secondary-legislation/pco-drafted/2023/252-severe-weather-emergency-recovery-resource-managementextension-of-water-permits.md) | first version |  |

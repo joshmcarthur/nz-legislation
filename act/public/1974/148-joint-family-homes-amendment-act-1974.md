@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f35aeb498c4612915dc8ec201f45c59994a58449/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f35aeb498c4612915dc8ec201f45c59994a58449) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e719f991043ee2321ddbc0077fb3cbf86247e772/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52f043aba71f8442df75f11d0ffa4d8bf99f7eb2..4eab5c0b9af3ff7721ecff76e385d10b6277f1ea) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdbd9d7c5ded55ceaa1db2ac16cca63b47909f2d/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cdbd9d7c5ded55ceaa1db2ac16cca63b47909f2d) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ada093155155cef9c35fec33dd49c0190a6a461/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca7eb13a7b5e15b1b576e39eafc23456697210ce..6013ed50aea73aad985c3dc5b9eb0a9e29a6e41d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b495480393e7b48aa9387d217e02a9a82fd39c95))
-- 3 September 2007: [Unit Titles Act 1972](../../../act/public/1972/15-unit-titles-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ac0eef3cec432703cda123a38bc9730e314613f))
+- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85aafbdeee3a50d8e07ab386fc5ac1ff6fa722d3))
+- 3 September 2007: [Unit Titles Act 1972](../../../act/public/1972/15-unit-titles-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a83318f9152b41efd48604793a262168e1e97d1e))

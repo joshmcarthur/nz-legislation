@@ -1,6 +1,6 @@
 # Awanui Harbour Board Empowering Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd65433d1fcf89c29300f2c96f965c607cf9f10d/1-awanui-harbour-board-empowering-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1956/1-awanui-harbour-board-empowering-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/local/1956/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b06ada0cbcee8d2b3caa52fd2fae7a9e3698656/1-awanui-harbour-board-empowering-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1956/1-awanui-harbour-board-empowering-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/local/1956/1/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e1010d1b78f330fddf2231d379f44f24dea2a9f/act/local/1956/1-awanui-harbour-board-empowering-act-1956.md) | first version |  |
+| 25 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d614131d793ddd9c1c068e612d836129d51708a6/act/local/1956/1-awanui-harbour-board-empowering-act-1956.md) | first version |  |

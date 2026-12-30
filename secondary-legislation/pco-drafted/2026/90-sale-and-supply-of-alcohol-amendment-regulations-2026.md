@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2da31f6bd07a65e3562794d4b84e657b0ad055d/secondary-legislation/pco-drafted/2026/90-sale-and-supply-of-alcohol-amendment-regulations-2026.md) | first version |  |
+| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04b082b9f0d4a9e3d8826b9ba42e5593f7d7f52a/secondary-legislation/pco-drafted/2026/90-sale-and-supply-of-alcohol-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2026: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63f562adc0d2dad99857f61c7fe51ee15735648f))
+- 28 May 2026: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b50c4baf794a8829a29e7fd821f47280d6aabf7))

@@ -1,6 +1,6 @@
 # Partition Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80d1a21ee73150a7ff06d87f08da00d6908c4b5c/6-partition-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/6-partition-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62a3b29f076709fd30f9aeded6826f871d28516f/6-partition-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/6-partition-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/6/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e98008f112e2164b790b18d2f903fcbac09783e/act/public/1870/6-partition-act-1870.md) | first version |  |
+| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1aa4fc233f5f9bd01eb0bafd9d6d7e2f0d66772/act/public/1870/6-partition-act-1870.md) | first version |  |

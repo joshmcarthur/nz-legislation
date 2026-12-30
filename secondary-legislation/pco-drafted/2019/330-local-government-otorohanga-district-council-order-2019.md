@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9b4b2fbd208e1fd4d42505bb3f47fd2bb4874fc/secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dd564106dcc4c793206696572d14b51ffb1a3d8/secondary-legislation/pco-drafted/2019/330-local-government-otorohanga-district-council-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 January 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cce05b90e04ba2be6ba018280e99b73dc0b4cec4))
+- 17 January 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b15fa64c6f3dccdb1a544eb1e443f25711ca97c))

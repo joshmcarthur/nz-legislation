@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550459552b367f7ba8dec5a74e1592c6f84b9fc5/act/local/1962/11-timaru-harbour-board-and-timaru-council-empowering-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/550459552b367f7ba8dec5a74e1592c6f84b9fc5) |  |
-| 26 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b81102f41152307dd4d16b825c13645a0b52796/act/local/1962/11-timaru-harbour-board-and-timaru-council-empowering-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c65351a4f132940612ea2a36264856bc8452453f..39dfc1c51365fcb7e5a056d174d4fff546912194) |
+| 27 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1b0362781fcb4df6cc6f3842baab8536ebcf582/act/local/1962/11-timaru-harbour-board-and-timaru-council-empowering-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1b0362781fcb4df6cc6f3842baab8536ebcf582) |  |
+| 26 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/635e2e0c8ad2e6a77b6d68b570f54c61ab354e07/act/local/1962/11-timaru-harbour-board-and-timaru-council-empowering-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f67ac9fdfaf6bd16be7b9f8efb7460b32a197d1..ad95a5893b03b32438c800587c7af54f656ec175) |

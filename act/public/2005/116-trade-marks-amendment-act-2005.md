@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b4c95da49637c71c99796284fdbdfdeca741123/act/public/2005/116-trade-marks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b4c95da49637c71c99796284fdbdfdeca741123) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7638d177583820130ff446bb7b686169d48d5d70/act/public/2005/116-trade-marks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a555699f0c86cb7f21dd40a75cf4080908daf5a..a5fa56c1f0d3d374586c95d3b000ec18092bcb2b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4667b5348bfc21bbaaac4e187b923e31a51aeb61/act/public/2005/116-trade-marks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4667b5348bfc21bbaaac4e187b923e31a51aeb61) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28eb67be5d309dd56ffa35098f3c154eaa6645c3/act/public/2005/116-trade-marks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20c2fa503d137f38727793e85d51950497b9a559..18a9b2569b073aafdbe373e972923d28f2e49740) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d3fdb84d592e8cebef1ccc44eeee302694ce6c3))
+- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1217d91d6cd3f37c30caa598a5de9d39af16c521))

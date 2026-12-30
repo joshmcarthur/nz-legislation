@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/234e005f7a31226e21fb32f07da5882360753678/act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/234e005f7a31226e21fb32f07da5882360753678) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00010c7d1d3ae0d5fff654d81bbf5e2e6887bae6/act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34692518da82126f4eb27b29ea2afdd63c4609f8..ca7f1736a2d5af8a37af599b850416cf9f1508db) |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/037b1384dfc60170cc61ef9f63cfabe7d741dbf7/act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/037b1384dfc60170cc61ef9f63cfabe7d741dbf7) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c9b4616064c78619dff1fa69c69e306ab78fb77/act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7cc83b4e09e5c66f62a6bf3d2b4f3d588e845d24..d33287af68aeb659dc15dc5ad4c50c975e450ea2) |

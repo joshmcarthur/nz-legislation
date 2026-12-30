@@ -1,6 +1,6 @@
 # Lands Clauses Consolidation Act 1863
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40d95fa2a7c2a0df78109a0a42029858d5a912a6/13-lands-clauses-consolidation-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/13-lands-clauses-consolidation-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e6bc6fa758db9bc62c5e4c9a1b6fc9e33c69be7/13-lands-clauses-consolidation-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/13-lands-clauses-consolidation-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/13/en/latest/) · [All legislation](../../../README.md)
 
 **1863 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/706e757d29a0b013246b4de2a688cc0f5627c941/act/public/1863/13-lands-clauses-consolidation-act-1863.md) | first version |  |
+| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43399e5f37ffa12d5ef0ec6810a2388b7c1fa5b5/act/public/1863/13-lands-clauses-consolidation-act-1863.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3108a0f6c28864fe54d74a1dbb6e97802627648d/secondary-legislation/pco-drafted/2010/13-double-taxation-relief-australia-order-2010.md) | first version |  |
+| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/288474045cdd85e880a0915bf1776ae9d13d466d/secondary-legislation/pco-drafted/2010/13-double-taxation-relief-australia-order-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 18 March 2010: [Double Taxation Relief (Australia) Order 1995](../../../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8545e42e5f5517d56c8044dd97ecf42e16bbeb0))
-- 30 June 2011: [Double Taxation Relief (Australia) Order 1995](../../../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62bfe4eab9f497a69a0930b41709c738abe0c48c))
-- 30 June 2011: [Double Taxation Relief (Australia) Amendment Order 2006](../../../secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c72b08f4034379335979ab19857e16584908a4d))
+- 18 March 2010: [Double Taxation Relief (Australia) Order 1995](../../../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8adf6f8653fbdb5f9f77ba6ad53b2e3a425bb4db))
+- 30 June 2011: [Double Taxation Relief (Australia) Order 1995](../../../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7055b567d6a349f52755a82dca2bc7ed61cb8281))
+- 30 June 2011: [Double Taxation Relief (Australia) Amendment Order 2006](../../../secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de193187e6cbb7357fa8728e6cf1a1aa0c0ab860))

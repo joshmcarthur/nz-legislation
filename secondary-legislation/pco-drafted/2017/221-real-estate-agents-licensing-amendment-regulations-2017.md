@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc10f399b25422ded7dddb650096806cdf114a04/secondary-legislation/pco-drafted/2017/221-real-estate-agents-licensing-amendment-regulations-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8f8dcb6920dd5bf41c221b4e08f44760f91ecaf/secondary-legislation/pco-drafted/2017/221-real-estate-agents-licensing-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 September 2017: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf90b31dd032ca1bf0dff1353a23e4634e126776))
+- 15 September 2017: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68807ce3fc01c4462489eb2868e3a1d82b7108b3))

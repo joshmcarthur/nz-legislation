@@ -1,6 +1,6 @@
 # New Zealand Colonial Bank of Issue Winding-Up Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/22f5e00d303dbbd38e8a58a0bc3a500bb6ef84f0/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5afea4360e9e68362827a65222b427c65ff4c2c0/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/13/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfffea8385428e08c154d85bc1cdea2c9be6b38f/act/public/1856/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) | first version |  |
+| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96ca194bd5d74627bf764bac9dad2a3e83a17057/act/public/1856/13-new-zealand-colonial-bank-of-issue-winding-up-act-1856.md) | first version |  |

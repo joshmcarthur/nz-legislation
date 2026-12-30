@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d028d00a9263bab7a532f7749fba23ebdcad5658/secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md) | first version |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/703a617c8fee14d3475040604d2edfac1e9acb5b/secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md) | first version |  |

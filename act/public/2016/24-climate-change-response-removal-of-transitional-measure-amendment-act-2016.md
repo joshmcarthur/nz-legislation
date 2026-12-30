@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a2ad0659881c5ddf9bf544c4e67efa77c8cc428/act/public/2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md) | first version |  |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b29e0ccebe09b84122b0720d62af9e26d364edf/act/public/2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2017: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5851e1313a328fc7b5dc09e92054101c4daacd6a))
-- 1 January 2019: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/641bdef656bf3139840a0a4ab46b9832f207807b))
+- 1 January 2017: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f432c2a5870c3081f7fa4cb3c318caa7283a8ee))
+- 1 January 2019: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c439ead6903c5ab8e1966faea7fc4d6a187d7c4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9dcaf2f56014fafa5ef7f10d7c591be727e1500/secondary-legislation/pco-drafted/2017/101-fire-and-emergency-new-zealand-fire-permits-regulations-2017.md) | first version |  |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51aa7c0d66753668a6b860534d920df0d25d3664/secondary-legislation/pco-drafted/2017/101-fire-and-emergency-new-zealand-fire-permits-regulations-2017.md) | first version |  |

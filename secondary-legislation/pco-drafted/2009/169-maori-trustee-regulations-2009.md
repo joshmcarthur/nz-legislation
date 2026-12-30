@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba528f58c730bf01fe11a673f829ba82a32ef9fa/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba528f58c730bf01fe11a673f829ba82a32ef9fa) |  |
-| 15 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e7c15fdb766a1d633c7360d5ec698eb7b1596f5/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3a356df5e84b22cd33b0f97c1aa1513743415aa..403bbbbb9ff22b73acad79e5dcca2c19bd37540a) |
+| 1 July 2013 | [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb9cd79499e4ed65045bae11421f0b3861183f28/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb9cd79499e4ed65045bae11421f0b3861183f28) |  |
+| 15 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07cfd814a9a49b466d69675ad1ca7416faba14fe/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54ccf9142ed6dfa3e93852b252310d78ae6f8a9e..293db225cad9f0b455990770f45530c98e8c8c0e) |
 
 ## What this law changed (1)
 
-- 1 July 2009: [Maori Trust Office Regulations 1954](../../../secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f249b8892742da299affebb9dbdcd881e552445))
+- 1 July 2009: [Maori Trust Office Regulations 1954](../../../secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa932dbabeccea49991d5cee2796e730b986c06e))

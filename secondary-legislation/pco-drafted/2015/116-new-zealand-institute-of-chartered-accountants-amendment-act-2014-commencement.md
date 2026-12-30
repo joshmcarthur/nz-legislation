@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ce53cd13750705502a2617d52080ae185dac57/secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8924f8fb5a215e72d285659f06852803527e1acf/secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | first version |  |

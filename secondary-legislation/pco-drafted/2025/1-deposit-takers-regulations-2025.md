@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dbf59ce19cb1b7377d9275c6c15bc778dffeee3/secondary-legislation/pco-drafted/2025/1-deposit-takers-regulations-2025.md) | first version |  |
+| 28 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c06daf07233ae8e20d79c354763d35860b470cb6/secondary-legislation/pco-drafted/2025/1-deposit-takers-regulations-2025.md) | first version |  |

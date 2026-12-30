@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc384c2f4eef498f5784d4a15061c309dd623011/secondary-legislation/pco-drafted/2012/347-kiwirail-holdings-limited-vesting-order-2012.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e76751be60769127dc997541aeb9c7d333edd43f/secondary-legislation/pco-drafted/2012/347-kiwirail-holdings-limited-vesting-order-2012.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fff8ae9f8e036ab82e8918ab0345604f80006257/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fff8ae9f8e036ab82e8918ab0345604f80006257) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35ba8a817f2479b567091523ccfa398c068ffedb/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f08fe7ac7612f6e7b22de2aba58c1bef3e777b03..0320345a6d75e382e7710a43ab1cb80cf31d8b78) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0660ee7a27c109e8f063ce6b07661b15519e4acd/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0660ee7a27c109e8f063ce6b07661b15519e4acd) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4cbaa5d2256402db5a2d19378dc51ef87606585/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a72dab8dabf6e939cd89d7958f738c4267356943..93b92e4260d92dde610dad7b2c5de4ad72c69812) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6999d3b9c495b29f6b4f0f12410b7bb84b1bcd73))
+- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3caff9025b4084ec90239a517ccbf34af602aa5))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9ba8fc0f76351a82ef749483a61802cd44e9677/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9ba8fc0f76351a82ef749483a61802cd44e9677) |  |
-| 4 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/434395e186ad42cac8eb1eabb8836eb01ed12e25/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0cbe6b81afc08e208951050a99bd9f9dd10868a..02e34ea4e65d07bf94c074a469f19c6c20802177) |
+| 5 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58d53969b217812b8273da0f5a5afcb760a7c225/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58d53969b217812b8273da0f5a5afcb760a7c225) |  |
+| 4 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3201b23dd0ee42655bae4f06d4e9f80234be75f/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07e2bce46103a0835c1da552ed2b3d4f9666130f..c9e7ba4cfa713ba21347d555cc9684dc2b6a0396) |

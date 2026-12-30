@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/605eb5966f568f418df8d3594fb9a0fa1e6b0d8c/act/public/2006/41-employment-relations-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/605eb5966f568f418df8d3594fb9a0fa1e6b0d8c) |  |
-| 13 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c0e731ec36c1fb2be51e8a69a3810bc2a2c0231/act/public/2006/41-employment-relations-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75a6357833e1d0efb364b202d7206a2fa63fdbd1..39c6a4601bb5ab20901386a4828e8e58ce3808c4) |
+| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6eb835ce386b6d22f1c0c1afa12b16d19125b1f/act/public/2006/41-employment-relations-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6eb835ce386b6d22f1c0c1afa12b16d19125b1f) |  |
+| 13 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cc2d453c4e573b94192cd9bee90b8168ccd1b7a/act/public/2006/41-employment-relations-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ee1e0b8afd667964824918a42dc335fcfc2a8dc..f3b55f97d804e9f3c6b9ddec3874a518ecc996f4) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27034cc203fbb047b40092150b9e666cb30fcef6))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0abc86a9b6e104d04dba131854bb560f806df63))

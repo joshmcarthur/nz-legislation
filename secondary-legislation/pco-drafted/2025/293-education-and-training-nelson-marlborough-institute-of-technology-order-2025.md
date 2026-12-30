@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be1178ce0044835582642e23774a66de3fa86000/secondary-legislation/pco-drafted/2025/293-education-and-training-nelson-marlborough-institute-of-technology-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54105dcd987aacd40b7e2badad2d13fa97624768/secondary-legislation/pco-drafted/2025/293-education-and-training-nelson-marlborough-institute-of-technology-order-2025.md) | first version |  |

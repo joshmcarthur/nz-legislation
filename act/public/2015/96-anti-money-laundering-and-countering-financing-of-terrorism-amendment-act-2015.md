@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e138f5ad83499b81e1141d5b7b82ce8bd9dc6d43/act/public/2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a87264f86938a33127e8759159a14dd89c6279a/act/public/2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ec7b8c4050b03e9c9619c478669e79ea9f48641))
+- 1 July 2017: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/462755c7d890db98f1565abd4fd9ff2989f3a695))

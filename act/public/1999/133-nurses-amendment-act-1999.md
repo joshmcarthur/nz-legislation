@@ -1,6 +1,6 @@
 # Nurses Amendment Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92122b7f953a4897af96eddbcd224243657cad9d/133-nurses-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/133-nurses-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/133/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb7871de8a7c5d8fd8ea7252dab8cdb0c7ab2bec/133-nurses-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/133-nurses-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/133/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 133** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8dd43a4ee41b260fa98f63608d66f4636862496/act/public/1999/133-nurses-amendment-act-1999.md) | first version |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/284d1feca4a7b44c8ab287201936c7892fa64d82/act/public/1999/133-nurses-amendment-act-1999.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/386a3492808381737376654ebdd9e6b5fbd16c2e))
+- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da038856be80ffb65e8e42b921b1c6e3eb271b48))

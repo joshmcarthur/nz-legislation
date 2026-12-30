@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409a62760ed85aeddaefdb158074ff269521b423/secondary-legislation/pco-drafted/2017/166-digital-instant-game-rules-2017.md) | first version |  |
+| 31 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097eb28863fc7308d982f42b32415bdcb36b501e/secondary-legislation/pco-drafted/2017/166-digital-instant-game-rules-2017.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e446b584a90cb804f1f2925ce92c298fa6fc6ca2/secondary-legislation/pco-drafted/2026/348-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) | first version |  |
+| 11 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1f605013c27611bf6609fced5fee4ad611ae683/secondary-legislation/pco-drafted/2026/348-financial-markets-conduct-property-schemescustody-of-assets-exemption-notice.md) | first version |  |

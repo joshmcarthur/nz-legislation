@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc36e505d0a0f7e0ec7e786d84b2793cab99507c/secondary-legislation/pco-drafted/2019/126-food-fees-and-charges-amendment-regulations-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a661448e3d8ae1913c2066bc4b9cdffd01ce922d/secondary-legislation/pco-drafted/2019/126-food-fees-and-charges-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee4de74de1806454ba0956bc88ffe5fee5da5e57))
+- 1 July 2019: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/801ca8247236cc4a29404af2fab8466bbabb4096))

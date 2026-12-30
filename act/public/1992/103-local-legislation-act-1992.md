@@ -8,16 +8,16 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7d1db621d611b7f92f7cf3ec79a2d2baef08080/act/public/1992/103-local-legislation-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7d1db621d611b7f92f7cf3ec79a2d2baef08080) |  |
-| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae47daed0e31b8e53b598df11450dc4af2f0f9ee/act/public/1992/103-local-legislation-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4448e1f501ea6331d391d9e00d1fefce404c380d..71af48a2d2e788b378b33b153e848d7b33da6ce1) |
+| 19 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a914b966e2fbffb890bca0660af2075b57a3d9dc/act/public/1992/103-local-legislation-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a914b966e2fbffb890bca0660af2075b57a3d9dc) |  |
+| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f56983db01bc06d4f06c23c569ff279d755e9a8/act/public/1992/103-local-legislation-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2fbc4bc57f9a68730b5b29d2eb2969403ac896a7..4d5a11f41677411e7b82eef77a9bb507c6cb286a) |
 
 ## What this law changed (8)
 
-- 18 November 1992: [Reserves and other Lands Disposal Act 1946](../../../act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b3834d7091ecfe0697f218cde8ff46ab0e7d4d1))
-- 18 November 1992: [Local Legislation Act 1962](../../../act/public/1962/117-local-legislation-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f7d2fd3a70d88b6575b877bb7d62f3ba58c81af))
-- 18 November 1992: [Auckland City Borrowing Act 1899](../../../act/local/1899/17-auckland-city-borrowing-act-1899.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cbafc8d4421011e84b5d92ab6f60f1419507811))
-- 20 May 1999: [Local Legislation Act 1963](../../../act/public/1963/138-local-legislation-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2bebdd85efa1846d475156890ff7a627b3bf78ee))
-- 1 July 2001: [Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987](../../../act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69066b52538afb8fcfbc330b6ab69a405b5ebd4c))
-- 1 July 2003: [Local Legislation Act 1955](../../../act/public/1955/86-local-legislation-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/467a873cd842df422a300f8c8ba1684258da590f))
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1913](../../../act/public/1913/67-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/658075bb33c1eb300d3517c5ef67d55ec7e5bef5))
-- 3 September 2007: [Local Legislation Act 1927](../../../act/public/1927/58-local-legislation-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3752bd78d5ec6b8c43c6e33efeb282c0a94fbe26))
+- 18 November 1992: [Reserves and other Lands Disposal Act 1946](../../../act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbbf063b6f0b72605517cb4a68346692cba37268))
+- 18 November 1992: [Local Legislation Act 1962](../../../act/public/1962/117-local-legislation-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/331095ccba53386cee21e8c032edc4dfd4966cc3))
+- 18 November 1992: [Auckland City Borrowing Act 1899](../../../act/local/1899/17-auckland-city-borrowing-act-1899.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6e7251c1272f9350d186d5efd8ad59d1ea67505))
+- 20 May 1999: [Local Legislation Act 1963](../../../act/public/1963/138-local-legislation-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27b0731664462f9cfc8b1e3834ce2ab183e5b471))
+- 1 July 2001: [Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987](../../../act/local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/082e9c7e04bd68c5f05ff547a246effc397b3827))
+- 1 July 2003: [Local Legislation Act 1955](../../../act/public/1955/86-local-legislation-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4c5f8aa31472e4c51f6101e2b06e30d412fbaad))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1913](../../../act/public/1913/67-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db7e6ff321e074a559e4cb9608109c179677a684))
+- 3 September 2007: [Local Legislation Act 1927](../../../act/public/1927/58-local-legislation-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8846a1845bb65b3a4365761d8f41aa4b96c4314c))

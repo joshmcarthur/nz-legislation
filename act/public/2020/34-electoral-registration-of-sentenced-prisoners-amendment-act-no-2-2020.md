@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea28d1e62e632e9235538026c200ed3681df1370/act/public/2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md) | first version |  |
+| 1 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51479bc46dc022a3d9e2da5f685b49cbea016ff8/act/public/2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 July 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46497a173e656054502bf6fd7e3a60910b6e82bb))
+- 2 July 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f287b25b993edfce26fbeb9f6c4e79efb8dec1b0))

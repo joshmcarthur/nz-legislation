@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc4e0a39abddc3da4150f929eaffb964382eb7b0/secondary-legislation/pco-drafted/2006/181-court-of-appeal-civil-amendment-rules-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c96f2577098c7fd108302fe0150ba5201ba2b739/secondary-legislation/pco-drafted/2006/181-court-of-appeal-civil-amendment-rules-2006.md) | first version |  |

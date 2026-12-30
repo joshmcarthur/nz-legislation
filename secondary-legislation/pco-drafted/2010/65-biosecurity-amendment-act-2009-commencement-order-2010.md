@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d58f3da386959bf844ddc111380fa3a83b9327db/secondary-legislation/pco-drafted/2010/65-biosecurity-amendment-act-2009-commencement-order-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97f8ffd4900eb100063cccbf4368ce0edb4683af/secondary-legislation/pco-drafted/2010/65-biosecurity-amendment-act-2009-commencement-order-2010.md) | first version |  |

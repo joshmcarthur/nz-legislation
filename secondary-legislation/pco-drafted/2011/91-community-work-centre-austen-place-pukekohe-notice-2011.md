@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9378a4e4253bbfef28c45a24613c807cd124b9d4/secondary-legislation/pco-drafted/2011/91-community-work-centre-austen-place-pukekohe-notice-2011.md) | first version |  |
+| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3b27a7efb48107b6bfca250eee6be1ed2956fdc/secondary-legislation/pco-drafted/2011/91-community-work-centre-austen-place-pukekohe-notice-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 April 2011: [Community Work Centre (Roulston Street (Pukekohe)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/400-community-work-centre-roulston-street-pukekohe-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebae9e1b5b8bf4d5beb65db66849e80d956eaf23))
+- 15 April 2011: [Community Work Centre (Roulston Street (Pukekohe)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/400-community-work-centre-roulston-street-pukekohe-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93df6df18072546e62b3e7d509cb36bf9377ca74))

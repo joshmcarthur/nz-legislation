@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2aa695d89abd600726e402c57189568010ebfbc/secondary-legislation/pco-drafted/1990/255-finance-act-no-2-approved-unit-trust-order-1990.md) | first version |  |
+| 28 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f48e9e5ba75f7b6f7a8c89d4f3a186c0c98c5a68/secondary-legislation/pco-drafted/1990/255-finance-act-no-2-approved-unit-trust-order-1990.md) | first version |  |

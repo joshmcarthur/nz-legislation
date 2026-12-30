@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad48439e50f123ba7ca8ab5ac47ff33f10122abc/secondary-legislation/pco-drafted/2013/316-double-tax-agreements-japan-order-2013.md) | first version |  |
+| 12 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3e6058babe9ac341cc916b8279058f10ecfead9/secondary-legislation/pco-drafted/2013/316-double-tax-agreements-japan-order-2013.md) | first version |  |

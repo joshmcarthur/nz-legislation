@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09ef5842805b9dabec68fe07e119c351f47679f4/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09ef5842805b9dabec68fe07e119c351f47679f4) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/473f7d3e3385de963a117435a026099be1588f0b/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/837487f41cbdbaf7ffbb78c0b818f250fae1e359..226d6efe2ade6e1041af379f8be50dde91fc3846) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4327ee47124db24177a04df7891f3ab2834b0bf/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4327ee47124db24177a04df7891f3ab2834b0bf) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/747088157b899aac96239e626dcdfc089f9c14e3/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b4e48f6c85514110921686ddf3739624e720fea..2a1398d395dc026aa540d866129c9d05786304f1) |

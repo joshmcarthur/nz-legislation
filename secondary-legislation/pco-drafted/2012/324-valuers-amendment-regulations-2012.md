@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f4d7e02a05d3e4b67bb515a2fab966e66be9fae/secondary-legislation/pco-drafted/2012/324-valuers-amendment-regulations-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edc082d851c698008349ca67eba1433354b6fee0/secondary-legislation/pco-drafted/2012/324-valuers-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2013: [Valuers Regulations 1949](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c46256a2a705aaec74d5b78bb1c5545311a6c3e))
+- 1 January 2013: [Valuers Regulations 1949](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27c08da3a2c82467c77c5ed1c05b9e3b30f1f0c3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b442bc949b3986580d891a38e39f4e40e102d01e/secondary-legislation/pco-drafted/2007/185-new-zealand-daylight-time-order-2007.md) | first version |  |
+| 6 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d27f1cb7728e54f2b5485e789e08d9b81cf507d8/secondary-legislation/pco-drafted/2007/185-new-zealand-daylight-time-order-2007.md) | first version |  |

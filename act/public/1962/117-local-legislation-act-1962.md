@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1992 | [Local Legislation Act 1992](../../../act/public/1992/103-local-legislation-act-1992.md)<br>[Local Legislation Act 1964](../../../act/public/1964/117-local-legislation-act-1964.md)<br>[North Shore Drainage Act 1963](../../../act/local/1963/15-north-shore-drainage-act-1963.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f7d2fd3a70d88b6575b877bb7d62f3ba58c81af/act/public/1962/117-local-legislation-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f7d2fd3a70d88b6575b877bb7d62f3ba58c81af) |  |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7e989bcd6e68bc6feaa1ca3ae35798dd1230c22/act/public/1962/117-local-legislation-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96d2452212aed7dcf9a50a9bd4df670bd1902526..366bfb4484f1ef34cbc276016c874e6e42f39036) |
+| 18 November 1992 | [Local Legislation Act 1992](../../../act/public/1992/103-local-legislation-act-1992.md)<br>[Local Legislation Act 1964](../../../act/public/1964/117-local-legislation-act-1964.md)<br>[North Shore Drainage Act 1963](../../../act/local/1963/15-north-shore-drainage-act-1963.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/331095ccba53386cee21e8c032edc4dfd4966cc3/act/public/1962/117-local-legislation-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/331095ccba53386cee21e8c032edc4dfd4966cc3) |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54198590b0f773f96f749111947aeef446c74c1a/act/public/1962/117-local-legislation-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/351b6369f11d155f90cfd2cdeae99f8b40eb1b1c..6b80ba76b0e5a22a04466f0762f520cc0ff19cd0) |
 
 ## What this law changed (2)
 
-- 1 July 2003: [Local Legislation Act 1960](../../../act/public/1960/107-local-legislation-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c98d6d49f242b10feb8627dd801879414f1e603d))
-- 3 September 2007: [Local Legislation Act 1961](../../../act/public/1961/127-local-legislation-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f8c31f7cc9bb41cfb6589fe55bb1467de7b85d7))
+- 1 July 2003: [Local Legislation Act 1960](../../../act/public/1960/107-local-legislation-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89028e3e511d6aefa7184fbb7d7a92d463839c77))
+- 3 September 2007: [Local Legislation Act 1961](../../../act/public/1961/127-local-legislation-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29592acc9b448a1c70e3e394bb32355f24a34aa5))

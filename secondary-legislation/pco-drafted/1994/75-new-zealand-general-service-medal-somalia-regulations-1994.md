@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f75daf810f9a6b2cbcc1523e74a1471d3219d7b1/secondary-legislation/pco-drafted/1994/75-new-zealand-general-service-medal-somalia-regulations-1994.md) | first version |  |
+| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a69cd811dd8d8de8ca3e2fc0cd93fca5ce633d8/secondary-legislation/pco-drafted/1994/75-new-zealand-general-service-medal-somalia-regulations-1994.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/441586ca49f8356d19fe9ec2b1511ac8b2ce0e81/secondary-legislation/pco-drafted/1996/238-resource-management-exemption-regulations-1996.md) | first version |  |
+| 30 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09c9afb9c106a3e0774c2e8cdbc74cfce2894690/secondary-legislation/pco-drafted/1996/238-resource-management-exemption-regulations-1996.md) | first version |  |

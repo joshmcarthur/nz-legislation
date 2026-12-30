@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9e2ff861ca11ae83aadba37b301e5ab333c0f9b/act/public/2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md) | first version |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e87d7ca8502f23030d32eb9a6b9fd59a4481fe7/act/public/2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Returning Offenders (Management and Information) Act 2015](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35f0a8e94579b80a5189e933afa1afbf4694e475))
+- 15 May 2017: [Returning Offenders (Management and Information) Act 2015](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33291671141d63ae01fd2e52bd35259a135d59f4))

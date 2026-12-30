@@ -1,6 +1,6 @@
 # Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4e77090c11332f228c7aec6af44e731c923a6b4/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73f5da67ae13c7dc96ba4f0557c4ebda9002ccd5/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/47/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/47** · Ended on 4 December 2021. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4e77090c11332f228c7aec6af44e731c923a6b4/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2854dbb88d8720952b0149f644b3dbc5d7207d08) |  |
-| 18 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2ba51f5544911124bf5d0b810827c2139fc5343/secondary-legislation/pco-drafted/2021/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a9c3cf8d70cfec4f37c73b1c64164dbe80884c3..c4e77090c11332f228c7aec6af44e731c923a6b4) |
+| 4 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73f5da67ae13c7dc96ba4f0557c4ebda9002ccd5/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/152fad846d498d253db440d153536473547fef65) |  |
+| 18 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3505740e636438714151f31c60684630437d5100/secondary-legislation/pco-drafted/2021/47-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/613ab49daf34800aa82b1ed706e705110a5d715b..73f5da67ae13c7dc96ba4f0557c4ebda9002ccd5) |

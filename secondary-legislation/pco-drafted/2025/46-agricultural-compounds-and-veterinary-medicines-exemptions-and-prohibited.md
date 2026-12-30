@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1deb72f6ebb77377be8b6c7bd659b92d0cc69c4/secondary-legislation/pco-drafted/2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1ab2791f253d74fdea473d3d8163d56ca0223a2/secondary-legislation/pco-drafted/2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 March 2025: [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ce1102b0080ee44a9e7aecb7df5bfce9c018668))
+- 14 March 2025: [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c1c3b59ab1f214065871a4a412710bbfb08ccc3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ca72158f8b88a64268b6a446175ab6e80eb7389/act/imperial/1861/101-statute-law-revision-act-1861.md) | first version |  |
+| 24 December 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b61687efc9a06e11fe6b49f3e29f9ecdee00f56/act/imperial/1861/101-statute-law-revision-act-1861.md) | first version |  |

@@ -1,6 +1,6 @@
 # Construction Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/532aa49fcae2a4e98d9e4f7933c5404320c6f184/90-construction-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/90-construction-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0379a3eb0960825ff131ffa0e76c129978299fa9/90-construction-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/90-construction-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/90/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a3d234b5e3508fe60d0eeae5003f2944cb629db/act/public/1978/90-construction-amendment-act-1978.md) | first version |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e12780cb8586c38d00743fdf9961eca9fd815679/act/public/1978/90-construction-amendment-act-1978.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f011d442e7b3ea17078175f5466f3e12fcec549/secondary-legislation/pco-drafted/2013/486-new-zealand-police-meritorious-service-medal-regulations-2013.md) | first version |  |
+| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63dbb11686a3f36ae0014bb9307b103a75617cf1/secondary-legislation/pco-drafted/2013/486-new-zealand-police-meritorious-service-medal-regulations-2013.md) | first version |  |

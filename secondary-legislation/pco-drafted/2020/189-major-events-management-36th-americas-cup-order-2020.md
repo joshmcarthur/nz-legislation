@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbaf20f3e85fe320c2e2c8b34c7871aa0d6f6805/secondary-legislation/pco-drafted/2020/189-major-events-management-36th-americas-cup-order-2020.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f4bb84b0d3ca0a30a92c1e818db8047b36b04d8/secondary-legislation/pco-drafted/2020/189-major-events-management-36th-americas-cup-order-2020.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 December 1971 | [Auckland Improvement Trust Act 1971](../../../act/local/1971/9-auckland-improvement-trust-act-1971.md)<br>[Urban Renewal and Housing Improvement Amendment Act 1969](../../../act/public/1969/134-urban-renewal-and-housing-improvement-amendment-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c023ab31f4d0ffe02dc5418f7d893fe30968daa2/act/public/1967/148-local-legislation-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c023ab31f4d0ffe02dc5418f7d893fe30968daa2) |  |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/386bde72bee9cfbef276db343c6f95a3e87cabe4/act/public/1967/148-local-legislation-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e48719083f1d1180e1c4b9e2dbe2e543b1a1a214..b3303fc725896c20fcb58d00bf4c43b4bf2a1bc2) |
+| 31 December 1971 | [Auckland Improvement Trust Act 1971](../../../act/local/1971/9-auckland-improvement-trust-act-1971.md)<br>[Urban Renewal and Housing Improvement Amendment Act 1969](../../../act/public/1969/134-urban-renewal-and-housing-improvement-amendment-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/077330e171ca7e9e8f8fa72b28cc30d8e33d8866/act/public/1967/148-local-legislation-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/077330e171ca7e9e8f8fa72b28cc30d8e33d8866) |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ccd008f23017881facafc280873ed839ba095f8/act/public/1967/148-local-legislation-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca14bbac52e4569e9e67396d4bf6000a127178d1..50544ca46b80b400f41d29aeaa2367378fc74a8b) |
 
 ## What this law changed (1)
 
-- 1 March 1988: [Local Legislation Act 1965](../../../act/public/1965/122-local-legislation-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83e5972bdce5d694a00d3b7a9f1c21869ccab6d1))
+- 1 March 1988: [Local Legislation Act 1965](../../../act/public/1965/122-local-legislation-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ae560c68b4b01d961e8feeac7324fbf1def66c8))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b48ba705d4ce0973b3e6975af41cb168cb60712d/secondary-legislation/pco-drafted/1998/350-biosecurity-forms-amendment-regulations-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f90b841514021542f5c320efd36c6af2b13ffece/secondary-legislation/pco-drafted/1998/350-biosecurity-forms-amendment-regulations-1998.md) | first version |  |

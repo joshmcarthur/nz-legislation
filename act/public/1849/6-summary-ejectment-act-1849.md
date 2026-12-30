@@ -1,6 +1,6 @@
 # Summary Ejectment Act 1849
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/930e83f2631d7e9d0aaf2688bd729b9a97db56b2/6-summary-ejectment-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/6-summary-ejectment-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd9d4e2201c3e608f4d8ad0be4b538b19f55774d/6-summary-ejectment-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/6-summary-ejectment-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/6/en/latest/) · [All legislation](../../../README.md)
 
 **1849 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99db6a0ea12297a5b4c2eb63c349de58ec891c50/act/public/1849/6-summary-ejectment-act-1849.md) | first version |  |
+| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3ddb6e3ef6dfd9666a9f36aad61cefb1bb1438c/act/public/1849/6-summary-ejectment-act-1849.md) | first version |  |

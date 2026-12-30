@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/329a773661631c5d895bb1634f7eb5bcf3576722/act/public/2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md) | first version |  |
+| 25 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a817daf5224ca520aabf248e38b3c8d9c00fc65/act/public/2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2016: [Geographical Indications Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f96675481d58056a9cef89ff0d4f528b63484d5))
+- 26 November 2016: [Geographical Indications Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd45d6e1af5ee7346409df26989f1a9adf592cbc))

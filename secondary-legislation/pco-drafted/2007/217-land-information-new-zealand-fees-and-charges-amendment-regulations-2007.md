@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee6b38a83d42eab8a2e6e1b21cd5d0ccef91bfb/secondary-legislation/pco-drafted/2007/217-land-information-new-zealand-fees-and-charges-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37f7704e5354e8b3e8069611ef28891e08732788/secondary-legislation/pco-drafted/2007/217-land-information-new-zealand-fees-and-charges-amendment-regulations-2007.md) | first version |  |

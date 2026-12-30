@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fda2d736c812e0e469bd639222c0ac716163b898/secondary-legislation/pco-drafted/2010/353-financial-transactions-reporting-prescribed-amount-regulations-2010.md) | first version |  |
+| 4 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1b32460d5edaddc4c99f8a99dee1851b85ae5bd/secondary-legislation/pco-drafted/2010/353-financial-transactions-reporting-prescribed-amount-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2010: [Financial Transactions Reporting (Prescribed Amount) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4835c479969f6433376f1921c5f0833eb578fb1c))
+- 16 October 2010: [Financial Transactions Reporting (Prescribed Amount) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/185-financial-transactions-reporting-prescribed-amount-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c55af1e6b21ebd3abe0e4ef96abf98bc5dafe5eb))

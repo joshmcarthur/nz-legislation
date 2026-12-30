@@ -1,6 +1,6 @@
 # Juries Act Amendment Act 1878
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45d9dc09f17a216189e721281dbd4508e5d620ae/20-juries-act-amendment-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1878/20-juries-act-amendment-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/public/1878/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84fececd116c33362d61e89f84c5c1b9bbb46d94/20-juries-act-amendment-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1878/20-juries-act-amendment-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/public/1878/20/en/latest/) · [All legislation](../../../README.md)
 
 **1878 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87a8e8114552048e3fc8ac2ae121cd6646825e38/act/public/1878/20-juries-act-amendment-act-1878.md) | first version |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19721a736abeec61a1e21e82f96b4845ec780fdb/act/public/1878/20-juries-act-amendment-act-1878.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f713ef288168179b68ebeb1fd0513e8c63112a6/secondary-legislation/pco-drafted/1960/96-maori-housing-regulations-1960.md) | first version |  |
+| 28 November 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be575442e0a8f90b9ec21e4fdb33ba58d3c61db9/secondary-legislation/pco-drafted/1960/96-maori-housing-regulations-1960.md) | first version |  |

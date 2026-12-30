@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85386227ff55b388cb26ed663a9b2bbbaa9dc79e/secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md) | first version |  |
+| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eadf8c04722f27d17a5031707c1dcea20f8a3c18/secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc95864cff3042a7c115e77928caeead5827d276))
+- 1 July 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/603458161c45d8cdd3b8b7767e8077c931159262))

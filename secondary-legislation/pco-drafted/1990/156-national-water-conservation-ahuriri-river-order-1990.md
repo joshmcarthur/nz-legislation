@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5e0abd4ebefb681bec4cd081d4678dd355df1e8/secondary-legislation/pco-drafted/1990/156-national-water-conservation-ahuriri-river-order-1990.md) | first version |  |
+| 6 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c9c8b3ef87b594a830e97ffa3361edf3a122cb8/secondary-legislation/pco-drafted/1990/156-national-water-conservation-ahuriri-river-order-1990.md) | first version |  |

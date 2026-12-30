@@ -1,6 +1,6 @@
 # Mining Act Amendment Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6e0a7cefc1d4b94a7e5e2d8f299e8b75ca1cac4/51-mining-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/51-mining-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/64a8e5b376d20773795eb8d2cd7e2d5c7547d9d4/51-mining-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/51-mining-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/51/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/480762524ff1d2785dbd03972832c5daeb5cd2c3/act/public/1896/51-mining-act-amendment-act-1896.md) | first version |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60e211025c02aa7746a83c488f438ea07de276b7/act/public/1896/51-mining-act-amendment-act-1896.md) | first version |  |

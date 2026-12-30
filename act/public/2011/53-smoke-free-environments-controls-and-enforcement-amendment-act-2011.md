@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d63af97620511c2ed1ae790f353f6b2be68ca5d1/act/public/2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md) | first version |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96d62eaca94d1aae03d476c00d2f040ab70ed0ac/act/public/2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (4)
 
-- 23 July 2011: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f53cde170294441588b7198f995358b4d8f1376))
-- 23 July 2012: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c86e29dcf16ba10f35be6af693755a594c4b245f))
-- 23 July 2012: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c86e29dcf16ba10f35be6af693755a594c4b245f))
-- 23 July 2012: [Smoke-free Environments Regulations 2007](../../../secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d865b4cc8e40e9344bfa41ad94db9aa3826f67cb))
+- 23 July 2011: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08caca51a4f9e36d32215f51e56cebd663d4188c))
+- 23 July 2012: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/147abd9972a3ced49a278c41435e199446ae86b0))
+- 23 July 2012: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/147abd9972a3ced49a278c41435e199446ae86b0))
+- 23 July 2012: [Smoke-free Environments Regulations 2007](../../../secondary-legislation/pco-drafted/2007/39-smoke-free-environments-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da40eb3be6ccb1b03a4c1792bb095c38c0cdaff8))

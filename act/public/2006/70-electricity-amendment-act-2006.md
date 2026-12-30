@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/706d058673d1866d6f43a092bb411f6805979e2f/act/public/2006/70-electricity-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/706d058673d1866d6f43a092bb411f6805979e2f) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7da9a82b50a3b2f6144e250784c49bbf513bd504/act/public/2006/70-electricity-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7da9a82b50a3b2f6144e250784c49bbf513bd504) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7e696ddf361f070ac1aa363e5bf148066a5c4141..339ea5276fa19e95ddc1e5947b2f4b20c6fbf12a) |
-| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d865377144aac822ebbb5938b943df0b9a16b31/act/public/2006/70-electricity-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54a4355e68847b04b1d387d2da2344c409cb89d8..339ea5276fa19e95ddc1e5947b2f4b20c6fbf12a) |
+| 1 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd441d51a3423de8cb1b40c98378b4b84b725c1f/act/public/2006/70-electricity-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd441d51a3423de8cb1b40c98378b4b84b725c1f) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6603b4c9f239625035a08e78ea947806e40f7245/act/public/2006/70-electricity-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6603b4c9f239625035a08e78ea947806e40f7245) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d3c4f754dc972fcd608ff5fdda04bf4ffc8ca93..21716e2cee022f74a4a358d34a3edefb5f5959e5) |
+| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4838aa099997a0e4fa2ba9328ef8cf5049d8a309/act/public/2006/70-electricity-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92e435c125c723b2b84b4b6adc5cdca6dd0bc3bf..21716e2cee022f74a4a358d34a3edefb5f5959e5) |
 
 ## What this law changed (4)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2e240bc8b25bc57510f5b4ccb0b1e55625d0db))
-- 1 April 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ead213cee1a4620592b3f2b06affb036db9eb13))
-- 1 April 2010: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/734aee31749c4735131f4228ed9804627144f5e3))
-- 1 April 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7565c790d551b5f798716cafa542bc13056d1529))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c9ee3f6e52a54364bd0a089e4821e6d08b98df))
+- 1 April 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1afb8b4f417dd21f8f48f6e8aad19b372bb9b0f5))
+- 1 April 2010: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/009f145210cd2e3e86353dbaa9dcc17e993d8d5a))
+- 1 April 2010: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67e70820b36ad774fef77d00060822ed21e8b2ef))

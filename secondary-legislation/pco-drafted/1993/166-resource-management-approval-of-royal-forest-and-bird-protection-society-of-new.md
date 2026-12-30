@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097a38d4b8a20a9959a6cb8e82257603dd3e60eb/secondary-legislation/pco-drafted/1993/166-resource-management-approval-of-royal-forest-and-bird-protection-society-of-new.md) | first version |  |
+| 11 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6feb9b3601f164db6de80ceeecd3f221fc73a9c4/secondary-legislation/pco-drafted/1993/166-resource-management-approval-of-royal-forest-and-bird-protection-society-of-new.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99c928d02838282bed0c18078cd619697a8e3317/secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41def398b6edf0a68144570e7335ed858a7abae0/secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e06399fcf9fd362e647f0a893119710088c3b03))
+- 1 December 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c0e2825d0a4817946e26e846151cce16803eee0))

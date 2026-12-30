@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f575282e72d33a24398075d5a039f471e6a78e90/secondary-legislation/pco-drafted/2014/22-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-amendment-notice.md) | first version |  |
+| 5 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edee54eec614123278d35f343db69d7733de1e27/secondary-legislation/pco-drafted/2014/22-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-amendment-notice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 March 2014: [Misuse of Drugs (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/174-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5958f4fd2f16798a01525bd62581c0d1f16f254f))
+- 20 March 2014: [Misuse of Drugs (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/174-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62651c6d0a8f11be9b932c422b8442f59528db25))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9a41cb8e3d5225c9888cafdd82bdc35af5bc68d/secondary-legislation/pco-drafted/2021/83-personal-property-securities-amendment-act-2011-commencement-order-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45a69f2179e2b975b2939234d752f238c5dbdd7e/secondary-legislation/pco-drafted/2021/83-personal-property-securities-amendment-act-2011-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [Personal Property Securities Amendment Act 2011](../../../act/public/2011/42-personal-property-securities-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93ad8cd39a054fef031f605dd648206a066ed711))
+- 20 May 2021: [Personal Property Securities Amendment Act 2011](../../../act/public/2011/42-personal-property-securities-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4534fd55de0915f133ab08e6559f86c411d203dc))

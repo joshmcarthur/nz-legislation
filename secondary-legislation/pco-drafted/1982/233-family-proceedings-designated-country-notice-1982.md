@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cae2e3cb7f5f60c218b5a2711be94b4badf382f/secondary-legislation/pco-drafted/1982/233-family-proceedings-designated-country-notice-1982.md) | first version |  |
+| 29 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3925b79c1062826a3fef3caf5cd220edeee6d1d1/secondary-legislation/pco-drafted/1982/233-family-proceedings-designated-country-notice-1982.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01ec3cab545b98d575c7cc6e546e592ec7d1c931/secondary-legislation/pco-drafted/2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | first version |  |
+| 16 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d05924f17b34be408044cd5906dc7492191fc7ab/secondary-legislation/pco-drafted/2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 April 2024: [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2023](../../../secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3781a41877d80a8afecc05b3f37a4ed07adc6d61))
+- 18 April 2024: [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2023](../../../secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cf4a3cb11d49fd5b80e71715578d6a1b158013a))

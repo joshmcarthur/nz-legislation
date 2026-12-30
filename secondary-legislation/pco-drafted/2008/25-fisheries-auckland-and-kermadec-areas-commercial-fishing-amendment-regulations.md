@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a85b374ecbbd5e2476d0f78255ffab718cb9b16/secondary-legislation/pco-drafted/2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md) | first version |  |
+| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c59eb816c1e2b14a5ab06d9dcb4fca08ede51e/secondary-legislation/pco-drafted/2008/25-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f1ad04967afa2a24ebeaba302d504ea46aed0f1))
+- 1 April 2008: [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dddd66ad349f0824886d2327298670b03db39e4e))

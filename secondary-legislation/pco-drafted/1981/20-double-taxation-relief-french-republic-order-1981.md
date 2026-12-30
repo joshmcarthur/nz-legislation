@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e96fc3da89ebea619b9739511b8b05c4c49e53b/secondary-legislation/pco-drafted/1981/20-double-taxation-relief-french-republic-order-1981.md) | first version |  |
+| 13 February 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26a73c38affcde8ae51d1c29850dff7deb732540/secondary-legislation/pco-drafted/1981/20-double-taxation-relief-french-republic-order-1981.md) | first version |  |

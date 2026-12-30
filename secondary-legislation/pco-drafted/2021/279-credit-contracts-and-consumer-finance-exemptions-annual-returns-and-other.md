@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ea87e8ee1e79c24d72b3fd0afbb2b9db3a74ffa/secondary-legislation/pco-drafted/2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17532989554ec7121ef4080c4b029152b4d00dc0/secondary-legislation/pco-drafted/2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b80b95b9e59a396b42fa681c93a3e5daa8c48319))
-- 1 December 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/268a20ea39d21683fabee1f9ebc3e239487d4e2c))
+- 1 October 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/670e0e66e5a880682246a9a0193c80d71b0ebb18))
+- 1 December 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4ade109e9c32a8d5ffa2f707683a81f8a2bdfdd))

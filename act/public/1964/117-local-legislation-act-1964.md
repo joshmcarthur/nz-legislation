@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 1991 | [Local Legislation Act 1965](../../../act/public/1965/122-local-legislation-act-1965.md)<br>Auckland Improvement Trust 1971<br>[Local Legislation Act 1972](../../../act/public/1972/38-local-legislation-act-1972.md)<br>[Selwyn Plantation Board Amendment Act 1991](../../../act/public/1991/53-selwyn-plantation-board-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/095bd8c6256ac9f728da6e6d3d0f3ac055e5253b/act/public/1964/117-local-legislation-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/095bd8c6256ac9f728da6e6d3d0f3ac055e5253b) |  |
-| 27 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b65c025e697db9e45219004dd90fe393dadd3b6/act/public/1964/117-local-legislation-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/813960225399540016e39c573c9e300adbc91fa6..12148521ed60867785ced05b835659a16bdb0ab0) |
+| 28 June 1991 | [Local Legislation Act 1965](../../../act/public/1965/122-local-legislation-act-1965.md)<br>Auckland Improvement Trust 1971<br>[Local Legislation Act 1972](../../../act/public/1972/38-local-legislation-act-1972.md)<br>[Selwyn Plantation Board Amendment Act 1991](../../../act/public/1991/53-selwyn-plantation-board-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc514d7fe50e89697b6bfa9a00c1123286ead601/act/public/1964/117-local-legislation-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc514d7fe50e89697b6bfa9a00c1123286ead601) |  |
+| 27 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79cc3ff2cf7304e4c3c56db392acd6a8e7e3e053/act/public/1964/117-local-legislation-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcb343b19b71bec17fe90da766ab35e377fd6584..46c9a667f154b822fe4746ce02e7ca431ae43a43) |
 
 ## What this law changed (1)
 
-- 18 November 1992: [Local Legislation Act 1962](../../../act/public/1962/117-local-legislation-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f7d2fd3a70d88b6575b877bb7d62f3ba58c81af))
+- 18 November 1992: [Local Legislation Act 1962](../../../act/public/1962/117-local-legislation-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/331095ccba53386cee21e8c032edc4dfd4966cc3))

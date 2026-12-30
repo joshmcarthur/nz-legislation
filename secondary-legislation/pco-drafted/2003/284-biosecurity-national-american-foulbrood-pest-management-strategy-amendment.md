@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d97100a66419aa7875f22ff83ab15df0429fc283/secondary-legislation/pco-drafted/2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/776a638e365d15b9a0f281fcf7cda3e8831463de/secondary-legislation/pco-drafted/2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md) | first version |  |

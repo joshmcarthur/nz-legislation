@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac72571a261970d1fc23e23111f5d56e7b4d18f8/act/public/2022/52-screen-industry-workers-act-2022.md) | first version |  |
+| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44934e96b67739b4f2ace4a0c37bbb2340a00ded/act/public/2022/52-screen-industry-workers-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2022: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b04cd158ba8eb8e9945d79a1b57b02306eaa01f7))
+- 30 December 2022: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/208e4d50cacacaeb21ab03a24b40a02367743f21))

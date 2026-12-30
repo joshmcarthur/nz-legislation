@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5cc20e311da1a6ba20ac9b0b57b11ccd21ec935/secondary-legislation/pco-drafted/2016/293-evidence-amendment-act-2016-commencement-order-2016.md) | first version |  |
+| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550938e575b155cd3ece9943a12a29b9e1050a07/secondary-legislation/pco-drafted/2016/293-evidence-amendment-act-2016-commencement-order-2016.md) | first version |  |

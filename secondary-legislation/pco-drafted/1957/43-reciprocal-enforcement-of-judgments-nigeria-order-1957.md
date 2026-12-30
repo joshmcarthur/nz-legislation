@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7697437c257003fdb36a0aedd1a0baed86a8197/secondary-legislation/pco-drafted/1957/43-reciprocal-enforcement-of-judgments-nigeria-order-1957.md) | first version |  |
+| 15 March 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23fb428e9b6971d10c41f8f38f24a9eec7ca0e5d/secondary-legislation/pco-drafted/1957/43-reciprocal-enforcement-of-judgments-nigeria-order-1957.md) | first version |  |

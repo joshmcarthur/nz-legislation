@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6d7fc67642dba115d613b2df0655fa959a919c/secondary-legislation/pco-drafted/2026/138-income-tax-safetynet-critical-communications-limited-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/782c126e0f570dd169faddd7543875a6c09e6b91/secondary-legislation/pco-drafted/2026/138-income-tax-safetynet-critical-communications-limited-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/567346cc61c339c8c4c166ed784cf7fabebafae0))
+- 1 July 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de2f8a8ccdf3e5b7ac598c55501197d1087ed0e8))

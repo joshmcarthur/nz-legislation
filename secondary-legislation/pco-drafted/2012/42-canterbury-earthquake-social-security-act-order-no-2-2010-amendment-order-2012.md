@@ -1,6 +1,6 @@
 # Canterbury Earthquake (Social Security Act) Order (No 2) 2010 Amendment Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/213e933b3eb2f8becb1b5d1158023e052581325f/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b34b80fe1bd759aaa2fdaac54059ba7a9ce5f9e9/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/42/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/42** · Ended on 1 July 2021. Not on `main` · Ministry of Social Development
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/213e933b3eb2f8becb1b5d1158023e052581325f/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ba55a3005e85efb46fab32e45855e545593a9aa) |  |
-| 1 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23631659fe78d6a7eeb207ce02dffd1a2ae33304/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48ab720df083ebeadd775151a97a6914bcc5e75e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23631659fe78d6a7eeb207ce02dffd1a2ae33304..213e933b3eb2f8becb1b5d1158023e052581325f) |
-| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cf29260b0797f2e9cc6c59f8778f4d4ac34119e/secondary-legislation/pco-drafted/2012/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e83563c6b6bd7e7c64b58a9bbff5c9ad413530bd..213e933b3eb2f8becb1b5d1158023e052581325f) |
+| 1 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b34b80fe1bd759aaa2fdaac54059ba7a9ce5f9e9/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39ee3eb41ead8cf60e323e1d6dbb8a8fc550bf4e) |  |
+| 1 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d58479981af608cc7a9e7a8fe4a6d7ebe460e8f0/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a5513cc2b2ad06d0440cfa079de7cf3e10202b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d58479981af608cc7a9e7a8fe4a6d7ebe460e8f0..b34b80fe1bd759aaa2fdaac54059ba7a9ce5f9e9) |
+| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4943aedd0f6a12c944b5b014ebf600aba1107e64/secondary-legislation/pco-drafted/2012/42-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c29cbdba18d06662f55ba3f3187ae65fb408744..b34b80fe1bd759aaa2fdaac54059ba7a9ce5f9e9) |
 
 ## What this law changed (1)
 
-- 30 March 2012: [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c40ffeaa7c6440e80db1f1ae62912f60037b46a3))
+- 30 March 2012: [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf1f6725a7cb60dbabe640d543c42d7216f6d5aa))

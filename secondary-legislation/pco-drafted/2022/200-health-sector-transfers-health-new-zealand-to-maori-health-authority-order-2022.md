@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa188db26a85eb908a4418b919cedb9a22b17d99/secondary-legislation/pco-drafted/2022/200-health-sector-transfers-health-new-zealand-to-maori-health-authority-order-2022.md) | first version |  |
+| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fde9a2f8222aa54f82e55297d5e29b6f524f373/secondary-legislation/pco-drafted/2022/200-health-sector-transfers-health-new-zealand-to-maori-health-authority-order-2022.md) | first version |  |

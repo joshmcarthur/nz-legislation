@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3bb8577402d24c49264418f3bed2a53e7f0a770/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3bb8577402d24c49264418f3bed2a53e7f0a770) |  |
-| 21 September 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69149a0d17bc97dfb866b590a6f80849f4ee8955/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a4172415b83fd2c609db76d74bf47a09f8f3540..62bd4f2c23b60af8dad110643ea681c87babed36) |
+| 22 September 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47ed13fedc050988e9178f7ec655eb5296265d70/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47ed13fedc050988e9178f7ec655eb5296265d70) |  |
+| 21 September 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4ca4858b14af06b9c9c7fda7b86e53db41bd63/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/411eb0b04a2c3c21d91817632b5d67e9c25daac1..b4b718e398845efa371889b804210234a22c53df) |

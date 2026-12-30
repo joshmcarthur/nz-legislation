@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2020 | [Appropriation (2018/19 Confirmation and Validation) Act 2020](../../../act/public/2020/11-appropriation-2018-19-confirmation-and-validation-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91d1c32c5ba826be1dfa759dd9065cce0847aa77/secondary-legislation/pco-drafted/2019/148-public-finance-transfers-between-outputs-order-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91d1c32c5ba826be1dfa759dd9065cce0847aa77) |  |
-| 28 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0fc8c801f4afd9f9bf15798411f4b47dfa82a22/secondary-legislation/pco-drafted/2019/148-public-finance-transfers-between-outputs-order-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f99b1fab619ae52c62866b16a6ab0b21ba3e75b6..1068e09e655df4911a163d8111ea25e86995cb3e) |
+| 14 May 2020 | [Appropriation (2018/19 Confirmation and Validation) Act 2020](../../../act/public/2020/11-appropriation-2018-19-confirmation-and-validation-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b86859bc86bae1cc62118654d19c7540afd95d19/secondary-legislation/pco-drafted/2019/148-public-finance-transfers-between-outputs-order-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b86859bc86bae1cc62118654d19c7540afd95d19) |  |
+| 28 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36e270267e18f6804ebb4637807bf4aaec133ce1/secondary-legislation/pco-drafted/2019/148-public-finance-transfers-between-outputs-order-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c4d1b186849c4cbb1c50ff8624ee6cdd3cd98bb..9b2eb4b917e93ccfeb5fc104f17d8b6fc288e22a) |
 
 ## What this law changed (1)
 
-- 30 June 2019: [Public Finance (Transfers Between Outputs) Order 2018](../../../secondary-legislation/pco-drafted/2018/104-public-finance-transfers-between-outputs-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8021e138681cc6bad6111c54548e8fc93dd6665))
+- 30 June 2019: [Public Finance (Transfers Between Outputs) Order 2018](../../../secondary-legislation/pco-drafted/2018/104-public-finance-transfers-between-outputs-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70eb1d7d313faf92e4ee0c8cfad51f04450ed01f))

@@ -1,6 +1,6 @@
 # Land Regulations Extension (Hawke’s Bay) Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6feb0cb3b54f974b3b2ff0801290c2ddca3701aa/25-land-regulations-extension-hawkes-bay-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/25-land-regulations-extension-hawkes-bay-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a383ebfac4f967da7ff64c56899184323da915d/25-land-regulations-extension-hawkes-bay-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/25-land-regulations-extension-hawkes-bay-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/25/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdfc27a3b9d0b71f3082af519876f7401216312e/act/public/1866/25-land-regulations-extension-hawkes-bay-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bfecc357ead7a1cc57594d35ee9ae1227c75ef1/act/public/1866/25-land-regulations-extension-hawkes-bay-act-1866.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/164473832c08f24ef45dcd2a5863d3777c48fa8e/act/public/2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md) | first version |  |
+| 12 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9717d68454229cbc28c5bd47aaa048c936f174dc/act/public/2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f86b60b9ee99df68f9ac2e9034b1c0bde1d009a9))
+- 1 July 2013: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e344414950dae26ccfca6e2a0d199e1ad1e1e0f9))

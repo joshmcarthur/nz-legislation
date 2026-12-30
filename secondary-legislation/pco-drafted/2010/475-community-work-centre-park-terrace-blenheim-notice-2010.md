@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2b5280c6adfa0253c9a5c23da62d3129c792b9f/secondary-legislation/pco-drafted/2010/475-community-work-centre-park-terrace-blenheim-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25ffad2fc47737db5023020946d55a2eb7fe9b55/secondary-legislation/pco-drafted/2010/475-community-work-centre-park-terrace-blenheim-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 December 2010: [Community Work Centre (Seymour Street (Blenheim)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/106-community-work-centre-seymour-street-blenheim-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5694a0e229d859cc3d88232bbb49b22718fc3ed8))
+- 17 December 2010: [Community Work Centre (Seymour Street (Blenheim)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/106-community-work-centre-seymour-street-blenheim-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a160ebb9d4613caf3718fe372fdadeed8e2786b7))

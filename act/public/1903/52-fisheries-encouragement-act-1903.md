@@ -1,6 +1,6 @@
 # Fisheries Encouragement Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69d8f82c0ac8dee4107488bf2529c856d690a87c/52-fisheries-encouragement-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/52-fisheries-encouragement-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5efd2356ea3f3ee0492086d6fbe7885fb7b7c26f/52-fisheries-encouragement-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/52-fisheries-encouragement-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/52/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/352187c3aabacd3a0c9ad78b6b361c06cfeeac06/act/public/1903/52-fisheries-encouragement-act-1903.md) | first version |  |
+| 17 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0ee2c6d05256a4f5d8c139cf8558ec7e0ff3b49/act/public/1903/52-fisheries-encouragement-act-1903.md) | first version |  |

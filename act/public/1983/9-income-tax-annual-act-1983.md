@@ -1,6 +1,6 @@
 # Income Tax (Annual) Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d72ca774e68691b8b72b1c9e1936a22fe21cbe3/9-income-tax-annual-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/9-income-tax-annual-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a551bde2646483f81ba048e98c27563afec1bd7/9-income-tax-annual-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/9-income-tax-annual-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/9/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565814d563c80aa551c574d01a8563d23400f131/act/public/1983/9-income-tax-annual-act-1983.md) | first version |  |
+| 23 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4129bad33c9f563e53a46af7ccb71eca10e5885e/act/public/1983/9-income-tax-annual-act-1983.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d5042240d617a0a00889c4fff52f1cf0079abf6/secondary-legislation/pco-drafted/2017/144-personal-property-securities-amendment-regulations-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fa9089f672eaedc1dfe7d6b5ea25c0d5280b506/secondary-legislation/pco-drafted/2017/144-personal-property-securities-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/334daf877eba2a9b7420dc023f80e74191fd74e9))
+- 1 July 2017: [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd4c346a78e572d94c4b0040e75ce8ad0febeb7))

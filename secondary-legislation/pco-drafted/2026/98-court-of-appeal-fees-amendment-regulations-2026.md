@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e27fcb9528a6f6a6b957639df25623ffd7484e76/secondary-legislation/pco-drafted/2026/98-court-of-appeal-fees-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1181fa627a169c58c33d5ba57b1342528013388f/secondary-legislation/pco-drafted/2026/98-court-of-appeal-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79b5508792cf62f61414c7676885944d3a07f0e9))
+- 1 July 2026: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/028d749fc6627311bafb8ab1e0b4553cd1ce724d))

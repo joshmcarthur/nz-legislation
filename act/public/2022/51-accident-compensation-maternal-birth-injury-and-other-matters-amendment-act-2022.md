@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a52db8d4e8442813cbf35cdf5ccc605363996dd/act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md) | first version |  |
+| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd25615391d8f9adf9821ceaba759e4e5551a3de/act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (5)
 
-- 1 October 2022: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ece7ad38bbb49b846960a57941bd223558a26807))
-- 30 October 2022: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9087e5d63377c9cdf57fc4bdc6dda25b68d1055))
-- 30 October 2022: [Accident Compensation (Definitions) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b63abac51ab6a6bc5510fad33777e5b193b12f2e))
-- 1 July 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40e10ef1bdc66c7d43dc02fc96719af1f05da256))
-- 1 July 2023: [Accident Compensation (Interest Rates for Payment of Levies) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53054134f6082aa07533a2437b97ae38a55fda2a))
+- 1 October 2022: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/358de65efb47013795b81469a81a6a5861096919))
+- 30 October 2022: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348df6c617c7fd736f6fb8191b8ece15045c9b6e))
+- 30 October 2022: [Accident Compensation (Definitions) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ff0c999e5b72b4c2fa3c1f54e1a546753dfd5d6))
+- 1 July 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/121af38791ddb8c6a1cf315452ef12615de403a2))
+- 1 July 2023: [Accident Compensation (Interest Rates for Payment of Levies) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/721d7cfd183403a9894e67da0f11ed83689ce1f9))

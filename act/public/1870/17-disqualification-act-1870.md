@@ -1,6 +1,6 @@
 # Disqualification Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd0560f3f141fadb8b06ca0d25a33874a4d6ff16/17-disqualification-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/17-disqualification-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8e873bc28a8ede70831b3139d70d94e84de7968/17-disqualification-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/17-disqualification-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/17/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f287a5d10bdda2ecf5a01c2f4fad47bcf62f0965/act/public/1870/17-disqualification-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6854b6f05b78012eadbea298d8898bd6fc14311/act/public/1870/17-disqualification-act-1870.md) | first version |  |

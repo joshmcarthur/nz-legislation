@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4bb71596c667943438f23f3b7fe56eed27fdb43/secondary-legislation/pco-drafted/2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md) | first version |  |
+| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b878997511139d8697a46fd52d10e87931c93149/secondary-legislation/pco-drafted/2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md) | first version |  |
 
 ## What this law changed (3)
 
-- 10 August 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9920033b1b13c78aa576e4032a6a2b0fee0af2f1))
-- 30 March 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/674f2391f21a1608e594d65ce56762ebec9b8dfe))
-- 25 July 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c060dd661571c3b7279d786a2b4476f5b135430a))
+- 10 August 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6734ca68abf0f503a4493f48741a3381bbc66a))
+- 30 March 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/532fcdf413fdaffe12f2bbb1ffa8f83b275bcc4a))
+- 25 July 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae6ec5e9cb0cc88cf4b4dc94b201c1f7600bfa89))

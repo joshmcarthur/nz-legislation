@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dece9951f06b67f82aa0ef0587f6faa42ae97126/act/public/1975/126-local-legislation-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dece9951f06b67f82aa0ef0587f6faa42ae97126) |  |
-| 10 October 1975 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/173349f63b232078d21ef11bc7e8c3cf6ea2e0bd/act/public/1975/126-local-legislation-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14031e15369a6e05fc9882c375f5406fafd9783c..391b1d1fb9614f7dbb2b4d3fe446aacc26cd94a7) |
+| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/621f591aa9f8366ff6650e72878dca49873e0b05/act/public/1975/126-local-legislation-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/621f591aa9f8366ff6650e72878dca49873e0b05) |  |
+| 10 October 1975 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/628d5e2db8d5b1bce843716240b65bf7a544a5fb/act/public/1975/126-local-legislation-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50e159a35a1b9e7981fb10479e44ed285eaba79b..2ac328abdcd7ad4eb9893ea83f42d9cb2dc68ef0) |

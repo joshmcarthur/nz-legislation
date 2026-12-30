@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0aa66664e7c83f3ae65cbca2876b33926b7b7e4/act/provincial/1875/11-reserve-no-62-ordinance-1875-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dcf3536564b048b8fc3ae5277af05e6581fd245/act/provincial/1875/11-reserve-no-62-ordinance-1875-c.md) | first version |  |

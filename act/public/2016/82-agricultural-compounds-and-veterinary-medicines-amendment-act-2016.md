@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e74f5eef51fa98de897e5b17ced32a72514c80cb/act/public/2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md) | first version |  |
+| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/003c0a1bd3bcb89b5fa172e192b1b2f1b8c250c8/act/public/2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (3)
 
-- 8 November 2016: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a512962100e70efde31ae2d52bf5b6d815c4c4c))
-- 8 November 2016: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8073ab7b02e9a5561bb0784f07e8d1b41a570e))
-- 8 November 2016: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fbda604f5efa9863b5766307db642800b3d448c))
+- 8 November 2016: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53db130a49cd378eab223dbc57975644afff8669))
+- 8 November 2016: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d508f593e15886362b612ed1c410abb1f390d3e))
+- 8 November 2016: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af70890da766602be82cb9b81184f4e93ad5dc24))

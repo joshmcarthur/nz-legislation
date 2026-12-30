@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e0e49c7ae6678f7b93a0665e1980eec8a4955c7/secondary-legislation/pco-drafted/2020/269-marine-mammals-protection-clifford-and-cloudy-bay-sanctuary-amendment-notice.md) | first version |  |
+| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e084328b03dd937560d650aee1e296094279768c/secondary-legislation/pco-drafted/2020/269-marine-mammals-protection-clifford-and-cloudy-bay-sanctuary-amendment-notice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Marine Mammals Protection (Clifford and Cloudy Bay Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/329-marine-mammals-protection-clifford-and-cloudy-bay-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91e5b32e88c54ba244e6b85539bc68ba86fb08db))
+- 5 November 2020: [Marine Mammals Protection (Clifford and Cloudy Bay Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/329-marine-mammals-protection-clifford-and-cloudy-bay-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0084468e0c667dbd6dd5a70d1fcc9605500798c))

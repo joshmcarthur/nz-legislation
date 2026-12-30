@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19e72a2733501c8607063bc38c00255ba0927a84/act/public/2005/112-receiverships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/19e72a2733501c8607063bc38c00255ba0927a84) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b25db84a42db72eac8a501f2708ee4f82baa9e98/act/public/2005/112-receiverships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6851b31014a6e3907214320ae1b033830745fea0..5aa717ce35a166999f0ced01d2548145c85f056f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9c3934070d639403cc794ae7f5e6680b2aef9f/act/public/2005/112-receiverships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d9c3934070d639403cc794ae7f5e6680b2aef9f) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae237233e04d38d2003a203b058cb5439b4f69ad/act/public/2005/112-receiverships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0b845dca5c704b216f9b8dc89c57a079c25cddb..876992e2b2bce15559cb157b61c700887f3dd8a2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/854e59e7bcffe6bd340326096be66d24fa577511))
+- 3 September 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff2385b884869099053390c2f51bbd5a71c84d06))

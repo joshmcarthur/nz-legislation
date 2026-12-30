@@ -1,6 +1,6 @@
 # Provincial Public Works Advances Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5552e5c4fb770a42c540b631e5b89b0d1fa6644e/28-provincial-public-works-advances-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/28-provincial-public-works-advances-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40accf2fda6691734c97d5f696bbe3c4ccd126f9/28-provincial-public-works-advances-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/28-provincial-public-works-advances-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/28/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b74729f5c5cc8aa0d4522c347cdf93db01afac8/act/public/1874/28-provincial-public-works-advances-act-1874.md) | first version |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c55ee31c1d8be9c15876d14ff3908f068c0a8435/act/public/1874/28-provincial-public-works-advances-act-1874.md) | first version |  |

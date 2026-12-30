@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f14683affcd00ac393538aa12f25dcb58ee8c167/secondary-legislation/pco-drafted/2003/273-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e031f092a4db3a6f6e60cd5ebe5b65f8f08ac1/secondary-legislation/pco-drafted/2003/273-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | first version |  |

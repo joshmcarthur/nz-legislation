@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f0cc7cbfb9b996f43e63a6a4820e89dc3c0d8f8/act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f0cc7cbfb9b996f43e63a6a4820e89dc3c0d8f8) |  |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c59e9b8041a374a359a4767c752eecebe5091a67/act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56403c3a3023e7baa72bd9456d3dfcd26cc95935..beb72fcc88cd786284a7d54a8937cca0e4fc68a6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4526aef5104ad7725ee816959411dc2486162b91/act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4526aef5104ad7725ee816959411dc2486162b91) |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afc24a36be9cc50e127fec66b998e007e5a4f34c/act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83f5fea5b462ef2befe31d7459ec048ac9046278..ef109428b103c58af25078bdffa1569b2ed93a3e) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [New Zealand Film Commission Act 1978](../../../act/public/1978/61-new-zealand-film-commission-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afac0fe15b45cea7f6511d8455323b327d4b08e1))
+- 25 January 2005: [New Zealand Film Commission Act 1978](../../../act/public/1978/61-new-zealand-film-commission-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a0eb7ce91be1e6346b9cde11eee192bf8774e33))

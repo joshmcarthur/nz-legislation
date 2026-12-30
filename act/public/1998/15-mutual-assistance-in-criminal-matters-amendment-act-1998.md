@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c85f0aab2753f7cbcd33c863e6919b68a3b85757/act/public/1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c85f0aab2753f7cbcd33c863e6919b68a3b85757) |  |
-| 11 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4fee4faca6e79c7aa24c9368ee8f0008cf3fb01/act/public/1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ea292fde93e9a7d89e274c3c221e1658c719319..fd62f4c253edc6eeb3c60f90e5e1090cfcb51c74) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02113525bf84b45e16157b55fce8a9b1935a84a2/act/public/1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02113525bf84b45e16157b55fce8a9b1935a84a2) |  |
+| 11 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e61875a2b379c474b2217b1b33e6c8c9d861814/act/public/1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa1a1d18f27115c9882e671bbd86c5b4d25bd7b7..69f66b466f84b83a7c408553e4fc3ec8b60882e2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27be028c0c0c92b2190c08c9bbb28563cfcac8c))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4ddfb42fb0bc845dacd22c83a7e082c1c4c1c22))

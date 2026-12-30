@@ -1,6 +1,6 @@
 # University of Canterbury Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/09974bdf230aead7700f5f4094eb5e00b87c534d/106-university-of-canterbury-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/106-university-of-canterbury-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6594822a0c7955503496a25a9d6fb2d55b9e72a4/106-university-of-canterbury-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/106-university-of-canterbury-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/106/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 106** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4fb3ef0debc6d545d9e448a971e28e523968f0/act/public/1970/106-university-of-canterbury-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed898402d09300f6aa2a12d612a5130f5ae9097c/act/public/1970/106-university-of-canterbury-amendment-act-1970.md) | first version |  |

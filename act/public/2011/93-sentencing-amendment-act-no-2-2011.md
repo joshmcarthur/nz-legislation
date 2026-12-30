@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0332ae72d67ac742f3c4eada7145d39d0cebbaa4/act/public/2011/93-sentencing-amendment-act-no-2-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0332ae72d67ac742f3c4eada7145d39d0cebbaa4) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a02c1e86e0c915a551104baa655bd98c36ca5e/act/public/2011/93-sentencing-amendment-act-no-2-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/493d59eb105fcd61418919b885264d3ef52c38e9..a410ee4c78534ccb8f39fa24fb96f1e18f3f8083) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cbfc1dbfcf947886acc698df11a4630c3869fc2/act/public/2011/93-sentencing-amendment-act-no-2-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8cbfc1dbfcf947886acc698df11a4630c3869fc2) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5559a62362890b3e28c9926b1866d45c328ace61/act/public/2011/93-sentencing-amendment-act-no-2-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1bd4868a70de4b7241ca94beffaf03b114dbe94c..e60c85f199a187a27dc2dc17889c917da3432ad1) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8e7cb8270c21988dead34be4e5ae8f9b2f15ce8))
+- 1 July 2013: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff77848d2d56e6515e4262376721e47adce220b7))

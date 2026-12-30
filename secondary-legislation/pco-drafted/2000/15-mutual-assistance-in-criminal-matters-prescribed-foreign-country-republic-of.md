@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c701bf48c499588d18b027b7fa2d2e4e3d6136d9/secondary-legislation/pco-drafted/2000/15-mutual-assistance-in-criminal-matters-prescribed-foreign-country-republic-of.md) | first version |  |
+| 3 March 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/935cbc883bd7c10b9a58c0e8bc128bce6bd6d898/secondary-legislation/pco-drafted/2000/15-mutual-assistance-in-criminal-matters-prescribed-foreign-country-republic-of.md) | first version |  |

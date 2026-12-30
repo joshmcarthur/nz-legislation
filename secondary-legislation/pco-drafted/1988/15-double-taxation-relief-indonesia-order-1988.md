@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed2c351ae9083e3c71a879d96e2bdc5685bdfd4e/secondary-legislation/pco-drafted/1988/15-double-taxation-relief-indonesia-order-1988.md) | first version |  |
+| 5 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb3712bc5d4e57a733bdb3bd94399fd99fb1c68e/secondary-legislation/pco-drafted/1988/15-double-taxation-relief-indonesia-order-1988.md) | first version |  |

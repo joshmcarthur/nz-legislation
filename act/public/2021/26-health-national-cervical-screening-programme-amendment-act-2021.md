@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3396a42b9253e18cce44c1513eeeaa177636179a/act/public/2021/26-health-national-cervical-screening-programme-amendment-act-2021.md) | first version |  |
+| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f3afcb3662d98528e0c9db6ea721a96781cba6e/act/public/2021/26-health-national-cervical-screening-programme-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 29 June 2021: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e15e6c0d4c5e6e4a68e2dd4efeca823a1a619f1a))
-- 29 June 2021: [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65e0df10f2a28c0e98b9305e1ee75b56d98d866b))
+- 29 June 2021: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bcad6ead0bdfd4c3c9b407bd0ab2c7a5a44a932))
+- 29 June 2021: [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49958a8d7c99ebd471bd43cce2edf82b84458515))

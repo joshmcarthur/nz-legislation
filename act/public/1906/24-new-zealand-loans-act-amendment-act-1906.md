@@ -1,6 +1,6 @@
 # New Zealand Loans Act Amendment Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/afc0cec389816f4780e26591f87fe6eee5743c1a/24-new-zealand-loans-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/24-new-zealand-loans-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe0dc9c8c8b787188a690b0c4a1de0c6df514aea/24-new-zealand-loans-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/24-new-zealand-loans-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/24/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fe1ee7b5f7099b6e5bde893c0d28bb84a619c66/act/public/1906/24-new-zealand-loans-act-amendment-act-1906.md) | first version |  |
+| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd10b1b6bb10e413586d48fa98a23b4ff31229da/act/public/1906/24-new-zealand-loans-act-amendment-act-1906.md) | first version |  |

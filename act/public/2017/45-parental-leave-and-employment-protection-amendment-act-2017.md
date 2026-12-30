@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27a74c08aa29f3f33bbbaac6f4e45607e391650e/act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff007c3307214b196624eb08e8c25b7800db314/act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (4)
 
-- 5 December 2017: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b491673174251ded2e6e101a53a2dde65a2e49e))
-- 1 July 2018: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b96af9136198b76091eea8691e4c76aa7010236))
-- 1 July 2018: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/453ff3d6ae44243e13dad16eb4114bdecf680d72))
-- 1 July 2020: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebafcc758e6928ba3bb8a4ba9d0af5e8332b72cb))
+- 5 December 2017: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49e1e1bb37b77aec19da81e163bfc4f349314266))
+- 1 July 2018: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afc1fca8e794cf619a7728cbf538e9091b4f6b87))
+- 1 July 2018: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35a78ffb18a952db03ed5fc714510e2b2b8dae22))
+- 1 July 2020: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c391bb33f87464c7f84f5e651fd3780e05db452))

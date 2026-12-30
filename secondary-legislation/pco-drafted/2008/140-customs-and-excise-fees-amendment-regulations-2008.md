@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80f362f3c781808fe3e934536e60d2548febbf97/secondary-legislation/pco-drafted/2008/140-customs-and-excise-fees-amendment-regulations-2008.md) | first version |  |
+| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce937393c9700b855c427c7d618d27ba80e9c4c8/secondary-legislation/pco-drafted/2008/140-customs-and-excise-fees-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2008: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a29fb1d0ec493db5385f39507cfd165c0e8cb22b))
+- 1 July 2008: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0336b69601c6def58f414b7607708c0605c42a3))

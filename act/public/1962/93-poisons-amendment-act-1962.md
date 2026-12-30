@@ -1,6 +1,6 @@
 # Poisons Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1e505fe2a1f541afccfd2107b47f7237394a35f/93-poisons-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/93-poisons-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/93/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/175fb3dbc04982ab631c9863fb469a420b1dca69/93-poisons-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/93-poisons-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/93/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 93** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/353dac5a6fb56eb9a3eee64d29355dcb12e1c15e/act/public/1962/93-poisons-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23bf71245ba238ca154242f3a4dbf560bfc4443a/act/public/1962/93-poisons-amendment-act-1962.md) | first version |  |

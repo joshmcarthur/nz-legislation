@@ -1,6 +1,6 @@
 # Agriculture (Emergency Regulations Confirmation) Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd69df67c640c5a58f486d2a297e7b07e62ee0fb/36-agriculture-emergency-regulations-confirmation-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/36-agriculture-emergency-regulations-confirmation-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/236fa01c84959f43328f65255e17140272b179b3/36-agriculture-emergency-regulations-confirmation-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/36-agriculture-emergency-regulations-confirmation-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/36/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb80693c7f30d3d78a7c43d140668c3f26cb0ac3/act/public/1959/36-agriculture-emergency-regulations-confirmation-act-1959.md) | first version |  |
+| 15 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3d9803d5287af84d24a605aa61edb02091d7361/act/public/1959/36-agriculture-emergency-regulations-confirmation-act-1959.md) | first version |  |

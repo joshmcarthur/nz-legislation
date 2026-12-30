@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f20c341743ac13729fbd4d3a709593f5c06cc2b3/secondary-legislation/pco-drafted/2006/251-dog-control-prescribed-forms-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/855c66d901e1a2b223b101036a7cfe25f34934c5/secondary-legislation/pco-drafted/2006/251-dog-control-prescribed-forms-amendment-regulations-2006.md) | first version |  |

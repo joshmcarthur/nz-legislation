@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/418a79dd354af6d8b06a96b1ae01d3b4289dba10/act/public/2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a659e3662c70112432b68df535cb853b53122ea/act/public/2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a3646686a14fa1b0f8c9e35c9f954e6b9d3964b))
-- 30 June 2016: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff6631dd809fd4f887c73d71b47999dca855fb47))
-- 30 June 2016: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2398c4937cf2fd26bfa251f58f0c863f356fee2b))
+- 1 July 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7296ac7ff8819b782db77603541be490a49e20f))
+- 30 June 2016: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffed1473daf592618f906326e0dfe7993ffdefe0))
+- 30 June 2016: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ae4b135a503871dc786feafad31ddad3711651c))

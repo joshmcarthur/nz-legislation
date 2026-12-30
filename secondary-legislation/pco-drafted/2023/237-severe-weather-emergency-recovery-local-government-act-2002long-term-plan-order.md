@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a02773cd8eb88334eb446c9c6efa25a72e32a9c/secondary-legislation/pco-drafted/2023/237-severe-weather-emergency-recovery-local-government-act-2002long-term-plan-order.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/942e78b941dac3ea51141afbea3437e4f699bbda/secondary-legislation/pco-drafted/2023/237-severe-weather-emergency-recovery-local-government-act-2002long-term-plan-order.md) | first version |  |

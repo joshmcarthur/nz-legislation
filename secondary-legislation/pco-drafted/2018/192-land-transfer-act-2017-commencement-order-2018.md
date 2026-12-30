@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca5fe04530361460219bee16fedba4a7390274ec/secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md) | first version |  |
+| 8 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d07a3e7e45f401499e6e0fb19de996dd8bc7d903/secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 November 2018: [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe53132f1ca9ba449dddfb893def38022b4a9ebb))
+- 12 November 2018: [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3762d22f140e1321deda5282c2366213744f981))

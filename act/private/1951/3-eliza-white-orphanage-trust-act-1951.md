@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f6877e44e50ad358d8273935eb26ebd915d9a50/act/private/1951/3-eliza-white-orphanage-trust-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f6877e44e50ad358d8273935eb26ebd915d9a50) |  |
-| 9 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ecbbead527a405dfb1d370f35076a5e4c56b4e3/act/private/1951/3-eliza-white-orphanage-trust-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ac0c4310b923a1920f35225b0d4d33ddf89bda9..885652ad5d87482e7206d1e63469b2dd0449dc7c) |
+| 10 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a4768e392ed88b3d4739ac986779ceb5a837cb2/act/private/1951/3-eliza-white-orphanage-trust-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a4768e392ed88b3d4739ac986779ceb5a837cb2) |  |
+| 9 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69bef44bee1cd9b634bcd0cdf1e21296b35e6106/act/private/1951/3-eliza-white-orphanage-trust-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19f2876f3299e66a36f43f1a68216aa5012e618c..b8926ae8b03f386dbacf062584235d79bff56df6) |

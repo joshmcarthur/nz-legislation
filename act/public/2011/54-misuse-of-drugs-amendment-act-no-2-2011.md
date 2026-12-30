@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1759af0a761261f3cf4a2ce960e992e44d04b29/act/public/2011/54-misuse-of-drugs-amendment-act-no-2-2011.md) | first version |  |
+| 8 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4edc621c717fab7f69d0e44b56a30d0eaab5cd85/act/public/2011/54-misuse-of-drugs-amendment-act-no-2-2011.md) | first version |  |
 
 ## What this law changed (5)
 
-- 9 August 2011: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b6b181c6b4ccc7ecf2e90ea0b24c3c14350c9dd))
-- 9 August 2011: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b0f008c390f279d35c0e84b7eae42c08e52382b))
-- 9 August 2011: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aab6c09fe632289657e44e7a686b22713b9c1a69))
-- 9 August 2011: [Misuse of Drugs Amendment Act 2005](../../../act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f5433c1724cfb78353fb11a06bff9bde803256c))
-- 8 September 2011: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57e1b9d4aa924087fe1f9f30e363256d16d51498))
+- 9 August 2011: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3eca2a7df3e91250364703290f7d109f1460553))
+- 9 August 2011: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8115ab9095a1e06491977125ca20a6ce63e5fea))
+- 9 August 2011: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fab4f30c813ac922634a1dd3a4636c37410556b6))
+- 9 August 2011: [Misuse of Drugs Amendment Act 2005](../../../act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/087f737d562b0f209f9b0f4fed6e59ae537c4e47))
+- 8 September 2011: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f39d642e1d62354cc5168bf35a10e42a9f56c34))

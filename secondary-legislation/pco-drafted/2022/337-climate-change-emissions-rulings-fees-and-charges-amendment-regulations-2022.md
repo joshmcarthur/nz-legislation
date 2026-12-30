@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/947c7bf4fda46b1233f5468c6f38550a48e13409/secondary-legislation/pco-drafted/2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md) | first version |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/233ca4b6eba367f7256e89998688d0a7bdefe11b/secondary-legislation/pco-drafted/2022/337-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 January 2023: [Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e5114adcb41f33fc56dc62fffc6c30376f4eca4))
+- 12 January 2023: [Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f2e5d50f208bc528aef0bdea3b8baf88287a9f7))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f54e96df7cd5b9aec94d9ebbb88db28bcf5b33fe/secondary-legislation/pco-drafted/2024/157-building-minor-customisations-regulations-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e422d2d935ec4c7d66d354fd61900dfd02458e4/secondary-legislation/pco-drafted/2024/157-building-minor-customisations-regulations-2024.md) | first version |  |

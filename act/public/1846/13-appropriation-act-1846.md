@@ -1,6 +1,6 @@
 # Appropriation Act 1846
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5f9dd6d185401797a61b11753103c0d7c4851096/13-appropriation-act-1846.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1846/13-appropriation-act-1846.md) · [Official version](https://www.legislation.govt.nz/act/public/1846/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8372f252b39ca86ed1f23388f75dd53b2f2178f7/13-appropriation-act-1846.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1846/13-appropriation-act-1846.md) · [Official version](https://www.legislation.govt.nz/act/public/1846/13/en/latest/) · [All legislation](../../../README.md)
 
 **1846 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1846 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9afa70d2a50cc3f6ff46aa004233a611f2d76e16/act/public/1846/13-appropriation-act-1846.md) | first version |  |
+| 6 November 1846 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6f41d83aaeb6b73cf677535ad3f495675e27d1c/act/public/1846/13-appropriation-act-1846.md) | first version |  |

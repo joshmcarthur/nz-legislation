@@ -1,6 +1,6 @@
 # Customs Export Prohibition Order 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a0d623d4a3395b8e862baccd9fd4977e3e9fd6d2/235-customs-export-prohibition-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/235/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a552c311f107bab0dd24fc8fef76e64918a0b81/235-customs-export-prohibition-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/235/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/235** · Ended on 1 October 2014. Not on `main` · New Zealand Customs Service
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2014 | [Customs Export Prohibition Order 2014](../../../secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d623d4a3395b8e862baccd9fd4977e3e9fd6d2/235-customs-export-prohibition-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/77748bd3d3c27e5368a6adb54415ea11083a0521) |  |
-| 18 October 2011 | [Subordinate Legislation (Confirmation and Validation) Act 2011](../../../act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7378ce5446fcfcc813bcf6c73de747478f18a182/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7378ce5446fcfcc813bcf6c73de747478f18a182) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c4f0e7c18c65cdf015140cb6a37613a776865fd..a0d623d4a3395b8e862baccd9fd4977e3e9fd6d2) |
-| 27 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84ec2af84c8c27baad225e04fac3760743e0ef29/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f96cdc8f2b01e95e8cccb94dfbd9b1c5b9ef52e1..a0d623d4a3395b8e862baccd9fd4977e3e9fd6d2) |
+| 1 October 2014 | [Customs Export Prohibition Order 2014](../../../secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a552c311f107bab0dd24fc8fef76e64918a0b81/235-customs-export-prohibition-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8da2a2022aa2b516530e09b4dad334c0c38fc742) |  |
+| 18 October 2011 | [Subordinate Legislation (Confirmation and Validation) Act 2011](../../../act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bd17cc2df01e47d90faf62a35033b4dcd9f3a5f/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5bd17cc2df01e47d90faf62a35033b4dcd9f3a5f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b91c2415cc0d4d0641ac5a374987394ea5783b1..6a552c311f107bab0dd24fc8fef76e64918a0b81) |
+| 27 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e6cddffac5e6282013f39b404bac29b30f3c7a3/secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2cb4cd950ebcaf6b883ee26317f6f9b2460fba3..6a552c311f107bab0dd24fc8fef76e64918a0b81) |
 
 ## What this law changed (1)
 
-- 1 October 2011: [Customs Export Prohibition Order 2008](../../../secondary-legislation/pco-drafted/2008/240-customs-export-prohibition-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b828e2f619740bc56dfaba337e0f67655bcdc298))
+- 1 October 2011: [Customs Export Prohibition Order 2008](../../../secondary-legislation/pco-drafted/2008/240-customs-export-prohibition-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/811098c4cabb39ccea22563f752121d8508062c4))

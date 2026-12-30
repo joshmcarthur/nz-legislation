@@ -250,7 +250,7 @@
 | [National Roads Amendment Act 1973](../act/public/1973/9-national-roads-amendment-act-1973.md) | 1973 No 9 | 1 | 1973-08-03 |  |
 | [National Roads Amendment Act 1980](../act/public/1980/70-national-roads-amendment-act-1980.md) | 1980 No 70 | 1 | 1980-12-10 |  |
 | [National Roads Amendment Act 1988](../act/public/1988/45-national-roads-amendment-act-1988.md) | 1988 No 45 | 1 | 1988-03-31 |  |
-| [National Roads Board Bylaw 1978, No 1](../secondary-legislation/pco-drafted/1978/172-national-roads-board-bylaw-1978-no-1.md) | SR 1978/172 | 1 | 1995-09-29 |  |
+| [National Roads Board Bylaw 1978, No 1](../secondary-legislation/pco-drafted/1978/172-national-roads-board-bylaw-1978-no-1.md) | SR 1978/172 | 2 | 1995-09-29 |  |
 | [National Savings Act 1940](../act/public/1940/7-national-savings-act-1940.md) | 1940 No 7 | 1 | 1940-07-19 |  |
 | [National Savings Amendment Act 1956](../act/public/1956/91-national-savings-amendment-act-1956.md) | 1956 No 91 | 1 | 1956-10-26 |  |
 | [National Savings Amendment Act 1959](../act/public/1959/16-national-savings-amendment-act-1959.md) | 1959 No 16 | 1 | 1959-09-24 |  |
@@ -521,7 +521,7 @@
 | [Nelson Harbour Board Empowering Act 1970](../act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) | 1970 No 4 | 2 | 1993-07-01 | yes |
 | [Nelson Harbour Board Empowering Act 1979](../act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | 1979 No 11 | 2 | 1979-12-06 | yes |
 | [Nelson Harbour Board Empowering Amendment Act 1953](../act/local/1953/1-nelson-harbour-board-empowering-amendment-act-1953.md) | 1953 No 1 | 1 | 1953-04-30 |  |
-| [Nelson Harbour Board Order 1968](../secondary-legislation/pco-drafted/1968/135-nelson-harbour-board-order-1968.md) | SR 1968/135 | 1 | 1974-12-01 |  |
+| [Nelson Harbour Board Order 1968](../secondary-legislation/pco-drafted/1968/135-nelson-harbour-board-order-1968.md) | SR 1968/135 | 2 | 1974-12-01 |  |
 | [Nelson Hospital and Charitable Aid Board Empowering Act 1907](../act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | 1907 No 8 | 2 | 2007-09-03 | yes |
 | [Nelson Hospital Reserves Act 1888](../act/local/1888/12-nelson-hospital-reserves-act-1888.md) | 1888 No 12 | 2 | 2007-09-03 | yes |
 | [Nelson Institute Act 1907](../act/local/1907/5-nelson-institute-act-1907.md) | 1907 No 5 | 2 | 2007-09-03 | yes |
@@ -935,7 +935,7 @@
 | [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007](../secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) | SR 2007/320 | 3 | 2008-06-27 |  |
 | [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008](../secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) | SR 2008/166 | 2 | 2009-06-26 |  |
 | [New Zealand Railways Corporation (Increased Capital) Order 2009](../secondary-legislation/pco-drafted/2009/173-new-zealand-railways-corporation-increased-capital-order-2009.md) | SR 2009/173 | 1 | 2009-06-22 | yes |
-| [New Zealand Railways Corporation (Staff) Regulations 1982](../secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) | SR 1982/46 | 1 | 1987-11-10 |  |
+| [New Zealand Railways Corporation (Staff) Regulations 1982](../secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) | SR 1982/46 | 2 | 1987-11-10 |  |
 | [New Zealand Railways Corporation Act 1981](../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) | 1981 No 119 | 19 | 2026-10-23 | yes |
 | [New Zealand Railways Corporation Amendment Act (No 2) 1987](../act/public/1987/122-new-zealand-railways-corporation-amendment-act-no-2-1987.md) | 1987 No 122 | 1 | 1987-07-01 |  |
 | [New Zealand Railways Corporation Amendment Act (No. 2) 1983](../act/public/1983/127-new-zealand-railways-corporation-amendment-act-no-2-1983.md) | 1983 No 127 | 1 | 1983-12-16 |  |
@@ -982,12 +982,12 @@
 | [New Zealand Society of Accountants Amendment Act 1992](../act/public/1992/37-new-zealand-society-of-accountants-amendment-act-1992.md) | 1992 No 37 | 1 | 1992-05-08 |  |
 | [New Zealand Society of Accountants Amendment Act 1993](../act/public/1993/21-new-zealand-society-of-accountants-amendment-act-1993.md) | 1993 No 21 | 1 | 1993-04-29 |  |
 | [New Zealand Society of Accountants Amendments Act 1909](../act/public/1909/20-new-zealand-society-of-accountants-amendments-act-1909.md) | 1909 No 20 | 1 | 1909-12-24 |  |
-| [New Zealand Society of Accountants Fidelity Fund Rules 1964](../secondary-legislation/pco-drafted/1964/174-new-zealand-society-of-accountants-fidelity-fund-rules-1964.md) | SR 1964/174 | 1 | 2002-04-05 |  |
+| [New Zealand Society of Accountants Fidelity Fund Rules 1964](../secondary-legislation/pco-drafted/1964/174-new-zealand-society-of-accountants-fidelity-fund-rules-1964.md) | SR 1964/174 | 2 | 2002-04-05 |  |
 | [New Zealand Special Service Medal (Asian Tsunami) Regulations 2005](../secondary-legislation/pco-drafted/2006/4-new-zealand-special-service-medal-asian-tsunami-regulations-2005.md) | SR 2006/4 | 1 | 2008-06-23 | yes |
 | [New Zealand Special Service Medal (Nuclear Testing) Regulations 2002](../secondary-legislation/pco-drafted/2002/233-new-zealand-special-service-medal-nuclear-testing-regulations-2002.md) | SR 2002/233 | 1 | 2002-08-02 | yes |
 | [New Zealand Special Service Medal (Support to Ukraine) Regulations 2026](../secondary-legislation/pco-drafted/2026/345-new-zealand-special-service-medal-support-to-ukraine-regulations-2026.md) | SL 2026/345 | 1 | 2026-10-21 | yes |
-| [New Zealand Sports Drug Agency Act 1994](../act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) | 1994 No 75 | 1 | 2007-07-01 |  |
-| [New Zealand Sports Drug Agency Amendment Act 2000](../act/public/2000/73-new-zealand-sports-drug-agency-amendment-act-2000.md) | 2000 No 73 | 1 | 2007-07-01 |  |
+| [New Zealand Sports Drug Agency Act 1994](../act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) | 1994 No 75 | 2 | 2007-07-01 |  |
+| [New Zealand Sports Drug Agency Amendment Act 2000](../act/public/2000/73-new-zealand-sports-drug-agency-amendment-act-2000.md) | 2000 No 73 | 2 | 2007-07-01 |  |
 | [New Zealand Sports Drug Agency Amendment Act Commencement Order 2001](../secondary-legislation/pco-drafted/2001/27-new-zealand-sports-drug-agency-amendment-act-commencement-order-2001.md) | SR 2001/27 | 1 | 2007-07-01 |  |
 | [New Zealand State Forests Act 1885](../act/public/1885/30-new-zealand-state-forests-act-1885.md) | 1885 No 30 | 1 | 1885-09-14 |  |
 | [New Zealand State Forests Act Amendment Act 1888](../act/public/1888/16-new-zealand-state-forests-act-amendment-act-1888.md) | 1888 No 16 | 1 | 1888-08-28 |  |
@@ -1072,11 +1072,11 @@
 | [New Zealand Walkways Amendment Act 1988](../act/public/1988/203-new-zealand-walkways-amendment-act-1988.md) | 1988 No 203 | 1 | 1988-12-16 |  |
 | [New Zealand Walkways Amendment Act 1994](../act/public/1994/115-new-zealand-walkways-amendment-act-1994.md) | 1994 No 115 | 3 | 2008-09-30 |  |
 | [New Zealand White Ensign Regulations 1968](../secondary-legislation/pco-drafted/1968/93-new-zealand-white-ensign-regulations-1968.md) | SR 1968/93 | 1 | 1968-06-14 | yes |
-| [New Zealand-Australia Free Trade Agreement Order (No 2) 1976](../secondary-legislation/pco-drafted/1976/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) | SR 1976/312 | 1 | 1983-01-01 |  |
-| [New Zealand-Australia Free Trade Agreement Order 1976](../secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) | SR 1976/178 | 1 | 1983-01-01 |  |
+| [New Zealand-Australia Free Trade Agreement Order (No 2) 1976](../secondary-legislation/pco-drafted/1976/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) | SR 1976/312 | 2 | 1983-01-01 |  |
+| [New Zealand-Australia Free Trade Agreement Order 1976](../secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) | SR 1976/178 | 2 | 1983-01-01 |  |
 | [New Zealand/Singapore Closer Economic Partnership Act 2000](../act/public/2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md) | 2000 No 95 | 2 | 2007-09-03 | yes |
-| [New Zealand—Australia Free Trade Agreement Order (No 2) 1977](../secondary-legislation/pco-drafted/1977/310-new-zealandaustralia-free-trade-agreement-order-no-2-1977.md) | SR 1977/310 | 1 | 1983-01-01 |  |
-| [New Zealand—Australia Free Trade Agreement Order 1977](../secondary-legislation/pco-drafted/1977/168-new-zealandaustralia-free-trade-agreement-order-1977.md) | SR 1977/168 | 1 | 1983-01-01 |  |
+| [New Zealand—Australia Free Trade Agreement Order (No 2) 1977](../secondary-legislation/pco-drafted/1977/310-new-zealandaustralia-free-trade-agreement-order-no-2-1977.md) | SR 1977/310 | 2 | 1983-01-01 |  |
+| [New Zealand—Australia Free Trade Agreement Order 1977](../secondary-legislation/pco-drafted/1977/168-new-zealandaustralia-free-trade-agreement-order-1977.md) | SR 1977/168 | 2 | 1983-01-01 |  |
 | [Newcastle Crown Grants Validation Act 1866](../act/public/1866/15-newcastle-crown-grants-validation-act-1866.md) | 1866 No 15 | 1 | 1866-09-06 |  |
 | [Newmarket Borough Council (Car Park Development) Empowering Act 1981](../act/local/1981/2-newmarket-borough-council-car-park-development-empowering-act-1981.md) | 1981 No 2 | 3 | 2010-11-01 | yes |
 | [Newmarket Borough Council Vesting and Empowering Act 1927](../act/local/1927/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) | 1927 No 20 | 1 | 1927-11-24 |  |

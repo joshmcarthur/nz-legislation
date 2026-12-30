@@ -1,6 +1,6 @@
 # Sales by Mortgagees Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c429972376d57512deed98a0db6bcb0c69541c75/30-sales-by-mortgagees-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/30-sales-by-mortgagees-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d6ae0af1ee57c2b003f860a6fbaf15afcfa02fb/30-sales-by-mortgagees-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/30-sales-by-mortgagees-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/30/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/649d4f56714f3c2bb32010af4a1e46b17285a74b/act/public/1870/30-sales-by-mortgagees-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4883722dbeafa76e90c802d18c5984d619c0c68b/act/public/1870/30-sales-by-mortgagees-act-1870.md) | first version |  |

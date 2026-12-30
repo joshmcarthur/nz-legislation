@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da6d3ad38570549e8b7798d947db5059b28fbd2c/secondary-legislation/pco-drafted/2025/21-trade-marks-international-registration-amendment-regulations-2025.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f0d1bfd9c0ccac1829c01a5cd5c1dc21ba4af11/secondary-legislation/pco-drafted/2025/21-trade-marks-international-registration-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 March 2025: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/373051228fdac643ec8fc762b0add2c9fc856495))
+- 27 March 2025: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c1f2094191519aad3d55a9f4abbd5c4dcc517f1))

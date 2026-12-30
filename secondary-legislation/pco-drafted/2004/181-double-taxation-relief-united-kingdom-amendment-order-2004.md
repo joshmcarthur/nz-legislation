@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/309d11d3efc091bbfe521f526043868aea318b05/secondary-legislation/pco-drafted/2004/181-double-taxation-relief-united-kingdom-amendment-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13e77cb588520fe006ef43806029808e9f0b0295/secondary-legislation/pco-drafted/2004/181-double-taxation-relief-united-kingdom-amendment-order-2004.md) | first version |  |

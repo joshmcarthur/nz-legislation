@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7437d8b987765a860e70440e3eb98811b9202506/secondary-legislation/pco-drafted/2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md) | first version |  |
+| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2ac192600947e5f621652aeafb11783e1b51ca2/secondary-legislation/pco-drafted/2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 April 2017: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea52a55a2ca51e31ea753db4c6557e22f0f0e2f8))
+- 21 April 2017: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea44ecddb6dc11b0d6d8b628957736f52b454e0))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc660857d4e1f16a4e109137c6dcef66b201fa0c/secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | first version |  |
+| 6 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9990acacc0fa844f6d994c0b19a1a7db6fb2e794/secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | first version |  |

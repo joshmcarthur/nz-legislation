@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/176e419d3a770a3a39782e5691c418036c4d93b3/act/public/2016/71-building-pools-amendment-act-2016.md) | first version |  |
+| 28 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/494850c8cbb96499813d6f14a07ed16614aaaa96/act/public/2016/71-building-pools-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (6)
 
-- 1 January 2017: [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/755296fc8baee18de1938e939e9f8c2246496bef))
-- 1 January 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e4ff2ededc8a32b42c8f66d4142008fee166b75))
-- 1 January 2017: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93f8244f0e7bd12f08220a026f565ded30952f8c))
-- 1 January 2017: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2511d7b74856d8caedf240dbb47a5e9668ffb481))
-- 1 January 2017: [Fencing of Swimming Pools Act 1987](../../../act/public/1987/178-fencing-of-swimming-pools-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee3ee123c05fb5b41540760cc5bf28cda3aaf793))
-- 1 January 2017: [Fencing of Swimming Pools Amendment Act 2007](../../../act/public/2007/57-fencing-of-swimming-pools-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da373a95991463a18a6770e24cbbb55bc773f174))
+- 1 January 2017: [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0601026722ff4bda22b75efff26db3690049c3a4))
+- 1 January 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6499ca91378b3977f60550a38c5a89fa56f73b8))
+- 1 January 2017: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fce42482d1792b0bb634de18fd795194c925b481))
+- 1 January 2017: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4418ca951e3dddb3db6d2c25dbccfc9e85439df7))
+- 1 January 2017: [Fencing of Swimming Pools Act 1987](../../../act/public/1987/178-fencing-of-swimming-pools-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37aed7b9990f05c2d20eac7e48a95157153d834a))
+- 1 January 2017: [Fencing of Swimming Pools Amendment Act 2007](../../../act/public/2007/57-fencing-of-swimming-pools-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d044901bddc59fd60a32b70da6c9361edaaff01))

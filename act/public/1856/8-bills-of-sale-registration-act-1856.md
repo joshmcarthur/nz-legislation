@@ -1,6 +1,6 @@
 # Bills of Sale Registration Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b234445dfebcae08fb694ff9c5b87d36c023c1b/8-bills-of-sale-registration-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/8-bills-of-sale-registration-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/810e68278f3407330f891babbdd63c6089f9a915/8-bills-of-sale-registration-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/8-bills-of-sale-registration-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/8/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f681aed23de245eb28568dda81984c01cab9b3/act/public/1856/8-bills-of-sale-registration-act-1856.md) | first version |  |
+| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71c57826a0d409100e0679f9c490483619c91abc/act/public/1856/8-bills-of-sale-registration-act-1856.md) | first version |  |

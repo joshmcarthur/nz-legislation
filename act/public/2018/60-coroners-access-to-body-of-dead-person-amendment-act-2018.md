@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ae6601bc0a1fe9ba0c84dede505b41628a3ad3/act/public/2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md) | first version |  |
+| 20 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9a66cbd48fbc67d423f9800ad84ea4ebf44a79f/act/public/2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 December 2018: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb05747df42c25398e95ab50ffe46e11bff638bd))
+- 21 December 2018: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b92e1681b3f99026d72451c18d719d4d646cd6e4))

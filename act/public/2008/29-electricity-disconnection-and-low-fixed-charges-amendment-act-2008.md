@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f96660356e9294e87abb3dab06822e7828f62e82/act/public/2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md) | first version |  |
+| 18 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1873b45a62c7b9721b5a367791bb57b68bfe2574/act/public/2008/29-electricity-disconnection-and-low-fixed-charges-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 April 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5b3bac1652c61708f00f93d54c74f9818f6055c))
+- 19 April 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e64276a8b225966a96556982c64187fbe00e2f7))

@@ -1,6 +1,6 @@
 # District Courts Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1c563c14c348c093cab06e0eab35229e8d43626/5-district-courts-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/5-district-courts-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93c258bbadcc014e1a0a8f50709806e8aac90eed/5-district-courts-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/5-district-courts-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/5/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 5** · Ended on 1 January 2018. Not on `main` · Ministry of Justice
 
@@ -10,6 +10,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c563c14c348c093cab06e0eab35229e8d43626/5-district-courts-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b3a7eed8ab606e25b4540f345d327be4074ac15) |  |
-| 3 September 2007 | [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/574a2498372927e852e5bf477c691234e0afb0bf/act/public/1982/5-district-courts-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/574a2498372927e852e5bf477c691234e0afb0bf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/263cf83af52fa3af5b93b2833f5f0555c615634e..c1c563c14c348c093cab06e0eab35229e8d43626) |
-| 4 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dae46ce74bd9be9511ff77d2ae528fb3556d3cd5/act/public/1982/5-district-courts-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/851378a3ec8675d9634b861e5fc4ddfdb5faa8ba..c1c563c14c348c093cab06e0eab35229e8d43626) |
+| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c258bbadcc014e1a0a8f50709806e8aac90eed/5-district-courts-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d28508fbaa665379db649b46b9551da2e01c892) |  |
+| 3 September 2007 | [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/49de495bf8e765611b34a40b5ab4e8aa6009c689/act/public/1982/5-district-courts-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/49de495bf8e765611b34a40b5ab4e8aa6009c689) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e8f1584097e4d94fdfb599d68042b3ee52a9682..93c258bbadcc014e1a0a8f50709806e8aac90eed) |
+| 4 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de195dde302047c5e9a1e1c2ca12bdb514062191/act/public/1982/5-district-courts-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fe07cdbeff1f5718f5ff45069abc3d5b96136ef..93c258bbadcc014e1a0a8f50709806e8aac90eed) |

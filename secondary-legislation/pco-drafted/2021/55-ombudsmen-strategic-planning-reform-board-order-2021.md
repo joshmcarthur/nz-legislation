@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7f6bd9c2244e4b92f6527587f08ff074bf4771e/secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md) | first version |  |
+| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9958bbde7d0636a203dd5ae994187c664412b75e/secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 April 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0117c907fd5f3a9e3d61e77eb71b9e49332c8e73))
+- 29 April 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7aeef93dfa1dd5d29dcba94956dadd61f0f60d44))

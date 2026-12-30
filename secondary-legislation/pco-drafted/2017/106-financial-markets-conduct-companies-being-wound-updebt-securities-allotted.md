@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Companies Being Wound Up—Debt Securities Allotted under Securities Act 1978) Exemption Notice 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7419f336743ef97c94b248962776cf799748d226/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/21379f3e88a753746fa1e7a545f0779846751bab/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/106/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/106** · Ended on 26 May 2022. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7419f336743ef97c94b248962776cf799748d226/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/533c1d7579d387a8f19830dde76c360342498123) |  |
-| 19 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e757a7f9f54090e242bcc73240d38f0d88b033e/secondary-legislation/pco-drafted/2017/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7990442796efc5177773c35a6e9d05b2a2b8b553..7419f336743ef97c94b248962776cf799748d226) |
+| 26 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21379f3e88a753746fa1e7a545f0779846751bab/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd0c32009dcd1bfff3148207c907ae537bbc4fbe) |  |
+| 19 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0aa78547f5d9aee8becf58feeb9c8d0a7d856fbd/secondary-legislation/pco-drafted/2017/106-financial-markets-conduct-companies-being-wound-updebt-securities-allotted.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b19ceb571fef222f9bc431d4e934d121b7d3312b..21379f3e88a753746fa1e7a545f0779846751bab) |

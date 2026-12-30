@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cc05d853907f2ba531ae7c1f7d9f4cee0727f54/secondary-legislation/pco-drafted/1981/359-building-societies-home-ownership-and-farm-ownership-accounts-order-1981.md) | first version |  |
+| 30 June 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9ba3b1cbb590b6044ac30620f067841d9e47bab/secondary-legislation/pco-drafted/1981/359-building-societies-home-ownership-and-farm-ownership-accounts-order-1981.md) | first version |  |

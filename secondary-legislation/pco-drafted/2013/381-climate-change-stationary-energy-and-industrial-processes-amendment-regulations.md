@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8277e6398dc819e306765f8d41db3844db219b1/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a67ba747b3d466c1662ee87ce6b64a0cda183946/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b55cd2b50ccd54930e27b5c44ab110106d7f998))
-- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f494560130e127f92589de858658f6b9fe590003))
+- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cb8edc6209dfe9cd6093baad0a8a255c89b82a8))
+- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5c516cdab6f921f3affc02aede8cfff908df988))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/927c7b71dc2b9f19833f25da81dfea087da724cc/secondary-legislation/pco-drafted/2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ee4d6a5813bdedfd551dd7f1f5fdf0923cfd23b/secondary-legislation/pco-drafted/2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2025: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b078b258cb6d10f69693c1ee4adfd5b10cf1d73))
+- 31 March 2025: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/154f4db22878435d1dc906ee16b78c0b9ce57429))

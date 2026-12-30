@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c4b5df1ab3d0b40401dfde80e3d80650cab3b98/act/provincial/1875/21-educational-reserves-leasing-ordinance-no-2-1875-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6087d90221d2319f09371c46fa18a7f7b579c0e9/act/provincial/1875/21-educational-reserves-leasing-ordinance-no-2-1875-c.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/806a2535b167c008564984c412c9a8ad7986ecc8/act/public/2007/86-volunteers-employment-protection-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75d993bdc956f963cd93bd87ca09c86a6ca7e35a/act/public/2007/86-volunteers-employment-protection-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c48803f0df345182a4b2f742652f47da013e6cbf))
+- 20 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4ddd1fbb2e33daaefe89ecb5c880d75041d9e59))

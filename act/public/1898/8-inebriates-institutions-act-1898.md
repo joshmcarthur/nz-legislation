@@ -1,6 +1,6 @@
 # Inebriates Institutions Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c765c994a9619030fd94daecd73ac84260347942/8-inebriates-institutions-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/8-inebriates-institutions-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/136cf200185edaa25c60bb5d80d87db26b4c1c84/8-inebriates-institutions-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/8-inebriates-institutions-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/8/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2a9bdfc0528d83c59796a6d5c6409caa216c1fb/act/public/1898/8-inebriates-institutions-act-1898.md) | first version |  |
+| 15 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deb5222ae60bdb3528c9012576e308d27b6e2af7/act/public/1898/8-inebriates-institutions-act-1898.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb66c06e156a55034208a1e6c9c5f4c0f06cbd9/secondary-legislation/pco-drafted/2013/138-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |
+| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eae5e3065b843ff0ac6ded27d8d1886757ea6c1e/secondary-legislation/pco-drafted/2013/138-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 June 2013: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7967fd20569d1aa2976d736bb29e8d74bc5f4cc2))
+- 19 June 2013: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6ec98a5d0c369dab73d3171303015659a5defab))

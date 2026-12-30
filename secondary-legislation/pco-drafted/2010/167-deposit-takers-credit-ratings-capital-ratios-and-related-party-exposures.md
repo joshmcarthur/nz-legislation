@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2014 | [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/153e46c6bb16160c18aad1c06eb1d6ac8a98cc39/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/153e46c6bb16160c18aad1c06eb1d6ac8a98cc39) |  |
-| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ef67a2afb6f03d04049e759c6ed93a080e7ae3c/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d61097642cb9564e06ca5f9e58fef644de6d8301..258f183cf506278653a9b96476ed36b5ddf3556c) |
+| 1 May 2014 | [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7278935a0cc16fb0f8a7c711335891ce14a83681/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7278935a0cc16fb0f8a7c711335891ce14a83681) |  |
+| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f261c611400bcd90a26441f5213cfbab0df1490/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6209c1e08be6ae45b074aecc4959b58b54e50b7f..7cf2cf7fc4c949a88eb0ddb32714adede4daa106) |
 
 ## What this law changed (1)
 
-- 1 December 2010: [Deposit Takers (Credit Ratings) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926ed73dc684e31922b645128eba365855fbfd74))
+- 1 December 2010: [Deposit Takers (Credit Ratings) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7e0160ee7d604c11fec6d44759f9d883d6ee09c))

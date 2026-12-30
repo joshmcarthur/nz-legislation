@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb67a6e114873c53d1007af842af4968a98e7322/act/local/1884/17-city-of-dunedin-leasing-powers-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb67a6e114873c53d1007af842af4968a98e7322) |  |
-| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74c26c64a9ee996d7db5732ca450af9514aa5084/act/local/1884/17-city-of-dunedin-leasing-powers-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2195bf3f5581a2df73afe6b324a01fb1b3b9d42a..77abb232d86047d77abc2463f69f0cb415c706f2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07007604250589bd517226d6d9f0c0ec22966410/act/local/1884/17-city-of-dunedin-leasing-powers-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07007604250589bd517226d6d9f0c0ec22966410) |  |
+| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e370aa0840873f7518e9ade7b23968d11a7dd2d/act/local/1884/17-city-of-dunedin-leasing-powers-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48706847b6c271d5831d675d96b253e81c203369..b390993654ff0b6deaceb8f1f7f5ea9b73aed98c) |

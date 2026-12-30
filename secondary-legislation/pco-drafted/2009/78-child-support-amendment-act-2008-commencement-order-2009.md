@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb2a8f6b90da98a9741d1cb4816335e15bcf4cc6/secondary-legislation/pco-drafted/2009/78-child-support-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bef3973a2794bd75e6e6b6dc483ebb819a5987e/secondary-legislation/pco-drafted/2009/78-child-support-amendment-act-2008-commencement-order-2009.md) | first version |  |

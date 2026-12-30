@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27c97137f3e19b608b3e0e81c3f7859e7caf9d51/secondary-legislation/pco-drafted/2019/163-auditor-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9fda6ef55c076a8195888b3de3003d5b00b7792/secondary-legislation/pco-drafted/2019/163-auditor-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2019: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e1f5bf3d594982537b95e5c3ea700faddff0053))
+- 1 October 2019: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72948b0457874bb45faaf382c83e6342a7299b86))

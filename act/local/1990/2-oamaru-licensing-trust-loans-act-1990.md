@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebe30b131806e2befba246ec653e43b6ba31633b/act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebe30b131806e2befba246ec653e43b6ba31633b) |  |
-| 28 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04fe67d9aadfe04d645decc19cf18d9fd34718e7/act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/68d0c492d2d7fd69e79824d8a26393f6e7e1c756..6a8efb37862c98d3b9fcfe818011142bdb41e152) |
+| 29 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad00eda17376a96602acf64e725f92dd4b5e96d0/act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad00eda17376a96602acf64e725f92dd4b5e96d0) |  |
+| 28 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056bf2fd8988989f84a73102aedc99581f685d19/act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48123f0554170090e7e8236122e7e7856707386b..df7d58c5fb7874d3f7b1922f13d49a46e16aabb6) |

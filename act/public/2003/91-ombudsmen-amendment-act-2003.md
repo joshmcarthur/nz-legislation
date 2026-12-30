@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a63b71d31fac097b10d37822afa0c29444859343/act/public/2003/91-ombudsmen-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a63b71d31fac097b10d37822afa0c29444859343) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3df9998f686bd6f86a0584a30cdca9379f76a391/act/public/2003/91-ombudsmen-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25903736e703788305d751bafe97ad985f2bbd20..18c6fad20cf46287e6f899add831e7297baeb01f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10cca6ee1bc1c847c95f6427e56461a88a48c1c3/act/public/2003/91-ombudsmen-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10cca6ee1bc1c847c95f6427e56461a88a48c1c3) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a40bed7f6e6677448f8e8f95197b5832a600bbbf/act/public/2003/91-ombudsmen-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fee310df4ed09b5b92ed7eb2efd37dcc2b2d9f30..ca28c1e94fdd7315d5c9d73eed6639b45b8f1d5b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/901c4ceaab90e53e3fa0e6c3fc815930b4c7a48a))

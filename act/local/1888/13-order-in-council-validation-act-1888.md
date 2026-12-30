@@ -1,6 +1,6 @@
 # Order in Council Validation Act 1888
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5127957dadaaeaf857e7a6f2ef646a917ed0860a/13-order-in-council-validation-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/13-order-in-council-validation-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee6c95781b3a2d559cf1edfed657bf280ceb2929/13-order-in-council-validation-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/13-order-in-council-validation-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/13/en/latest/) · [All legislation](../../../README.md)
 
 **1888 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6a27f86b3322c1aa06db7c6e882a458e2f6f7fa/act/local/1888/13-order-in-council-validation-act-1888.md) | first version |  |
+| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbd1bd39294063589a3b701c9f14e4f37a8a2f06/act/local/1888/13-order-in-council-validation-act-1888.md) | first version |  |

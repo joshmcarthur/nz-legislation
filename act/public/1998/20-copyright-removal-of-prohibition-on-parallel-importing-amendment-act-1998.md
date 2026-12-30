@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d635aca213625a5a53efc5255f5794a0915a021/act/public/1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d635aca213625a5a53efc5255f5794a0915a021) |  |
-| 19 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b656674487502903a1cd7ebd7ce5ce30fec85153/act/public/1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c0b2b4831add2c4bb61149b78e10e32c3ee1143..03a19e7a1a9f9fb994d960186bd990c05d5c79b7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2c6050a88764cec35520cbde6cbb1fa9436e866/act/public/1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c6050a88764cec35520cbde6cbb1fa9436e866) |  |
+| 19 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37524394d090c099878eb226c7297c4c96cb0aeb/act/public/1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/589afc652f8517019a5e429e83175f85a5e4636c..7c7f0023507df1a2c7e7b944b1eb5c32a37a97cc) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f807e378010589e2b970e08f699a3c07e6f12536))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7aca110aa4126035a6a601515ee67953747d788))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd65e8d256e3532688064225a22b4c67b8e13479))

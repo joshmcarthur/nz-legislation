@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceeb3ce56d8952f628929a7880fb8a45cfdcef7e/secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | first version |  |
+| 14 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73eba706f27727e1538249e5ab3e830262f6c86e/secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 April 2017: [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac15a3a9d6f11c0fbf65661dbc9df939a8177c9))
+- 18 April 2017: [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/866c922d64fdead28952fde5832aeca6c8d8581c))

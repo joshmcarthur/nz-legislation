@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9d3b523800466a8dca28004d85391dd44ef6b6a/secondary-legislation/pco-drafted/2006/246-maritime-offences-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce8c46eb9a812e4b322939c4ba3060fef870298c/secondary-legislation/pco-drafted/2006/246-maritime-offences-amendment-regulations-2006.md) | first version |  |

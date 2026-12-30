@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04e6c075a8c70a7f1eb5ac203bd83a21c6221af7/act/public/2004/49-forests-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04e6c075a8c70a7f1eb5ac203bd83a21c6221af7) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/178863f0c0dbb297dda4a8dcda7236990077796d/act/public/2004/49-forests-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/178863f0c0dbb297dda4a8dcda7236990077796d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14e39010ff6f516092aee4b496df5fa7dcdc445f..a886d092d7deb9292cefc2458f1c9246ff453d74) |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66747be828f1b93c81ee107fe9af93ca32160d8d/act/public/2004/49-forests-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3b6614d0b68b523d78f0d371cbea31cefb2d229..a886d092d7deb9292cefc2458f1c9246ff453d74) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e0c8ead6a9a63cc3cc6c7f3d8e223a3c59689e9/act/public/2004/49-forests-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e0c8ead6a9a63cc3cc6c7f3d8e223a3c59689e9) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77a2d9bc67fb25b16aa71268dfe70ef3663b7d7b/act/public/2004/49-forests-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/77a2d9bc67fb25b16aa71268dfe70ef3663b7d7b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57667cc6e1fff4747a08c6b117aeec1eb452bda1..cfec86d27701329220cc7327b43874f950b439c0) |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47d02affcf4e4e4a65d647c070c1354eed2f87eb/act/public/2004/49-forests-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/163932717e66b66247532bc8dd5e02818a445f35..cfec86d27701329220cc7327b43874f950b439c0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01fad0dcc7538ddb7b6818021c6238626253ea77))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8fba31d18d6ee86940704921342e17ebec3eae4))

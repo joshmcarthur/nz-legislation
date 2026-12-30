@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beddac13ff669e6ef5857c0a1041d3129bcb4de1/secondary-legislation/pco-drafted/2007/23-weathertight-homes-resolution-services-lower-value-ceiling-regulations-2007.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee4e632c02dfb206843550de17b9a19edbda967f/secondary-legislation/pco-drafted/2007/23-weathertight-homes-resolution-services-lower-value-ceiling-regulations-2007.md) | first version |  |

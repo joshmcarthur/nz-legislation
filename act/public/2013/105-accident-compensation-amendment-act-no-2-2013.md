@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/371972213ab7c3484b0342b41a63dcf254397bc0/act/public/2013/105-accident-compensation-amendment-act-no-2-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92baeb9cde1a186c01652a4653ff5aff02d5e66c/act/public/2013/105-accident-compensation-amendment-act-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04238e52fad7be3795b0c1933a1e83466e32c6b7))
+- 5 December 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a023049920d5403196406b876f84f9115354cf32))

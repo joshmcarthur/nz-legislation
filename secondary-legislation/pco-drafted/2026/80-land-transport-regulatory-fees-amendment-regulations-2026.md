@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d0659ac161406e67de91878726d92b64ff1b0de/secondary-legislation/pco-drafted/2026/80-land-transport-regulatory-fees-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/759158c44fc387d56ae9e34600b23ad10e5b308e/secondary-legislation/pco-drafted/2026/80-land-transport-regulatory-fees-amendment-regulations-2026.md) | first version |  |

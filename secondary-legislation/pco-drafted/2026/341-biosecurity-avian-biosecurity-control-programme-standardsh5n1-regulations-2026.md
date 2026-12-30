@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f3d48aaa8064aa85a8e8c04d2b261e51ce8be13/secondary-legislation/pco-drafted/2026/341-biosecurity-avian-biosecurity-control-programme-standardsh5n1-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e2ee5ecb299b6bf9c1a85b84536b457f33216af/secondary-legislation/pco-drafted/2026/341-biosecurity-avian-biosecurity-control-programme-standardsh5n1-regulations-2026.md) | first version |  |

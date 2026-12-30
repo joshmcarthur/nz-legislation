@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c17180699b6ede470220ce3b558b5401e1634e/act/public/2019/36-employment-relations-triangular-employment-amendment-act-2019.md) | first version |  |
+| 27 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8046b0c9ecbc22607509529bbbed8fd6e3d08b83/act/public/2019/36-employment-relations-triangular-employment-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 June 2020: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d8e5d93cedaf8bb02d055659e60db1a190952ac))
+- 27 June 2020: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cdb968f8800f01c41218d51ed27048ce8caa1cd))

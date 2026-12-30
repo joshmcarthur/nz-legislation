@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c4d1f4f1d6558e748ef20bd62f566234aee623/secondary-legislation/pco-drafted/2022/59-high-court-amendment-rules-2022.md) | first version |  |
+| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c71b88c58a8f21116f009cf2d4d92edb17d242/secondary-legislation/pco-drafted/2022/59-high-court-amendment-rules-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 April 2022: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ea0776e28370e2c27de55ec49c9fe4e5be795f7))
+- 7 April 2022: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e868f2f5e90b63b7a237ad3d34144f4407f56b3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb0963566daa5e0df7ad3528991c0850745f7aef/secondary-legislation/pco-drafted/2011/279-health-sector-transfers-provider-arrangements-order-2011.md) | first version |  |
+| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e267a21fce6153313a8981124c5293af74afabe/secondary-legislation/pco-drafted/2011/279-health-sector-transfers-provider-arrangements-order-2011.md) | first version |  |

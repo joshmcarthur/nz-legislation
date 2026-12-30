@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d4e58b8bb067110316b102de0498fbb8c254655/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d4e58b8bb067110316b102de0498fbb8c254655) |  |
-| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/916f3277c804375c12323da3c3ee98fc13cf8374/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a207df5690907ef155b226ffee2831dd0f9eaae..291f23fe4465c00ae0fe67b834aa70cebb76dccb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/389053b30fd15bf2bb06e4686aa8520dc3050bf0/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/389053b30fd15bf2bb06e4686aa8520dc3050bf0) |  |
+| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91278ab0c3ffc857ba2170968989cd0c091c9a38/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/988ecf56fb4d774a5f4777efac791bb2dabcac36..16699814c7ac3fffb3231752248877d5918e8612) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27be028c0c0c92b2190c08c9bbb28563cfcac8c))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4ddfb42fb0bc845dacd22c83a7e082c1c4c1c22))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6368e4dd6c6918c60e6dc98b6e7592dce56385de/act/public/2006/14-tax-administration-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6368e4dd6c6918c60e6dc98b6e7592dce56385de) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c99f94d658ca96917e537a7bf83978480e7f2b/act/public/2006/14-tax-administration-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/651a4a34d725428bd375da598d0bf718742db9e3..323b89e6130635e7611fdbf31f471e5531f8f7b4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c4913ff2b30988e1b9ffdd94cd41d1497d19662/act/public/2006/14-tax-administration-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c4913ff2b30988e1b9ffdd94cd41d1497d19662) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2629e54733756b0a98d25605d92624a9c18f18d0/act/public/2006/14-tax-administration-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5029a27a2f27b594aef998c3a33acbc1ad23dbcc..21d50db56f4ddf008cdfa2214068028ccfa28993) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

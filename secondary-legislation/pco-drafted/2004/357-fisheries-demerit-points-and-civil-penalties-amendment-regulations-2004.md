@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e2e6b937f47c945613ed21b12f4200d51bcb1f9/secondary-legislation/pco-drafted/2004/357-fisheries-demerit-points-and-civil-penalties-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf71d705e8636060a078307684b2deeb2dedc28a/secondary-legislation/pco-drafted/2004/357-fisheries-demerit-points-and-civil-penalties-amendment-regulations-2004.md) | first version |  |

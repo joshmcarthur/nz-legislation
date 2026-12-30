@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3d96301b0703089536f67dfa5a3049ab43328a2/secondary-legislation/pco-drafted/2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
+| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df8f9606a65c7abb6317469ce91315cf2490ae3a/secondary-legislation/pco-drafted/2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 July 2015: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a6fa866b60d4aad03efba903a51073f8215f80a))
+- 9 July 2015: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c71f2074a4ed70a84e73350b261856148e1a207f))

@@ -1,6 +1,6 @@
 # Income Tax Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40dfd8f33cdb78fd89c288d255d528f361930910/76-income-tax-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/76-income-tax-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/da00525bc3f7dce806716cb503e02e71ab8226ed/76-income-tax-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/76-income-tax-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/76/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 76** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a5acfadda86829640c57059f8b1d34b736bcb5d/act/public/1994/76-income-tax-amendment-act-1994.md) | first version |  |
+| 14 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b360f3c0c240223589580d8d85aae72aea37fd1/act/public/1994/76-income-tax-amendment-act-1994.md) | first version |  |

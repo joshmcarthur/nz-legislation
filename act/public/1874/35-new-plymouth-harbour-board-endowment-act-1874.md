@@ -1,6 +1,6 @@
 # New Plymouth Harbour Board Endowment Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f199d31f4475dd78f895cf2e33cfb4997e1c22ef/35-new-plymouth-harbour-board-endowment-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/35-new-plymouth-harbour-board-endowment-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/68d8a6b6354dec0e3f1e7521b208da2a53f1383d/35-new-plymouth-harbour-board-endowment-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/35-new-plymouth-harbour-board-endowment-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/35/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b772a09de1c826f64c9253e5e0fbec7fbd975f6b/act/public/1874/35-new-plymouth-harbour-board-endowment-act-1874.md) | first version |  |
+| 22 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1f5b9668002ed05a8d2fd5467d282010ac33f43/act/public/1874/35-new-plymouth-harbour-board-endowment-act-1874.md) | first version |  |

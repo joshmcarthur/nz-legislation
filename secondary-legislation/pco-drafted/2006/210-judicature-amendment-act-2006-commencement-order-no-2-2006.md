@@ -1,6 +1,6 @@
 # Judicature Amendment Act 2006 Commencement Order (No 2) 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4640fc82e1a8008d288e19e9553e05374ec07914/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/210/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0dc514dac4b10f009adb214eac6934dafdcfef49/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/210/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/210** · Ended on 1 January 2018. Not on `main` · Ministry of Justice
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2018 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4640fc82e1a8008d288e19e9553e05374ec07914/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/323bc5549d2037ebfaefa52bdfc30c359382ef7e) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d51c509df15c3d46e94fdc440e753f0214317ede/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6183766ea2d91dce763ed00ffb42ae994bfef5c1..4640fc82e1a8008d288e19e9553e05374ec07914) |
+| 1 January 2018 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dc514dac4b10f009adb214eac6934dafdcfef49/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2446c4e4338d6243c90c7972f9facc6fad00da98) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8ac5577401ad2799c9e3a2caf3a2541a651a8d2/secondary-legislation/pco-drafted/2006/210-judicature-amendment-act-2006-commencement-order-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a29043db9284ccdc0db56c80efe965f2a78f1cc..0dc514dac4b10f009adb214eac6934dafdcfef49) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad59563fd7dcd1cefb1ccda356fd3de5b5a2de12/secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad59563fd7dcd1cefb1ccda356fd3de5b5a2de12) |  |
-| 9 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d69f055c36234550a70a1d431737101acd451e67/secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e31deb1ebfa28dc1a9cce908f8aa9fc98b7f4be3..fa2ee60252add2f55cfcd0a687316f2cb1a75f2b) |
+| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/53492c18c73fa1e965d907f490dd48d500200393/secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53492c18c73fa1e965d907f490dd48d500200393) |  |
+| 9 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700589dc1399f7e9db6b890aa6e5d29579357769/secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3e55b25106ae2bed539bfea5c163bd36bd14b07..d019b753fbece157fb7ae5dd369fea2a40937d19) |
 
 ## What this law changed (1)
 
-- 9 August 2018: [Biosecurity (Readiness and Response—Kiwifruit Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/727735ca36972e00cfe465120b3dcb2b35b46099))
+- 9 August 2018: [Biosecurity (Readiness and Response—Kiwifruit Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32b5a3fb69db33c915171fc7b97d0984b67c4e64))

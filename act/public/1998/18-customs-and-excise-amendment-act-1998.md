@@ -1,6 +1,6 @@
 # Customs and Excise Amendment Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b6d1671304bc9fc61d60ce0ea61ce87836f1d1ed/18-customs-and-excise-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/18-customs-and-excise-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bf8c366dc80a14eb609c9c63069741a19ec2637/18-customs-and-excise-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/18-customs-and-excise-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/18/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 18** · Ended on 1 October 2018. Not on `main` · New Zealand Customs Service
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6d1671304bc9fc61d60ce0ea61ce87836f1d1ed/18-customs-and-excise-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cacb9102f0fc4442837dffd00772cf093648df92) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/433fd7cfe2322e58993e7a5359fd68caab3e8772/act/public/1998/18-customs-and-excise-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/433fd7cfe2322e58993e7a5359fd68caab3e8772) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f20a17c261a2d58fe5f1e8543b3e5a7f761038e5..b6d1671304bc9fc61d60ce0ea61ce87836f1d1ed) |
-| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21adfde8950d97bd21bf5b6c30e9cddbf16b6b15/act/public/1998/18-customs-and-excise-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00c4be47fab8ef5fa5688e408fe599ba1825728b..b6d1671304bc9fc61d60ce0ea61ce87836f1d1ed) |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf8c366dc80a14eb609c9c63069741a19ec2637/18-customs-and-excise-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d915433416c11dcb1ee79715f697c2bf279d100) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eecb674ab8c8a3a0737916e3a17486f99ba5eef7/act/public/1998/18-customs-and-excise-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eecb674ab8c8a3a0737916e3a17486f99ba5eef7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/583bef68889130f8a5cfcb28325141c06e4e2d58..7bf8c366dc80a14eb609c9c63069741a19ec2637) |
+| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/288f5871bb325adac5fd2049e323d437ce05b8fe/act/public/1998/18-customs-and-excise-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17981ce1635c2158112aa66b45706215803e773d..7bf8c366dc80a14eb609c9c63069741a19ec2637) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cea5e4a545cfe40c272d05f43c80701db5babe))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ababe4dc2333ea38b384c24ad0a446b20729e5d7))

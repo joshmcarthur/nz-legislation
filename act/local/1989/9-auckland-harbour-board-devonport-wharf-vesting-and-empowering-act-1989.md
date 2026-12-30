@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0eaad6b378a3d9a5b8afa581860b989117bde64/act/local/1989/9-auckland-harbour-board-devonport-wharf-vesting-and-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0eaad6b378a3d9a5b8afa581860b989117bde64) |  |
-| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f7b941735681b3337718efc7a341a521710ba0f/act/local/1989/9-auckland-harbour-board-devonport-wharf-vesting-and-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea7ae830c02072d5a01e8a2af2075ab561ed9072..2654673759c8de7b5e885d647c92d41eb968cbcc) |
+| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/464136a7ea38adade3f8af03fb7b43ab18b2af9a/act/local/1989/9-auckland-harbour-board-devonport-wharf-vesting-and-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/464136a7ea38adade3f8af03fb7b43ab18b2af9a) |  |
+| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a343baf88360890f693fe2b3398fed955ce75efa/act/local/1989/9-auckland-harbour-board-devonport-wharf-vesting-and-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/037312f11070b3ed0fef2e9791880c340ff27dc5..91c877cbcd6029ee7264e4ea4eb992d6039accd3) |

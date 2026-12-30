@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4dc4410b7e213aa9d4fe995d4fa8f9035aa524f/act/local/1959/9-nelson-city-empowering-act-1959.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4dc4410b7e213aa9d4fe995d4fa8f9035aa524f) |  |
-| 11 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9319ad07ef4e68542e4d0cc7ddb1b15998c44818/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9bc6effae85bfcdc9fd8383f93f08d88a6f990de..db18ac56e6393200233a797ff216898d816643df) |
+| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe064b16cd9e6aeea6f63b79fa55268a264e3467/act/local/1959/9-nelson-city-empowering-act-1959.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe064b16cd9e6aeea6f63b79fa55268a264e3467) |  |
+| 11 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb8d7c186f91059eb9a7534725d765a63e680265/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/594ceb0eae7e16f9b05869722dccd34442fe536f..b5acf90062a960d7a9b5cc03ee742f6a2b323430) |

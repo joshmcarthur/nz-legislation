@@ -1,6 +1,6 @@
 # Destitute Persons Act Amendment Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5dc1c64519a992a0643aac9675ea7f3c06a98a5a/18-destitute-persons-act-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/18-destitute-persons-act-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d44409424eadb982472e62a51f85df7df0926ea4/18-destitute-persons-act-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/18-destitute-persons-act-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/18/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2116086927a134c4dd951fa7bdcc962142dcfc67/act/public/1905/18-destitute-persons-act-amendment-act-1905.md) | first version |  |
+| 17 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d79ada4cee123da0d79cfcad9d137f5dcea236ed/act/public/1905/18-destitute-persons-act-amendment-act-1905.md) | first version |  |

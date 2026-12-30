@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52490d8cd4f477c591068baf080988674a672b27/act/public/1999/38-marriage-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52490d8cd4f477c591068baf080988674a672b27) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4168542ddb7525856107b2a89c4f831f24bb68e7/act/public/1999/38-marriage-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fcd856c37aa5388634eeb0631cd543cb082359c2..8a7c341c5315d05545df8b1e01c1e7670592dbb6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b987a2ccdb3d91ec91a0d8d328da9bc42f8284c7/act/public/1999/38-marriage-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b987a2ccdb3d91ec91a0d8d328da9bc42f8284c7) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5652332def114c58060015a6194806ae2935972/act/public/1999/38-marriage-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f8d141cd3522828fa31bd36549fb3c5e3380c4d..265ec3c69b8d7d84f5314f82a26ac02a0362cad8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a87f3f8807719cd49fa7be67681726e4a50f12))
+- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcf3d55e62ea0bd1b94d1ebd1f5061a28383e244))

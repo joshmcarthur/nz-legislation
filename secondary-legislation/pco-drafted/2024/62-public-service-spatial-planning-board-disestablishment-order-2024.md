@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ed9f8fe1804576fccc3c2a3f4d6a95eb8546d1c/secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md) | first version |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25ae892e3b5f399c02ab0f76c2b3649f6f146a1c/secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/362163a792c70a605e416c86520c98b5789cb814))
+- 30 June 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5eeeb15a21a6ac592cbce52968aaeb9b6c44a203))

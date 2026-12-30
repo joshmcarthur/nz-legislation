@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7620057cea6269afcbcc4a7c75f38e1ac0844498/act/private/2015/1-arts-centre-of-christchurch-trust-act-2015.md) | first version |  |
+| 5 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/caf8d6dc7387282fe37fdd9af47a4d164356c2a8/act/private/2015/1-arts-centre-of-christchurch-trust-act-2015.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7bfc50649cf7fb332005bd846ef3ca3e7459f57/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7bfc50649cf7fb332005bd846ef3ca3e7459f57) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ec93c87764a9b629f28ec164c5b43118254071/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f4f37752c5b97a37be7b4f44989b72f1fd647db..afff776d9a136bf15345db06d93a74059c380780) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c5134390bca5694f7c5b16b054152c6baa861de/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c5134390bca5694f7c5b16b054152c6baa861de) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/398c13acc72dbef3ec0c30b49e5a37275001f8e6/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20da10aca4e4c894a02b1e609a9fbfe214e54738..7d52fa54e560675c7e7e048f051e688dd67617e3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4e48913cbf2cf4ea4c3673b3d96ab7bbcf6f73))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2dcec2ca7265c450500c11a804e29372ed48131e))

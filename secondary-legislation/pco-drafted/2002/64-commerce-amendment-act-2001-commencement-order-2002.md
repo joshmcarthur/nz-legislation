@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed27a5fb93ab9c4fe9874650616d32561b903a2b/secondary-legislation/pco-drafted/2002/64-commerce-amendment-act-2001-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa7cb89cd39895b006440380abb0ab2f4201caa9/secondary-legislation/pco-drafted/2002/64-commerce-amendment-act-2001-commencement-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Amendment Act 2001](../../../act/public/2001/32-commerce-amendment-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07ba948dd77d92746b023a9ee11dc862a58b1b33))
+- 3 September 2007: [Commerce Amendment Act 2001](../../../act/public/2001/32-commerce-amendment-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59113c49c2c57b509938a3c91f4f9c3e66795845))

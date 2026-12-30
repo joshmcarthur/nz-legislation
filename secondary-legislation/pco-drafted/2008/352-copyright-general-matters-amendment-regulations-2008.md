@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a46ed0c1ffb7e33e78a362cc8b38dad05230f604/secondary-legislation/pco-drafted/2008/352-copyright-general-matters-amendment-regulations-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/119ea0e97789c03a45402870279c87260281d1a3/secondary-legislation/pco-drafted/2008/352-copyright-general-matters-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 October 2008: [Copyright (General Matters) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/486d6cb2e2f42664ff982459cbdb305bc35b69ad))
+- 31 October 2008: [Copyright (General Matters) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa39efe3dfd944ae063cb885a0aec941d9cb0ab7))

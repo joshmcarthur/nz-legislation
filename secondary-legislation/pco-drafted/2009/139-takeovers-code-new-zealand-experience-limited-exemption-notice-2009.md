@@ -1,6 +1,6 @@
 # Takeovers Code (New Zealand Experience Limited) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28c5391f60af9209c8d81a064e8d0cfbc097ed37/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/139/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/815e5b963178da6317c97a82b9e90230fe67ae9f/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/139/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/139** · Ended on 1 June 2009. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28c5391f60af9209c8d81a064e8d0cfbc097ed37/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3922f89b86d118f70d01b0acadee86cd24d77fa2) |  |
-| 22 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0adf8d68817380a1cc64778e402807a7c35c702/secondary-legislation/pco-drafted/2009/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/549237ae1612eb048bd20d609ee1f789144d9d16..28c5391f60af9209c8d81a064e8d0cfbc097ed37) |
+| 1 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/815e5b963178da6317c97a82b9e90230fe67ae9f/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a544a464a7260553deec3956897e7f649d0e23a) |  |
+| 22 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42c25e507f3e026afe2423f6bb695b2aa9329493/secondary-legislation/pco-drafted/2009/139-takeovers-code-new-zealand-experience-limited-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf0ea8a80ba88c6f0b5378992c71ef98067bdac3..815e5b963178da6317c97a82b9e90230fe67ae9f) |

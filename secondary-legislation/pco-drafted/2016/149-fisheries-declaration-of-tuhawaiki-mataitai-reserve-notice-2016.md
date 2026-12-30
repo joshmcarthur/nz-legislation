@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/769642ae89a383132e7eeb29fa01b58c62844888/secondary-legislation/pco-drafted/2016/149-fisheries-declaration-of-tuhawaiki-mataitai-reserve-notice-2016.md) | first version |  |
+| 18 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b82dc52829f3ef62f15130ab7b6e6926f3e97895/secondary-legislation/pco-drafted/2016/149-fisheries-declaration-of-tuhawaiki-mataitai-reserve-notice-2016.md) | first version |  |

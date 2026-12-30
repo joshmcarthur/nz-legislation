@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ca532b777655cdbe02704da0542e270ae2aae21/secondary-legislation/pco-drafted/1987/8-letters-patent-amending-letters-patent-constituting-the-office-of-governor.md) | first version |  |
+| 29 January 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbde6b5bec1f3e810ccdd0a4376ce963b8f1d10e/secondary-legislation/pco-drafted/1987/8-letters-patent-amending-letters-patent-constituting-the-office-of-governor.md) | first version |  |

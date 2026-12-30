@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d3f1ec7fc38411d8aab5b676d015f18b58c7f2e/secondary-legislation/pco-drafted/2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md) | first version |  |
+| 30 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9238a2cd6f35576398344c3064cabd2a2db2013/secondary-legislation/pco-drafted/2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2015: [Social Welfare (Reciprocity with Malta) Order 2013](../../../secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfad7d6052827a368b38c4fc6e6f23d5fe9c8a4))
+- 1 May 2015: [Social Welfare (Reciprocity with Malta) Order 2013](../../../secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf9dd9741d1f26826a7cd5241c27e51efe219179))

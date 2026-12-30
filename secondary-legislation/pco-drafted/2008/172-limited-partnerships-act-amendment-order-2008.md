@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05178b09c4ac20fa061d073fdc4df06f39d2860e/secondary-legislation/pco-drafted/2008/172-limited-partnerships-act-amendment-order-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/874666bafe4bf4d433a1c6c74915c4010a4778ce/secondary-legislation/pco-drafted/2008/172-limited-partnerships-act-amendment-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 July 2008: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28da4ea7b48c797a2bfb9fd08666c1a8b5379e8e))
+- 24 July 2008: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca5219ea26b148b0dc445c5ac2c9bca29ca3e65c))

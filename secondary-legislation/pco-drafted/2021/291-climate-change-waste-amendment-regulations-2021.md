@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebf59f7c9a1ef904dee2e871d4fd0066bb262782/secondary-legislation/pco-drafted/2021/291-climate-change-waste-amendment-regulations-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f24d60f85d0c32c820eadfe9a505272be7e447e7/secondary-legislation/pco-drafted/2021/291-climate-change-waste-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Climate Change (Waste) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77fd8ec8061addab8573ed06032ff4f646e1e27e))
+- 1 January 2022: [Climate Change (Waste) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da550c7d2941fc3a865306396942fd0928b41c02))

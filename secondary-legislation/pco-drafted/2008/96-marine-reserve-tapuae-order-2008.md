@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecf53b7442683319dcfc05e92b65b7d0839588fd/secondary-legislation/pco-drafted/2008/96-marine-reserve-tapuae-order-2008.md) | first version |  |
+| 7 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82fb516f7c818e0cb9f662d544488b1d26f61c09/secondary-legislation/pco-drafted/2008/96-marine-reserve-tapuae-order-2008.md) | first version |  |

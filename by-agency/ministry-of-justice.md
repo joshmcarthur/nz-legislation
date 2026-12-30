@@ -278,8 +278,8 @@
 | [Coroners (Doctors Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/149-coroners-doctors-fees-amendment-regulations-2024.md) | SL 2024/149 | 1 | 2024-07-29 | yes |
 | [Coroners (Doctors Fees) Regulations 2022](../secondary-legislation/pco-drafted/2022/164-coroners-doctors-fees-regulations-2022.md) | SL 2022/164 | 2 | 2024-09-01 | yes |
 | [Coroners (Fees) Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/361-coroners-fees-amendment-regulations-1997.md) | SR 1997/361 | 1 | 2007-09-03 | yes |
-| [Coroners (Fees) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) | SR 1999/361 | 1 | 2007-07-01 |  |
-| [Coroners (Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) | SR 2007/165 | 1 | 2007-07-01 |  |
+| [Coroners (Fees) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) | SR 1999/361 | 2 | 2007-07-01 |  |
+| [Coroners (Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) | SR 2007/165 | 2 | 2007-07-01 |  |
 | [Coroners (Fees) Regulations 1992](../secondary-legislation/pco-drafted/1992/66-coroners-fees-regulations-1992.md) | SR 1992/66 | 1 | 2007-07-01 |  |
 | [Coroners (Forms) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/150-coroners-forms-amendment-regulations-2024.md) | SL 2024/150 | 1 | 2024-07-29 | yes |
 | [Coroners (Forms) Regulations 2008](../secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) | SR 2008/416 | 3 | 2024-09-01 | yes |
@@ -289,8 +289,8 @@
 | [Coroners Act 1988 Amendment Act 2007](../act/public/2007/5-coroners-act-1988-amendment-act-2007.md) | 2007 No 5 | 1 | 2007-07-01 |  |
 | [Coroners Act 2006](../act/public/2006/38-coroners-act-2006.md) | 2006 No 38 | 35 | 2026-09-26 | yes |
 | [Coroners Act 2006 Amendment Act 2007](../act/public/2007/6-coroners-act-2006-amendment-act-2007.md) | 2007 No 6 | 1 | 2007-09-03 | yes |
-| [Coroners Amendment Act 2003](../act/public/2003/67-coroners-amendment-act-2003.md) | 2003 No 67 | 1 | 2007-07-01 |  |
-| [Coroners Amendment Act 2004](../act/public/2004/40-coroners-amendment-act-2004.md) | 2004 No 40 | 1 | 2007-07-01 |  |
+| [Coroners Amendment Act 2003](../act/public/2003/67-coroners-amendment-act-2003.md) | 2003 No 67 | 2 | 2007-07-01 |  |
+| [Coroners Amendment Act 2004](../act/public/2004/40-coroners-amendment-act-2004.md) | 2004 No 40 | 2 | 2007-07-01 |  |
 | [Coroners Amendment Act 2010](../act/public/2010/56-coroners-amendment-act-2010.md) | 2010 No 56 | 1 | 2010-07-06 | yes |
 | [Coroners Amendment Act 2016](../act/public/2016/29-coroners-amendment-act-2016.md) | 2016 No 29 | 1 | 2016-06-21 | yes |
 | [Coroners Amendment Act 2023](../act/public/2023/8-coroners-amendment-act-2023.md) | 2023 No 8 | 1 | 2023-04-04 | yes |
@@ -789,7 +789,7 @@
 | [Evidence Amendment Act (No 2) 1980](../act/public/1980/27-evidence-amendment-act-no-2-1980.md) | 1980 No 27 | 5 | 2009-06-29 |  |
 | [Evidence Amendment Act 1945](../act/public/1945/16-evidence-amendment-act-1945.md) | 1945 No 16 | 2 | 2007-08-01 |  |
 | [Evidence Amendment Act 1952](../act/public/1952/50-evidence-amendment-act-1952.md) | 1952 No 50 | 2 | 2007-08-01 |  |
-| [Evidence Amendment Act 1990](../act/public/1990/46-evidence-amendment-act-1990.md) | 1990 No 46 | 1 | 2007-08-01 |  |
+| [Evidence Amendment Act 1990](../act/public/1990/46-evidence-amendment-act-1990.md) | 1990 No 46 | 2 | 2007-08-01 |  |
 | [Evidence Amendment Act 1994](../act/public/1994/31-evidence-amendment-act-1994.md) | 1994 No 31 | 2 | 2007-09-03 |  |
 | [Evidence Amendment Act 1998](../act/public/1998/42-evidence-amendment-act-1998.md) | 1998 No 42 | 2 | 2007-09-03 |  |
 | [Evidence Amendment Act 2000](../act/public/2000/62-evidence-amendment-act-2000.md) | 2000 No 62 | 2 | 2007-09-03 |  |
@@ -922,7 +922,7 @@
 | [Family Violence Act 2018](../act/public/2018/46-family-violence-act-2018.md) | 2018 No 46 | 15 | 2026-09-23 | yes |
 | [Family Violence Regulations 2019](../secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) | LI 2019/96 | 6 | 2026-09-23 | yes |
 | [Fencing Act 1978](../act/public/1978/50-fencing-act-1978.md) | 1978 No 50 | 13 | 2026-01-24 | yes |
-| [Films, Videos, and Publications Classification Amendment Act 1997](../act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) | 1997 No 44 | 1 | 1999-03-24 |  |
+| [Films, Videos, and Publications Classification Amendment Act 1997](../act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) | 1997 No 44 | 2 | 1999-03-24 |  |
 | [Films, Videos, and Publications Classification Amendment Act 2007](../act/public/2007/58-films-videos-and-publications-classification-amendment-act-2007.md) | 2007 No 58 | 1 | 2007-11-05 | yes |
 | [Films, Videos, and Publications Classification Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/349-films-videos-and-publications-classification-amendment-regulations-1997.md) | SR 1997/349 | 1 | 2007-09-03 | yes |
 | [Films, Videos, and Publications Classification Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md) | SR 2005/46 | 1 | 2007-09-04 | yes |

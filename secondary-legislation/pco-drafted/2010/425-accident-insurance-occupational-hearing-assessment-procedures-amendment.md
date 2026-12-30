@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/423eec012a3e293d048e7476ebd0a5908a5cd6ba/secondary-legislation/pco-drafted/2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb0307a6af2fe1cb0b2c978c156a12be7f77c675/secondary-legislation/pco-drafted/2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2011: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42247ad227abe08da9670d8b8219754404cd8f8b))
-- 1 January 2012: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e49e78f6cfe44670a4515d18a4142b762ba19f1f))
+- 1 January 2011: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e87c1bf6d273fa2b0e1e1d35707bb2f73fdc812))
+- 1 January 2012: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/751939fd460a48c5424b47de10f51bc22892c968))

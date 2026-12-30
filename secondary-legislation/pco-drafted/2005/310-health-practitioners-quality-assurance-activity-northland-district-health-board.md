@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity: Northland District Health Board) Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4a070f06a56b5d0f91fdce3cbacd9674ec010f38/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/310/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f7e8de842bcb07a22ecc2dc11bee307027d5779/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/310/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/310** · Ended on 24 November 2010. Not on `main` · Ministry of Health
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2010 | [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a070f06a56b5d0f91fdce3cbacd9674ec010f38/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c05ff45755317e799d53053291f660076a64c47) |  |
-| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffab3efe60d35564b086bfc2d5eb9fb0867879bc/secondary-legislation/pco-drafted/2005/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdc8ea3956e470b1a70564f61aeb0ee1cd433f12..4a070f06a56b5d0f91fdce3cbacd9674ec010f38) |
+| 24 November 2010 | [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f7e8de842bcb07a22ecc2dc11bee307027d5779/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f308cc85d342653c139d5e1b818fbb17448389e) |  |
+| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6f2e888995c12378366e5ab6af08615cfadfdc5/secondary-legislation/pco-drafted/2005/310-health-practitioners-quality-assurance-activity-northland-district-health-board.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ea231fe493095259fa8cbc9e70d1c4d259977ff..4f7e8de842bcb07a22ecc2dc11bee307027d5779) |

@@ -1,6 +1,6 @@
 # Marine Safety Charges Amendment Regulations 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b90690e01f2350b0ff76a358642dfc8cd458e6ac/184-marine-safety-charges-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/184/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46dcc8e1a4087e58fc3acaf525bc45743058f6a0/184-marine-safety-charges-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/184/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/184** · Ended on 1 July 2016. Not on `main` · Ministry of Transport
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2016 | [Maritime Levies Regulations 2016](../../../secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b90690e01f2350b0ff76a358642dfc8cd458e6ac/184-marine-safety-charges-amendment-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/35502f2181cab60800ce67d9b8dde999ae9222c7) |  |
-| 28 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86f8b6e6f72f226f7bcb1ca90a6a925aa41a852b/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/199a4a44a94961c6723b8802b780e864adbdef03..b90690e01f2350b0ff76a358642dfc8cd458e6ac) |
+| 1 July 2016 | [Maritime Levies Regulations 2016](../../../secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46dcc8e1a4087e58fc3acaf525bc45743058f6a0/184-marine-safety-charges-amendment-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2fbab8dd26e4cf54fb13b3c9ae076c6e685554c) |  |
+| 28 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d3cb3d46f2083ee058cfc2dcfaa8f7ec8cc3bc7/secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbac81b7b16c7e7d124d8fe37345d29b069cb981..46dcc8e1a4087e58fc3acaf525bc45743058f6a0) |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Marine Safety Charges Regulations 2000](../../../secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b0910ba1eb777d176fe6ff1ee845c5d87dc3685))
+- 1 October 2010: [Marine Safety Charges Regulations 2000](../../../secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/919bd2482182e8773156882698b9eeed61ef9eaa))

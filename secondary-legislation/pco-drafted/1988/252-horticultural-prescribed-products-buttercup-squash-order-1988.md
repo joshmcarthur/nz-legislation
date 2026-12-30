@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec01000b51e0f829181eb5ca9160bb81a43989c4/secondary-legislation/pco-drafted/1988/252-horticultural-prescribed-products-buttercup-squash-order-1988.md) | first version |  |
+| 4 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d1144d6cca06cec333b6bdbaa807f08257de52/secondary-legislation/pco-drafted/1988/252-horticultural-prescribed-products-buttercup-squash-order-1988.md) | first version |  |

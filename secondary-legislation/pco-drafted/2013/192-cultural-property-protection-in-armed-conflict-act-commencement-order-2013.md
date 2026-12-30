@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bce51ab20e097b9703c774e3774bd355e3fc1b2/secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40393ea868ed9365153720963603b1407c9e1a3f/secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md) | first version |  |

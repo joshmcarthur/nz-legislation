@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afdeb26521ced4f93fbc7784c113a40c4e0b9f11/secondary-legislation/pco-drafted/2023/258-te-puna-waiora-o-te-waikoropupu-springs-and-wharepapa-arthur-marble-aquifer.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e6ba804a168cb9a07bd5c6a869bfcbe46f172dc/secondary-legislation/pco-drafted/2023/258-te-puna-waiora-o-te-waikoropupu-springs-and-wharepapa-arthur-marble-aquifer.md) | first version |  |

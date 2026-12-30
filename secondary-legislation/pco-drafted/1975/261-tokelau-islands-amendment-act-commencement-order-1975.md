@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2579efb1aacfa62a8140e87832d9cbb533595e0e/secondary-legislation/pco-drafted/1975/261-tokelau-islands-amendment-act-commencement-order-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2579efb1aacfa62a8140e87832d9cbb533595e0e) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeb2dc9e20460f25c57caab60a4af015c0034fdc/secondary-legislation/pco-drafted/1975/261-tokelau-islands-amendment-act-commencement-order-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46835692272fc901799d7c8905628802a3f0a710..ce1202f4da6e9aa5028f289dc9545c4bfb410cb2) |
+| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c7eb2a16f0d9de3a9cb52447b81c08b440a0773/secondary-legislation/pco-drafted/1975/261-tokelau-islands-amendment-act-commencement-order-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c7eb2a16f0d9de3a9cb52447b81c08b440a0773) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bfc54d1a5987d514088355ae8aa2eff6b4d653f/secondary-legislation/pco-drafted/1975/261-tokelau-islands-amendment-act-commencement-order-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9ee196a364d4304311e13d2c78581dfd04ab312..0cd239fbeba3a0cabd6228cc3e9b15bb312319b8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0cc780a47db3e37891c7b93f07acf63905cc073))
+- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/054ff8714f8251ee2259cbc8dfa740415849e1eb))

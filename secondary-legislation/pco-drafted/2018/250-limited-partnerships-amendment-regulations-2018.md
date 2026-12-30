@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eadb6d039b3c671fe82e4b08ad024a2fc737f030/secondary-legislation/pco-drafted/2018/250-limited-partnerships-amendment-regulations-2018.md) | first version |  |
+| 3 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20be85d655653be7b3b500c25d599602f0040985/secondary-legislation/pco-drafted/2018/250-limited-partnerships-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 December 2018: [Limited Partnerships Regulations 2008](../../../secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2742d7583c6b445e69a9c6ca7d635055be2cf2e6))
+- 7 December 2018: [Limited Partnerships Regulations 2008](../../../secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2364ff6b47991a2299b60b5b6f9f349616291cef))

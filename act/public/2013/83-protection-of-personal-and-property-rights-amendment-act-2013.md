@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | Protection of Personal and Property Rights Amendment Act 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/645a6b92ec505eb6dbb1ab09dcc157c71321326e/act/public/2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/645a6b92ec505eb6dbb1ab09dcc157c71321326e) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7550b0c71af85469d90d43399f12c50782356f77/act/public/2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc0839c8ca9fd99efb8dbe4ba691ba47bbf255a4..5dd5bb7d7c33e8c23a848dd06b0f6428b120db4c) |
+| 31 March 2014 | Protection of Personal and Property Rights Amendment Act 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb8a31681dbfb4ed23dbe07e18e0b3605355307/act/public/2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cb8a31681dbfb4ed23dbe07e18e0b3605355307) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2b7e17b2d9daaf0ae589988580dd747ccfe1fc2/act/public/2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a1c087d585cbda53e7aea0dd7baf48d0d61a885..6d06d1a08fc8440f93c30d02a659b72c77a56d1d) |
 
 ## What this law changed (1)
 
-- 31 March 2014: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec1594f7261a4cb4004fc2f3e2305f207c7e9861))
+- 31 March 2014: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5207f7cfdcd31ad5584e8dae5cdb1fcbb28d155f))

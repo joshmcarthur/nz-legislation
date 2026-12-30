@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25151a38a25c463c5f88dd17625b49849409b628/secondary-legislation/pco-drafted/2020/262-medicines-amendment-regulations-2020.md) | first version |  |
+| 21 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88c5489824497b363a64ffe040dc052044034d5c/secondary-legislation/pco-drafted/2020/262-medicines-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 September 2020: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/436368f99a2b423116f82a5cf875a9fcaabb22e7))
-- 30 March 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33d16749ceb0901d9083e892be4d4b6442a5ad42))
+- 30 September 2020: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3427ffc61a3a6dc362b3e1a1ca87f0d3af8ca7a7))
+- 30 March 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fd00ae831661923e18f68d773f6eeb0da670228))

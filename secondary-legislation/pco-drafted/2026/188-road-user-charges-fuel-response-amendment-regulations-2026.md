@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3557b27aadc58373d769ef6850f2ad78097461/secondary-legislation/pco-drafted/2026/188-road-user-charges-fuel-response-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed2e44eac5cc2db96d24559a0a6ed401f53fa8f8/secondary-legislation/pco-drafted/2026/188-road-user-charges-fuel-response-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 August 2026: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6414f3580c8f7e153af6e8017eb47f516e14f2f1))
+- 6 August 2026: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b3764c1421a58802a2dd75e846da589e2db6b7d))

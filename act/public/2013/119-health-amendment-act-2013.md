@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a3ab1d57e044f1a51f4199db961b285d8785af2/act/public/2013/119-health-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e313c2b88b1a5c4b661b42c1921f0e980fdeba6/act/public/2013/119-health-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/319abe9f33257bd0f7504ddb218d605faa0c37e8))
+- 5 December 2013: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4010dbb3df902fc210cc467bcdd0a375507388a9))

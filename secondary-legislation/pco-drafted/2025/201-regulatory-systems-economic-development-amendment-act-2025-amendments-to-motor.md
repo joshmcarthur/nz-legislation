@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e8f667264865f644dd1119d1ff533641279b9ba/secondary-legislation/pco-drafted/2025/201-regulatory-systems-economic-development-amendment-act-2025-amendments-to-motor.md) | first version |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d4cf999a2813c06d2742a52c9928857b91de070/secondary-legislation/pco-drafted/2025/201-regulatory-systems-economic-development-amendment-act-2025-amendments-to-motor.md) | first version |  |

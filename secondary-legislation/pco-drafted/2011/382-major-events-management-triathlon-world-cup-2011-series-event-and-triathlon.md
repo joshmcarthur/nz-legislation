@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81d205a942f793fd89c8e4318a53f8ddf65c1504/secondary-legislation/pco-drafted/2011/382-major-events-management-triathlon-world-cup-2011-series-event-and-triathlon.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23be2b02001bbb8394e3b2ce950d711ba9294c2b/secondary-legislation/pco-drafted/2011/382-major-events-management-triathlon-world-cup-2011-series-event-and-triathlon.md) | first version |  |

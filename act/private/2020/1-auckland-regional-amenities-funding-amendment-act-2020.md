@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d525f591e52bb4acd3b16c58a91fa233a03db377/act/private/2020/1-auckland-regional-amenities-funding-amendment-act-2020.md) | first version |  |
+| 2 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/213a296e4441d8d6eaa8719d42dcd4ba5f601bb3/act/private/2020/1-auckland-regional-amenities-funding-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 July 2020: [Auckland Regional Amenities Funding Act 2008](../../../act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0937621dee7b7d61d97c3f662467b596f28eb7fc))
+- 3 July 2020: [Auckland Regional Amenities Funding Act 2008](../../../act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47c0c30ab0273bf1bf88da9136af88b9bbc3af7c))

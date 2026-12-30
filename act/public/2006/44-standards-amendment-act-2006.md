@@ -1,6 +1,6 @@
 # Standards Amendment Act 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7381d1eb335d69882dc802e6f25789b4bc02dc5f/44-standards-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/44-standards-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/39338c86d7afa8f3f98dfe91b13be98d0b02f222/44-standards-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/44-standards-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/44/en/latest/) · [All legislation](../../../README.md)
 
 **2006 No 44** · Ended on 1 March 2016. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2016 | [Standards and Accreditation Act 2015](../../../act/public/2015/91-standards-and-accreditation-act-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7381d1eb335d69882dc802e6f25789b4bc02dc5f/44-standards-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1792295b549c4dc8641a1f7336c5e30636fb4ffd) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31d0aa1e21080260a613a7eff01caa215a4fc338/act/public/2006/44-standards-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31d0aa1e21080260a613a7eff01caa215a4fc338) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f9e994bf6ad7ab60c9c3ce1d3e0758898128608..7381d1eb335d69882dc802e6f25789b4bc02dc5f) |
-| 25 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/348d735bc689ea8b08ca6da20d153cc9b7e2671b/act/public/2006/44-standards-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f2696643fc8111940a6a24823963eacaa80c08a..7381d1eb335d69882dc802e6f25789b4bc02dc5f) |
+| 1 March 2016 | [Standards and Accreditation Act 2015](../../../act/public/2015/91-standards-and-accreditation-act-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/39338c86d7afa8f3f98dfe91b13be98d0b02f222/44-standards-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d111d24627ff21bcc21718999dea153616758e2) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cc45fce309a7e8e2fc351cc445a9692cfd17db0/act/public/2006/44-standards-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cc45fce309a7e8e2fc351cc445a9692cfd17db0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63fc21571e2817cb3b669be4bbb2eb835cff4987..39338c86d7afa8f3f98dfe91b13be98d0b02f222) |
+| 25 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61d05490ad096cc9e1cfcbc88dd4eb8d06ab0a26/act/public/2006/44-standards-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51c3d13eafb6d69608aa67eb8febdfc40ec81b44..39338c86d7afa8f3f98dfe91b13be98d0b02f222) |
 
 ## What this law changed (1)
 
-- 1 December 2006: [Standards Act 1988](../../../act/public/1988/5-standards-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b86ffaf7b61af3dd275d26ef88e7718b9f08a1e))
+- 1 December 2006: [Standards Act 1988](../../../act/public/1988/5-standards-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07893f609a8d76adcb1c4c269b79c6ecca4d0754))

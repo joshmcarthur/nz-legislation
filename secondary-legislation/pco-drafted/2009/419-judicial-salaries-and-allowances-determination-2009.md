@@ -1,6 +1,6 @@
 # Judicial Salaries and Allowances Determination 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/706fdf4215a7b89778a3ccff5bee21530c79ca74/419-judicial-salaries-and-allowances-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/419/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ef414927f240f69d8cbb43ac9a29dcbca5e79a9/419-judicial-salaries-and-allowances-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/419/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/419** · Ended on 24 December 2010. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/706fdf4215a7b89778a3ccff5bee21530c79ca74/419-judicial-salaries-and-allowances-determination-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a856bd2cecfc010abf1907685e4d2eebd6319e55) |  |
-| 30 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/488fde91f85e736aeead457c1b5e95344bc70592/419-judicial-salaries-and-allowances-determination-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb342d5d635589491a33383edd60e683b2e76853) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/488fde91f85e736aeead457c1b5e95344bc70592..706fdf4215a7b89778a3ccff5bee21530c79ca74) |
-| 15 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/133df8640821e7d7f76041e2bfc14b3415975eb5/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa7b286e9505b4ef7bdbe25139f383df986994a2..706fdf4215a7b89778a3ccff5bee21530c79ca74) |
+| 24 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ef414927f240f69d8cbb43ac9a29dcbca5e79a9/419-judicial-salaries-and-allowances-determination-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9d62d311416686ed405eb4eab049c1163553821) |  |
+| 30 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69e5baffdb29f25192022701dcdad1b5c83d0a24/419-judicial-salaries-and-allowances-determination-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c84e42131f6b842698d1f0de6d4d300fbb8b920) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69e5baffdb29f25192022701dcdad1b5c83d0a24..4ef414927f240f69d8cbb43ac9a29dcbca5e79a9) |
+| 15 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/751abb25bfdf3fc57b77053c905bff0463967902/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46e22f85196d929bb3c504e56f0d2c39848d558e..4ef414927f240f69d8cbb43ac9a29dcbca5e79a9) |

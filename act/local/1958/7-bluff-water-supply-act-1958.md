@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8399c050fe149ab12e1092f2fb04631c7444d355/act/local/1958/7-bluff-water-supply-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8399c050fe149ab12e1092f2fb04631c7444d355) |  |
-| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da93a6100845bb58652ed8d8d2557171d893bd9a/act/local/1958/7-bluff-water-supply-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e784d393972f56b876dea445e46bdc76c7c9635d..07fdbbf72db377bbb1a4850fb3e355bebaccbf61) |
+| 30 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc92374947a3d302560408c5cec1887700f7e4ed/act/local/1958/7-bluff-water-supply-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc92374947a3d302560408c5cec1887700f7e4ed) |  |
+| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95d3be27dcfee054065d7adeba4a317aaf41e88f/act/local/1958/7-bluff-water-supply-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c61b1f990000766367b53e27f787b4024b4573fb..23a8320582eb6453e0e999320b46332ec9d209cb) |

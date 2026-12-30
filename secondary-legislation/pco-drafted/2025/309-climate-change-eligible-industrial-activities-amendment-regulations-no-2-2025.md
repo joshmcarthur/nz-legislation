@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e22661f86a8978574c06361f79d05d467a127021/secondary-legislation/pco-drafted/2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6996f926a6ef8fe4ffd1d6176e38cabded289d20/secondary-legislation/pco-drafted/2025/309-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a95fcc80029a2d56ece5af4828e5427ac441d2a))
+- 1 January 2026: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36251d7e05cae9402000bbe7c191c324c919b3f3))

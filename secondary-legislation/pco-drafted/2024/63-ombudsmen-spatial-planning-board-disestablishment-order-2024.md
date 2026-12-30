@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/954210d2ed7098b525bc016d4e76fecb062128e6/secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md) | first version |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74900647a36fd5a68d7799bf645b5a57739f1db8/secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c690d8313d79ae58b75c3caf67ae4688387bb686))
+- 30 June 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/914be39834db96ee91ca35c248586ca450e57182))

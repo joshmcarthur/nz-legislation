@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920fc73e47de5772a5576a5280a45f3f1773d255/secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md) | first version |  |
+| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a976aeafc31ce6a9fec7a327881020302d1527a/secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c566894dfc442d06132ce85ea9b4d1a3155d7f10))
+- 1 July 2025: [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab744bd0258bce996c2a9ec04412889252d513fa))

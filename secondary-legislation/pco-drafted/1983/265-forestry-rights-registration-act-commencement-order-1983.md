@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0075d634ece8f3978f992fa311488bf13947cb59/secondary-legislation/pco-drafted/1983/265-forestry-rights-registration-act-commencement-order-1983.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eb0d18fb0705138d950c727ce9aa6c46df01e53/secondary-legislation/pco-drafted/1983/265-forestry-rights-registration-act-commencement-order-1983.md) | first version |  |

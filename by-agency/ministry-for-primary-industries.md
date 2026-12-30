@@ -442,7 +442,7 @@
 | [Farm Debt Mediation Act 2019](../act/public/2019/73-farm-debt-mediation-act-2019.md) | 2019 No 73 | 4 | 2023-12-23 | yes |
 | [Farm Debt Mediation Regulations 2020](../secondary-legislation/pco-drafted/2020/62-farm-debt-mediation-regulations-2020.md) | LI 2020/62 | 1 | 2020-04-14 | yes |
 | [Fisheries (1995–96 Jack Mackerel Quota Allocation) Notice 1996](../secondary-legislation/pco-drafted/1996/9-fisheries-199596-jack-mackerel-quota-allocation-notice-1996.md) | SR 1996/9 | 2 | 2011-05-12 |  |
-| [Fisheries (1997 Foveaux Strait Dredge Oyster Quota Allocation) Notice 1997](../secondary-legislation/pco-drafted/1997/76-fisheries-1997-foveaux-strait-dredge-oyster-quota-allocation-notice-1997.md) | SR 1997/76 | 1 | 1997-09-01 |  |
+| [Fisheries (1997 Foveaux Strait Dredge Oyster Quota Allocation) Notice 1997](../secondary-legislation/pco-drafted/1997/76-fisheries-1997-foveaux-strait-dredge-oyster-quota-allocation-notice-1997.md) | SR 1997/76 | 2 | 1997-09-01 |  |
 | [Fisheries (Akaroa Harbour Taiapure) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/238-fisheries-akaroa-harbour-taiapure-amendment-order-2009.md) | SR 2009/238 | 2 | 2015-12-20 |  |
 | [Fisheries (Akaroa Harbour Taiapure) Order 2006](../secondary-legislation/pco-drafted/2006/28-fisheries-akaroa-harbour-taiapure-order-2006.md) | SR 2006/28 | 3 | 2015-12-20 |  |
 | [Fisheries (Akaroa Harbour Taiapure) Order 2015](../secondary-legislation/pco-drafted/2015/271-fisheries-akaroa-harbour-taiapure-order-2015.md) | LI 2015/271 | 1 | 2015-11-16 | yes |
@@ -734,13 +734,13 @@
 | [Fisheries (Foreign Fishing Vessel) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/156-fisheries-foreign-fishing-vessel-amendment-regulations-2002.md) | SR 2002/156 | 1 | 2007-09-03 | yes |
 | [Fisheries (Foreign Fishing Vessel) Regulations 2001](../secondary-legislation/pco-drafted/2001/258-fisheries-foreign-fishing-vessel-regulations-2001.md) | SR 2001/258 | 3 | 2021-10-28 | yes |
 | [Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../act/public/1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md) | 1998 No 6 | 2 | 2007-09-03 | yes |
-| [Fisheries (Foveaux Strait Dredge Oyster Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/71-fisheries-foveaux-strait-dredge-oyster-fishery-decontrolling-order-1997.md) | SR 1997/71 | 1 | 2002-07-11 |  |
+| [Fisheries (Foveaux Strait Dredge Oyster Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/71-fisheries-foveaux-strait-dredge-oyster-fishery-decontrolling-order-1997.md) | SR 1997/71 | 2 | 2002-07-11 |  |
 | [Fisheries (Foveaux Strait Dredge Oyster Fishery) Notice 2007](../secondary-legislation/pco-drafted/2007/9-fisheries-foveaux-strait-dredge-oyster-fishery-notice-2007.md) | SR 2007/9 | 1 | 2007-01-26 | yes |
 | [Fisheries (Freshwater Eel Total Allowable Catches) Notice 2000](../secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) | SR 2000/139 | 2 | 2015-09-29 |  |
 | [Fisheries (Geospatial Position Reporting) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md) | LI 2018/260 | 1 | 2018-12-10 | yes |
 | [Fisheries (Geospatial Position Reporting) Regulations 2017](../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) | LI 2017/155 | 3 | 2021-10-28 | yes |
 | [Fisheries (Green-lipped Mussel Spat Ratio) Notice 2018](../secondary-legislation/pco-drafted/2018/166-fisheries-green-lipped-mussel-spat-ratio-notice-2018.md) | LI 2018/166 | 1 | 2018-09-10 | yes |
-| [Fisheries (Hauraki Gulf Wetfish Controlled Fishery) Cancellation Order 1986](../secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | SR 1986/249 | 1 | 2002-07-11 |  |
+| [Fisheries (Hauraki Gulf Wetfish Controlled Fishery) Cancellation Order 1986](../secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | SR 1986/249 | 2 | 2002-07-11 |  |
 | [Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md) | LI 2020/199 | 1 | 2020-08-10 | yes |
 | [Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md) | SL 2022/314 | 1 | 2022-11-28 | yes |
 | [Fisheries (High Seas Fishing Notifications) Notice 2001](../secondary-legislation/pco-drafted/2001/83-fisheries-high-seas-fishing-notifications-notice-2001.md) | SR 2001/83 | 2 | 2009-05-22 | yes |
@@ -870,7 +870,7 @@
 | [Fisheries (Kaimoana Customary Fishing) Notice (No. 5) 2008 Amendment Notice 2017](../secondary-legislation/pco-drafted/2017/244-fisheries-kaimoana-customary-fishing-notice-no-5-2008-amendment-notice-2017.md) | LI 2017/244 | 1 | 2017-08-11 | yes |
 | [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) | SR 1998/434 | 13 | 2026-10-01 | yes |
 | [Fisheries (Kawhia Aotea Taiapure) Order 2000](../secondary-legislation/pco-drafted/2000/69-fisheries-kawhia-aotea-taiapure-order-2000.md) | SR 2000/69 | 1 | 2000-05-12 | yes |
-| [Fisheries (Lake Ellesmere Eel Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | SR 1997/354 | 1 | 2002-07-11 |  |
+| [Fisheries (Lake Ellesmere Eel Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | SR 1997/354 | 2 | 2002-07-11 |  |
 | [Fisheries (Licensed Fish Receivers) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md) | SR 2001/256 | 1 | 2007-09-03 | yes |
 | [Fisheries (Licensed Fish Receivers) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md) | SL 2025/35 | 1 | 2025-03-10 | yes |
 | [Fisheries (Licensed Fish Receivers) Regulations 1997](../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) | SR 1997/291 | 7 | 2025-04-10 | yes |
@@ -1237,7 +1237,7 @@
 | [Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/67-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) | SR 2011/67 | 2 | 2014-03-30 |  |
 | [Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Notice 2009](../secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) | SR 2009/58 | 4 | 2014-03-30 |  |
 | [Fisheries (Southern Bluefin Tuna Catch Documentation Scheme) Regulations 2017](../secondary-legislation/pco-drafted/2017/54-fisheries-southern-bluefin-tuna-catch-documentation-scheme-regulations-2017.md) | LI 2017/54 | 1 | 2017-03-27 | yes |
-| [Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995](../secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) | SR 1995/159 | 1 | 2001-10-01 |  |
+| [Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995](../secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) | SR 1995/159 | 2 | 2001-10-01 |  |
 | [Fisheries (Southern Scallop Season Variation) Notice 2001](../secondary-legislation/pco-drafted/2001/2-fisheries-southern-scallop-season-variation-notice-2001.md) | SR 2001/2 | 1 | 2001-01-11 | yes |
 | [Fisheries (Southern Scallop Season) Notice 2000](../secondary-legislation/pco-drafted/2000/140-fisheries-southern-scallop-season-notice-2000.md) | SR 2000/140 | 1 | 2001-02-14 | yes |
 | [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) | SR 2001/272 | 2 | 2014-02-01 |  |
@@ -1590,7 +1590,7 @@
 | [Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md) | LI 2018/63 | 1 | 2018-04-24 | yes |
 | [Revocation of Fisheries (Southern Bluefin Tuna Quota) Regulations 2000 Order 2004](../secondary-legislation/pco-drafted/2004/281-revocation-of-fisheries-southern-bluefin-tuna-quota-regulations-2000-order-2004.md) | SR 2004/281 | 1 | 2007-09-04 | yes |
 | [Revocation of Fisheries Cost Recovery Levies Orders 2003](../secondary-legislation/pco-drafted/2003/285-revocation-of-fisheries-cost-recovery-levies-orders-2003.md) | SR 2003/285 | 1 | 2007-09-03 | yes |
-| [Revocation of Forest Disease Control Regulations](../secondary-legislation/pco-drafted/2003/76-revocation-of-forest-disease-control-regulations.md) | SR 2003/76 | 1 | 2003-07-08 |  |
+| [Revocation of Forest Disease Control Regulations](../secondary-legislation/pco-drafted/2003/76-revocation-of-forest-disease-control-regulations.md) | SR 2003/76 | 2 | 2003-07-08 |  |
 | [Royal New Zealand Institute of Horticulture Act 1953](../act/public/1953/20-royal-new-zealand-institute-of-horticulture-act-1953.md) | 1953 No 20 | 3 | 2017-06-03 |  |
 | [Taranaki Botanic Garden Act 1876](../act/public/1876/24-taranaki-botanic-garden-act-1876.md) | 1876 No 24 | 2 | 2007-09-03 | yes |
 | [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) | 1969 No 138 | 9 | 2026-01-01 | yes |

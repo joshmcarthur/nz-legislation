@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed2c2b404cf1263b2ea65e122f272405f6951060/secondary-legislation/pco-drafted/2019/35-tax-administration-direct-credit-of-income-tax-and-gaming-machine-duty-refunds.md) | first version |  |
+| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06ea33736202e9a6a43f640da4dfa8c9a9e46cb2/secondary-legislation/pco-drafted/2019/35-tax-administration-direct-credit-of-income-tax-and-gaming-machine-duty-refunds.md) | first version |  |

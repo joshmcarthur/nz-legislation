@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b82f19d614ba17bd59cec9c48a206d9105e27398/secondary-legislation/pco-drafted/2024/171-corporations-investigation-and-management-order-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cd050f4d25d370e63ec740532aac28efd73ff00/secondary-legislation/pco-drafted/2024/171-corporations-investigation-and-management-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2024: [Corporations (Investigation and Management) Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/234-corporations-investigation-and-management-order-no-2-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66bcc8bba70871960c119161d0a5030f35a8d1e6))
+- 30 September 2024: [Corporations (Investigation and Management) Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/234-corporations-investigation-and-management-order-no-2-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da1bc4b354f952433580262af502ebf3a17ad633))

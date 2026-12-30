@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ab21d6851bfd66bad08fa3bd016820c0ad0bb4f/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ab21d6851bfd66bad08fa3bd016820c0ad0bb4f) |  |
-| 24 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41b3476f0acf3d8e8bc2e9c1fdf213d0f54498b8/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/efd2c10f2921f43f0a46ac6f545a5ebfb603c47f..2703bc3422b11bb7d0c6b8eb0fa0f207c5d33c22) |
+| 24 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3b9f4420ac0439d1106c2ee4dbc659a60913b0/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3b9f4420ac0439d1106c2ee4dbc659a60913b0) |  |
+| 24 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52757a286f247d6ff3792dbd75b247ba878e6f77/act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2403fffa1a32a9ccf4efc0cb9d64aa4198d1b832..8a9d2cb8305310464f9327fa00496b241f8e7390) |
 
 ## What this law changed (6)
 
-- 25 October 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67fa99c4b51090c26362f4590b457276ee5e3bec))
-- 25 October 2025: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b571d26d62b6c6d8d9b8a9800ee6947db2517b5))
-- 25 October 2025: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e480c2389940716e43fdb5adf6d140c1a951787f))
-- 25 October 2025: [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66e939deb543562a27496b88cff18c699f24aa1a))
-- 24 October 2026: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21f5fc4a9a473104ba2cb980e3a883894780e941))
-- 24 October 2026: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47ea25bf01bd7c26d189268e285e0551e9cdc3cb))
+- 25 October 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64fe1d56ac531021c66b3c5bd7e1ddb88b78c390))
+- 25 October 2025: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dd2ea58a2f31fdf68bb67ded4868ec5f13fdcf4))
+- 25 October 2025: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0db42585105ecb773f84de0473b6b7a48bac51a2))
+- 25 October 2025: [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2f0a305d305883a113febc388606620ca552aed))
+- 24 October 2026: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a02c64883cccb866a24b0e066bf7ed568049592b))
+- 24 October 2026: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40217918dcd13d5a49d8dd6f8f7d91fa21cd2763))

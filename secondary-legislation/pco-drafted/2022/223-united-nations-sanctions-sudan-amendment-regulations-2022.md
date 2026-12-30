@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c151cab2feed9c4a54c4e0f8e798b10e6708fef/secondary-legislation/pco-drafted/2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cad3fdf6e01879d1168cec8780eb93a392539fd3/secondary-legislation/pco-drafted/2022/223-united-nations-sanctions-sudan-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5df7b1c449940fb8094f65bec6fc736376d6a256))
+- 1 September 2022: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6823e459785d5b3cdf467b52543a4f5b69138a3))

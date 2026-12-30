@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 1940 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f78aebf555ade036e956a6ab2045b47e2402ea68/secondary-legislation/pco-drafted/1940/69-iceland-extradition-new-zealand-order-in-council-1940.md) | first version |  |
+| 19 April 1940 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a22f9ba932c3550f40ba85457fd19c7fb87113b/secondary-legislation/pco-drafted/1940/69-iceland-extradition-new-zealand-order-in-council-1940.md) | first version |  |

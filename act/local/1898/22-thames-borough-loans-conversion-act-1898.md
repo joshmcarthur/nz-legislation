@@ -1,6 +1,6 @@
 # Thames Borough Loans Conversion Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8aa67e8f1fb4e0434605b8d06613d4a652942cb/22-thames-borough-loans-conversion-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/22-thames-borough-loans-conversion-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fdc3c40f60471d59b3aa7eb5946dfc50d166db10/22-thames-borough-loans-conversion-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/22-thames-borough-loans-conversion-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/22/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e5175876d1b4e5dff417c0c82cc1167bf658684/act/local/1898/22-thames-borough-loans-conversion-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96af93671f11d4373913d8e1d079e4d1d549d1ec/act/local/1898/22-thames-borough-loans-conversion-act-1898.md) | first version |  |

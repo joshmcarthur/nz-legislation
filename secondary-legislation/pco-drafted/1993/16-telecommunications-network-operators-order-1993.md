@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ad03c378e81c385d110a415beb74c51cfd47f96/secondary-legislation/pco-drafted/1993/16-telecommunications-network-operators-order-1993.md) | first version |  |
+| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fad2e98ce9b06ba166150d19d3766222bab2309/secondary-legislation/pco-drafted/1993/16-telecommunications-network-operators-order-1993.md) | first version |  |

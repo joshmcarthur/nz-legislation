@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55bb0eea1edc1731b3bdc9a695b6ae152b9fa4aa/secondary-legislation/pco-drafted/2025/70-films-videos-and-publications-classification-commercial-video-on-demand-levy.md) | first version |  |
+| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99c5c6041618e4805aa4495b788b255797a67131/secondary-legislation/pco-drafted/2025/70-films-videos-and-publications-classification-commercial-video-on-demand-levy.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 May 2025: [Films, Videos, and Publications Classification Commercial Video on-Demand Levy Regulations 2021](../../../secondary-legislation/pco-drafted/2021/111-films-videos-and-publications-classification-commercial-video-on-demand-levy.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899c04d61994d5bbe291023c88b016c0cb5a8f88))
+- 30 May 2025: [Films, Videos, and Publications Classification Commercial Video on-Demand Levy Regulations 2021](../../../secondary-legislation/pco-drafted/2021/111-films-videos-and-publications-classification-commercial-video-on-demand-levy.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c79e28188ef4e2914705aff3346db9ca382246))

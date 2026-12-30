@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2778c4691562ff13c648cbff1324a8827c5fa9b4/secondary-legislation/pco-drafted/2014/237-fisheries-declaration-of-waitutu-mataitai-reserve-notice-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a86670f721c444ee2677d2c7a672b4461e1837ca/secondary-legislation/pco-drafted/2014/237-fisheries-declaration-of-waitutu-mataitai-reserve-notice-2014.md) | first version |  |

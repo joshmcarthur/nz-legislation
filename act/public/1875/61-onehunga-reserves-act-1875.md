@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e1ffe4886d39208ae5ac193be8027df3d90bb32/act/public/1875/61-onehunga-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e1ffe4886d39208ae5ac193be8027df3d90bb32) |  |
-| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a2a4bc6010623b951a3b6c3923f7dff714509fa/act/public/1875/61-onehunga-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b044f034b72c15b2b83db0835d535cbe1989bcdc..607cb971ecd26535ef754c375e67e026a1fbf45e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8df2d6349b07f707747a7121723569a508780de0/act/public/1875/61-onehunga-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8df2d6349b07f707747a7121723569a508780de0) |  |
+| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d15a52e76347ad688f459be77c20d515f6ef9245/act/public/1875/61-onehunga-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c5ab97bdde780dceee9a9208107ce90c0aac41a..697d1a48e87cce64cbf5d05694c99f61166a5d2c) |

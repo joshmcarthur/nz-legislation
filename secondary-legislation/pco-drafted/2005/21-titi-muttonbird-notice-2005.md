@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01cd541211224a4c14ef9972b7c9971b23f93028/secondary-legislation/pco-drafted/2005/21-titi-muttonbird-notice-2005.md) | first version |  |
+| 18 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3522161091bd79dc5249a87950e58753bf4c92b2/secondary-legislation/pco-drafted/2005/21-titi-muttonbird-notice-2005.md) | first version |  |

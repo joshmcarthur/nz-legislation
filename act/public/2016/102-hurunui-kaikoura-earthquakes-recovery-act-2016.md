@@ -1,6 +1,6 @@
 # Hurunui/Kaikōura Earthquakes Recovery Act 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81188c26861a64fdee176ab743019095ee3ab2fb/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/277d80c4a17cc3dd74ead6848f5894978aa29c77/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/102/en/latest/) · [All legislation](../../../README.md)
 
 **2016 No 102** · Ended on 1 July 2021. Not on `main` · Department of the Prime Minister and Cabinet
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81188c26861a64fdee176ab743019095ee3ab2fb/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73436bd6a7c1dcba4343d23e45ab417ac5d0d827) |  |
-| 1 April 2018 | [Hurunui/Kaikōura Earthquakes Recovery Act 2016](../../../act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/13dc33f1fc6263e011e4b50a06bb6d89f01e1d69/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13dc33f1fc6263e011e4b50a06bb6d89f01e1d69) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e24ab2369a0a9d878c45cb2a78c94b98705c9998..81188c26861a64fdee176ab743019095ee3ab2fb) |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95f37694b7f59a80ad08d9bcc3866db3491efe83/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75f427d11018c8d62594d88fbdd3efeb3a05af20..81188c26861a64fdee176ab743019095ee3ab2fb) |
+| 1 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277d80c4a17cc3dd74ead6848f5894978aa29c77/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7be5d02f63144c25bfafdf792bd3d7cf28a7da8a) |  |
+| 1 April 2018 | [Hurunui/Kaikōura Earthquakes Recovery Act 2016](../../../act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/58db4805c61609551477acb92374ca7319125ea5/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58db4805c61609551477acb92374ca7319125ea5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0e4e0e53ca5fd96fa0a8c6461164e56e46a3454..277d80c4a17cc3dd74ead6848f5894978aa29c77) |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7346c5b291b5ffab10dbb0227e74249555304978/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c87269f4acf946a60a3d96fab13830276f1e2490..277d80c4a17cc3dd74ead6848f5894978aa29c77) |
 
 ## What this law changed (1)
 
-- 1 April 2018: [Hurunui/Kaikōura Earthquakes Recovery Act 2016](../../../act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13dc33f1fc6263e011e4b50a06bb6d89f01e1d69))
+- 1 April 2018: [Hurunui/Kaikōura Earthquakes Recovery Act 2016](../../../act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58db4805c61609551477acb92374ca7319125ea5))

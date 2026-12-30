@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7667cfaea3a3eed3115c4a05aa2fe74334e8987b/secondary-legislation/pco-drafted/2020/146-insolvency-practitioners-regulations-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb4570aae108cb9f6486e2a93178cf88022a7a7c/secondary-legislation/pco-drafted/2020/146-insolvency-practitioners-regulations-2020.md) | first version |  |

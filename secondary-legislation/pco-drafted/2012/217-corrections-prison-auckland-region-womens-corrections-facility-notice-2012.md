@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8049269ec1ade4391754c0cb748f9af245e5eea/secondary-legislation/pco-drafted/2012/217-corrections-prison-auckland-region-womens-corrections-facility-notice-2012.md) | first version |  |
+| 13 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d79a621f461162861f2a5964f5c9c8031e17c93/secondary-legislation/pco-drafted/2012/217-corrections-prison-auckland-region-womens-corrections-facility-notice-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 August 2012: [Corrections Prison (Auckland Region Women's Corrections Facility) Notice 2006](../../../secondary-legislation/pco-drafted/2006/137-corrections-prison-auckland-region-womens-corrections-facility-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdb0a765be61108ec7d4dc9622515a0ed044decf))
+- 17 August 2012: [Corrections Prison (Auckland Region Women's Corrections Facility) Notice 2006](../../../secondary-legislation/pco-drafted/2006/137-corrections-prison-auckland-region-womens-corrections-facility-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f0e60f6fc87764612c6478755dd90aea35f5d63))

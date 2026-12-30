@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0432d1f1b0fd7569d5a5670b40bb20da609dea4/secondary-legislation/pco-drafted/2026/278-arms-restricted-ammunition-order-2026.md) | first version |  |
+| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/533b1c9a59faf64b1231fd421f90aa877e25fe8a/secondary-legislation/pco-drafted/2026/278-arms-restricted-ammunition-order-2026.md) | first version |  |

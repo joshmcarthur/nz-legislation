@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2611b28c8b491a8a6e07f38409b469eda319484/act/public/2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md) | first version |  |
+| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/950258cf765e8cad9bc58c824fca250930268f18/act/public/2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md) | first version |  |
 
 ## What this law changed (3)
 
-- 30 June 2012: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6612806d8e6aa733ebc231b993aa5898bd739916))
-- 30 June 2012: [Prisoners' and Victims' Claims Amendment Act 2007](../../../act/public/2007/29-prisoners-and-victims-claims-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68d1b5e65128c7939cb5464b2753d6774cc9c328))
-- 30 June 2012: [Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](../../../act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89fbe1d4a03aa89690d289ad0dd4e59457afccb2))
+- 30 June 2012: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af480837d0bd9bde3f2719a13c804005be69b76c))
+- 30 June 2012: [Prisoners' and Victims' Claims Amendment Act 2007](../../../act/public/2007/29-prisoners-and-victims-claims-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4aae674df305d493d886ed5488ce8dfb18c5ed))
+- 30 June 2012: [Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](../../../act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7f4075bb21d18224f0236dae398475c138d40ae))

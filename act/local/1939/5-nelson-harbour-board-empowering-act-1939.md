@@ -1,6 +1,6 @@
 # Nelson Harbour Board Empowering Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a22f6615692a3b61e499729f81b4c754939848aa/5-nelson-harbour-board-empowering-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1939/5-nelson-harbour-board-empowering-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/local/1939/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70551fc3e01b6215e270678acc523e3907713505/5-nelson-harbour-board-empowering-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1939/5-nelson-harbour-board-empowering-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/local/1939/5/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61f924d94e0ec869c11d6aedf8499ff4f55e05fc/act/local/1939/5-nelson-harbour-board-empowering-act-1939.md) | first version |  |
+| 8 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a22002eaa23d38328a91803a24b3d5ba9c5fe4ab/act/local/1939/5-nelson-harbour-board-empowering-act-1939.md) | first version |  |

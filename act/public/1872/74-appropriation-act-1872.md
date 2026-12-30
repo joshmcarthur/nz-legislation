@@ -1,6 +1,6 @@
 # Appropriation Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0664ee63f7151d9997347f6ec197d0fd0f57bfcd/74-appropriation-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/74-appropriation-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/57f1bc8ba39b4a7d867fe6972372c63bcb9a9fae/74-appropriation-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/74-appropriation-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/74/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ca490f27519c32335ae562e2a439a032e39915/act/public/1872/74-appropriation-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d060be25324901750cde1180ad7aa103d2eb09e8/act/public/1872/74-appropriation-act-1872.md) | first version |  |

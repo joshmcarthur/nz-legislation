@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a13063cd66ccc300cf950fdc2f3b5cefb9b73ed/act/public/2010/90-telecommunications-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4d578c8edc3bf73779fc1f745387714b54d4db0/act/public/2010/90-telecommunications-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b913c382a8376eb3495ed10d3ac0c85f9868b5b))
+- 7 July 2010: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09b73bceb9f5880029a6fc56c4244ffa4587670f))

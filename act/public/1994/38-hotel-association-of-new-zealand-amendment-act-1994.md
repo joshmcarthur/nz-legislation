@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7713ac098cfa43e8d4612fa81d471b98ba685946/act/public/1994/38-hotel-association-of-new-zealand-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7713ac098cfa43e8d4612fa81d471b98ba685946) |  |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39efefd1a6c1198e4b857ce53c79266fee880f63/act/public/1994/38-hotel-association-of-new-zealand-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d0824a40a0eaf26fbd01da323ca9d0315fa0b22..079ab84df22e132b08be88fee940ec420e5d2ea6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8b5a3a2729e23bf588966a0340cf952e4c59511/act/public/1994/38-hotel-association-of-new-zealand-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8b5a3a2729e23bf588966a0340cf952e4c59511) |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a391af0754af0884415e0c263669825bf6229f89/act/public/1994/38-hotel-association-of-new-zealand-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10bd2354af4fff9e28ac1809623378e03ee4a3f9..d18c0d06c0b9142538d68f3016e26717b00cea6e) |
 
 ## What this law changed (1)
 
-- 1 October 1995: [Hotel Association of New Zealand Act 1969](../../../act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a18d97e9d02052433a4f10b14ede39568f143713))
+- 1 October 1995: [Hotel Association of New Zealand Act 1969](../../../act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac44a74afdad930830fbd2bd6e00c1817b2daaad))

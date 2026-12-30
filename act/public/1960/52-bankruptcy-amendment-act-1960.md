@@ -1,6 +1,6 @@
 # Bankruptcy Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e17e05fdb2c342bd9739c66650894629b22d73e/52-bankruptcy-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/52-bankruptcy-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0eb9d00a7b8592559d79709158c4e326b8bb12b2/52-bankruptcy-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/52-bankruptcy-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/52/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca3ab5d19ced86cdb318167dfa798953a82daf24/act/public/1960/52-bankruptcy-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/649e45c8907dfcc88d7d1d0117fb087762e4ba25/act/public/1960/52-bankruptcy-amendment-act-1960.md) | first version |  |

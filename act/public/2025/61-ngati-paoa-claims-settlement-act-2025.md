@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c59097b4360a8b66495aeec60d2413c256c98749/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c59097b4360a8b66495aeec60d2413c256c98749) |  |
-| 12 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b64ab58abedce30763e07a978d1291e6fb9e7a7/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44dc0353fea99bfb40e68f3f4ed236c58625f16c..9ea057bb01cb3f4a854010bfc35e1193a4561a06) |
+| 12 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9934d36bc1bf96c32aba21dfce189e436038756d/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9934d36bc1bf96c32aba21dfce189e436038756d) |  |
+| 12 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f692cda846efd6cd70417369b1c21d01ae26ff45/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b385898d0e8968bee2e05bc24b8011c53efc355..c024280def0c09748abc80c71392fc57eccc4213) |
 
 ## What this law changed (7)
 
-- 13 November 2025: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/505e341c16bcdf956168ea45d1faa8b18465f335))
-- 13 November 2025: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3538f1d6b9d7c080cdce809ce514fd5eddf3017))
-- 13 November 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84ff7fe614b361156e5cc16e6fa7e4855107cd52))
-- 13 November 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29e41fcf35599120bb2f292918de6bbcf0ec769c))
-- 13 November 2025: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73bbd8a1d450b16d5a011bc57ff07db1d1a067d3))
-- 13 November 2025: [Point England Development Enabling Act 2017](../../../act/public/2017/28-point-england-development-enabling-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fa93b8acb6c5a9a41c36288ccf15ea96fcf9834))
-- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e34eb63b4f65c6e9f4445fd80d03ba5222bbe087))
+- 13 November 2025: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b546011fa8552fdee18ecf80b8bf211d065347de))
+- 13 November 2025: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bf0ae509f85d7bf2981f1eccef2d3785a6d712c))
+- 13 November 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e179cc4aa4b7258840ab8fbfdafd20f7b67d9857))
+- 13 November 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0adb8801228a56f264de6d0cccc4c93f297cb12a))
+- 13 November 2025: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/865fb645414d43af0b216fb87f3d13a11181677d))
+- 13 November 2025: [Point England Development Enabling Act 2017](../../../act/public/2017/28-point-england-development-enabling-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bed56b1cdbc0c5fc5999a074fea3ea7737bf1dac))
+- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eba49e079e204677d0ddc2f8cef86efc03fc872))

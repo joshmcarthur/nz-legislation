@@ -1,6 +1,6 @@
 # Insolvency Amendment Act 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b36b692a024f62abd55c1f43564c56193aad1dcc/22-insolvency-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/22-insolvency-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6961906190f3f40e6f308b3c4a658e200f89945/22-insolvency-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/22-insolvency-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/22/en/latest/) · [All legislation](../../../README.md)
 
 **2001 No 22** · Ended on 3 December 2007. Not on `main` · Ministry of Economic Development
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b36b692a024f62abd55c1f43564c56193aad1dcc/22-insolvency-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f92fee27862b7bfee216efede269c55c7bb45cb5) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f477092bcaa01d5f9ebc7337a6f5dc3ff5de8d4d/act/public/2001/22-insolvency-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f477092bcaa01d5f9ebc7337a6f5dc3ff5de8d4d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce6dedb6e40320c374f752b331d60a395d311c45..b36b692a024f62abd55c1f43564c56193aad1dcc) |
-| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5a090e8683abebed2d664080dea5632f1fb10e7/act/public/2001/22-insolvency-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a207d4d177a261b2f40901b87571f3fd8f3ec2a1..b36b692a024f62abd55c1f43564c56193aad1dcc) |
+| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6961906190f3f40e6f308b3c4a658e200f89945/22-insolvency-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0496fd434df9b87b4d5e9adbcd8917c7e1982caf) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfe2433486ddea92b521aaca2d6e2aca86eb5089/act/public/2001/22-insolvency-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bfe2433486ddea92b521aaca2d6e2aca86eb5089) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c2bca10efaf46d048c279dd57e9ff8a9926edb0..f6961906190f3f40e6f308b3c4a658e200f89945) |
+| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/680731b8abd5a1e7c8bfd5389a74460c6729cd0d/act/public/2001/22-insolvency-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b399a70c9da645c5329b2da64ba31f45db3879b..f6961906190f3f40e6f308b3c4a658e200f89945) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c6c5fba31d69cf6cb347309288a6398d73b062))
+- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/585359aa452796db60c051356e50f7af97ab2cf7))

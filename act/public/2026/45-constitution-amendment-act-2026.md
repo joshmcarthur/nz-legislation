@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b7cbdd853dfdaec7143b9d6fd6733d161e8b2e5/act/public/2026/45-constitution-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b7cbdd853dfdaec7143b9d6fd6733d161e8b2e5) |  |
-| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0801f8a5beb29e7f9508c76b19606251a1cd5941/act/public/2026/45-constitution-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6536e9e55cb0f54ff0d65b9e11f2f6c9a4272034..0ccde23f7e9fb487f6d40bbbd30cc98ff7720bb4) |
+| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f78bf865351329e6db9116ba598c438d17b7980/act/public/2026/45-constitution-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f78bf865351329e6db9116ba598c438d17b7980) |  |
+| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a771e0752d38ca739abaecfa38dd87a9526867eb/act/public/2026/45-constitution-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ddedc25c243817d5fa770120d6eb4a331599788b..79fa329fcd58afa7e1ec3b47c583db7869757148) |
 
 ## What this law changed (1)
 
-- 10 July 2026: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08e44e9d6c1158d8beb3476cfbe8fa1f261ed4ee))
+- 10 July 2026: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da60ed6a6df2d70367b37c832261fcc6f4a8faa0))

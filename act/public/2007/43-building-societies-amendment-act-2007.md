@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370e213b36e8c296d09834239a45765ff3aca5c4/act/public/2007/43-building-societies-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/033002597361d004aa8169d078ba440bd43f6e46/act/public/2007/43-building-societies-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd977f185fcff3d1d0551da38f39f25405065c8c))
-- 20 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57912add2314bad76880cbd1b541e201727bce23))
+- 20 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f14d2da3cc699eb6a5d0adda7cdeae8d7bae0583))
+- 20 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab20d7078cc1b7fffba36231e3182021cd9b1d4d))

@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19be495479d61961a75cbadc00831b9162aa51d0/act/public/2013/66-bail-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b42453c643e14478a2711628fe06b8153c6dbb09/act/public/2013/66-bail-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (7)
 
-- 4 September 2013: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ee02071ceefe4fd1a6ab56173530743f1a443b3))
-- 4 September 2013: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8481d58033b4f199014d43d805335c742e74379f))
-- 4 September 2013: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7266135c9b04dae7869fd80982577426f13c7bb9))
-- 4 September 2013: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2afd8034f6a3b0828588a2f29197be07c86e56c))
-- 4 September 2013: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3452fcc611bd0d339bbe09953aa85c86b4cc0958))
-- 4 September 2013: [District Courts Amendment Act 2011](../../../act/public/2011/30-district-courts-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02704cca9ec11acd508b1acfddaacfc29fce0eda))
-- 4 September 2013: [Bail Rules 2000](../../../secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/120324792511300c287b35111b29b08428bebb55))
+- 4 September 2013: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf62a62d00c4e62eaa49f97403b35ddbdff20b03))
+- 4 September 2013: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ed7faa1ae5a6939836ed2b3261e08ee95ddaff0))
+- 4 September 2013: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd8b8d02cef942f1de8564f5252dfe5d72fc4ea5))
+- 4 September 2013: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20aa78d53f411dc9f9e22d4ddf3d2f4f39b983b2))
+- 4 September 2013: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22008b7a903a6b46d4d553efb62386d53fbf70eb))
+- 4 September 2013: [District Courts Amendment Act 2011](../../../act/public/2011/30-district-courts-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96f5a318477c305c5934e27cb1d4309fab0d4e19))
+- 4 September 2013: [Bail Rules 2000](../../../secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c8f1d2f0ef10f1f527079f465ffc780cc59f3a3))

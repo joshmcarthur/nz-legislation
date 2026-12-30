@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9daa4ebfdceeb3739d94fc9126f8ac18f349833/act/public/2004/99-electoral-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9daa4ebfdceeb3739d94fc9126f8ac18f349833) |  |
-| 6 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24fb387640a030b616f858e8451c9c1b18e3cce3/act/public/2004/99-electoral-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/36152bb31ce10c47258feab1c0d0d6db0b6d7593..61e1da6979fbe8bf56882910b17a5f4da4e82095) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c487feb3ff919162373fd08075e524b2edd2480/act/public/2004/99-electoral-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c487feb3ff919162373fd08075e524b2edd2480) |  |
+| 6 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd59c3ce563c408e59ceea389723b2f0fa556cc9/act/public/2004/99-electoral-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd6f832932e894a782bee0946f650cd6bdb81d7a..e67e5261e739d23a72c142790ab8f05e6e49f1de) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/617d5c16aff8bc00e06bc583fcc7714ca141754e))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d91ee30b6d64ac06fb85b401816a03fda8b965ca))

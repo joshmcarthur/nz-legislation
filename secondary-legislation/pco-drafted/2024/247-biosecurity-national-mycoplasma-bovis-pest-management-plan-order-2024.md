@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af2809355943ba500d4a99eda61e2a822bbc4792/secondary-legislation/pco-drafted/2024/247-biosecurity-national-mycoplasma-bovis-pest-management-plan-order-2024.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17c5acd0334b4e2e1f61ec448e8bd88e42bc21b3/secondary-legislation/pco-drafted/2024/247-biosecurity-national-mycoplasma-bovis-pest-management-plan-order-2024.md) | first version |  |

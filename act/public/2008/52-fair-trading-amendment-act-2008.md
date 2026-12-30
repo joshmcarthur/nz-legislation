@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daa54e16b9a9fd93a6678a56dfa9a031b3d95657/act/public/2008/52-fair-trading-amendment-act-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12bff6a76b4413929cf8aeb15fc95975519ccacb/act/public/2008/52-fair-trading-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dff99df8498618ee9c9db92651a21242c8554964))
+- 1 October 2008: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fecea165e01b91d3d1cff344a6c38fde264a7c0a))

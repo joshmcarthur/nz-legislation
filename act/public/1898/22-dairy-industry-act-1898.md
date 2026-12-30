@@ -1,6 +1,6 @@
 # Dairy Industry Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fee0b7da99d8f72ca7e8eaeb0e9b84e333fe83df/22-dairy-industry-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/22-dairy-industry-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d1272674e38371aeefe712ba2e00b76d1f4629c/22-dairy-industry-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/22-dairy-industry-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/22/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24797f6907cd9f8d6d3e0b2b18aa7499215ac08e/act/public/1898/22-dairy-industry-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffe8243c966de91f4682bf772f652816b65ddb55/act/public/1898/22-dairy-industry-act-1898.md) | first version |  |

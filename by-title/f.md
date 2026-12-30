@@ -283,7 +283,7 @@
 | [Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021](../act/public/2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md) | 2021 No 43 | 1 | 2021-11-02 | yes |
 | [Films, Videos, and Publications Classification Act 1993](../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) | 1993 No 94 | 26 | 2026-09-01 | yes |
 | [Films, Videos, and Publications Classification Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/188-films-videos-and-publications-classification-act-commencement-order-1994.md) | SR 1994/188 | 1 | 2007-09-03 | yes |
-| [Films, Videos, and Publications Classification Amendment Act 1997](../act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) | 1997 No 44 | 1 | 1999-03-24 |  |
+| [Films, Videos, and Publications Classification Amendment Act 1997](../act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) | 1997 No 44 | 2 | 1999-03-24 |  |
 | [Films, Videos, and Publications Classification Amendment Act 1998](../act/public/1998/45-films-videos-and-publications-classification-amendment-act-1998.md) | 1998 No 45 | 2 | 2007-09-03 | yes |
 | [Films, Videos, and Publications Classification Amendment Act 1999](../act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | 1999 No 13 | 2 | 2007-09-03 | yes |
 | [Films, Videos, and Publications Classification Amendment Act 2005](../act/public/2005/2-films-videos-and-publications-classification-amendment-act-2005.md) | 2005 No 2 | 2 | 2007-09-03 | yes |
@@ -820,7 +820,7 @@
 | [Fines for Assaults Act 1845](../act/public/1845/7-fines-for-assaults-act-1845.md) | 1845 No 7 | 1 | 1845-04-22 |  |
 | [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) | 2005 No 36 | 7 | 2026-10-01 | yes |
 | [Fiordland National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/65-fiordland-national-park-bylaws-1981.md) | SR 1981/65 | 2 | 2013-07-01 | yes |
-| [Fiordland National Park Order 1978](../secondary-legislation/pco-drafted/1978/333-fiordland-national-park-order-1978.md) | SR 1978/333 | 1 | 1981-04-01 |  |
+| [Fiordland National Park Order 1978](../secondary-legislation/pco-drafted/1978/333-fiordland-national-park-order-1978.md) | SR 1978/333 | 2 | 1981-04-01 |  |
 | [Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020](../secondary-legislation/pco-drafted/2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md) | LI 2020/312 | 1 | 2020-12-14 | yes |
 | [Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md) | LI 2020/96 | 1 | 2020-05-18 | yes |
 | [Fire and Emergency New Zealand (Fire Permits) Regulations 2017](../secondary-legislation/pco-drafted/2017/101-fire-and-emergency-new-zealand-fire-permits-regulations-2017.md) | LI 2017/101 | 1 | 2017-05-15 | yes |
@@ -925,7 +925,7 @@
 | [Fisheries (1987-88 Jack Mackerel Quota Allocation) Notice 1987](../secondary-legislation/pco-drafted/1987/418-fisheries-1987-88-jack-mackerel-quota-allocation-notice-1987.md) | SR 1987/418 | 1 | 1988-09-30 |  |
 | [Fisheries (1995–96 Jack Mackerel Quota Allocation) Notice 1996](../secondary-legislation/pco-drafted/1996/9-fisheries-199596-jack-mackerel-quota-allocation-notice-1996.md) | SR 1996/9 | 2 | 2011-05-12 |  |
 | [Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995](../secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) | SR 1995/194 | 2 | 2011-05-12 |  |
-| [Fisheries (1997 Foveaux Strait Dredge Oyster Quota Allocation) Notice 1997](../secondary-legislation/pco-drafted/1997/76-fisheries-1997-foveaux-strait-dredge-oyster-quota-allocation-notice-1997.md) | SR 1997/76 | 1 | 1997-09-01 |  |
+| [Fisheries (1997 Foveaux Strait Dredge Oyster Quota Allocation) Notice 1997](../secondary-legislation/pco-drafted/1997/76-fisheries-1997-foveaux-strait-dredge-oyster-quota-allocation-notice-1997.md) | SR 1997/76 | 2 | 1997-09-01 |  |
 | [Fisheries (1997 Foveaux Strait Dredge Oyster Quota) Regulations 1997](../secondary-legislation/pco-drafted/1997/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) | SR 1997/69 | 1 | 2007-09-03 |  |
 | [Fisheries (Agreement with Japan) Act 1967](../act/public/1967/16-fisheries-agreement-with-japan-act-1967.md) | 1967 No 16 | 1 | 1967-07-25 |  |
 | [Fisheries (Akaroa Harbour Taiapure) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/238-fisheries-akaroa-harbour-taiapure-amendment-order-2009.md) | SR 2009/238 | 2 | 2015-12-20 |  |
@@ -1234,14 +1234,14 @@
 | [Fisheries (Foreign Fishing Vessel) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/156-fisheries-foreign-fishing-vessel-amendment-regulations-2002.md) | SR 2002/156 | 1 | 2007-09-03 | yes |
 | [Fisheries (Foreign Fishing Vessel) Regulations 2001](../secondary-legislation/pco-drafted/2001/258-fisheries-foreign-fishing-vessel-regulations-2001.md) | SR 2001/258 | 3 | 2021-10-28 | yes |
 | [Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../act/public/1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md) | 1998 No 6 | 2 | 2007-09-03 | yes |
-| [Fisheries (Foveaux Strait Dredge Oyster Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/71-fisheries-foveaux-strait-dredge-oyster-fishery-decontrolling-order-1997.md) | SR 1997/71 | 1 | 2002-07-11 |  |
+| [Fisheries (Foveaux Strait Dredge Oyster Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/71-fisheries-foveaux-strait-dredge-oyster-fishery-decontrolling-order-1997.md) | SR 1997/71 | 2 | 2002-07-11 |  |
 | [Fisheries (Foveaux Strait Dredge Oyster Fishery) Notice 2007](../secondary-legislation/pco-drafted/2007/9-fisheries-foveaux-strait-dredge-oyster-fishery-notice-2007.md) | SR 2007/9 | 1 | 2007-01-26 | yes |
 | [Fisheries (Freshwater Eel Total Allowable Catches) Notice 2000](../secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) | SR 2000/139 | 2 | 2015-09-29 |  |
 | [Fisheries (Geospatial Position Reporting) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md) | LI 2018/260 | 1 | 2018-12-10 | yes |
 | [Fisheries (Geospatial Position Reporting) Regulations 2017](../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) | LI 2017/155 | 3 | 2021-10-28 | yes |
 | [Fisheries (Green-Lipped Mussel Spat Ratio) Notice 2004](../secondary-legislation/pco-drafted/2004/338-fisheries-green-lipped-mussel-spat-ratio-notice-2004.md) | SR 2004/338 | 2 | 2018-09-30 |  |
 | [Fisheries (Green-lipped Mussel Spat Ratio) Notice 2018](../secondary-legislation/pco-drafted/2018/166-fisheries-green-lipped-mussel-spat-ratio-notice-2018.md) | LI 2018/166 | 1 | 2018-09-10 | yes |
-| [Fisheries (Hauraki Gulf Wetfish Controlled Fishery) Cancellation Order 1986](../secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | SR 1986/249 | 1 | 2002-07-11 |  |
+| [Fisheries (Hauraki Gulf Wetfish Controlled Fishery) Cancellation Order 1986](../secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | SR 1986/249 | 2 | 2002-07-11 |  |
 | [Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md) | LI 2020/199 | 1 | 2020-08-10 | yes |
 | [Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md) | SL 2022/314 | 1 | 2022-11-28 | yes |
 | [Fisheries (High Seas Fishing Notifications) Notice 2001](../secondary-legislation/pco-drafted/2001/83-fisheries-high-seas-fishing-notifications-notice-2001.md) | SR 2001/83 | 2 | 2009-05-22 | yes |
@@ -1377,7 +1377,7 @@
 | [Fisheries (Kaipara Harbour Temporary Closure) Notice 2007](../secondary-legislation/pco-drafted/2007/269-fisheries-kaipara-harbour-temporary-closure-notice-2007.md) | SR 2007/269 | 3 | 2008-11-28 |  |
 | [Fisheries (Kaipara Harbour Temporary Closure) Notice 2008](../secondary-legislation/pco-drafted/2008/430-fisheries-kaipara-harbour-temporary-closure-notice-2008.md) | SR 2008/430 | 2 | 2009-11-28 |  |
 | [Fisheries (Kawhia Aotea Taiapure) Order 2000](../secondary-legislation/pco-drafted/2000/69-fisheries-kawhia-aotea-taiapure-order-2000.md) | SR 2000/69 | 1 | 2000-05-12 | yes |
-| [Fisheries (Lake Ellesmere Eel Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | SR 1997/354 | 1 | 2002-07-11 |  |
+| [Fisheries (Lake Ellesmere Eel Fishery) Decontrolling Order 1997](../secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | SR 1997/354 | 2 | 2002-07-11 |  |
 | [Fisheries (Licensed Fish Receivers) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md) | SR 2001/256 | 1 | 2007-09-03 | yes |
 | [Fisheries (Licensed Fish Receivers) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md) | SL 2025/35 | 1 | 2025-03-10 | yes |
 | [Fisheries (Licensed Fish Receivers) Regulations 1997](../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) | SR 1997/291 | 7 | 2025-04-10 | yes |
@@ -1765,7 +1765,7 @@
 | [Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/67-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) | SR 2011/67 | 2 | 2014-03-30 |  |
 | [Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Notice 2009](../secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) | SR 2009/58 | 4 | 2014-03-30 |  |
 | [Fisheries (Southern Bluefin Tuna Catch Documentation Scheme) Regulations 2017](../secondary-legislation/pco-drafted/2017/54-fisheries-southern-bluefin-tuna-catch-documentation-scheme-regulations-2017.md) | LI 2017/54 | 1 | 2017-03-27 | yes |
-| [Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995](../secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) | SR 1995/159 | 1 | 2001-10-01 |  |
+| [Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995](../secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) | SR 1995/159 | 2 | 2001-10-01 |  |
 | [Fisheries (Southern Scallop Season Variation) Notice 2001](../secondary-legislation/pco-drafted/2001/2-fisheries-southern-scallop-season-variation-notice-2001.md) | SR 2001/2 | 1 | 2001-01-11 | yes |
 | [Fisheries (Southern Scallop Season) Notice 2000](../secondary-legislation/pco-drafted/2000/140-fisheries-southern-scallop-season-notice-2000.md) | SR 2000/140 | 1 | 2001-02-14 | yes |
 | [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) | SR 2001/272 | 2 | 2014-02-01 |  |
@@ -1984,8 +1984,8 @@
 | [Fisheries Encouragement Act Amendment Act 1900](../act/public/1900/31-fisheries-encouragement-act-amendment-act-1900.md) | 1900 No 31 | 1 | 1900-10-09 |  |
 | [Fisheries Regulations Revocation Order 2011](../secondary-legislation/pco-drafted/2011/96-fisheries-regulations-revocation-order-2011.md) | SR 2011/96 | 1 | 2011-04-11 | yes |
 | [Fishing Industry (Union Coverage) Act 1979](../act/public/1979/61-fishing-industry-union-coverage-act-1979.md) | 1979 No 61 | 1 | 1979-11-30 |  |
-| [Fishing Industry Board (Dissolution) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) | SR 2002/309 | 1 | 2002-10-01 |  |
-| [Fishing Industry Board (Dissolution) Regulations 2002](../secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) | SR 2002/211 | 1 | 2002-10-01 |  |
+| [Fishing Industry Board (Dissolution) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) | SR 2002/309 | 2 | 2002-10-01 |  |
+| [Fishing Industry Board (Dissolution) Regulations 2002](../secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) | SR 2002/211 | 2 | 2002-10-01 |  |
 | [Fishing Industry Board Act 1963](../act/public/1963/70-fishing-industry-board-act-1963.md) | 1963 No 70 | 1 | 1963-10-23 |  |
 | [Fishing Industry Board Amendment Act 1965](../act/public/1965/84-fishing-industry-board-amendment-act-1965.md) | 1965 No 84 | 1 | 1965-10-27 |  |
 | [Fishing Industry Board Amendment Act 1975](../act/public/1975/50-fishing-industry-board-amendment-act-1975.md) | 1975 No 50 | 1 | 1975-09-19 |  |
@@ -2058,7 +2058,7 @@
 | [Footwear Regulation Act 1913](../act/public/1913/43-footwear-regulation-act-1913.md) | 1913 No 43 | 1 | 1913-12-11 |  |
 | [Footwear Regulation Amendment Act 1915](../act/public/1915/49-footwear-regulation-amendment-act-1915.md) | 1915 No 49 | 1 | 1915-10-11 |  |
 | [Foreign Affairs (Consular Loans) Amendment Act 2023](../act/public/2023/9-foreign-affairs-consular-loans-amendment-act-2023.md) | 2023 No 9 | 1 | 2023-04-04 | yes |
-| [Foreign Affairs (Legal and Notarial Fees) Regulations 1982](../secondary-legislation/pco-drafted/1982/48-foreign-affairs-legal-and-notarial-fees-regulations-1982.md) | SR 1982/48 | 1 | 1983-12-16 |  |
+| [Foreign Affairs (Legal and Notarial Fees) Regulations 1982](../secondary-legislation/pco-drafted/1982/48-foreign-affairs-legal-and-notarial-fees-regulations-1982.md) | SR 1982/48 | 2 | 1983-12-16 |  |
 | [Foreign Affairs Act 1988](../act/public/1988/159-external-relations-act-1988.md) | 1988 No 159 | 4 | 2023-04-05 | yes |
 | [Foreign Affairs Amendment Act 1969](../act/public/1969/78-foreign-affairs-amendment-act-1969.md) | 1969 No 78 | 1 | 1969-10-23 |  |
 | [Foreign Affairs Amendment Act 1988](../act/public/1988/34-foreign-affairs-amendment-act-1988.md) | 1988 No 34 | 1 | 1988-03-31 |  |
@@ -2081,7 +2081,7 @@
 | [Foreshore and Seabed Endowment Revesting Act 1991](../act/public/1991/103-foreshore-and-seabed-endowment-revesting-act-1991.md) | 1991 No 103 | 1 | 1991-10-03 |  |
 | [Foreshore and Seabed Endowment Revesting Amendment Act 1994](../act/public/1994/113-foreshore-and-seabed-endowment-revesting-amendment-act-1994.md) | 1994 No 113 | 1 | 1994-11-25 |  |
 | [Foreshore and Seabed Endowment Revesting Amendment Act 1999](../act/public/1999/69-foreshore-and-seabed-endowment-revesting-amendment-act-1999.md) | 1999 No 69 | 1 | 1999-06-08 |  |
-| [Foreshore Licence Regulations 1960](../secondary-legislation/pco-drafted/1960/32-foreshore-licence-regulations-1960.md) | SR 1960/32 | 1 | 1999-04-29 |  |
+| [Foreshore Licence Regulations 1960](../secondary-legislation/pco-drafted/1960/32-foreshore-licence-regulations-1960.md) | SR 1960/32 | 2 | 1999-04-29 |  |
 | [Forest and Rural Fires Act 1947](../act/public/1947/34-forest-and-rural-fires-act-1947.md) | 1947 No 34 | 1 | 1947-11-18 |  |
 | [Forest and Rural Fires Act 1955](../act/public/1955/44-forest-and-rural-fires-act-1955.md) | 1955 No 44 | 1 | 1955-10-20 |  |
 | [Forest and Rural Fires Act 1977](../act/public/1977/52-forest-and-rural-fires-act-1977.md) | 1977 No 52 | 8 | 2017-07-01 |  |

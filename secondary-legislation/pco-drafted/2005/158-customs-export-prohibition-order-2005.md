@@ -1,6 +1,6 @@
 # Customs Export Prohibition Order 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6aec6959af857195a6db5c022fc018b1d0416292/158-customs-export-prohibition-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/158/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ce053cafafcbb26236e09cbfe18c6b8c430e6e4/158-customs-export-prohibition-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/158/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/158** · Ended on 1 October 2008. Not on `main` · New Zealand Customs Service
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6aec6959af857195a6db5c022fc018b1d0416292/158-customs-export-prohibition-order-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de8b78669aa29eec3bac10bc2c2321af92cebe0e) |  |
-| 13 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27785bfec5c17be850d3efb8b963b779cfce1d5e/secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bfd2a0a55ef4fea6b1646e7cdbf97f9308fbbf0d..6aec6959af857195a6db5c022fc018b1d0416292) |
+| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ce053cafafcbb26236e09cbfe18c6b8c430e6e4/158-customs-export-prohibition-order-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebd62c38b3ab254dcc09d7533876a936e967df4d) |  |
+| 13 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c08e725ed97ab790168c797bb73d738c5ef273e/secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9438a436d46feaf9c998f27cd20aed000a8cf00..3ce053cafafcbb26236e09cbfe18c6b8c430e6e4) |

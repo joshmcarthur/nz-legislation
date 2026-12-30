@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80fe8fb60844ff5b1b1a78e4e8f1d7b9c7489195/secondary-legislation/pco-drafted/2023/177-education-early-childhood-services-amendment-regulations-2023.md) | first version |  |
+| 24 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29641a14e66b0c16ac6b52784586c795e9b4b79d/secondary-legislation/pco-drafted/2023/177-education-early-childhood-services-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2023: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fdabc5c6d50988b1dfe853b9adace27b7dd196f))
+- 28 August 2023: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f05ad2c45b556c24f314a20f7faf2963ccde3659))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bedb7f11bda201d8c41f33b9f6097276a9d14ba/secondary-legislation/pco-drafted/2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md) | first version |  |
+| 7 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8709f3089a8ee100f4f2f4335fb3f7236c262d31/secondary-legislation/pco-drafted/2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 December 2015: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d2b2b28311d284a5c691ea473310a9ed7007730))
+- 11 December 2015: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56b94f72e9587296daa93fa6c659b75e3d3f45e8))

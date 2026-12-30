@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f894bbe7b168acd44869a2cd8b543836fb32c268/secondary-legislation/pco-drafted/2006/232-animal-welfare-forms-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c915720e8bfa867f62639dd30da82800636fea05/secondary-legislation/pco-drafted/2006/232-animal-welfare-forms-amendment-regulations-2006.md) | first version |  |

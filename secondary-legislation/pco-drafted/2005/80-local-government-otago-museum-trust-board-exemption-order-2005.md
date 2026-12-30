@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25d53c6d4cd99f23e7fcc10b57a9eec26bdbd2e3/secondary-legislation/pco-drafted/2005/80-local-government-otago-museum-trust-board-exemption-order-2005.md) | first version |  |
+| 8 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc8b44760cdbc897283fc394a59981b605fce46c/secondary-legislation/pco-drafted/2005/80-local-government-otago-museum-trust-board-exemption-order-2005.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c129a4dfcdaca13ff5d620a59bd9e419e8822eb/act/imperial/1915/57-prize-courts-act-1915.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/662c7ac4537b7121d8890f3f73a5cc71cc3c24dd/act/imperial/1915/57-prize-courts-act-1915.md) | first version |  |

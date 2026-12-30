@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/447fee894b0233cc72854015900e36b50dc7c714/secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md) | first version |  |
+| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab9f9c19a7a48d8b81cf6fc6efdcd623b9f2f073/secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 March 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bc289a1833bfe37023cac4c27dc1366a9469c5a))
+- 16 March 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/709c3482079fa3fd9e55bc5f254cc15074f07e56))

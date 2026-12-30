@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd3f3b83da8195309e835f0cff81557be34ec0f0/secondary-legislation/pco-drafted/2008/256-building-building-code-energy-efficiency-of-domestic-hot-water-systems.md) | first version |  |
+| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3418132bf67d6d0b5ef13f0496a5d36ca96eab62/secondary-legislation/pco-drafted/2008/256-building-building-code-energy-efficiency-of-domestic-hot-water-systems.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2009: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddf2acfc28c8c535802d14e665bdc1ace1499db7))
+- 1 February 2009: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/685ace84fb2fdf5e39fc41d36a8a039f80d3511d))

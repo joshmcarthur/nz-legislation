@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a8f834f491b03b4f9bc434d4dffaf2441c74942/secondary-legislation/pco-drafted/2005/212-product-safety-standards-household-cots-regulations-2005.md) | first version |  |
+| 22 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08156b82ac48ae9c557402acc63cf6b08de7e787/secondary-legislation/pco-drafted/2005/212-product-safety-standards-household-cots-regulations-2005.md) | first version |  |

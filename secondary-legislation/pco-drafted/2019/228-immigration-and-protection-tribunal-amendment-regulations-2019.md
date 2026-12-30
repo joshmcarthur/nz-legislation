@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25d50476993343bdd0eafbc87b6fe1eb44a169cb/secondary-legislation/pco-drafted/2019/228-immigration-and-protection-tribunal-amendment-regulations-2019.md) | first version |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb9fc779438eb96fc59269a4077e4858aa1b3ee0/secondary-legislation/pco-drafted/2019/228-immigration-and-protection-tribunal-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 October 2019: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64381d0c9acc9837f492d4dffabe98916c09b644))
+- 29 October 2019: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ef417b3492fcd4ecd47bc2ff2375a54d4544a67))

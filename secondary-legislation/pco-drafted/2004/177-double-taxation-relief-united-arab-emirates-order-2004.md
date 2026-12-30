@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e4455750b750803c1537289f075ae0dd6e2218c/secondary-legislation/pco-drafted/2004/177-double-taxation-relief-united-arab-emirates-order-2004.md) | first version |  |
+| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4048a79d02a32513733172af7155cd8c014ecfbe/secondary-legislation/pco-drafted/2004/177-double-taxation-relief-united-arab-emirates-order-2004.md) | first version |  |

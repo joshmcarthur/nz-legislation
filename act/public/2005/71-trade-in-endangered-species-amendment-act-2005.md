@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6305af454eeb86fdb2c5f3b1185292d9aa0c6d82/act/public/2005/71-trade-in-endangered-species-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6305af454eeb86fdb2c5f3b1185292d9aa0c6d82) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd023c18dc1dbce5bfd69c49f1aef4a9bba69a5b/act/public/2005/71-trade-in-endangered-species-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8a3358f20db3b2f8b1b736f67a23b26b353276c..45b1bbc6d45ad6d869a2110fc55cb694c4a271d3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e383881e4e57e2dd12fcc1f2ad6201a3a28a568d/act/public/2005/71-trade-in-endangered-species-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e383881e4e57e2dd12fcc1f2ad6201a3a28a568d) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae21161bb16d7a1bbdffe85ed7dfda16f659bc91/act/public/2005/71-trade-in-endangered-species-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f53892e6df61abd8bdad39d7af6a51fe85ed785..51fcf08a75c605d47edb0a8ce6a029ab79baafdf) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb67b8bd1b5b8a5944b9b30f2e9648bfe19120ee))
+- 3 September 2007: [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2db7f099043c0683dbdef79fadb7a5b1c3736c5))

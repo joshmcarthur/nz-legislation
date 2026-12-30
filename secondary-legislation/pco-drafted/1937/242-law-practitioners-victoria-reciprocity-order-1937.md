@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52ea9d62539243ab95042dd7092faf8b620b49ee/secondary-legislation/pco-drafted/1937/242-law-practitioners-victoria-reciprocity-order-1937.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d9979981fbdff7312bc94051dc5bfaf595b2598/secondary-legislation/pco-drafted/1937/242-law-practitioners-victoria-reciprocity-order-1937.md) | first version |  |

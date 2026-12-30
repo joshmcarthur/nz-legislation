@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84ce5c69345b44a10b86cf2f5dd30dbdeda9b79d/act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84ce5c69345b44a10b86cf2f5dd30dbdeda9b79d) |  |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4fef36572374ecb5e4a493ae3971dbb6681d7c6/act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1ec93d5528b4daf64f81cb2151e1e97e918c61a..b8aaa9e4b54d8e4e00d21ec1b750c071d3205a50) |
+| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c48e23c4cdb2585d8d95cdcf66b6e67f7d1ef4d/act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c48e23c4cdb2585d8d95cdcf66b6e67f7d1ef4d) |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3a56103ef7f3e9a93ae58ac4591db48afb66d27/act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1a86e8e7543f5f37754cef354764e08cabdc8c28..2ea1af84c4934ed10780dfcffb2d8d3c71565742) |

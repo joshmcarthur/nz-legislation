@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64c10811fac543777a29c772a71fe6814ffa1907/secondary-legislation/pco-drafted/2000/224-horticultural-prescribed-products-apricots-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18e36bb332d085576f80ab5f214e037713e31efe/secondary-legislation/pco-drafted/2000/224-horticultural-prescribed-products-apricots-amendment-order-2000.md) | first version |  |

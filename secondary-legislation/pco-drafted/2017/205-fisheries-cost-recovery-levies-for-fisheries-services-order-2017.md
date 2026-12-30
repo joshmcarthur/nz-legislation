@@ -1,6 +1,6 @@
 # Fisheries (Cost Recovery Levies for Fisheries Services) Order 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f4939ddc87982f7080d7e1522193a8ceba9876d9/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/205/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2eb0192744e16431d9c5be5ff7975a74d4fda27f/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/205/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/205** · Ended on 1 October 2018. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2018 | [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2018](../../../secondary-legislation/pco-drafted/2018/143-fisheries-cost-recovery-levies-for-fisheries-services-order-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4939ddc87982f7080d7e1522193a8ceba9876d9/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f93acdc94849e243aad9d580d7740e6578f42cf) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f4f882e451be64ebadbf57a892b29ad4aa10a53/secondary-legislation/pco-drafted/2017/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f39fa6c256c41d11fb9c994204499d94a130ac5c..f4939ddc87982f7080d7e1522193a8ceba9876d9) |
+| 1 October 2018 | [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2018](../../../secondary-legislation/pco-drafted/2018/143-fisheries-cost-recovery-levies-for-fisheries-services-order-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eb0192744e16431d9c5be5ff7975a74d4fda27f/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/96b85dfd9ac0c803d1eccb16d904e4775216a769) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ff04c38e6011391af826d652f69e8b7a9c3dd9a/secondary-legislation/pco-drafted/2017/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/90c434ca5a5538ec60e95dcb24d08eb904c0a357..2eb0192744e16431d9c5be5ff7975a74d4fda27f) |
 
 ## What this law changed (1)
 
-- 1 October 2017: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2016](../../../secondary-legislation/pco-drafted/2016/188-fisheries-cost-recovery-levies-for-fisheries-services-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6655f2d241d1a720c75d8c761a577294a2de913))
+- 1 October 2017: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2016](../../../secondary-legislation/pco-drafted/2016/188-fisheries-cost-recovery-levies-for-fisheries-services-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f1acef48f1805cf7dda4f2b5459deda6aba470a))

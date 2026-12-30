@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00c1f000b22cd341e30b54ac1e0adc53fccea8da/secondary-legislation/pco-drafted/2011/224-anti-money-laundering-and-countering-financing-of-terrorism-ministerial.md) | first version |  |
+| 27 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2bc917fd40b559109e1d436bd74014b707276be/secondary-legislation/pco-drafted/2011/224-anti-money-laundering-and-countering-financing-of-terrorism-ministerial.md) | first version |  |

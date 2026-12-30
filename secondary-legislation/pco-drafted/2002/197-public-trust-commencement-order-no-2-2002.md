@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d79ead70b31290a4be423d6b73fd5698bc26319/secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45557825fc7ab8be571a1993cb77229ba8b4a9c1/secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md) | first version |  |

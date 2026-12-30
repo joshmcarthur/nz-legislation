@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/429e5588ed5c3e6bfb977cd261bc7181fe2dba29/secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fe684d7ce2d2e18695709275a07c457717e672a/secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 March 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/006e6e5081b6e2344fff5413aabad41875cc9b10))
+- 20 March 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4cdc0fa2bd498945585dfb39b405ad0c73de9f2))

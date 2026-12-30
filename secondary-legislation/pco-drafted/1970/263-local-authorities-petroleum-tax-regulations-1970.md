@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e96fd02a4c3505f6093d5dab0ca4d2cc7d67902d/secondary-legislation/pco-drafted/1970/263-local-authorities-petroleum-tax-regulations-1970.md) | first version |  |
+| 1 January 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a8d87dc53607631fd6ba57dd6f456a0e1ab41f/secondary-legislation/pco-drafted/1970/263-local-authorities-petroleum-tax-regulations-1970.md) | first version |  |

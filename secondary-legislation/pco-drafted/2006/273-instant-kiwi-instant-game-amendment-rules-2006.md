@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a5f1cf8b0e93c8cc0c0bf599c9c71da9ba60a6b/secondary-legislation/pco-drafted/2006/273-instant-kiwi-instant-game-amendment-rules-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a10ec7585d7eb2984e41080768b18317a0a8fe15/secondary-legislation/pco-drafted/2006/273-instant-kiwi-instant-game-amendment-rules-2006.md) | first version |  |

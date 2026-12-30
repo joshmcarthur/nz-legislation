@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9e6a9d82f1357d2c79be0b558b56977d808c233/secondary-legislation/pco-drafted/1999/11-mutual-assistance-in-criminal-matters-prescribed-foreign-country-hong-kong.md) | first version |  |
+| 29 January 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbe727244f5c5a9e875e8f8b6690c532ba19bf4f/secondary-legislation/pco-drafted/1999/11-mutual-assistance-in-criminal-matters-prescribed-foreign-country-hong-kong.md) | first version |  |

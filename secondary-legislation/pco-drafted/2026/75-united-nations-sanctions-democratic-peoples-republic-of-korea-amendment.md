@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4269c9e8d29231e6a43f869f2ade8694f97c9d8f/secondary-legislation/pco-drafted/2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa646ea666caa090f86427fe5966feff22044d5f/secondary-legislation/pco-drafted/2026/75-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c2b6737dd3a593e81f2ef907f7ec9d83d370768))
+- 7 May 2026: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6150025b22be44dac5512f80fed196142a3033c5))

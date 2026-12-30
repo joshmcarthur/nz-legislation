@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c13ab3d7b5669fe5f682590d9ea80d7e7fba136b/act/private/1995/1-st-kentigern-trust-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c13ab3d7b5669fe5f682590d9ea80d7e7fba136b) |  |
-| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de81b91f957a1d147031d3ff6be786f118e4d12f/act/private/1995/1-st-kentigern-trust-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58bdb7ebc04fe34651fda534414abb18c3e25081..3f8f877126bd21bc92b0de4fca98cdaea6a1a061) |
+| 13 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20fdc376f624fd02ba6c9a71a268068046dca6f2/act/private/1995/1-st-kentigern-trust-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20fdc376f624fd02ba6c9a71a268068046dca6f2) |  |
+| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d9068c26840bf5930863332b4438c6bb5450c2/act/private/1995/1-st-kentigern-trust-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffae4c0226887c37b2c17b6ecbdd4ac81444ecc9..435ba9336259d3091a8e8d408d020f2ecbc998b4) |

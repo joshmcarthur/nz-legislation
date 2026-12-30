@@ -136,7 +136,7 @@
 | [Judicial Committee Act 1881](../act/imperial/1881/3-judicial-committee-act-1881.md) | 1881 No 3 | 1 | 2004-01-01 |  |
 | [Judicial Committee Act 1915](../act/imperial/1915/92-judicial-committee-act-1915.md) | 1915 No 92 | 1 | 2004-01-01 |  |
 | [Judicial Committee Amendment Act 1895](../act/imperial/1895/44-judicial-committee-amendment-act-1895.md) | 1895 No 44 | 1 | 2004-01-01 |  |
-| [Judicial Committee Jurisdiction and Procedure](../secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) | SR 1909/1228 | 1 | 2004-01-01 |  |
+| [Judicial Committee Jurisdiction and Procedure](../secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) | SR 1909/1228 | 2 | 2004-01-01 |  |
 | [Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010](../act/public/2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md) | 2010 No 5 | 1 | 2010-03-22 | yes |
 | [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) | 2004 No 38 | 16 | 2025-11-27 | yes |
 | [Judicial Conduct Commissioner and Judicial Conduct Panel Act Commencement Order 2005](../secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md) | SR 2005/167 | 1 | 2007-09-04 | yes |

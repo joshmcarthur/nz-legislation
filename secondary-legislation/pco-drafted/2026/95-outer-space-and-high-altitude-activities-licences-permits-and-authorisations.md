@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f649d10e6732c1fc4735d0072be3ec5317aa9430/secondary-legislation/pco-drafted/2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md) | first version |  |
+| 4 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8de70f099a14c492c4243637091df8b8aa026dc/secondary-legislation/pco-drafted/2026/95-outer-space-and-high-altitude-activities-licences-permits-and-authorisations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 July 2026: [Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdbe9f3aee1d5158d0e3e6064675b80fb5f6ac4e))
+- 29 July 2026: [Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78d76d046303123bb196b581fb4710bd77f97a2a))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/139474361e4df975e76c2d3321c4ec035c9fd183/secondary-legislation/pco-drafted/2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3c635e81c4462fd090007d681f4728e18de22e4/secondary-legislation/pco-drafted/2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 17 December 2015: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb3060b9bf1f0097d60240e4dca5d90ad38066d))
-- 1 June 2016: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ec92e2bfb221aff0c11169508065f54bb01a150))
+- 17 December 2015: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6ca6f48dd20cb9624458190a20feaa9765f705a))
+- 1 June 2016: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aad92d892118140157f0cbdeac8b2b28807ad58))

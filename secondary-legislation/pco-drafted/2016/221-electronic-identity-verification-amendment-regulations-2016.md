@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6abb194dce1a01f0dc53b2adb5f13a5fb803871/secondary-legislation/pco-drafted/2016/221-electronic-identity-verification-amendment-regulations-2016.md) | first version |  |
+| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8de733172cb6471246f777b82718c7d22bd33355/secondary-legislation/pco-drafted/2016/221-electronic-identity-verification-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2016: [Electronic Identity Verification Regulations 2013](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/005eef6431f1b5fba82d332c9d9748cb7facc6d1))
+- 30 September 2016: [Electronic Identity Verification Regulations 2013](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57659fccf7237bf42ccb928fc4afc5be4b9973c4))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ed3fe91a7eb917b2a560849554aa4b42f0f3475/secondary-legislation/pco-drafted/2007/240-land-transport-road-user-amendment-rule-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b1a6ea2aa04f32e4978ff6dd6120e94e38e9ef4/secondary-legislation/pco-drafted/2007/240-land-transport-road-user-amendment-rule-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8d664283c532fb7f60026b0c98a70352e1cd6d4))
+- 1 October 2007: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03e88a4cd5c9640a005529cca622a1670218f568))

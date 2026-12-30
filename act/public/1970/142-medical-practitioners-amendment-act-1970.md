@@ -1,6 +1,6 @@
 # Medical Practitioners Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/db4ed68cbf1f3bdb49de30b76036741a6b500fba/142-medical-practitioners-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/142-medical-practitioners-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/142/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c6b1c46d961b48b711e3e83332d0896aff617481/142-medical-practitioners-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/142-medical-practitioners-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/142/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 142** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb703a2c698923451299732bd839dead06e993dd/act/public/1970/142-medical-practitioners-amendment-act-1970.md) | first version |  |
+| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72bbdee8aaff285c1a10c3feae1e8a3ee76c7068/act/public/1970/142-medical-practitioners-amendment-act-1970.md) | first version |  |

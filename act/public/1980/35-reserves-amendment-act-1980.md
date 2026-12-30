@@ -1,6 +1,6 @@
 # Reserves Amendment Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/23377f1f3ae794e53a8a5ff418315b2dfde10237/35-reserves-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/35-reserves-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bfc1fbdbfb4e5447721d96eebb985c5fdae2223f/35-reserves-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/35-reserves-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/35/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b43ebfe993045f85fb0e44f1c97417fc160b92b/act/public/1980/35-reserves-amendment-act-1980.md) | first version |  |
+| 14 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fbf4c9b9165e21281aa2548ec56042ca2b14da6/act/public/1980/35-reserves-amendment-act-1980.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ece659ce5b01e145ccd40b7b24267a624595924/act/local/1930/7-dunedin-waterworks-extension-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ece659ce5b01e145ccd40b7b24267a624595924) |  |
-| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6779f851c61b1a8b8a060b2c6d11f467fa6ae2b2/act/local/1930/7-dunedin-waterworks-extension-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/288a04c28991fb1cd9527edcacbb3d191cbd4b51..38ce2e17a6b135982629dddf1bd266953615e065) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dafd6d6c31cf6d153b5a1962ee562fdcd1f288ba/act/local/1930/7-dunedin-waterworks-extension-act-1930.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dafd6d6c31cf6d153b5a1962ee562fdcd1f288ba) |  |
+| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61a9e7258355047dbb01d71a3b221440ca2a840a/act/local/1930/7-dunedin-waterworks-extension-act-1930.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6623f53bbd67566b9007c2cbd3f4861ab2970f29..0b7b7e9f31e27dc42cbde1b14e091326afe049d3) |

@@ -1,6 +1,6 @@
 # Land and Deeds Registration Districts Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d568b6d8e9b9f9d62c96eafb72a60dac53189a4c/18-land-and-deeds-registration-districts-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/18-land-and-deeds-registration-districts-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3494d39679fa5147611fd814c3f115cd725191bc/18-land-and-deeds-registration-districts-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/18-land-and-deeds-registration-districts-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/18/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5aee2bc4e6b771178a82c0e1be215e3d3a22b73/act/public/1902/18-land-and-deeds-registration-districts-act-1902.md) | first version |  |
+| 1 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f23ced52473a1fa867c6cd4c9f5d4dc5cb6733a/act/public/1902/18-land-and-deeds-registration-districts-act-1902.md) | first version |  |

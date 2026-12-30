@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddcb5af81f70b22b076a0eee0f78d5feaa5e2a23/secondary-legislation/pco-drafted/2005/161-community-work-centre-adelaide-road-wellington-city-notice-2005.md) | first version |  |
+| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb2750368b516c003ceee9e047790db5667d49b/secondary-legislation/pco-drafted/2005/161-community-work-centre-adelaide-road-wellington-city-notice-2005.md) | first version |  |

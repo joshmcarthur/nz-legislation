@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Dumping and Countervailing Duties Amendment Act 1994](../../../act/public/1994/131-dumping-and-countervailing-duties-amendment-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/55c89ff18abc242f8183da8259a0348394010bd3/act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55c89ff18abc242f8183da8259a0348394010bd3) |  |
-| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/289f4c355c08015aa3c42d9effc64bb2851b2dbd/act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/47f2043b864b78a37d352575691af7bca3387bf3..5b43ccbff450bda241ce3f62b30296b85427cdac) |
+| 3 September 2007 | [Dumping and Countervailing Duties Amendment Act 1994](../../../act/public/1994/131-dumping-and-countervailing-duties-amendment-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/092c393426b1085bbccb5cfb137a7c2bfcb68e23/act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/092c393426b1085bbccb5cfb137a7c2bfcb68e23) |  |
+| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e7b7cd5e32582ea40eb6e1473c30801b6c2a04a/act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eff032d5b0a3b544ec2ef5e0a576c2a2a0ed5e95..1f54ca705f56d2aab3059be086e208cc861b5534) |
 
 ## What this law changed (1)
 
-- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fadce82c7f4f0aca1666530e5f98db6e283134e1))
+- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50df7fb87aa84ccc63013dfd50afee420c79a996))

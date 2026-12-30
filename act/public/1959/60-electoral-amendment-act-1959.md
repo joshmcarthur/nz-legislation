@@ -1,6 +1,6 @@
 # Electoral Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/99e5dd434557f0ef12a374ee40dcde10032b1797/60-electoral-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/60-electoral-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/60/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a959a72fc83f588525e58c836844e49c8e6ef23f/60-electoral-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/60-electoral-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/60/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 60** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de1a3d72c701e435ea65b39fec5e26778c51cce/act/public/1959/60-electoral-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f4cd8fe641efabaeffa004387dcb30283d2bbcf/act/public/1959/60-electoral-amendment-act-1959.md) | first version |  |

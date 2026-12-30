@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfcc7d3484243239c6b5400aec0fdb5ca917e043/secondary-legislation/pco-drafted/2016/301-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cb5e41c8ccd6d648aca1286fbc8f1febdd4f0f4/secondary-legislation/pco-drafted/2016/301-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2016: [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/266d31ec83e939e124e7ef76626bfd6748695246))
+- 15 December 2016: [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d19dad5a8575f45ae5f276d819c8309fdcc22c3))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/472ada6c3f47534a755f090bce15e85c09169b5b/secondary-legislation/pco-drafted/2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c34e434b33b032c069bcfeae3ebd65c415d68a9c/secondary-legislation/pco-drafted/2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6aac3bb29356e820e4b0259b9c5de7ccc603bbc8))
+- 1 July 2013: [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c6deb4c5b7f9bf003d09934a7f500ab6e91e46c))

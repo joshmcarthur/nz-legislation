@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6f6bf747057429da1d869dcd13e8f4fdd72413a/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6f6bf747057429da1d869dcd13e8f4fdd72413a) |  |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cce7607d43f283c8b8b6274b5bdd92a50c1c9f0/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b447e59e6d3889e4a7c27f159edcd9d94b5f4015..cadf2bd176736edf51298abe36f1891dc45f062c) |
+| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2b21f4ceb446b5aa052f19f5fcfc61e57bbe3c/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f2b21f4ceb446b5aa052f19f5fcfc61e57bbe3c) |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77d41033dd8ea85703a1fa9fd1551bfe6baf158f/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0876e5c15c5b6d603ca41757625c8a40b5b8c09d..33f6d022b0df3f44e68957d9d37a26d6ab5b71be) |
 
 ## What this law changed (1)
 
-- 8 April 2013: [Real Estate Agents Act (Professional Conduct and Client Care) Rules 2009](../../../secondary-legislation/pco-drafted/2009/304-real-estate-agents-act-professional-conduct-and-client-care-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cdb717d66905016d33cadf033b18f177d223272))
+- 8 April 2013: [Real Estate Agents Act (Professional Conduct and Client Care) Rules 2009](../../../secondary-legislation/pco-drafted/2009/304-real-estate-agents-act-professional-conduct-and-client-care-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/378b530d8970fead706238e3a2d6a9771addb39c))

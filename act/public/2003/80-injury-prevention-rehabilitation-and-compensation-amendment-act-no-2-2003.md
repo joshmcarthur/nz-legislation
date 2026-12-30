@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb387522c238d32b79d54cc46ee9140a9ad9b0a2/act/public/2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb387522c238d32b79d54cc46ee9140a9ad9b0a2) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44d8b08fa7c2960096869709f73604382b8c5a10/act/public/2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db35364e5cfb2fb7c0f2de3813a8718d701502e8..6e6020c5e8d09e67a9a6fb9eae71f5d36b358e21) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59824d0d8e5ae0b341550e8733631f6c78301980/act/public/2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/59824d0d8e5ae0b341550e8733631f6c78301980) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f92b568691c7e60eb7ac205bbfb7d599539f39e/act/public/2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb62b5b24f664b4a319a186f81dcf4e1100b8079..63ef28d76625485b31f9e5f011a30d34e5c2b9dd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e94ac9dc6c1eaf34dc051b941819c88f5a9f0a2c))
+- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8361a6b834a2d6076663da79b5fc36b0e710db))

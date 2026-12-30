@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54aae6980c267e1c5661a0cb81465fe34131de0c/secondary-legislation/pco-drafted/2013/234-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2013.md) | first version |  |
+| 23 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed4398d24a71006f90e530823717e8016add3444/secondary-legislation/pco-drafted/2013/234-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 June 2013: [Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e4d2f4f39db28fc6f4baa91b6a11401e8a2adbe))
+- 29 June 2013: [Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a6af2e1c262078457e16bc27a83fbc2172a48b2))

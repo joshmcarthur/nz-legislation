@@ -1,6 +1,6 @@
 # Dunedin Town Hall Site Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7711de2ff9960b26cb50ee2a5104010c840b1279/11-dunedin-town-hall-site-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/11-dunedin-town-hall-site-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85095e9605f138674804ea96e1fe9405b78d8ea9/11-dunedin-town-hall-site-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/11-dunedin-town-hall-site-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/11/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca0524471f5e5e1e96ddb453fa4f3ba7886e79d7/act/local/1877/11-dunedin-town-hall-site-act-1877.md) | first version |  |
+| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f8b672c5a4a6c96d1158450cac592c13256b420/act/local/1877/11-dunedin-town-hall-site-act-1877.md) | first version |  |

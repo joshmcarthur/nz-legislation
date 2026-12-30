@@ -1,6 +1,6 @@
 # Estate and Gift Duties Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70853171ffbf56d097be9ea1f542d998aa5514e2/30-estate-and-gift-duties-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/30-estate-and-gift-duties-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f74d6b259561e1ace1e1de368e672a4e3362c46/30-estate-and-gift-duties-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/30-estate-and-gift-duties-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/30/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b635b65d41865015da9a5da650b09f01ece92197/act/public/1966/30-estate-and-gift-duties-amendment-act-1966.md) | first version |  |
+| 4 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031fce56df959c5f7ab37ebf217816c535d082a4/act/public/1966/30-estate-and-gift-duties-amendment-act-1966.md) | first version |  |

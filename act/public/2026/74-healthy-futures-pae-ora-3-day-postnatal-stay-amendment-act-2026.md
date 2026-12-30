@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd29e7cdd50a74b4352e6f5468c84e466c023bca/act/public/2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd29e7cdd50a74b4352e6f5468c84e466c023bca) |  |
-| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e529ab8661189f280d34483ac982133d20d7cc41/act/public/2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8524ad7ed43264208416a20d26b79898304933e5..ee58c472c3b58edce9f827732c581294a0ca9c46) |
+| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fb24dd24c9de6a63c7748056fa56a9b0ff34aff/act/public/2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1fb24dd24c9de6a63c7748056fa56a9b0ff34aff) |  |
+| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b699d20c3e616675ea28254434d1c70133704153/act/public/2026/74-healthy-futures-pae-ora-3-day-postnatal-stay-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6471d84f623c68e344e6be5c3a7621da13ae83b..7966d3cd75831397638ae5c7b3b7de8992a0a6e3) |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/997c5ed0bc9c3285780e5ab39be36a37b790a174))
+- 1 October 2026: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c8631839a92f55c8644185d8353dd1c60b0de89))

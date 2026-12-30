@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f89ec03e22088642d2e32b7581262bf38e5fb06e/act/public/1999/62-taxation-parental-tax-credit-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f89ec03e22088642d2e32b7581262bf38e5fb06e) |  |
-| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e1981bee029ca7ceaf071ead425abe57d71a5e/act/public/1999/62-taxation-parental-tax-credit-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f36d8365b3efb7dfac5443fa0b9742012c6dcb2a..85be12a0c6e94c77e534988a7adb9640a7fc9e8c) |
+| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c09a3316d8b42894708b3e397eca1624c1bc28ee/act/public/1999/62-taxation-parental-tax-credit-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c09a3316d8b42894708b3e397eca1624c1bc28ee) |  |
+| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1fc91093ae42bd29234cdca6ea09600591e6a97/act/public/1999/62-taxation-parental-tax-credit-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6882c08b32b21e637fba3516949629a34ef98fe5..b3d40ebdc4ea727e04c86b8d0fa563ca93a47d16) |
 
 ## What this law changed (3)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63e82bf55eb4e85b01d74ef7c6f2b82e856d6cce))
-- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716bc25162ee433d4d840059829036c4c1c302b7))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c858685a1ed27c303d23c06ad5a3f934a4256655))
+- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8039d3de2ce35c72062326de3e60bb6ffabd7557))

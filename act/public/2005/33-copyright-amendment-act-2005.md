@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57d39dd7326d150fe9cc2ea92bfd0baeda54a346/act/public/2005/33-copyright-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57d39dd7326d150fe9cc2ea92bfd0baeda54a346) |  |
-| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df2d0afa8222c9028cd7309773994e7ac44d250/act/public/2005/33-copyright-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fbe02d34f3d8a2762362101c7118c5d5fbc14b73..f2da4859c4c59252c126475dbda3873b79edc56d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4daf026157412e8984997b5e74cebe357e17935/act/public/2005/33-copyright-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4daf026157412e8984997b5e74cebe357e17935) |  |
+| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed46833de0fe9e6bab8875845888d7864bddc7e5/act/public/2005/33-copyright-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b98f06cbd94d2b2ea73ba96837d8f12f63c1d5e..1de6007b782d45fa3e3e1e88f11c7715daf54786) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f807e378010589e2b970e08f699a3c07e6f12536))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd65e8d256e3532688064225a22b4c67b8e13479))

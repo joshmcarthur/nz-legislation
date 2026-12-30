@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d3222c3c4d1ca7ec8d28d5ed0525dd72029710e/secondary-legislation/pco-drafted/2012/404-court-of-appeal-civil-amendment-rules-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fef87eb68576b691966a26a237143e3894f25746/secondary-legislation/pco-drafted/2012/404-court-of-appeal-civil-amendment-rules-2012.md) | first version |  |

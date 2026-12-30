@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ba59d9ac19cbc1f563b15a93290658aed64f2f4/act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ba59d9ac19cbc1f563b15a93290658aed64f2f4) |  |
-| 1 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20fe9e38e2b9fc53875d5657381f2f247b11e2d4/act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c998b2b4e6d2a3eedf38d36052ef2b91a83206e..a222e823045db715e19384e89ac731eaba482233) |
+| 2 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f619bea033caf34155f27533c45985da2971c05/act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f619bea033caf34155f27533c45985da2971c05) |  |
+| 1 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3164713253d2e2cdcf3a7f38b043aca4ddd72ed5/act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/057604c7f1f6d48b024cb71472d12cff8a37c6ed..af260b2688644c9c8ecedfc1bc23c3ef2904e241) |

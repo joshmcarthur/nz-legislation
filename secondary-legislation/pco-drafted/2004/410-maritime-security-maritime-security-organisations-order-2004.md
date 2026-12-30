@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6240222a8f2941c0f06b4ae33139873d1e9c874c/secondary-legislation/pco-drafted/2004/410-maritime-security-maritime-security-organisations-order-2004.md) | first version |  |
+| 3 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbe693be1ed8020fc155d0f113843768e7362228/secondary-legislation/pco-drafted/2004/410-maritime-security-maritime-security-organisations-order-2004.md) | first version |  |

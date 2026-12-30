@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/071ea62b417bfed66fb112c0d9393d45a19be767/secondary-legislation/pco-drafted/2000/228-horticultural-prescribed-products-sweet-cherries-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a2211b8067dfe69b823cc66cb473428759826fa/secondary-legislation/pco-drafted/2000/228-horticultural-prescribed-products-sweet-cherries-amendment-order-2000.md) | first version |  |

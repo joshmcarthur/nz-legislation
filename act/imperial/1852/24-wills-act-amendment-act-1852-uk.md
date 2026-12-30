@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06256b0e25f7bf1c7118460263fdea400c905979/act/imperial/1852/24-wills-act-amendment-act-1852-uk.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a32e59c23daa0ea091ea4bf045e975defdbfdd3c/act/imperial/1852/24-wills-act-amendment-act-1852-uk.md) | first version |  |

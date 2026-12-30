@@ -1,6 +1,6 @@
 # Factories and Commercial Premises (First Aid) Regulations 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38ec0daa40121109074d569b3c7d42c1aafe5f61/108-factories-and-commercial-premises-first-aid-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/108-factories-and-commercial-premises-first-aid-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/108/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/523247e173f3c58d64769504804aa722e27e625e/108-factories-and-commercial-premises-first-aid-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/108-factories-and-commercial-premises-first-aid-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/108/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1985/108** · Ended on 6 November 2008. Not on `main`
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ec0daa40121109074d569b3c7d42c1aafe5f61/108-factories-and-commercial-premises-first-aid-regulations-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfc58ed1f9353c5ed062b593ae8b4a74e0f71dc) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88a11f2e33eeda1cc5174e4f5c1c3563cd8e0285/secondary-legislation/pco-drafted/1985/108-factories-and-commercial-premises-first-aid-regulations-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84483219eca7be5bcb97502cc0cc64583c46c666..38ec0daa40121109074d569b3c7d42c1aafe5f61) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/523247e173f3c58d64769504804aa722e27e625e/108-factories-and-commercial-premises-first-aid-regulations-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ba81e8d9457583bb043a7cf02bb59d828588c55) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d28dded07ba52866b171cef08cde5ceb64351dcd/secondary-legislation/pco-drafted/1985/108-factories-and-commercial-premises-first-aid-regulations-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f21b7faaefc237480ddac7049f58d7d3cf3fc940..523247e173f3c58d64769504804aa722e27e625e) |

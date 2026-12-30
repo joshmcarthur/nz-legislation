@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52265862b6763963292e7576deb22d26782e8574/secondary-legislation/pco-drafted/2022/297-chemical-weapons-prohibition-act-schedule-amendment-order-2022.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf6315f3da87ab6117509ed20f18ce47b0ad2eb/secondary-legislation/pco-drafted/2022/297-chemical-weapons-prohibition-act-schedule-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2022: [Chemical Weapons (Prohibition) Act 1996](../../../act/public/1996/37-chemical-weapons-prohibition-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aedc3bd9d197540b882aca1a359748a605bacb78))
+- 15 December 2022: [Chemical Weapons (Prohibition) Act 1996](../../../act/public/1996/37-chemical-weapons-prohibition-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/057ff0506a47f99c7f688387a8645cacb61961ba))

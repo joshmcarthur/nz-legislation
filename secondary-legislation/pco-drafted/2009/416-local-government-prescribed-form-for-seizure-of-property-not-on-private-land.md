@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c63080d95b472c97a9acd18e7fbb0b1786754513/secondary-legislation/pco-drafted/2009/416-local-government-prescribed-form-for-seizure-of-property-not-on-private-land.md) | first version |  |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bcd4c14ae6a9a6af7f8f0b25865962f9c9e3d85/secondary-legislation/pco-drafted/2009/416-local-government-prescribed-form-for-seizure-of-property-not-on-private-land.md) | first version |  |

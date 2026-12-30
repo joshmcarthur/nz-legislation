@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d899dfe3fe5aba6e58f6047327a4573a4e770f31/secondary-legislation/pco-drafted/2025/306-social-security-amendment-regulations-no-3-2025.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20192dfbad1ea79ad32f1339b592cc2adbdbd7b1/secondary-legislation/pco-drafted/2025/306-social-security-amendment-regulations-no-3-2025.md) | first version |  |

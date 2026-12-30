@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60ca0c9ef11d769f6ea85f2177c3e48e62606dd1/act/public/1865/24-religious-charitable-and-educational-trusts-act-amendment-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60ca0c9ef11d769f6ea85f2177c3e48e62606dd1) |  |
-| 9 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/247870396ce2c3190242f9e90437442854336ba5/act/public/1865/24-religious-charitable-and-educational-trusts-act-amendment-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c99ad8800cc2eaa4a47fa62a2bda7f70020c58ea..1068cd98d5fa09e98a9be64ab93c61f4cb367e06) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a3571c303c711f34ac1303d4ed1c40ce05ed860/act/public/1865/24-religious-charitable-and-educational-trusts-act-amendment-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a3571c303c711f34ac1303d4ed1c40ce05ed860) |  |
+| 9 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/722685ad0783da3891835d0ee2c4fc29050d0d43/act/public/1865/24-religious-charitable-and-educational-trusts-act-amendment-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99dc021fe0ba15e954e09f66bba16acd2b17f04d..b98b420449850e1808c31c8fdcc7c49c484b93d3) |

@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/139be6616fb689f86b7a36bcb26d92b8721b2448/act/public/2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/256f6507023e9e5ff226ca63c3ebb8f169987a10/act/public/2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (4)
 
-- 15 August 2017: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3542557083e6d320681d07d4c2fb5f8153b14163))
-- 15 August 2017: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdebf48cdd3768e9047f775bb18882a8f5a932b0))
-- 14 August 2019: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f08179644191cee45e0efbaa4538ad4b2dcd745))
-- 14 August 2019: [Shipping Act 1987](../../../act/public/1987/183-shipping-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7784a388ecc59525e2e7050d6f904c0b75bc757a))
+- 15 August 2017: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bffe70d164a4c01222d3f93208a7542fcc5db50b))
+- 15 August 2017: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5109cb0a2599714947dbbed802489d18842d5773))
+- 14 August 2019: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d56059159c0014b831ef9db5824657382ab87d70))
+- 14 August 2019: [Shipping Act 1987](../../../act/public/1987/183-shipping-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5277b08c27322b7eb80035871af4b9d73acf04ed))

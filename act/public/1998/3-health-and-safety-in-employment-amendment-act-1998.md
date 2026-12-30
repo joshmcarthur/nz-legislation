@@ -1,6 +1,6 @@
 # Health and Safety in Employment Amendment Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/498e0621175628b4435b15e4a4acb153b265c990/3-health-and-safety-in-employment-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7ce33047b96fd70ec1db673a8d9606225a44ada/3-health-and-safety-in-employment-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/3/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 3** · Ended on 4 April 2016. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2016 | [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/498e0621175628b4435b15e4a4acb153b265c990/3-health-and-safety-in-employment-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d9ea51dee23aa4c4fa68aa266fe7fe19fe40381) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/302550ab06cf3b8d02ea69c871a74c04954b7070/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/302550ab06cf3b8d02ea69c871a74c04954b7070) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c061a14d1568f0fe4c48508e38215eecfb309def..498e0621175628b4435b15e4a4acb153b265c990) |
-| 18 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acb49e22a33370c0c2ce1130583e98e256547e0c/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cc217bf04c2fbb5c9ec489f89888a3bc1ebf9be..498e0621175628b4435b15e4a4acb153b265c990) |
+| 4 April 2016 | [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7ce33047b96fd70ec1db673a8d9606225a44ada/3-health-and-safety-in-employment-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7c27ab23ad8e79dc8f0b94e7d547ef013bd8d46) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec86e1f962399c82c32c7ac96e54f4ae4ac02e8e/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ec86e1f962399c82c32c7ac96e54f4ae4ac02e8e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/65cdec5e18e3eae1abf904247811038d61da4b4a..b7ce33047b96fd70ec1db673a8d9606225a44ada) |
+| 18 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c35a9aed58c6747d732fe923bd32616ad2fdd81/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9787adaf040b6916a12d02f0ff7cfe6607a3323..b7ce33047b96fd70ec1db673a8d9606225a44ada) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Safety in Employment Act 1992](../../../act/public/1992/96-health-and-safety-in-employment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfc630dbf1f45d62cbfa4a46287753ea6f62909d))
+- 3 September 2007: [Health and Safety in Employment Act 1992](../../../act/public/1992/96-health-and-safety-in-employment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64bee718d282108d62e5e6c4ffa7c4a790b70a18))

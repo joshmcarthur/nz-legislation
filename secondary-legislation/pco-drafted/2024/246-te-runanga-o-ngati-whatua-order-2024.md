@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/303955574d2a05c5b272dc5e23fcfb1e36c3ffb4/secondary-legislation/pco-drafted/2024/246-te-runanga-o-ngati-whatua-order-2024.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881b33a0d6f955f64fd2431400126df80d228220/secondary-legislation/pco-drafted/2024/246-te-runanga-o-ngati-whatua-order-2024.md) | first version |  |

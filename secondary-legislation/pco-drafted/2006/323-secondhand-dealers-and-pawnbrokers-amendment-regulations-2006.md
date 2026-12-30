@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f267aa36d3e5dcee3aa0f52e9f752685465f7766/secondary-legislation/pco-drafted/2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35b85d9c6dba3732947854b8d2e33071eea0c448/secondary-legislation/pco-drafted/2006/323-secondhand-dealers-and-pawnbrokers-amendment-regulations-2006.md) | first version |  |

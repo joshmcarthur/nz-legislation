@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22f7513f1841e3a9e9442899f6b31107aacf72e9/act/provincial/1862/9-wanganui-and-rangitikei-racecourses-act-1862-w.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d1514b4d794be76dfd75ab00fb3d632c59f8897/act/provincial/1862/9-wanganui-and-rangitikei-racecourses-act-1862-w.md) | first version |  |

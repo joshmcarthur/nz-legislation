@@ -1,6 +1,6 @@
 # Revocation of Community Work Centre (Tui Street (Matamata)) Notice 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef2e41e764ce7de335b9be948088e727075312e7/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/457/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e793b1008694866b321b17ea612f50955393fd99/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/457/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/457** · Ended on 12 May 2011. Not on `main` · Department of Corrections
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef2e41e764ce7de335b9be948088e727075312e7/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17bb39cf263ccd28bec66a3e0c5f9c70bc7f987a) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba6437aec2293fd97b956f947a4a77e1e9c427ba/secondary-legislation/pco-drafted/2004/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/65a3686d87348aacead07fd180d7fff113a1c592..ef2e41e764ce7de335b9be948088e727075312e7) |
+| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e793b1008694866b321b17ea612f50955393fd99/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02344a2de6e0080efa4955bcfafad802d691c3d7) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbec40baac91d2bb5c734ff0431d0a538bdd4de8/secondary-legislation/pco-drafted/2004/457-revocation-of-community-work-centre-tui-street-matamata-notice-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d079bd0bfd9cd3cc54e780e68606c6f44e061a4..e793b1008694866b321b17ea612f50955393fd99) |

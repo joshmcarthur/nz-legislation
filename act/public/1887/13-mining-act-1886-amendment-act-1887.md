@@ -1,6 +1,6 @@
 # Mining Act 1886 Amendment Act 1887
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d925de801139efb6db47d19310d1fecc8b9be84e/13-mining-act-1886-amendment-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1887/13-mining-act-1886-amendment-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/public/1887/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/318819c5fff1bd7d567065fd575d59d6e7fa9290/13-mining-act-1886-amendment-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1887/13-mining-act-1886-amendment-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/public/1887/13/en/latest/) · [All legislation](../../../README.md)
 
 **1887 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 June 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5460f85466015b02be5e00f6ae1fe1c1e32774c/act/public/1887/13-mining-act-1886-amendment-act-1887.md) | first version |  |
+| 10 June 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76991a404b86af29098747ffb48545ef9a69580c/act/public/1887/13-mining-act-1886-amendment-act-1887.md) | first version |  |

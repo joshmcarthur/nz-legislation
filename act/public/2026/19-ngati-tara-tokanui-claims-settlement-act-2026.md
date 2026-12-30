@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c4c181b72d229df0cfc391f6d2ee3552b882b41/act/public/2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c4c181b72d229df0cfc391f6d2ee3552b882b41) |  |
-| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/170b9a130d13dd21e56ec6806caebac84c3830ff/act/public/2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/deac11df712b488165d5449b0901c94894a7d991..9241138319a92e9192b34717669b1f17e1a59c34) |
+| 18 May 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37013bbe239492c6e0c570069b99a9e4b52d7b79/act/public/2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37013bbe239492c6e0c570069b99a9e4b52d7b79) |  |
+| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/756d320510fdb01802c332df2a42ccbd0ea5648a/act/public/2026/19-ngati-tara-tokanui-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31799794f96099f5cb8fa35056658cdf3928a3ff..5cef911c04b453e910fab382840b07cc71c8c153) |
 
 ## What this law changed (3)
 
-- 19 May 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8911a1d998e8f895738fcc8e9f52229bb26c91d))
-- 19 May 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ad210321a580e6fed22675b509c18977f9a5d40))
-- 19 May 2026: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf77a4161401a411d1e3720a37e65c125de2dab2))
+- 19 May 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e8422fbfb120d0d6c333ad6c04da9203e17b749))
+- 19 May 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d79b6040d677e6af9ce2ed77d8dc1f7d1c0b2b7))
+- 19 May 2026: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/233a564eb17f6d95df30d935fbd1cfa35cfb20e6))

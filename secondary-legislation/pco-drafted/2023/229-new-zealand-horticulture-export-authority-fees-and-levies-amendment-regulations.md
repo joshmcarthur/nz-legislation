@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ee5154046419e040ef328559d54a805fbef2ec9/secondary-legislation/pco-drafted/2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d03a8cd82138bc9e4bab567c1728b23c9eb8be/secondary-legislation/pco-drafted/2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2023: [New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a3de979930af999001223340a9d2ac0fa307c7f))
+- 28 September 2023: [New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a1b9df951940694c244616a91ecf1e2b20b2b1d))

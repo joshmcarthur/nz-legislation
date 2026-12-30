@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ae0cd1ad45ec859d44900c7e872667c5c8a52b/secondary-legislation/pco-drafted/2004/316-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52b274d72a043448ac390ef52e150eec7d43a620/secondary-legislation/pco-drafted/2004/316-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order.md) | first version |  |

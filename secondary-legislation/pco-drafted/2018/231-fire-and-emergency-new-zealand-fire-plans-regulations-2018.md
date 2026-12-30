@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1da53bab494157baa03527a082fa9f17aa8b0e25/secondary-legislation/pco-drafted/2018/231-fire-and-emergency-new-zealand-fire-plans-regulations-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4951d4b0df41a413342fc4e7c36f05a061111b4c/secondary-legislation/pco-drafted/2018/231-fire-and-emergency-new-zealand-fire-plans-regulations-2018.md) | first version |  |

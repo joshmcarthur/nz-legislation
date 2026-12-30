@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e05186eb37512e7666b173a0992ecb6d063c0b60/secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md) | first version |  |
+| 26 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fe3c78f98bd957336f86997a1ac89de1fa715fe/secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2018: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33daf9f10d83bd0f51581ce70eac594efeb9e376))
+- 1 August 2018: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80531f20d0e34fe59db84af1509f07d1624cea89))

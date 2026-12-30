@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1b60911eeacd620df1f7b1a22a4441be074198b/act/public/1990/49-state-owned-enterprises-amendment-act-no-2-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a1b60911eeacd620df1f7b1a22a4441be074198b) |  |
-| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/561fa9466d24b7643f75116d410faf638c2b3b65/act/public/1990/49-state-owned-enterprises-amendment-act-no-2-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a2c0becbf032f52734183d83f8b2642654486485..ac106d1a9cf39db422046d063a6e612862344bf9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a14ac1fa6e973834a72345ab44b78cc66776bd2/act/public/1990/49-state-owned-enterprises-amendment-act-no-2-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a14ac1fa6e973834a72345ab44b78cc66776bd2) |  |
+| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c14c1999473153b59151a46319fe67e8d1dd32/act/public/1990/49-state-owned-enterprises-amendment-act-no-2-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f20935469d7dd918c4026afc46e10d0cf2e47ad8..bf15cbcc2a537b00235573b0704e9b668c7b3a6e) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db5a6585e626b8d916014af6b474b0572f4147e))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/901c4ceaab90e53e3fa0e6c3fc815930b4c7a48a))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f37c2a6cff6e2f36acbc83710174483796a030f))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96b2a7e5e0478165a058c6e1a2b6c5226f1f1c55))

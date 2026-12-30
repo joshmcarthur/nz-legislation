@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42abf0b130ce3530f93ad66013ec0e580e3328f3/secondary-legislation/pco-drafted/1981/86-double-taxation-relief-canada-order-1981.md) | first version |  |
+| 3 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/405c46d86b0cf35d8efef8add01097c84502e470/secondary-legislation/pco-drafted/1981/86-double-taxation-relief-canada-order-1981.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9709edf7c48488f014fdba1a774ef73d9c54d12/act/public/2021/49-moriori-claims-settlement-act-2021.md) | first version |  |
+| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fa934bfc3153184e39c4e235f2cfb1547d05fc5/act/public/2021/49-moriori-claims-settlement-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 November 2021: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79874833fe75f491899afe7dc1a8e36404e05088))
-- 26 November 2021: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b87cf173c0948f2dfba22a09ae779baf122e58f6))
+- 26 November 2021: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7cfc26f06ddda1529b436fc47ab127387c3970c3))
+- 26 November 2021: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb08dd972816730cbb1c6aca656f2d62aaee620f))

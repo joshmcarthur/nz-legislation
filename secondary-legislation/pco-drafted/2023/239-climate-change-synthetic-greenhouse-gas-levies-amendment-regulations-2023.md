@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f890403e2f237bbac7bd61ef80506e43e52f0623/secondary-legislation/pco-drafted/2023/239-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14c86fa9204063d28b4fa897a82529bc59ad4414/secondary-legislation/pco-drafted/2023/239-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2024: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8471bb7789acca8d92adf42e7e62a39740494b72))
-- 1 January 2025: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/badcaf463f8330daa5f63208beaa8544190241f4))
+- 1 January 2024: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dcc9b88e8c883a5fc7dc2fdb0a300a63095c243))
+- 1 January 2025: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfa302009c97c7f286ba1c62e0415f8e4d76fa94))

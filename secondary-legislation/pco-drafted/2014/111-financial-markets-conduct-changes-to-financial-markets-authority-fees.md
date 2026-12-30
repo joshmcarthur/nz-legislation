@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2581bdc0056980b04ae04497774a263ad471a7d2/secondary-legislation/pco-drafted/2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc192167e83a1a7015b62b8d2513b8e9e278855a/secondary-legislation/pco-drafted/2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 April 2014: [Securities (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6395880a5350b8877c7f503803d453cfb01db94))
-- 1 April 2014: [Securities Markets (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f625ae2f46ce720c74d123017be1974e5ed5548))
-- 1 April 2014: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/363ab0b52ad483972276a24addc0f80ab671271b))
-- 1 April 2014: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78b51e810c3f5728a4a8258e59a5f9150adb60fb))
+- 1 April 2014: [Securities (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd90fc01a362d5cfeae0dfa4b71fb6c4539c122a))
+- 1 April 2014: [Securities Markets (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba2255ffffed6fc56cc60e5c3b40903a836a6890))
+- 1 April 2014: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fe5386d747aa2d557d72609889781a0c615f642))
+- 1 April 2014: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65957712d4d77f026aa1e31747937cb3ef4574e7))

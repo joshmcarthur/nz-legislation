@@ -1,6 +1,6 @@
 # Law Practitioners Amendment Act 1913
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/48cbafc4c99bc3addfbc225102a67873c8fb4c45/72-law-practitioners-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/72-law-practitioners-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b8420c7e7ea08840d7569a8d7b9cfc206e588d5/72-law-practitioners-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/72-law-practitioners-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/72/en/latest/) · [All legislation](../../../README.md)
 
 **1913 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf05455d360903ce6c197cc8d6364b7e60ffcdf0/act/public/1913/72-law-practitioners-amendment-act-1913.md) | first version |  |
+| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/819e73b7c36b678acf767a560ac869a1e6ef5daa/act/public/1913/72-law-practitioners-amendment-act-1913.md) | first version |  |

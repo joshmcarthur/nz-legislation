@@ -1,6 +1,6 @@
 # Criminal Proceedings (Search Fees) Amendment Regulations 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ec9da667f1dff0f0afc1f1948bce0f061282d59/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/09aa90649d1649bc70a00dac063e06247a6661b6/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/29/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/29** · Ended on 20 November 2009. Not on `main` · Ministry of Justice
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 2009 | [Criminal Proceedings (Search Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/317-criminal-proceedings-search-fees-regulations-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ec9da667f1dff0f0afc1f1948bce0f061282d59/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7cb617949aaf2443552fdfa37438740d0b21a368) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29c83ffa4aeda6e9b405c8efe84f71e7263a0449/secondary-legislation/pco-drafted/2004/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70dfdfc99075d4203e6eca3b1685c78bcf056e27..4ec9da667f1dff0f0afc1f1948bce0f061282d59) |
+| 20 November 2009 | [Criminal Proceedings (Search Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/317-criminal-proceedings-search-fees-regulations-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/09aa90649d1649bc70a00dac063e06247a6661b6/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0e1c0c53117d5a01897f2988a9c7f28a8ef061a) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/648411df9850521c573a12f1645a07469324ac7e/secondary-legislation/pco-drafted/2004/29-criminal-proceedings-search-fees-amendment-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57402ed695caaf556201e47ad5275e5c3ed2c0d7..09aa90649d1649bc70a00dac063e06247a6661b6) |

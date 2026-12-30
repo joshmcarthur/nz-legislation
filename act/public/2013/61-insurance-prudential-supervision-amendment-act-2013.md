@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23f03b67d81e3f95e23f9365c17ed881445d05ee/act/public/2013/61-insurance-prudential-supervision-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59187d02b7aa2a7b6ac79145ded890e2e6a15f3f/act/public/2013/61-insurance-prudential-supervision-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2013: [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/430c301103fb0b40057b64dd53e549062cf21aa3))
+- 4 September 2013: [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fe78b10001575b41a5649a30453ef8517fa8637))

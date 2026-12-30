@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63835d1bbb4c04ed921492d2463ac60a1551775e/secondary-legislation/pco-drafted/2017/120-radiocommunications-amendment-regulations-2017.md) | first version |  |
+| 6 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7723258f55fff635dac536266413c7fc790fce1f/secondary-legislation/pco-drafted/2017/120-radiocommunications-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2017: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ac887b25ec4a08f005638582c9d9037f3378118))
+- 1 October 2017: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49297caed854f13bb035739d2a521d1a4dccb31f))

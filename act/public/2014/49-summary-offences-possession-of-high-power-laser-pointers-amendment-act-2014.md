@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8f3c09a6a2fa16235322abcf38d22887b86aba1/act/public/2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md) | first version |  |
+| 24 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dc60524617a0d6aa800259cfc3673e1af885fd0/act/public/2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 August 2014: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/005cc6995269dc6fa42d583da868f73ac556bcb8))
+- 24 August 2014: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfd4ada09ee51f6a0292c395ffb8548afc7d2e39))

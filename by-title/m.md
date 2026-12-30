@@ -110,7 +110,7 @@
 | [Manapouri - Te Anau Development Act 1963](../act/public/1963/23-manapouri-te-anau-development-act-1963.md) | 1963 No 23 | 3 | 2012-06-30 | yes |
 | [Manapouri - Te Anau Development Amendment Act 1961](../act/public/1961/89-manapouri-te-anau-development-amendment-act-1961.md) | 1961 No 89 | 1 | 1961-12-01 |  |
 | [Manapouri-Te Anau Development Amendment Act 1981](../act/public/1981/129-manapouri-te-anau-development-amendment-act-1981.md) | 1981 No 129 | 1 | 1981-10-23 |  |
-| [Manawatu and Wairarapa Licensing Districts Order 1963](../secondary-legislation/pco-drafted/1963/200-manawatu-and-wairarapa-licensing-districts-order-1963.md) | SR 1963/200 | 1 | 1990-04-01 |  |
+| [Manawatu and Wairarapa Licensing Districts Order 1963](../secondary-legislation/pco-drafted/1963/200-manawatu-and-wairarapa-licensing-districts-order-1963.md) | SR 1963/200 | 2 | 1990-04-01 |  |
 | [Manawatu Catchment Board Empowering Act 1952](../act/local/1952/1-manawatu-catchment-board-empowering-act-1952.md) | 1952 No 1 | 1 | 1952-08-29 |  |
 | [Manawatu County Loan and Empowering Act 1917](../act/local/1917/2-manawatu-county-loan-and-empowering-act-1917.md) | 1917 No 2 | 1 | 1917-10-27 |  |
 | [Manawatu County Loan and Empowering Amendment Act 1919](../act/local/1919/3-manawatu-county-loan-and-empowering-amendment-act-1919.md) | 1919 No 3 | 1 | 1919-10-29 |  |
@@ -384,8 +384,8 @@
 | [Marine Board Act Amendment Act 1865](../act/public/1865/18-marine-board-act-amendment-act-1865.md) | 1865 No 18 | 1 | 1865-09-26 |  |
 | [Marine Boards Act 1862](../act/public/1862/20-marine-boards-act-1862.md) | 1862 No 20 | 1 | 1862-09-15 |  |
 | [Marine Boards Act 1863](../act/public/1863/28-marine-boards-act-1863.md) | 1863 No 28 | 1 | 1863-12-14 |  |
-| [Marine Farming (Fees) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/380-marine-farming-fees-amendment-regulations-2004.md) | SR 2004/380 | 1 | 2005-01-01 |  |
-| [Marine Farming (Fees) Regulations 2000](../secondary-legislation/pco-drafted/2000/181-marine-farming-fees-regulations-2000.md) | SR 2000/181 | 1 | 2005-01-01 |  |
+| [Marine Farming (Fees) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/380-marine-farming-fees-amendment-regulations-2004.md) | SR 2004/380 | 2 | 2005-01-01 |  |
+| [Marine Farming (Fees) Regulations 2000](../secondary-legislation/pco-drafted/2000/181-marine-farming-fees-regulations-2000.md) | SR 2000/181 | 2 | 2005-01-01 |  |
 | [Marine Farming Act 1968](../act/public/1968/145-marine-farming-act-1968.md) | 1968 No 145 | 1 | 1968-12-18 |  |
 | [Marine Farming Act 1971](../act/public/1971/29-marine-farming-act-1971.md) | 1971 No 29 | 1 | 1971-10-16 |  |
 | [Marine Farming Amendment](../act/public/1987/36-marine-farming-amendment.md) | 1987 No 36 | 1 | 1987-03-30 |  |
@@ -1199,7 +1199,7 @@
 | [Minimum Wage Order 2024](../secondary-legislation/pco-drafted/2024/16-minimum-wage-order-2024.md) | SL 2024/16 | 2 | 2025-04-01 |  |
 | [Minimum Wage Order 2025](../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) | SL 2025/16 | 2 | 2026-04-01 |  |
 | [Minimum Wage Order 2026](../secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | SL 2026/16 | 1 | 2026-02-16 | yes |
-| [Mining (Ministerial Consent) Order 1988](../secondary-legislation/pco-drafted/1988/65-mining-ministerial-consent-order-1988.md) | SR 1988/65 | 1 | 1991-10-01 |  |
+| [Mining (Ministerial Consent) Order 1988](../secondary-legislation/pco-drafted/1988/65-mining-ministerial-consent-order-1988.md) | SR 1988/65 | 2 | 1991-10-01 |  |
 | [Mining Act 1886](../act/public/1886/51-mining-act-1886.md) | 1886 No 51 | 1 | 1886-08-18 |  |
 | [Mining Act 1886 Amendment Act 1887](../act/public/1887/13-mining-act-1886-amendment-act-1887.md) | 1887 No 13 | 1 | 1887-06-10 |  |
 | [Mining Act 1886 Amendment Act 1888](../act/public/1888/33-mining-act-1886-amendment-act-1888.md) | 1888 No 33 | 1 | 1888-08-30 |  |
@@ -1522,8 +1522,8 @@
 | [Motor Vehicle Dealers Amendment Act 1999](../act/public/1999/77-motor-vehicle-dealers-amendment-act-1999.md) | 1999 No 77 | 1 | 1999-07-01 |  |
 | [Motor Vehicle Dealers Amendment Act 1999 Commencement Order 1999](../secondary-legislation/pco-drafted/1999/260-motor-vehicle-dealers-amendment-act-1999-commencement-order-1999.md) | SR 1999/260 | 1 | 2007-09-03 | yes |
 | [Motor Vehicle Dealers Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/192-motor-vehicle-dealers-amendment-act-commencement-order-1994.md) | SR 1994/192 | 1 | 2007-09-03 | yes |
-| [Motor Vehicle Dealers Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) | SR 1999/261 | 1 | 2003-12-15 |  |
-| [Motor Vehicle Dealers Regulations 1980](../secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) | SR 1980/33 | 1 | 2003-12-15 |  |
+| [Motor Vehicle Dealers Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) | SR 1999/261 | 2 | 2003-12-15 |  |
+| [Motor Vehicle Dealers Regulations 1980](../secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) | SR 1980/33 | 2 | 2003-12-15 |  |
 | [Motor Vehicle Sales (Abolition of Motor Vehicle Dealers Licensing Board) Order 2004](../secondary-legislation/pco-drafted/2004/409-motor-vehicle-sales-abolition-of-motor-vehicle-dealers-licensing-board-order.md) | SR 2004/409 | 2 | 2019-10-24 |  |
 | [Motor Vehicle Sales (Fees) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md) | SR 2013/220 | 1 | 2013-05-20 | yes |
 | [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/190-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-amendment.md) | SL 2022/190 | 1 | 2022-06-13 | yes |

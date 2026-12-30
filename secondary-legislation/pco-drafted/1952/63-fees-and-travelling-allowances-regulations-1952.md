@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/151469c609ef8fec97889b8e7525342798da26e8/secondary-legislation/pco-drafted/1952/63-fees-and-travelling-allowances-regulations-1952.md) | first version |  |
+| 10 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/189bf1f7fe091edb88e39bd24d5c7095c802db44/secondary-legislation/pco-drafted/1952/63-fees-and-travelling-allowances-regulations-1952.md) | first version |  |

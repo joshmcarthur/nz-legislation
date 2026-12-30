@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/802edbbd090e545024be41b09d7c56f470bd2438/317-parliamentary-annuities-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/317/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b97cb73d22d88c1e27178948c06564ad66e69389/317-parliamentary-annuities-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/317/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/317** · Ended on 1 January 2024. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/802edbbd090e545024be41b09d7c56f470bd2438/317-parliamentary-annuities-determination-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5afd1acef795054c538449b5a18fc5172a41f51b) |  |
-| 31 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fd3af1b031162dfff8fc8533b494d8892dc67e7/317-parliamentary-annuities-determination-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8408c4f8ba7aad519bcc4448f8c44d55e8d90f24) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fd3af1b031162dfff8fc8533b494d8892dc67e7..802edbbd090e545024be41b09d7c56f470bd2438) |
-| 23 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38fa38e2d7143ac9ba6208c9376ccd10b1958766/secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/314d438440c10c9f0690fb06141b4e79f5d95612..802edbbd090e545024be41b09d7c56f470bd2438) |
+| 1 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b97cb73d22d88c1e27178948c06564ad66e69389/317-parliamentary-annuities-determination-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/668ec58a2b660e3c5ca58f26863f46e880be939c) |  |
+| 31 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f24fb5be1d5dbe3e5e34d3d763c15b006a5d2a2/317-parliamentary-annuities-determination-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad9bc4174f76922164070d528aa8f070fe68c9e3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f24fb5be1d5dbe3e5e34d3d763c15b006a5d2a2..b97cb73d22d88c1e27178948c06564ad66e69389) |
+| 23 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c67c5fd32d17c7806fe59dd0084cf5d858ce15ce/secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ff71dd579bdb9f57f92dec7acb3713fe06fd1f9..b97cb73d22d88c1e27178948c06564ad66e69389) |
 
 ## What this law changed (1)
 
-- 1 January 2023: [Parliamentary Annuities Determination 2021](../../../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2615ea2ce3bc0bfa301d0bd0b8d7ffee747a9fbe))
+- 1 January 2023: [Parliamentary Annuities Determination 2021](../../../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a79943a4ebc17541ad8c363ce2ac3dea7ab4abc))

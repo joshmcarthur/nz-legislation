@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9040d91c06553237ff6b64bce50ee7b0ed5725ab/secondary-legislation/pco-drafted/2021/78-income-tax-employment-incomemeaning-of-accommodation-regulations-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0be769cf1d7639d43696676b57694b46149df03/secondary-legislation/pco-drafted/2021/78-income-tax-employment-incomemeaning-of-accommodation-regulations-2021.md) | first version |  |

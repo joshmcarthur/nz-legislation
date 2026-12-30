@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bba0e6f2258a8a0cdd3cbece3122d237d489ff7/act/public/2003/103-wildlife-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4bba0e6f2258a8a0cdd3cbece3122d237d489ff7) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1f13c3f62d8225e582230eeca2830891f8a6056/act/public/2003/103-wildlife-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/201feb8b8185fec8658bb6bb8fd441bad4815144..42114fdbb5c964bf6665e6a5dd36014303f2911b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96b6963933b83507350564cd45a4e092ee7b0843/act/public/2003/103-wildlife-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/96b6963933b83507350564cd45a4e092ee7b0843) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/838a36231500cfba64c50204889293582d0c1bf4/act/public/2003/103-wildlife-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f363ada7abd5d6a8a1e2ed9d822bed500b1296f..0bf195fd2d58da9e9deb35373d20aa25fb23482a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0672d66be3f10ca44656469517a51d83525e362d))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42839443a910e5a7cf45fe3a1b17ea837fce1eab))

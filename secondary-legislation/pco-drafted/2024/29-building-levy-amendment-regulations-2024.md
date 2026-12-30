@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34864fc1d111e5698449c54d37e3f02c545ff747/secondary-legislation/pco-drafted/2024/29-building-levy-amendment-regulations-2024.md) | first version |  |
+| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20f03774c92db47c5297f9cbf02edb23e9dd748/secondary-legislation/pco-drafted/2024/29-building-levy-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Building (Levy) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb53acec85981cd87e51ffcae261ffadc3fd552f))
+- 1 July 2024: [Building (Levy) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/310-building-levy-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b072eafde37f027587f336da4a88bde1ddb5185))

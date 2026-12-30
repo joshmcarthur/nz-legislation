@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e63581ca3775384220bf6eb5942043fb4a42a38c/secondary-legislation/pco-drafted/2026/121-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2da0dce17142dddd2647e12e9647dc8e14e02fb0/secondary-legislation/pco-drafted/2026/121-charities-taxation-and-charities-review-authoritiesappeals-process-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Charities (Taxation and Charities Review Authorities—Appeals Process) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb00f879dac22bec632b5b7a89002cba8378c340))
+- 1 July 2026: [Charities (Taxation and Charities Review Authorities—Appeals Process) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/131-charities-taxation-and-charities-review-authoritiesappeals-process-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b014619f15098e2086889ca80cb7de36afd858f))

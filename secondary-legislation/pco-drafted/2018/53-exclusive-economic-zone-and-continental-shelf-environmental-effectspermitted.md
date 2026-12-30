@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b88c6321faaa03d86bd7848cf7b04d4f75dbb4b2/secondary-legislation/pco-drafted/2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
+| 3 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43635d5178d15bb87e385323a416fd170b64a990/secondary-legislation/pco-drafted/2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
 
 ## What this law changed (2)
 
-- 5 April 2018: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12abb3ca8d298e96035ba4dd99ab6fbd4926a719))
-- 5 April 2018: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/709ac1217dc60f932811826822bd39b58b075287))
+- 5 April 2018: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/071b8d8f662f0e59e85f6374f98c627e016095a2))
+- 5 April 2018: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/502865d6c1fbeae83a8002fe908797fb2ce8af9b))

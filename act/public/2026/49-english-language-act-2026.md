@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4c9b1e39c27fbc362795a7067b1a74cd793c65d/act/public/2026/49-english-language-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4c9b1e39c27fbc362795a7067b1a74cd793c65d) |  |
-| 6 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b321ea200b7b62ed393d40c1f431ac03fbcbb661/act/public/2026/49-english-language-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d13ac9f9e73547b4038182a875c20a77cd0d6fa6..09a42d548efb5870edd85ea26833417c0036306b) |
+| 6 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d81cd17a71460f1d1985c161916ebaf89be454a1/act/public/2026/49-english-language-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d81cd17a71460f1d1985c161916ebaf89be454a1) |  |
+| 6 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f372119a77aea608a613a7edb5d58052afc5b4f/act/public/2026/49-english-language-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61bff26a2e3112f38b89ccf65e39ec6aacd70d8e..a8875ac8c69ec0673cce3a1e7dfc57bb753aa63f) |

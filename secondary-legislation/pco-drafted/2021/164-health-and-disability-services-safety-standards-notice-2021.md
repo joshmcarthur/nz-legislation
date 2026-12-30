@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5daa8af943479d95dd521033b7cc8181ade78b4f/secondary-legislation/pco-drafted/2021/164-health-and-disability-services-safety-standards-notice-2021.md) | first version |  |
+| 24 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80da9f0133f6ce3a099b33a55fc248ac31fade97/secondary-legislation/pco-drafted/2021/164-health-and-disability-services-safety-standards-notice-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 February 2022: [Health and Disability Services (Safety) Standards Notice 2008](../../../secondary-legislation/pco-drafted/2008/364-health-and-disability-services-safety-standards-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a58a310958de195d12b0a0d80dacf57e8391be6))
-- 28 February 2022: [Health and Disability Services (Safety) Standards Notice 2010](../../../secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c108824e0583c85945436c474f4304584ff989a4))
+- 28 February 2022: [Health and Disability Services (Safety) Standards Notice 2008](../../../secondary-legislation/pco-drafted/2008/364-health-and-disability-services-safety-standards-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50b9d6cb365e17ce127053408b839d941db73f2a))
+- 28 February 2022: [Health and Disability Services (Safety) Standards Notice 2010](../../../secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08957389b73b9ff7fb78457d1a0d30ce0d27abe1))

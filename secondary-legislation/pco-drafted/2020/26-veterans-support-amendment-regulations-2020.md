@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aefaeef8024d33c4e60140a07e4d84913206893a/secondary-legislation/pco-drafted/2020/26-veterans-support-amendment-regulations-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4b214c7c91d1222f6166302e072067b914df79/secondary-legislation/pco-drafted/2020/26-veterans-support-amendment-regulations-2020.md) | first version |  |

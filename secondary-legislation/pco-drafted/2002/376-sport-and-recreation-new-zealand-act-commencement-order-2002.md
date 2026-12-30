@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73f2fdbbbc6bf5dfe2d0980a70076f579eb41cc5/secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7310b46f6323739992187737d7b5ea4d8104a03d/secondary-legislation/pco-drafted/2002/376-sport-and-recreation-new-zealand-act-commencement-order-2002.md) | first version |  |

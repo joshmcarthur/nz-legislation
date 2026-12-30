@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e2cf63b64538f7cfd70862fbc6396ef3809525b/secondary-legislation/pco-drafted/2017/200-holidays-amendment-act-no-2-2016-commencement-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dd80a786f9741dbf9ec62ff13b7e7685f72a58e/secondary-legislation/pco-drafted/2017/200-holidays-amendment-act-no-2-2016-commencement-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Holidays Amendment Act (No 2) 2016](../../../act/public/2016/76-holidays-amendment-act-no-2-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00e17c3ebb517b4d021c3b21126dd4175d08114b))
+- 31 January 2018: [Holidays Amendment Act (No 2) 2016](../../../act/public/2016/76-holidays-amendment-act-no-2-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e300c8829b9ba831ff49e610dd38b01f1c63d9d1))

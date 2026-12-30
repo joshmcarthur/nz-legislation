@@ -1,6 +1,6 @@
 # Naseby Borough Council (Excess Rate Validation)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4da5f6babf7ba91ec27f78222c0965fe1f43006c/4-naseby-borough-council-excess-rate-validation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1991/4-naseby-borough-council-excess-rate-validation.md) · [Official version](https://www.legislation.govt.nz/act/local/1991/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbb1ed79b58cdf953f0acc2d4bc7c62fe0a9e3d6/4-naseby-borough-council-excess-rate-validation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1991/4-naseby-borough-council-excess-rate-validation.md) · [Official version](https://www.legislation.govt.nz/act/local/1991/4/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/125d4ca812f8f7d8c5a5fa9c8340e5fcd2d20f54/act/local/1991/4-naseby-borough-council-excess-rate-validation.md) | first version |  |
+| 8 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8b5a24e071721b42096adcc0e776154a16fe1ed/act/local/1991/4-naseby-borough-council-excess-rate-validation.md) | first version |  |

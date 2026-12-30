@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4b7bb478fb3f821ddf42425f8fe38a3856ee9f4/act/local/2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md) | first version |  |
+| 7 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e41f10826987924c15c9e47715972a59c88ee337/act/local/2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2008: [Bishop Suter Art Gallery Trustees Act 1896](../../../act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cb8f1a21e71bf14373fb407dc3eea5ebe8ed51d))
+- 7 August 2008: [Bishop Suter Art Gallery Trustees Act 1896](../../../act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62b9022762638a64e5337c669643c831607ce7ed))

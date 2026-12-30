@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc46299ef68a888b9d9c21169daef5280c2a77af/secondary-legislation/pco-drafted/2024/25-oaths-and-declarations-maori-language-amendment-regulations-2024.md) | first version |  |
+| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/441bf96c75bae7e266eec5cdc51cc8e202b676bb/secondary-legislation/pco-drafted/2024/25-oaths-and-declarations-maori-language-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 April 2024: [Oaths and Declarations (Māori Language) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/182-oaths-and-declarations-maori-language-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/959180aa0e8b4f98cc3e520e65fe8613ba1c530d))
+- 26 April 2024: [Oaths and Declarations (Māori Language) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/182-oaths-and-declarations-maori-language-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/277496e073abc5566f5bbf9f5020fb9f5338e582))

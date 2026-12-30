@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/170e2e066e49014445d61c9e7c0e1d932a0b5309/act/public/2022/1-conversion-practices-prohibition-legislation-act-2022.md) | first version |  |
+| 18 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8e8576da6174bdfbdf17bcd328fc9625a9f1ce/act/public/2022/1-conversion-practices-prohibition-legislation-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 August 2022: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/702fb293725e84717eb90f5a689e15540fa0f600))
+- 18 August 2022: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/792961d02651c9136222bdb15313d78031e8c316))

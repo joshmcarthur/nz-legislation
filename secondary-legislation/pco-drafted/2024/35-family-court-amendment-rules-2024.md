@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16051594198b931cc265ec458ac58b3512a56219/secondary-legislation/pco-drafted/2024/35-family-court-amendment-rules-2024.md) | first version |  |
+| 2 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ca000fefe784be46a147aa5d82418071f32967/secondary-legislation/pco-drafted/2024/35-family-court-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 May 2024: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db1c5b01904bd3131abb2116e53e5e63cdc98dc3))
+- 2 May 2024: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbd1a50f21ebf916b4eaec5c6e8c6c5af2f2fc55))

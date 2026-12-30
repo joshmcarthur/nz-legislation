@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Patriotic and Canteen Funds Amendment Act 1956](../../../act/public/1956/93-patriotic-and-canteen-funds-amendment-act-1956.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccd376f7d7cc61ce04201167d6c46d6266650a56/act/public/1949/20-patriotic-and-canteen-funds-amendment-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccd376f7d7cc61ce04201167d6c46d6266650a56) |  |
-| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e601096511036782ed556aa01c327a16598fcb0/act/public/1949/20-patriotic-and-canteen-funds-amendment-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff1d6021e91d766ad3abbec21e52e4ed8630ff81..fc394645830009990dd5342e2b32da30ea05dbe9) |
+| 3 September 2007 | [Patriotic and Canteen Funds Amendment Act 1956](../../../act/public/1956/93-patriotic-and-canteen-funds-amendment-act-1956.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/144ad87f40778a51d9ef7a0e5fc42661fa09094a/act/public/1949/20-patriotic-and-canteen-funds-amendment-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/144ad87f40778a51d9ef7a0e5fc42661fa09094a) |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61afa46d20cbfbc400a52af2c8cd03dedf615375/act/public/1949/20-patriotic-and-canteen-funds-amendment-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e4cbaf2a6e038e016aca3622004f4732e0d0e15f..af9fb94b5c6e365ebc4b56ad051b54d9bcee9a7b) |
 
 ## What this law changed (1)
 
-- 1 December 1949: [Joint Council of the Order of St John and the New Zealand Red Cross Society Incorporation Act 1938](../../../act/private/1938/1-joint-council-of-the-order-of-st-john-and-the-new-zealand-red-cross-society.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29b8d10ddf88a1440150cb645f5cbf11f71cd675))
+- 1 December 1949: [Joint Council of the Order of St John and the New Zealand Red Cross Society Incorporation Act 1938](../../../act/private/1938/1-joint-council-of-the-order-of-st-john-and-the-new-zealand-red-cross-society.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a25fbdd51e2e06c7c60248268cd6ed0fbed5ad44))

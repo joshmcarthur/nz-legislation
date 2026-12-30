@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3627674507734467db24114c886f37dff1df134c/secondary-legislation/pco-drafted/1976/284-disabled-persons-community-welfare-act-commencement-order-1976.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c58e6c882d820d2fb68b7a7e3ebed35dfa35e06/secondary-legislation/pco-drafted/1976/284-disabled-persons-community-welfare-act-commencement-order-1976.md) | first version |  |

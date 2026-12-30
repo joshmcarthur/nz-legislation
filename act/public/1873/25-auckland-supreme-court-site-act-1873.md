@@ -1,6 +1,6 @@
 # Auckland Supreme Court Site Act 1873
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fee853ef8717e52ccb0e4132ed2e5d5321cdeff0/25-auckland-supreme-court-site-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/25-auckland-supreme-court-site-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5e37310e4c553126a368c940f57cc98e39a8123/25-auckland-supreme-court-site-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/25-auckland-supreme-court-site-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/25/en/latest/) · [All legislation](../../../README.md)
 
 **1873 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6af167a6eaf426a0b47c04732f48214aa8cdc6ed/act/public/1873/25-auckland-supreme-court-site-act-1873.md) | first version |  |
+| 22 September 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2305720feba46ffb632eee50878c242ff3d51f53/act/public/1873/25-auckland-supreme-court-site-act-1873.md) | first version |  |

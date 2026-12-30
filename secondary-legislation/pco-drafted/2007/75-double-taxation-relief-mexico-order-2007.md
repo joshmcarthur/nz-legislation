@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5d54a8d8ffd86266193ebc26cbd004ad19a3fc6/secondary-legislation/pco-drafted/2007/75-double-taxation-relief-mexico-order-2007.md) | first version |  |
+| 23 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4b4494eec6aed4a464bec72a9d0f4f439b37b51/secondary-legislation/pco-drafted/2007/75-double-taxation-relief-mexico-order-2007.md) | first version |  |

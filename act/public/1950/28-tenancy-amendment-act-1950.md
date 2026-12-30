@@ -1,6 +1,6 @@
 # Tenancy Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/57b75dabaa73cf3917a411cea1e43b400a30edc7/28-tenancy-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/28-tenancy-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be93f0f5531e3ea943beeebaa484a8dc0c430186/28-tenancy-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/28-tenancy-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/28/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a6baf4c2facaa26050a9fa0a5275076b3a3ba84/act/public/1950/28-tenancy-amendment-act-1950.md) | first version |  |
+| 18 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c40bd863b64e55370900790e4775d487edf2e4ed/act/public/1950/28-tenancy-amendment-act-1950.md) | first version |  |

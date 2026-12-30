@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19350d4852504edd62aafa5ec2c545329568745b/act/public/2012/65-radiocommunications-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eca2aa6165db68d152ff33aaa9a6b5c1adf4caa3/act/public/2012/65-radiocommunications-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 August 2012: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8ab3b946948ee6e76e1a07fedbebbad08a8d031))
-- 31 August 2012: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d04e75532b24d62770ca4c8d012b6469bb9733a6))
+- 31 August 2012: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cbe341e27ac895a7d366942e54751193e7a30b1))
+- 31 August 2012: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d8443953e770a10a36b74f12add28d3934951bb))

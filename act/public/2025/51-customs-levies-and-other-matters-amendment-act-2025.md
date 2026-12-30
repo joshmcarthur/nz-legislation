@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57d8c2be82c881f43ea5f04fb32eb3d5ef4693a1/act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57d8c2be82c881f43ea5f04fb32eb3d5ef4693a1) |  |
-| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ee83ed1d53e8029a998827dc9919bc1661c45c0/act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/467c9eea7d69723e93dea1bf45d8b9c291867cb9..7bf8437169a4d7a819f35408cd6e998bc7449cbf) |
+| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fa2ccca7830d2115f97f7521867e527aaf89223/act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2fa2ccca7830d2115f97f7521867e527aaf89223) |  |
+| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9fa737fb48c752aa3b3832c0ddfa3705c82a8cf/act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da935f9c962f41b597e10f03b3f13c79df93bef7..6773cbfbfce622ffab13b8c3ab1bac9a33691f38) |
 
 ## What this law changed (3)
 
-- 24 September 2025: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6a76141a0008d3aebf9ce7f12871aea8a5f1b88))
-- 24 September 2025: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d0e5690e6d03739322d2ba8368f372873cadc77))
-- 24 September 2025: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fed852b6f3f4517c5c8cff70deccfe205cc5f977))
+- 24 September 2025: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab5a542776248275bf17c1f7ad34e18cdec9c270))
+- 24 September 2025: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c4bdaf758b73e6d0bc1d62c6b8e8275f22bd7f8))
+- 24 September 2025: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d37d60b32d828299cb3d773b8aedc23b8db5ac32))

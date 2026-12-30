@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/974cb3f6282627cab399b7e35009666cc2cdbfd5/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f97c17067cba9537cf0e3b983a68ad8560bcc76/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) | first version |  |

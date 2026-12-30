@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e88af1aafcfa70c3d3e83a75d20b8cf439aa9e6f/secondary-legislation/pco-drafted/1991/72-speedlink-parcels-limited-vesting-order-1991.md) | first version |  |
+| 9 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98e8996e135b9a4a49302443e60678e5c792bfae/secondary-legislation/pco-drafted/1991/72-speedlink-parcels-limited-vesting-order-1991.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/403ba0a87d22609cf9af5cc75e60675493002465/act/public/2011/38-family-courts-amendment-act-2011.md) | first version |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04e7c7d948b0a025813f114aa18ea9fda0507bcd/act/public/2011/38-family-courts-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 July 2011: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e52539617daacbadf80d3a6160a7795f9296d1a4))
+- 23 July 2011: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f10972c90db8abaf137ba185d8409c06f1e12b69))

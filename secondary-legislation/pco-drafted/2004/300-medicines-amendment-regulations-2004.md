@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b55f166635c0afcde6ee1b31b357447dcebe625b/secondary-legislation/pco-drafted/2004/300-medicines-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46e68b32d75e9f45b5b3980f8826d59e9304309b/secondary-legislation/pco-drafted/2004/300-medicines-amendment-regulations-2004.md) | first version |  |

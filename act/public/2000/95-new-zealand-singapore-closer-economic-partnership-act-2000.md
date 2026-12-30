@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c4635baa724b977414aaa85f875fc4f72d3019b/act/public/2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c4635baa724b977414aaa85f875fc4f72d3019b) |  |
-| 14 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ee3dc6e66f25ad278064f942ec41547ff91e852/act/public/2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99cb875f14424321ec51b5484da1b1f3fdcbda57..dcead03db887bb040c68ffe544212bc0d8b8f32f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a656bd4a5722c34fc9777f4aec6da9e15c3536a5/act/public/2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a656bd4a5722c34fc9777f4aec6da9e15c3536a5) |  |
+| 14 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89301ea881ffea8aa735c4a5c254637ff46e1095/act/public/2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95e3beb32e1ae9a09755ca23cd1bd2c3d04a1014..94d4a9f46de3457b38ef67444db8fd240a41c8cf) |
 
 ## What this law changed (2)
 
-- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fadce82c7f4f0aca1666530e5f98db6e283134e1))
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fcb30c55aa80c1e7d57d48da7692ea98ad3a85))
+- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50df7fb87aa84ccc63013dfd50afee420c79a996))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcce52dd9621451e01979b39acf3287394296ad7))

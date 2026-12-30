@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/807b54f3e9d9acf8057b1c71e29a36e273bb7f09/secondary-legislation/pco-drafted/2014/10-community-work-centre-anchor-place-tokoroa-notice-2014.md) | first version |  |
+| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e2ee9b10633b9b1a6f97319329cc2752df91fa5/secondary-legislation/pco-drafted/2014/10-community-work-centre-anchor-place-tokoroa-notice-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 February 2014: [Community Work Centre (Mannering Street (Tokoroa)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/40-community-work-centre-mannering-street-tokoroa-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1eaa907e5d2014e3f04b185b002a9e44122f110e))
+- 2 February 2014: [Community Work Centre (Mannering Street (Tokoroa)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/40-community-work-centre-mannering-street-tokoroa-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa3c7724094fe4b7622eac8af1c9c271cdc2bad1))

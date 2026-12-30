@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c09c1a68f5df7495788d82e4313bab3098bb6587/secondary-legislation/pco-drafted/2013/124-reserves-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/799c82ae4eda3db3bccb178c7b5d82f1d0e46ea7/secondary-legislation/pco-drafted/2013/124-reserves-amendment-act-2013-commencement-order-2013.md) | first version |  |

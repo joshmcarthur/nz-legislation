@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1986 | Hawke's Bay Hospital Board Empowering Amendment Act 1986 | [text](https://github.com/joshmcarthur/nz-legislation/blob/682b7201510b49ee8570d1686033401149f5cea9/act/local/1971/2-hawkes-bay-hospital-board-empowering-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/682b7201510b49ee8570d1686033401149f5cea9) |  |
-| 19 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98c618c351c11006f4e2002df2b8a4344c16c996/act/local/1971/2-hawkes-bay-hospital-board-empowering-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9fc2ef030135d9b3ac95417fa525dd84abfb41f6..a375122ceeb7a77398232cae624b1c8a59caca4c) |
+| 6 October 1986 | Hawke's Bay Hospital Board Empowering Amendment Act 1986 | [text](https://github.com/joshmcarthur/nz-legislation/blob/d40d86712ff40475221081fe93096046f739037b/act/local/1971/2-hawkes-bay-hospital-board-empowering-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d40d86712ff40475221081fe93096046f739037b) |  |
+| 19 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4367f5574cd373a383b46926d46293d745769c4e/act/local/1971/2-hawkes-bay-hospital-board-empowering-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0939f4b17519eba8121ca48e58cbcaf5d2fcbd50..996d51db13c5e2ccdd9be85a2e8632bee5b75e2c) |

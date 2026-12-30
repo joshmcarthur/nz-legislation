@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b0c507c0110ad2aa991b43d3b84d8061a5d62c4/secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md) | first version |  |
+| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd2fdd1a339733e25ea4061f9e9fc4c29af789e/secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d7175dcf37de7fb89d3bc1f2b40a16f154f7817))
+- 1 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4642711448a465faa939b43c32b0ecace8913325))

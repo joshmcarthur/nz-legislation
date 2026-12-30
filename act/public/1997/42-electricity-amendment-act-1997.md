@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/006cc59e35ee9e617bee889756aed596b3c4bf40/act/public/1997/42-electricity-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/006cc59e35ee9e617bee889756aed596b3c4bf40) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b227198cbfab99a151a6abbaf0caadf389083c6b/act/public/1997/42-electricity-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69ee1c39497f18844ebab1813cc5ea0734d984fe..ba63f26ef2150ae13440ae5526e16a4a6f2588a4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48acd58e50d02a052d8f078c574cd62dc6fabf33/act/public/1997/42-electricity-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48acd58e50d02a052d8f078c574cd62dc6fabf33) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f024f17844fc023e98e84327d916ce7a4b324402/act/public/1997/42-electricity-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30a7f64dc66d798f549ef1fc821d3479eab02cd3..64dd7886c8ca95cb65b31282ea4cdcc9ff3f52ec) |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2e240bc8b25bc57510f5b4ccb0b1e55625d0db))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c9ee3f6e52a54364bd0a089e4821e6d08b98df))

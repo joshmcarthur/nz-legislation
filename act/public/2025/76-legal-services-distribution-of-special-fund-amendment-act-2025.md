@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0aabb101b4d45aa9c7a31a8d6d5ab3d2e2f1582e/act/public/2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0aabb101b4d45aa9c7a31a8d6d5ab3d2e2f1582e) |  |
-| 27 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e3615f8eab35435742e1a7e89379b3277cd4419/act/public/2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5727a8364bad304f3050e1604a1bfb6460ec9b59..939033cde96a0cfe8d5dcb5fddd7eab8c745a80e) |
+| 27 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cc76484417c2a85751eac1a6d0127185be5409a/act/public/2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7cc76484417c2a85751eac1a6d0127185be5409a) |  |
+| 27 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9159d0fd714cfe4b5f4551f8624ebd92c021c65c/act/public/2025/76-legal-services-distribution-of-special-fund-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/355975709366d14821e51903832a0b8599dbb7fa..18922cb22f7ba02592d8a4834bf090ac710cbb65) |
 
 ## What this law changed (1)
 
-- 28 November 2025: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b53d1b7202c1db265272396dc231b69f313944fc))
+- 28 November 2025: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f99424508d28b944f2b1921c973e9859bac7174e))

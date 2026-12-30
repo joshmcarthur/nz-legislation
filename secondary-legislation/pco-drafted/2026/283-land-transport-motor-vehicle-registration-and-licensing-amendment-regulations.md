@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adbe0a07b8c78ea9256a529f7bad2504aa6b5488/secondary-legislation/pco-drafted/2026/283-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee5a8dffc155e458080224abefef759a8deab7b7/secondary-legislation/pco-drafted/2026/283-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |

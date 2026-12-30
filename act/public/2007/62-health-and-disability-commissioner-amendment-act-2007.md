@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dddccb9dd281146a0b4d66c7ba1de6aef493c023/act/public/2007/62-health-and-disability-commissioner-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0215f30f24b1477517e90979e4583af863b0e5b/act/public/2007/62-health-and-disability-commissioner-amendment-act-2007.md) | first version |  |

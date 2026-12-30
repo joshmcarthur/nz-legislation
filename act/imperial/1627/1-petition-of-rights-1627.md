@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3bdf6a7166bc2aed6b5e3e20a748f310ab23802/act/imperial/1627/1-petition-of-rights-1627.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee322a7fc829890f042b127b71c0df1d5c077d0f/act/imperial/1627/1-petition-of-rights-1627.md) | first version |  |

@@ -1,6 +1,6 @@
 # Sale of Liquor Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7435e8aca6a542b7ae736778dd8844a0ee24a51/108-sale-of-liquor-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/108-sale-of-liquor-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/108/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/199063240099386d991be63497ca4d38e6debe62/108-sale-of-liquor-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/108-sale-of-liquor-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/108/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 108** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa72ebbd2d0c48384ec47891612774a3c1039ddd/act/public/1986/108-sale-of-liquor-amendment-act-1986.md) | first version |  |
+| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c647f04935739e2b0594f4cd24694b58362eb423/act/public/1986/108-sale-of-liquor-amendment-act-1986.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/939d3f88bd4a589ab083cc341492cd85460054c0/act/private/2022/1-paige-harris-birth-registration-act-2022.md) | first version |  |
+| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d21d4c226928eea070a186f393890a89ab77d7a/act/private/2022/1-paige-harris-birth-registration-act-2022.md) | first version |  |

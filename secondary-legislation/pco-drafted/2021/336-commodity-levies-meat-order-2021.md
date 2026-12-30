@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8289b4b39f2a480a5fe00089f54ab573a642b9b9/secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8289b4b39f2a480a5fe00089f54ab573a642b9b9) |  |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/924847357e45c14bf0202c68ba0c492291c7ec3f/secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cffc02456e3d4a8c60dcca60b493a73df4262a4d..9aa5ef0243fd3b43a168dd5aea30a62fa49bece5) |
+| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c3dbe2121b8dbe7268bf23a3bc3df262fb6669/secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93c3dbe2121b8dbe7268bf23a3bc3df262fb6669) |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2a5105645a98ce1ece1e622667a94b6d3d4c02c/secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9f0c1415f5433bef20d3003d4a10977e982af38..3c37b1c91b3dfe044fc8d39bb4b872108984c5c2) |
 
 ## What this law changed (1)
 
-- 7 December 2021: [Commodity Levies (Meat) Order 2015](../../../secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e468fe8846bda6c93dcf6389f61a8b66c6add316))
+- 7 December 2021: [Commodity Levies (Meat) Order 2015](../../../secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7068a67b5bcb16a4ec40b433521824dfe2a536e))

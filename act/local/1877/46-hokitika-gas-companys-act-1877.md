@@ -1,6 +1,6 @@
 # Hokitika Gas Company’s Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e73fad0422becc99f0cce4831acc45f45517fd2a/46-hokitika-gas-companys-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/46-hokitika-gas-companys-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/686e2b9703e863cc36581d08dcb58f373e97b3ed/46-hokitika-gas-companys-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/46-hokitika-gas-companys-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/46/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a36bb46f19584433daa4af2f818558631449fbcd/act/local/1877/46-hokitika-gas-companys-act-1877.md) | first version |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58a27f7880fe1b2a52a742cc433e536d597f2878/act/local/1877/46-hokitika-gas-companys-act-1877.md) | first version |  |

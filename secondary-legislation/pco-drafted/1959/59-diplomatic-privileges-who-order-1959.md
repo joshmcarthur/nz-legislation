@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e787ac5ea4485f51d8ab8324c3716b1a8c59ba4/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da20978596b78640346018afeadde3ea2416bae8/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) | first version |  |

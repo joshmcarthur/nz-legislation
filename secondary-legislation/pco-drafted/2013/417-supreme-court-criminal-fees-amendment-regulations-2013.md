@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c00bd40761db21a126f7d08a9ddb2e774555649/secondary-legislation/pco-drafted/2013/417-supreme-court-criminal-fees-amendment-regulations-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd650e48ef9d0f003e3f3eb544961280050c247f/secondary-legislation/pco-drafted/2013/417-supreme-court-criminal-fees-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2013: [Supreme Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d8a5020fbe9d28a78f92bab6ad66561d52608b9))
+- 4 October 2013: [Supreme Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c09a5115a754e0ef727569cf9c3124d4104fd860))

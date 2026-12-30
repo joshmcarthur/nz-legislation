@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c38528b55900bafd084e050fcec20ec0034c9c89/secondary-legislation/pco-drafted/1952/221-industrial-and-provident-societies-regulations-1952.md) | first version |  |
+| 1 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65312ae7019397af945944fca6018221701209ee/secondary-legislation/pco-drafted/1952/221-industrial-and-provident-societies-regulations-1952.md) | first version |  |

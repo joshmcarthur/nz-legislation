@@ -1,6 +1,6 @@
 # Education Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d64ae804d9ae8e8495b1b2a53ea6a049a3a58a88/59-education-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/59-education-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a07bedf8c57134c4d425c2534450240503b53716/59-education-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/59-education-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/59/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9954ad0240790b1599cae94dd4207c5543eff42/act/public/1966/59-education-amendment-act-1966.md) | first version |  |
+| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34c8554d74d4f63ce04bb7df0f2ff67b33a39493/act/public/1966/59-education-amendment-act-1966.md) | first version |  |

@@ -1,6 +1,6 @@
 # New Zealand Productivity Commission Act Repeal Act 2024
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0860489806f6df44b891511ca68892d6ce682f73/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72f13ede8c8664b1ecf645f1e6dfcd8c66b3721e/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/1/en/latest/) · [All legislation](../../../README.md)
 
 **2024 No 1** · Ended on 1 July 2025. Not on `main` · The Treasury
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0860489806f6df44b891511ca68892d6ce682f73/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6911465df53839da8f2bea8b93459f01887c77cb) |  |
-| 5 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7abc176cdb89e399b8d29b09a4022902db0441a/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c317ca53f05272d054014eb3206d14ab80f061fe..0860489806f6df44b891511ca68892d6ce682f73) |
+| 1 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72f13ede8c8664b1ecf645f1e6dfcd8c66b3721e/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0e8774c24f8910ea198a34d3b7de7427d6c09ff) |  |
+| 5 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d935fd70bae526d823b13602cd9ad54bafed2e1b/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/636ecebf5443159332d552835331dddcefd3b10b..72f13ede8c8664b1ecf645f1e6dfcd8c66b3721e) |
 
 ## What this law changed (3)
 
-- 29 February 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e11c72b9f74321185781709bd31e776fe21fbd4))
-- 29 February 2024: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44a78cef97b8e0a61ebd03958ddec0feccb182d1))
-- 29 February 2024: [New Zealand Productivity Commission Act 2010](../../../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d88668a810ecbff81d69aa67ef78da0f3f5397c))
+- 29 February 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c56e28be79c3b3b53f536fc99b559d56ac63bace))
+- 29 February 2024: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0460dc50892622df70d477b4c2345687a383f22b))
+- 29 February 2024: [New Zealand Productivity Commission Act 2010](../../../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fd8c9f7b587cffdfb5c128988ad6e30aed0d503))

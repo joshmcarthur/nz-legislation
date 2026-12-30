@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/576cedbc4396f622ce19bd63b12aee86e5f40773/secondary-legislation/pco-drafted/2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md) | first version |  |
+| 28 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c415265c1f7b3fe734fa36c82c4141227b180094/secondary-legislation/pco-drafted/2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2013: [Public Lending Right for New Zealand Authors Regulations 2008](../../../secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e41c9892b475a69ae2398b08f95d8f91ea5489fd))
+- 1 January 2013: [Public Lending Right for New Zealand Authors Regulations 2008](../../../secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b626731f4b139b0d60b965570a6b778ddd25428d))

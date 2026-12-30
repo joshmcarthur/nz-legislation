@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4cd8c836baec31b83b58aad6fc77c8b34add597/act/public/2006/88-parole-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4cd8c836baec31b83b58aad6fc77c8b34add597) |  |
-| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e8688b6ceb73252d56cfdbd06cc0430c7dbb1a/act/public/2006/88-parole-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d947fc30faf44b13624870f705dde885fb9858d9..f9813e3816d114dd7ef4fc96e6e18a22c36fc4e3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1342cfa2764f1dc977bae898aefcb0a8cfbc32b/act/public/2006/88-parole-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1342cfa2764f1dc977bae898aefcb0a8cfbc32b) |  |
+| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6acf84ed7b6d9d6c2fac5457fd0b357bcfc30d03/act/public/2006/88-parole-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0533fa12c16a3bef0a5c7c273df91ea8de1e8c1..a058c382e834bf3145689c4869fad85babfc9636) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0628f77c6d0273c94dcfe216b324c4664987559))
+- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f21db405dd2b868dab3d1333181fd7d67528d14))

@@ -1,6 +1,6 @@
 # Juries Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d5059a1159f7f795f56cc8529f388bf629d1154/91-juries-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/91-juries-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/91/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9ac6cdd07145e89c2de11bd7e96508ef3acb46c/91-juries-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/91-juries-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/91/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 91** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4750e9e92d9cd07e65bef1f752af6dcc12d831/act/public/1974/91-juries-amendment-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/849db3952029925aafa93605c17725038f79fe6c/act/public/1974/91-juries-amendment-act-1974.md) | first version |  |

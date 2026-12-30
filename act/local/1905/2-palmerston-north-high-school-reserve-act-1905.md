@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d346b85e0ffb7c63ee25096b973fcb0e96431d1/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d346b85e0ffb7c63ee25096b973fcb0e96431d1) |  |
-| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb71921b5caeb6ac862df466644d3af2ec05e51d/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d559af96b5a4dfb934f8899841387890f3c27879..979cca7d4ff719b76df4f4ce9333ebce230711e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/476bbc6f89790e0b4dc2ae24be7e8768ff279b86/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/476bbc6f89790e0b4dc2ae24be7e8768ff279b86) |  |
+| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3620485ad81c4a006b68b7efc694557392bbe2a7/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ace187ab4dae7c873598106b534c556f8506aa3c..4acb9bf02686f085784b6438badbd8faff8be6c3) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c02be534db70317bbd92512a79a98ca2ce21e76/secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md) | first version |  |
+| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa379c5f838c42da3f3a4d0b65924bee86216a0/secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 August 2013: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac6a35c151346c826fe1a7bb213783c47d99108f))
+- 8 August 2013: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29cb82f21fc2bc0c7610bf6b3bf29287642d2ab2))

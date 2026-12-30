@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd1c692ef415cee10499996a67c3d74d9d552887/secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7fcf9da2d795fce5d74e125d629c272c0d57c5/secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md) | first version |  |

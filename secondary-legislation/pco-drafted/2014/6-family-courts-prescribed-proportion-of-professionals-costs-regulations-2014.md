@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a0ed60ee134813eb96c9695e44efbe4f6d24ec9/secondary-legislation/pco-drafted/2014/6-family-courts-prescribed-proportion-of-professionals-costs-regulations-2014.md) | first version |  |
+| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5536bcc805b961570aa077eb4d64ff6ec7bb9628/secondary-legislation/pco-drafted/2014/6-family-courts-prescribed-proportion-of-professionals-costs-regulations-2014.md) | first version |  |

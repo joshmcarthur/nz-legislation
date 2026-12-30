@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/760f46c0783a5a51c7b05309d51eec802d1040c4/secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c778ea65f19694e43fd1955ea77fb3ec9a2ac5/secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f6c513e407348ed11e60698b8ea040b94b687e/secondary-legislation/pco-drafted/2010/45-building-practitioners-register-of-licensed-building-practitioners-regulations.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cfbb02f0b025103dd0d31099f59d14ec43d0f3f/secondary-legislation/pco-drafted/2010/45-building-practitioners-register-of-licensed-building-practitioners-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2010: [Building Practitioners (Register of Licensed Building Practitioners) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/98-building-practitioners-register-of-licensed-building-practitioners-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe89797283f4ff4ebe260372f5f1ce74142b2613))
+- 1 April 2010: [Building Practitioners (Register of Licensed Building Practitioners) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/98-building-practitioners-register-of-licensed-building-practitioners-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5524413493a57e97ba230a1d682f9f5f4d2c9df))

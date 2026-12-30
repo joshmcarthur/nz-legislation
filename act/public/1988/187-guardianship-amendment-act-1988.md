@@ -1,6 +1,6 @@
 # Guardianship Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18c0da72111609bad788779dfbb264e71dd768d2/187-guardianship-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/187-guardianship-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/187/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b00f62b8d20899422cc1e32eaa42997bd0a2e205/187-guardianship-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/187-guardianship-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/187/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 187** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c4b0ea003169770568a3962484eaf1a5af53f5f/act/public/1988/187-guardianship-amendment-act-1988.md) | first version |  |
+| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb96be13a58b30d611369a5d1eff57329e420b65/act/public/1988/187-guardianship-amendment-act-1988.md) | first version |  |

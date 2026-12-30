@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06ce15c30d3ce8ecca93fbf88f6c3ab0bee931f3/act/public/2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34fbac18ac6a6fabd3b506a2534f2d6af4c58347/act/public/2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71f4ec7a077e66a46a5178a23c87dcc77b13cd19))
+- 24 October 2012: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd5fa43dc273b681573f0918858d3de5aa9e5415))

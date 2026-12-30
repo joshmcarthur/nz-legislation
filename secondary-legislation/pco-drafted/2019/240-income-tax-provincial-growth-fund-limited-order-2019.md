@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6aa070ea382642b0986b035eb6f254573fdff1ae/secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md) | first version |  |
+| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b713b08428b6177dfd50dcd8c1ab1a93240f59da/secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc7d91be6fe725756f02a6f82d131d1dcdd5b3f2))
+- 4 October 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bde97acea1d60556407562bd31e5a72b06cb732))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fde3f2b870716b75ff17b7c4c469f031731cdea1/act/public/2001/73-national-parks-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fde3f2b870716b75ff17b7c4c469f031731cdea1) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aecb63bdb90c7b0a5cab47ffd7e92c41c5ec90f/act/public/2001/73-national-parks-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e79326d0db69a719a5009c4c60d0f07b6eaf293d..7c6a3f11ed0868361f20f25c90c09569240514ed) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d586c12b787167e2d5790bcee2ff627289665ad7/act/public/2001/73-national-parks-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d586c12b787167e2d5790bcee2ff627289665ad7) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d100e5e2d0d18fb64c926c799ebf888db744a9d0/act/public/2001/73-national-parks-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03574830c297bbaafbef01acac2b52d9f7453247..07aa9a711cd9111cb9372ebdf5e8afce03bb21d2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05e9f8b883c254b4bc4608342272507ce2f5202f))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb2220c5bf9eabbc02e96da4eafa594c81bed681))

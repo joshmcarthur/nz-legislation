@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c6d156b4be1c6b2d3c95ad1db2433599fbd74b1/secondary-legislation/pco-drafted/2017/127-fisheries-notification-of-lyttelton-harbour-whakaraupo-mataitai-reserve-and.md) | first version |  |
+| 20 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/668c7282b611bafdd4bb65d79458d270198c682b/secondary-legislation/pco-drafted/2017/127-fisheries-notification-of-lyttelton-harbour-whakaraupo-mataitai-reserve-and.md) | first version |  |

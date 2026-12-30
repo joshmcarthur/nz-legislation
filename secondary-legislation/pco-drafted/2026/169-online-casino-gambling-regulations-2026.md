@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5e681f3b177dae5b403baeb22bc1198c13a9ad1/secondary-legislation/pco-drafted/2026/169-online-casino-gambling-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8872dbacac9cd8ed177923ef69f2503726604f6f/secondary-legislation/pco-drafted/2026/169-online-casino-gambling-regulations-2026.md) | first version |  |

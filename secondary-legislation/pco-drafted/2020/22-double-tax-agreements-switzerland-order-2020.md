@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/225964be9069830a6afb8038d509609b153afab6/secondary-legislation/pco-drafted/2020/22-double-tax-agreements-switzerland-order-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e87e11534c221ae8db6bb40ba2b04efc7b7fa5e/secondary-legislation/pco-drafted/2020/22-double-tax-agreements-switzerland-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2020: [Double Taxation Relief (Switzerland) Order 1981](../../../secondary-legislation/pco-drafted/1981/285-double-taxation-relief-switzerland-order-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/081692429d516c66d735496109743672ab135a73))
+- 26 March 2020: [Double Taxation Relief (Switzerland) Order 1981](../../../secondary-legislation/pco-drafted/1981/285-double-taxation-relief-switzerland-order-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/847ab6fa125d0a792ec016e415cdd1956744ac69))

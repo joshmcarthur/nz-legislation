@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dcf0f016985b7d699b77fd680f3f2257a666c27/act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6dcf0f016985b7d699b77fd680f3f2257a666c27) |  |
-| 6 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc1bdcb87ed9e0db3d8ed316d43011b6b253bb6d/act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/333fbd646a4dee9d10f95f489a3d394af045e45b..5ef17613e4a1b94c30b30f71af68473ab403f294) |
+| 7 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7af66710ee59210251d0f31c4afe2bf140102cb4/act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7af66710ee59210251d0f31c4afe2bf140102cb4) |  |
+| 6 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2b792c6d056d7195e4d8786140554028279dfae/act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4acb173413b2254a7abbb5d8911ace0d343bbd99..99404be0255614bfcf70e5cd9605792e80de26a6) |

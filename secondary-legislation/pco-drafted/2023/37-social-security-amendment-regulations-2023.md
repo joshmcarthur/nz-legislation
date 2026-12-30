@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc5a60559b675d167255c049ae4a02ac444bdb01/secondary-legislation/pco-drafted/2023/37-social-security-amendment-regulations-2023.md) | first version |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f8c319960930a156df4019c7bef75ddfc422e58/secondary-legislation/pco-drafted/2023/37-social-security-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/999f4d98752234abfb3cebbd846915de5e935cc7))
+- 1 April 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c28fb29b1181028daed1a0de3068ed4b61b5e77))

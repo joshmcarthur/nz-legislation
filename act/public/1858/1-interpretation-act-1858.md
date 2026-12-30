@@ -1,6 +1,6 @@
 # Interpretation Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6583509342ab02c549c7618d05164b85fee40903/1-interpretation-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/1-interpretation-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89688d1d0f75415c72a79403a0db644d61aedf34/1-interpretation-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/1-interpretation-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/1/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae23d25e0d155eaa128540ea4b308d71b51331cd/act/public/1858/1-interpretation-act-1858.md) | first version |  |
+| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2935dd425417171deeb6f8a0ab33e61be72cef83/act/public/1858/1-interpretation-act-1858.md) | first version |  |

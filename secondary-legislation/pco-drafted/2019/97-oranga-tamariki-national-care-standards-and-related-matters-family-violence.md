@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee13e607fb1e5a0f3eb7fe87a7d7638739af7a9e/secondary-legislation/pco-drafted/2019/97-oranga-tamariki-national-care-standards-and-related-matters-family-violence.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e358e3fff3084cf6a2db9872f4f16f5f3c8a495/secondary-legislation/pco-drafted/2019/97-oranga-tamariki-national-care-standards-and-related-matters-family-violence.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dc4a8462967d2aa5a77f1f76ac407402e045bd5))
+- 1 July 2019: [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff8babfed861673a28e6ef8b4602a9bd307f3a54))

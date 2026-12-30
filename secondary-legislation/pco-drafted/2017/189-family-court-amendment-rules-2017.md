@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7ec759c5b15ddcc86060936c6308e1b6019c686/secondary-legislation/pco-drafted/2017/189-family-court-amendment-rules-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae764e7aa4c2f5c84c1032f3edd6d462feae3408/secondary-legislation/pco-drafted/2017/189-family-court-amendment-rules-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2017: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68671d5a307ec100d47ee611aef5186f14253f6a))
+- 1 September 2017: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c3a1ba089c477dcee0d6e1f7deca134ddd82a35))

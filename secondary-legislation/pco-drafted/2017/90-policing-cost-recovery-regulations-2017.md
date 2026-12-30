@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb2efa49857d9e81852070d614085bb655ad4e86/secondary-legislation/pco-drafted/2017/90-policing-cost-recovery-regulations-2017.md) | first version |  |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c109158599e1b53a417725c5088fc472e1df83da/secondary-legislation/pco-drafted/2017/90-policing-cost-recovery-regulations-2017.md) | first version |  |

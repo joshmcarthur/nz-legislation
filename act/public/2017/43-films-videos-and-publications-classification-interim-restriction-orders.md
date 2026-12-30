@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d896492213da3a72abfa087f45f18338e3fa697a/act/public/2017/43-films-videos-and-publications-classification-interim-restriction-orders.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370696e4d66a3e3d87de5a22ed6d69a063b4079f/act/public/2017/43-films-videos-and-publications-classification-interim-restriction-orders.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2017: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9b93c4aabbc311cb820c40e10c33d7d7a99809b))
+- 5 December 2017: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ccaa309a79d295f30900c69a0d0ba38eb5a529f))

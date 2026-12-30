@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c47ba57e49c31fb0be748ebaf916d3e04d6f9ca3/secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md) | first version |  |
+| 12 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc5f3aae754e730edad3c4b70d67f9cdd5002030/secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md) | first version |  |

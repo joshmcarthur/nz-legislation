@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b410c31c3f554e334225e27a94c18a1daab5363c/act/private/1935/2-willss-road-hall-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b410c31c3f554e334225e27a94c18a1daab5363c) |  |
-| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6343cdc440d8aaff6a85a47e34745b6c414bf5e/act/private/1935/2-willss-road-hall-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f727c6348554fb865492d97a6a20e53bbda23da1..e76e103c9b238d4f9db71f4cfa545dff6a5f66bd) |
+| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39c615c96643db22876cbd95a34837a9f866ba30/act/private/1935/2-willss-road-hall-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39c615c96643db22876cbd95a34837a9f866ba30) |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f1ac05c8c9efd72559a721c7e93525c8e07b7aa/act/private/1935/2-willss-road-hall-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69bd883099cbe4202c78b23676255193fe3a54ca..b4df40db2757d27dbc21982de03e1c656235e4f9) |

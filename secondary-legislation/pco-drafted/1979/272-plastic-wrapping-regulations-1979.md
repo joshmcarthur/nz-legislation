@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7985e677031f28dcefebd4cfc15ed3992be46e0f/secondary-legislation/pco-drafted/1979/272-plastic-wrapping-regulations-1979.md) | first version |  |
+| 21 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a46b2bb5590b732e5701409879284f709590c143/secondary-legislation/pco-drafted/1979/272-plastic-wrapping-regulations-1979.md) | first version |  |

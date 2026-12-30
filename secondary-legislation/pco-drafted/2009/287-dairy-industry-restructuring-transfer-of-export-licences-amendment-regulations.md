@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56023f6f9f6ad0e2ddd50311ed44c8d378688c8c/secondary-legislation/pco-drafted/2009/287-dairy-industry-restructuring-transfer-of-export-licences-amendment-regulations.md) | first version |  |
+| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42e80cae736cff08b38b80a31904f9cec20a1da2/secondary-legislation/pco-drafted/2009/287-dairy-industry-restructuring-transfer-of-export-licences-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 November 2009: [Dairy Industry Restructuring (Transfer of Export Licences) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/394-dairy-industry-restructuring-transfer-of-export-licences-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/191f09c974019be09ebc739263ae0e3b472f2da4))
+- 2 November 2009: [Dairy Industry Restructuring (Transfer of Export Licences) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/394-dairy-industry-restructuring-transfer-of-export-licences-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8679d247d188896fed3203092230d58b6b8b45a))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3907712ceafb953bb1faa3329cf0de95c4ebe656/secondary-legislation/pco-drafted/1999/4-community-work-centre-prosser-street-porirua-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409529feaa111ef7ee7709de278a5d3cdce0050d/secondary-legislation/pco-drafted/1999/4-community-work-centre-prosser-street-porirua-notice-1999.md) | first version |  |

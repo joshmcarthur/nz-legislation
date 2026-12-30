@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44d4d0423962534f594ac24b938713791a0ff2d6/act/public/1876/22-lawrence-athenaeum-and-mining-institute-reserve-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44d4d0423962534f594ac24b938713791a0ff2d6) |  |
-| 29 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f880093c2ff4c46ae9506b2616cb297a31e19d24/act/public/1876/22-lawrence-athenaeum-and-mining-institute-reserve-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd9226687df2a610ac36fb71e1ec1027a4eb4353..3784518d2a5d572622abbef13ae9edb423710551) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eff74cba6ce0d9b17bb554e37a89eb1ca4157cf8/act/public/1876/22-lawrence-athenaeum-and-mining-institute-reserve-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eff74cba6ce0d9b17bb554e37a89eb1ca4157cf8) |  |
+| 29 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61d4d1faaa8221239335355abbdfa621a6f34834/act/public/1876/22-lawrence-athenaeum-and-mining-institute-reserve-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27c629bda439f2275047e87639145a3b4560d294..ae54190bbaef5d1235dccaabc01062be0a8ac0d6) |

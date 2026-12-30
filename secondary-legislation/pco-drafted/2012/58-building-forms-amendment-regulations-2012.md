@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4969377a04ef89a13cf9b1152483104347f0abfb/secondary-legislation/pco-drafted/2012/58-building-forms-amendment-regulations-2012.md) | first version |  |
+| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d92ae024b43b1747402fe951ccdfde586bd4a5f1/secondary-legislation/pco-drafted/2012/58-building-forms-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 March 2012: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c1e3e990c66de2b5cd70c9470775db916344964))
+- 30 March 2012: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01cf39bc3a78e24490e78025b823002d26e6a20a))

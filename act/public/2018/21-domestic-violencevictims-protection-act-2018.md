@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b11582d3ffa87f2b5a721882bf77e9755f036dd/act/public/2018/21-domestic-violencevictims-protection-act-2018.md) | first version |  |
+| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fbd1b3b257455f2ab08e0a00627e37a998d03ab/act/public/2018/21-domestic-violencevictims-protection-act-2018.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 April 2019: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01012266bbdc12687ce80f4a2f41581f1e51ba2a))
-- 1 April 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c434926ad8521867dceb3d17fa0fd43f6baab98))
-- 1 April 2019: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c99b8bf76cd36216f1b3f13b2e930377d8bcf581))
+- 1 April 2019: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e53da3971fd87c83a321e737c6404da4a0a59ee6))
+- 1 April 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6daac3f1d1ab4c145a64b9b686ca0debb13a82ef))
+- 1 April 2019: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddf6a3b4254dff8a1fe95dba93c8eac04b390bd2))

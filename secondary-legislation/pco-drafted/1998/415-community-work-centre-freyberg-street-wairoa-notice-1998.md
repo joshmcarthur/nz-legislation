@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/965d71e7cb4701ef64c6276c50ab09a43529cb76/secondary-legislation/pco-drafted/1998/415-community-work-centre-freyberg-street-wairoa-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/854ddcf200f1d38147ed2a82bc532b05110aa9c8/secondary-legislation/pco-drafted/1998/415-community-work-centre-freyberg-street-wairoa-notice-1998.md) | first version |  |

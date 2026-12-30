@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52c05dcc57b1e6fd15d99cd5575f086095335bc1/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52c05dcc57b1e6fd15d99cd5575f086095335bc1) |  |
-| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/386a2089b53b64d13a9a7cfdea0c8c20410b9645/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16274a9ff5af13e35f5b0ec7fe36e7fc6bb55686..3a32abfa0ad5c18687460d5bd8b163802c3f0baf) |
+| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b875c24bb4eb60d1c978ed434bec2105a0017806/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b875c24bb4eb60d1c978ed434bec2105a0017806) |  |
+| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eefcbe6a158b46edfeddb7bd86a764d7a39b0bdf/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38d300732e5cb0fb54f368e732efaef486ae4193..7c230a02b8c5439d305800ba360bf6e1925533dd) |
 
 ## What this law changed (1)
 
-- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d52d3a5acebeee1ff92e57c797b22f5fd4b1fd29))
+- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e15232cfa5d49b409cafdbc8ac548d804ded703))

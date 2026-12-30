@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7452f9e5bfb7ce961896b666c9e95cdb2488a3f7/act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7452f9e5bfb7ce961896b666c9e95cdb2488a3f7) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0cce3716896630273b4066e3e96c02a305c6a1e/act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/876cedd0de592384fcc948f2e671e69495dd28e8..f2850f5a1393db601f685829951605e24917ea1d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e24a0b8ab11e730a1b83f6e290a61e9654298eb/act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e24a0b8ab11e730a1b83f6e290a61e9654298eb) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d39a35885175ff172e35b254a93b08d082a3a0b/act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/866acdae65433d1dc1b44ae2ba7039627a9ab7d2..b600a27b689db7d1e17504f7beca406ff2a00bea) |

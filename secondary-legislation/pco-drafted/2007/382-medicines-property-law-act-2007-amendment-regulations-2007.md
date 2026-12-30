@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac0c91d493ed8aeea2b6495f5c1aea51eefcc314/secondary-legislation/pco-drafted/2007/382-medicines-property-law-act-2007-amendment-regulations-2007.md) | first version |  |
+| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3eb2552bd7add1873be1fdef0a6b05e97dbc51f7/secondary-legislation/pco-drafted/2007/382-medicines-property-law-act-2007-amendment-regulations-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2008: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0eaee04f068a843cc8b08056ea695df78bea369a))
+- 1 January 2008: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b731a6f6ca1bdadca6787a5d00fd332b938a6b2))

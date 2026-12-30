@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a26268e44483b52d6ff120ff1e679ce6fe4d21e/secondary-legislation/pco-drafted/2011/426-tariff-specified-aanzfta-partiesindonesia-amendment-order-2011.md) | first version |  |
+| 15 December 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0cd3d5357c2f5727f8f607f0271f86c3a4828b7/secondary-legislation/pco-drafted/2011/426-tariff-specified-aanzfta-partiesindonesia-amendment-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 January 2012: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24da8a2a4b3cf16792abe5a79684629920d2877b))
+- 10 January 2012: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77ce77877aa92fa3953ce72b94007573660c7dca))

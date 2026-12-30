@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50919300fa8f1089bd3f67937fc74e03f1d89f3d/secondary-legislation/pco-drafted/2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ff1ccba458e8317e455b2edb57a4f066c1ff2c3/secondary-legislation/pco-drafted/2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2023: [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa504ea754d5d006582306d2cbc84c67e05dbd1c))
+- 8 June 2023: [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aced8dc04b1737baf8265ee54808cfc5867dc52))

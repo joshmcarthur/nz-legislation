@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45f1a439a428b93dd6e7ad45393cbb2457a90ad8/secondary-legislation/pco-drafted/2025/281-education-and-training-disestablishment-of-toi-mai-workforce-development.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ce967957c4667bc8148dde05497a9b3869a41d2/secondary-legislation/pco-drafted/2025/281-education-and-training-disestablishment-of-toi-mai-workforce-development.md) | first version |  |

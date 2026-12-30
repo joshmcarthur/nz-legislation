@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79a43546039296ec97bdfa278049a79b913976f5/secondary-legislation/pco-drafted/2002/56-electoral-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf5b1000f280fbd99b9cffe4fa5c83f22a630a10/secondary-legislation/pco-drafted/2002/56-electoral-amendment-regulations-2002.md) | first version |  |

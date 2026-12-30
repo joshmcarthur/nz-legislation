@@ -1,6 +1,6 @@
 # Agriculture (Emergency Regulations Confirmation) Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/87cb1cea9ddc3515e96413efd2faa24d800573fd/137-agriculture-emergency-regulations-confirmation-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/137-agriculture-emergency-regulations-confirmation-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/26eafa504668277d80a079f6c27c2ac27257e10a/137-agriculture-emergency-regulations-confirmation-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/137-agriculture-emergency-regulations-confirmation-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/137/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 137** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/736e3995c670419ae2a22424886a980ccd12ade1/act/public/1977/137-agriculture-emergency-regulations-confirmation-act-1977.md) | first version |  |
+| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b96c36a7a85daca931ad1f90d0bd8e86c2b9e06/act/public/1977/137-agriculture-emergency-regulations-confirmation-act-1977.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f7e625981834239a4bcc9311bf4fa0190d21a4d/act/public/2005/64-ngai-tahu-claims-settlement-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f7e625981834239a4bcc9311bf4fa0190d21a4d) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c9a1b4551cf68c67f92dbc4127e21ab51a3f827/act/public/2005/64-ngai-tahu-claims-settlement-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afa77c623b3624abfea6ef8dc42708fa011afebf..84232973e3584782bde15df1d101bd4bfa660748) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0e0eb2e178195d8316300e9e615638656f92233/act/public/2005/64-ngai-tahu-claims-settlement-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0e0eb2e178195d8316300e9e615638656f92233) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/817784098cba1bad6ddbcca3ad8b85f2036ae9a9/act/public/2005/64-ngai-tahu-claims-settlement-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7e44380191f62cddc189da2e3dac9e79b1153a90..86605f932c2fbc92ecb519d9d9d6311e91f5fcfb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ngāi Tahu Claims Settlement Act 1998](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79cbc859f5aadf65b5e9b1fb35245c9cab33c772))
+- 3 September 2007: [Ngāi Tahu Claims Settlement Act 1998](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bc97e785afc42f827c2ab3adf942bb90d9548f7))

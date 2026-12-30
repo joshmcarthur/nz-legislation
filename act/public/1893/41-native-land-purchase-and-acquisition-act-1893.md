@@ -1,6 +1,6 @@
 # Native Land Purchase and Acquisition Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f842cfe99906d436e0d22013874173327901083e/41-native-land-purchase-and-acquisition-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/41-native-land-purchase-and-acquisition-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/904a7b382af28da0b72771300fc8e56d49ce0c98/41-native-land-purchase-and-acquisition-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/41-native-land-purchase-and-acquisition-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/41/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/159b9242ff3bf4ccd8212dc6b820f3c0f477612b/act/public/1893/41-native-land-purchase-and-acquisition-act-1893.md) | first version |  |
+| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79255830fa5309398bb0fa92a5858f5483cb3ec1/act/public/1893/41-native-land-purchase-and-acquisition-act-1893.md) | first version |  |

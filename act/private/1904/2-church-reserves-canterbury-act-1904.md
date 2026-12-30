@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88def2c8e8c0fed60c305ad5bbbe18514cb0a910/act/private/1904/2-church-reserves-canterbury-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88def2c8e8c0fed60c305ad5bbbe18514cb0a910) |  |
-| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be917ac01d85acea82eff12550d3351845cf424a/act/private/1904/2-church-reserves-canterbury-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/364a72c1a1ff2f9ced9f80c3561e2bf0b55af570..be19e38759bf66520d62cdc61c2f6bb800ce8e71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01e446b38c6da707010629fafc320f260d10b051/act/private/1904/2-church-reserves-canterbury-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/01e446b38c6da707010629fafc320f260d10b051) |  |
+| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ee78b2fcc74c7443c3fca1c667265ff62c84934/act/private/1904/2-church-reserves-canterbury-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7d30829a55b53615857cab2d77d978aa1c39abe4..1bfc3196bebc80256cac32b56a13e38b40d56610) |

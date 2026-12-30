@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa0a058c62f3d7d94976c6b38a4446bddd14f725/secondary-legislation/pco-drafted/2013/42-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version |  |
+| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb2c1390fb5e80885a087a22b497d22b96c56060/secondary-legislation/pco-drafted/2013/42-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version |  |

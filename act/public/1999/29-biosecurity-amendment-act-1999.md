@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97dbf747692e9c4e5ae964227400828b2b7f81ec/act/public/1999/29-biosecurity-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97dbf747692e9c4e5ae964227400828b2b7f81ec) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e767befb03df0292100cd0ba910ba1e0cec698c2/act/public/1999/29-biosecurity-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8217b75dc5c519fb731df7a2297bc37bf8639d6a..8a133635af81aeac876f11f0586d25d0d6a86394) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d540972892022b9768f070282ed201cb4e1f11c3/act/public/1999/29-biosecurity-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d540972892022b9768f070282ed201cb4e1f11c3) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/797818169ed57e7e0889b80ccfd0b829eb1d9031/act/public/1999/29-biosecurity-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e105c669d7b9e66af6731213e9e9be3ba59edf5d..1b286448a77567ee03f0295cf74810bc8aaa4513) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/635758889003701381cdd56d560a285bc9798570))
-- 3 September 2007: [Biosecurity Amendment Act 1997](../../../act/public/1997/89-biosecurity-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/792c8af66b3100d2a3083e7c5777bf20b2c5f756))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fce5c8996ec9fbf2eb289d4af792f58da9f125))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1db1a064db8978c0e1531f1793d1dc81fc8425f))
+- 3 September 2007: [Biosecurity Amendment Act 1997](../../../act/public/1997/89-biosecurity-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02ea7a9378be598326f6bfa6fd6890ab08aac266))

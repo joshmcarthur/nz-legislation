@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e428e03c32c40d9ed7a84c957d0c0297e228ef1/secondary-legislation/pco-drafted/2004/115-government-superannuation-fund-increased-amount-in-respect-of-adjustments-order.md) | first version |  |
+| 14 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4e63161bc56440cfe4821917ae99a28d8f64399/secondary-legislation/pco-drafted/2004/115-government-superannuation-fund-increased-amount-in-respect-of-adjustments-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Amendment Act 1988](../../../act/public/1988/19-government-superannuation-fund-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8da0e523d6b260ff1b3b0498b7ff0fdfe451e0a4))
+- 3 September 2007: [Government Superannuation Fund Amendment Act 1988](../../../act/public/1988/19-government-superannuation-fund-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e60b14cd683e4e34127d781c6b1305c47a808d72))

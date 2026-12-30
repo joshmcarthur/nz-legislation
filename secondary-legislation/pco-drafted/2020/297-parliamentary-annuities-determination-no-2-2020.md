@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination (No 2) 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d92cd3df34e802b8d8abd4d0e84aa2cc8a01b37a/297-parliamentary-annuities-determination-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/297/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b184f5e9a0df18064d75a9c2b2b78a72c1810dc/297-parliamentary-annuities-determination-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/297/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/297** · Ended on 1 January 2022. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2022 | [Parliamentary Annuities Determination 2021](../../../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d92cd3df34e802b8d8abd4d0e84aa2cc8a01b37a/297-parliamentary-annuities-determination-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba1a91e86d2d7393f076c5ca806eb0da87de6461) |  |
-| 31 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a34c2b7e0e5955eef418b51cdf24e71789bf3efa/297-parliamentary-annuities-determination-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/280632e98df3f50ded95dc8e65a4c6fef147f548) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a34c2b7e0e5955eef418b51cdf24e71789bf3efa..d92cd3df34e802b8d8abd4d0e84aa2cc8a01b37a) |
-| 1 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/905aa6fb3d816d25cadd7c0c58770d920237544d/secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/075157bba72a89ab7b4ff3d66cafcdb159fddaee..d92cd3df34e802b8d8abd4d0e84aa2cc8a01b37a) |
+| 1 January 2022 | [Parliamentary Annuities Determination 2021](../../../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b184f5e9a0df18064d75a9c2b2b78a72c1810dc/297-parliamentary-annuities-determination-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e609011ba1a4c647283afdd20fce34066b258b76) |  |
+| 31 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46f95668cbe15a8afbd1a7c42ac7cc7dbce84537/297-parliamentary-annuities-determination-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e77a22d0812a9ed3302ed9dc91721a7f61c140ff) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46f95668cbe15a8afbd1a7c42ac7cc7dbce84537..4b184f5e9a0df18064d75a9c2b2b78a72c1810dc) |
+| 1 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/071929fe84208fda9594d5cb502efec8ae17106f/secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad76e7fcd74bc4c41de4f9acda8c924bc1535a0b..4b184f5e9a0df18064d75a9c2b2b78a72c1810dc) |
 
 ## What this law changed (1)
 
-- 1 January 2021: [Parliamentary Annuities Determination 2020](../../../secondary-legislation/pco-drafted/2020/3-parliamentary-annuities-determination-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68a3453c5fa821c431bd33f47403356ea2323ec6))
+- 1 January 2021: [Parliamentary Annuities Determination 2020](../../../secondary-legislation/pco-drafted/2020/3-parliamentary-annuities-determination-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1f38eeadf57083fef80fe3d40629ded2764c7bc))

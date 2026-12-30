@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e458eb8eb16909587aa7bc1aaef805ba4eb12dc/act/public/2013/126-parental-leave-and-employment-protection-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d810d9fd59f4f60451140cdd06795d9f5fa4b825/act/public/2013/126-parental-leave-and-employment-protection-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de9fa33ed38b4b05b8e3ac18c88872dd09bca2b9))
+- 5 December 2013: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7001947d1741f72a7ef67cb68c665dd9b96f9f50))

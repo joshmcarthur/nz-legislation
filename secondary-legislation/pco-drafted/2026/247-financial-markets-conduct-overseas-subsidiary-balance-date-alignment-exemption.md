@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53911143bea44a5f2ccf3512f0a418a4580446f7/secondary-legislation/pco-drafted/2026/247-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) | first version |  |
+| 27 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09c21b9be2bd548e4934523804a696ff2eed68e9/secondary-legislation/pco-drafted/2026/247-financial-markets-conduct-overseas-subsidiary-balance-date-alignment-exemption.md) | first version |  |

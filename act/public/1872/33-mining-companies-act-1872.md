@@ -1,6 +1,6 @@
 # Mining Companies Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72ee8d4c85bbcf38fe1fd8fbad1eabcc32f7c3c6/33-mining-companies-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/33-mining-companies-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/83e91b1849eb467289cdc5b85c6839b8e371ccde/33-mining-companies-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/33-mining-companies-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/33/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60a797860049dae1bbca062e81328fae733eaf21/act/public/1872/33-mining-companies-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/824847a15892f5ad7ef4ee65bb0a64ca405740fa/act/public/1872/33-mining-companies-act-1872.md) | first version |  |

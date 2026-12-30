@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df80cb3142d9111c8a550410b309eb0bb9612a74/act/public/1996/53-broadcasting-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df80cb3142d9111c8a550410b309eb0bb9612a74) |  |
-| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f9101d779122e7bb67339e2a67bb564d9cc14fb/act/public/1996/53-broadcasting-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc7590814be1e271d31f328e07990670c9803a0a..8804a2fbf7128eb9647a379a230c7356b63b924e) |
+| 3 September 2007 | [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/062202b8ddc697e84cb4bb3ccc8fa530df61635c/act/public/1996/53-broadcasting-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/062202b8ddc697e84cb4bb3ccc8fa530df61635c) |  |
+| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c739fbe074a57bade941e10b3dedbfb9a59d5380/act/public/1996/53-broadcasting-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e680cdf973b0d6344a7e8b08f798e08dd42672c3..569c54788bb8aba86a0ff3984d4f8948ad118304) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a54f2af2ed0e28a7487b824c3a30432568fb2727))
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6812522bc706be6cae4d506faeffb079cbf88afa))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07575ce84e17ebe4f59359cf3e922fbb829f5751))
-- 3 September 2007: [Broadcasting Amendment Act 1993](../../../act/public/1993/69-broadcasting-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ecbc44e15ecbd5901fad2df5afbfa697370d371))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d32ea1d8e11813093c90eca4a96fb5a81effc34d))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7a5709d702a88dd71c16dd74891c495150d4d4a))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a1f93baa9d89b98330cfba4356b89a08e914338))
+- 3 September 2007: [Broadcasting Amendment Act 1993](../../../act/public/1993/69-broadcasting-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3180cc0dd10fe6a1c1b82cbf84d748e3a98c9f59))

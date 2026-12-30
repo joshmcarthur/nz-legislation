@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aae45c5ae046599ed2edee903115a0a607bcd89e/act/local/1954/10-wellington-city-empowering-and-amendment-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aae45c5ae046599ed2edee903115a0a607bcd89e) |  |
-| 9 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e35f57b5b263a34860d260c5984553d80e1ee4d6/act/local/1954/10-wellington-city-empowering-and-amendment-act-1954.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0008b7e49ddf469260fa214d92785bc113cebb9..a23ff595b4f8274992e8663e31a6c532d93752a7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab6ed54fa9d1014a706e4eeabdd5d90a0be53c7/act/local/1954/10-wellington-city-empowering-and-amendment-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ab6ed54fa9d1014a706e4eeabdd5d90a0be53c7) |  |
+| 9 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50f95731ded50fc82d07604e50aaf64f224024b2/act/local/1954/10-wellington-city-empowering-and-amendment-act-1954.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83c78b9f54dea7727bb2822432250a3d8f8e6962..244a4417fbfe3ddaaeeedab7cdeed76271c96ca7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wellington City Empowering and Amendment Act 1912](../../../act/local/1912/20-wellington-city-empowering-and-amendment-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/840d3e492fd43c6c3b5cfb4926e016b2e29f3df2))
+- 3 September 2007: [Wellington City Empowering and Amendment Act 1912](../../../act/local/1912/20-wellington-city-empowering-and-amendment-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6ba1c8e9d504c5a25c7b514b988105fbba33a77))

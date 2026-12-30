@@ -1,6 +1,6 @@
 # Imprest Supply (Second for 2024/25) Act 2024
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f914f4d81cd422b3d975080d97b7e7311191dc2/39-imprest-supply-second-for-2024-25-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b251e48350935ff66cd58cebec9048d72ddef191/39-imprest-supply-second-for-2024-25-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/39/en/latest/) · [All legislation](../../../README.md)
 
 **2024 No 39** · Ended on 1 July 2025. Not on `main` · The Treasury
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f914f4d81cd422b3d975080d97b7e7311191dc2/39-imprest-supply-second-for-2024-25-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e998140afda8995bef68217b9df2b284a1978b9) |  |
-| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1453e02b7c7998f8dada15178c2ab2c795747a4b/act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f88d5378858b669b542f6f35a20cbc39f0e2ed3a..0f914f4d81cd422b3d975080d97b7e7311191dc2) |
+| 1 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b251e48350935ff66cd58cebec9048d72ddef191/39-imprest-supply-second-for-2024-25-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c796fcf25381c51becd075f93ad39475dc05f7e9) |  |
+| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e379a6b05340e9cb97161797861e1df3fc9bd51/act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96ef088ae946595e359d72c4e20b46ed24f2d1dd..b251e48350935ff66cd58cebec9048d72ddef191) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/389390a524a8cdf83a8fc2e05abd22be81a628de/secondary-legislation/pco-drafted/2011/81-accident-compensation-experience-ratingcanterbury-adverse-event-notice-2011.md) | first version |  |
+| 28 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/345f751759aa2abf584ae9cec467b938cdc9047d/secondary-legislation/pco-drafted/2011/81-accident-compensation-experience-ratingcanterbury-adverse-event-notice-2011.md) | first version |  |

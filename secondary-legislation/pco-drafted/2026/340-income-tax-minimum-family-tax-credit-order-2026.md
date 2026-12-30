@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/273f13a43dd4c18fa1d23d4e6b7ecfa374a37f94/secondary-legislation/pco-drafted/2026/340-income-tax-minimum-family-tax-credit-order-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0d340097127c178bc7cbc2f50f56d713a037713/secondary-legislation/pco-drafted/2026/340-income-tax-minimum-family-tax-credit-order-2026.md) | first version |  |

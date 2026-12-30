@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71f04d9e85f92191ae9bdfd63cd5b5d13361dda4/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71f04d9e85f92191ae9bdfd63cd5b5d13361dda4) |  |
-| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19d744b18778c8106982413b2a23d38b19e93a74/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad69ea738a5424ecbb04f086bb16ef027dcff711..6f03f0153c892dfaa220ffd78ff87962db8fbbd2) |
+| 25 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f06b42622606788665a0f27836dc09c2fa18e1c8/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f06b42622606788665a0f27836dc09c2fa18e1c8) |  |
+| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f8520fb23b20848a827df567552e5809972ac5c/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6dffb0be886a8901c5666e431ba47ae4d7638441..99cc3bb5629f066cb4e1d0f9541c6830f44cfa5b) |

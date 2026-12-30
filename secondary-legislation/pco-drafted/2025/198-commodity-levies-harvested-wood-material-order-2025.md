@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8302945da5f2842b3c51aa118b68add2c0b7dc8/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f8302945da5f2842b3c51aa118b68add2c0b7dc8) |  |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d44d873f534a63234509124f2de2209f15dc4c52/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d64a7e103b17d769f73f87de86f3cb84979e3754..fa09bb7f11ee66b75f3cbcb6af79347d074e6ff4) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccb427c0aec1a45608aee5b8e24aa1c86f3c0721/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccb427c0aec1a45608aee5b8e24aa1c86f3c0721) |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a37a1e699c627fc902c447f4d410502ad032410b/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83bd94ffcf22fef542997d5f5587546f78964c63..a0350137d17b780f2e3de1b7d6c477a7588a556f) |
 
 ## What this law changed (1)
 
-- 18 November 2025: [Commodity Levies (Harvested Wood Material) Order 2019](../../../secondary-legislation/pco-drafted/2019/232-commodity-levies-harvested-wood-material-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a6a8f92bee9e89042fd6c016dbaefb2fcbb1582))
+- 18 November 2025: [Commodity Levies (Harvested Wood Material) Order 2019](../../../secondary-legislation/pco-drafted/2019/232-commodity-levies-harvested-wood-material-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6985adb0eee7129f688920ba8e3d5d14481d5b7))

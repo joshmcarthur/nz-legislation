@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06cb8dac71c8519293a22745d8ce353a184b8f15/act/public/2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md) | first version |  |
+| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd2698f1d9fc383a5e997bd9a5a922f1bf0dfc4/act/public/2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2022: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94c4ce0624605406cb406825797e6e3e11d969f7))
+- 1 November 2022: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6a00d106a98746275fe1bcbaa449f9e24c87d5d))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7875507358218f0cab4a3b17d1c06e9cf218a5ac/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7875507358218f0cab4a3b17d1c06e9cf218a5ac) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5479376b8c6ae17774ae6c862b53933672608c4e/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04274cd3dc0b36ce303c9200d85f0a31a8f8a70c..52ed8e04edbc77f8f672084770e79e3a020031ca) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c5c7231a61591904376c34368eee9ab4d4d0f13/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c5c7231a61591904376c34368eee9ab4d4d0f13) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ba44b5f6191e52d300f3353d80bd84b0a5f681e/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4365023facedf77c4d015b5a39cad7db96556bbe..e31efb2f024f4b93e27a4ff7c1bed926ca800890) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16f3702ec6de1ad7ca6b7b6fe59526e71aa88962))
+- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3d7699b886213c83310dcd379a059cf381520e6))

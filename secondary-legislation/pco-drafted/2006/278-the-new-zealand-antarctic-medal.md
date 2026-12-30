@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/324e5490297a35c45de284b291375da87cde3b27/secondary-legislation/pco-drafted/2006/278-the-new-zealand-antarctic-medal.md) | first version |  |
+| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f8771022f66a615980f4691acc3c8ccd1ba9430/secondary-legislation/pco-drafted/2006/278-the-new-zealand-antarctic-medal.md) | first version |  |

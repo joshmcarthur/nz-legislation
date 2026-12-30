@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec79060d6e19099b7b1bb86ec57dafb18d609b8b/secondary-legislation/pco-drafted/2025/296-education-and-training-waikato-institute-of-technology-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d197e7c1788336ec12119d535a9bde8c6272fa7/secondary-legislation/pco-drafted/2025/296-education-and-training-waikato-institute-of-technology-order-2025.md) | first version |  |

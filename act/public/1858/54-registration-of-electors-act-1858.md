@@ -1,6 +1,6 @@
 # Registration of Electors Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79016f86800a94f08f138f2fb17fc418bb816547/54-registration-of-electors-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/54-registration-of-electors-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/54/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a0d5e9dce59bbc0249a3c1197359968eb495dda2/54-registration-of-electors-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/54-registration-of-electors-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/54/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 54** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/633f0ab34b853ab7066f5f46842783b79f9ede1c/act/public/1858/54-registration-of-electors-act-1858.md) | first version |  |
+| 19 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec8883e5f72866f99db56f09a2b860ce7e636bd3/act/public/1858/54-registration-of-electors-act-1858.md) | first version |  |

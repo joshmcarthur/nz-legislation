@@ -1,6 +1,6 @@
 # Mining Amendment Act 1911
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/295a681d6dce9ebafca523105143a7544ef171ea/32-mining-amendment-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1911/32-mining-amendment-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/public/1911/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4229cf6ebdaee4ebc4d69951d7f83cfd98d847fb/32-mining-amendment-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1911/32-mining-amendment-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/public/1911/32/en/latest/) · [All legislation](../../../README.md)
 
 **1911 No 32** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6a489b02789529b66c64a25b8d5f0aa6f73234c/act/public/1911/32-mining-amendment-act-1911.md) | first version |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f355c5f5ab1aa9419939996951fd1cf4ad9f41e/act/public/1911/32-mining-amendment-act-1911.md) | first version |  |

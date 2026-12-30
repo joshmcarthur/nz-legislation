@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bf4dbbd084f141a186a23467c0e1fc375b5be4c/act/local/1988/8-taranaki-harbours-board-reclamation-and-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bf4dbbd084f141a186a23467c0e1fc375b5be4c) |  |
-| 21 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f068c1dd416cfa67378c00520215b5c8b8fbdce/act/local/1988/8-taranaki-harbours-board-reclamation-and-empowering-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/896b68572776105b262f054bee0a14ce827f0239..9831bcf11f7e1d1c031ee491b75491e1a9055f1d) |
+| 22 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3150092fdf006660850e9850b2bba9ddc5dd78e3/act/local/1988/8-taranaki-harbours-board-reclamation-and-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3150092fdf006660850e9850b2bba9ddc5dd78e3) |  |
+| 21 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37708ab8da4e5eac567c37a497e99314f74fad55/act/local/1988/8-taranaki-harbours-board-reclamation-and-empowering-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1056c9b78021cd9fd3555d92868bc5e3a54d9d1f..b1746876118d34fa6d4008877f2c6526cabac7ef) |

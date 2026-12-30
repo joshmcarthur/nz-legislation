@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1f331639e68bb0792f7ed2ea3e584e753f4d158/secondary-legislation/pco-drafted/2005/162-community-work-centre-market-grove-lower-hutt-notice-2005.md) | first version |  |
+| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7585a5d4660e9f0e5fd92a225fddf298d6e430a/secondary-legislation/pco-drafted/2005/162-community-work-centre-market-grove-lower-hutt-notice-2005.md) | first version |  |

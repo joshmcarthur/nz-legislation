@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b51b0e2d2300e3549ed8bee80bfae7ff48e09e12/secondary-legislation/pco-drafted/2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a6d58c979f8f4fcfd840c14c6b48c7d8a724ca0/secondary-legislation/pco-drafted/2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 October 2023: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/959699f67135550a706e11aedb7cea4eaec58638))
+- 2 October 2023: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bde903b85f1a788ba8a38a6ef5e8de33075419ac))

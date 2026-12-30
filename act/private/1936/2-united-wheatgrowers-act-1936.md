@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b02b2a9b291ffdf24f0d68073166b0db3fd9a5e/act/private/1936/2-united-wheatgrowers-act-1936.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b02b2a9b291ffdf24f0d68073166b0db3fd9a5e) |  |
-| 1 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7703337859a8b96af7eecf8bfcbb6dfdd8170ee3/act/private/1936/2-united-wheatgrowers-act-1936.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57fdf2555879d2517d86b7b50da1e2c623633173..8122e2442119a0108b87bace382a9ee54b401b98) |
+| 2 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c3efd6cbf1c65e1233ec3a5640df71b87c19d0e/act/private/1936/2-united-wheatgrowers-act-1936.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c3efd6cbf1c65e1233ec3a5640df71b87c19d0e) |  |
+| 1 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7604dac9c302d9ac1d66dc47bfb41e7d9d6897ab/act/private/1936/2-united-wheatgrowers-act-1936.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af0c6aa6c4a26be36e603e0d015a2cf768798df6..06c89695bd1d0283ccbc1d127835d33a124c66bf) |

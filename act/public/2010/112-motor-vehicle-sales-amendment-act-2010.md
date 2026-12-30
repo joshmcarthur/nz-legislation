@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d95bc6888282e91d6e1029135294d4fc5dd118f/act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md) | first version |  |
+| 7 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d80cddfce2062528b949fb30b39889bcfbe57e1/act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2010: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf8fa05fce3e409efd007b2b888716c3aa309a4))
-- 1 October 2010: [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b8c2476ec2d5ec03592d8b415658062a4d3caf5))
+- 1 October 2010: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d614b6006da109a6447cd3162ff027c3500438d))
+- 1 October 2010: [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/294b2cee0d40190e217d7d3bf735b035eeac52c9))

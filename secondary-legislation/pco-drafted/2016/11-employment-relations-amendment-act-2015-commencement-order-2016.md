@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031a1972212da4f71d6e19649ddd60717300bd0f/secondary-legislation/pco-drafted/2016/11-employment-relations-amendment-act-2015-commencement-order-2016.md) | first version |  |
+| 15 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881d199e9293603cf8d2f14c002e4c76a126360c/secondary-legislation/pco-drafted/2016/11-employment-relations-amendment-act-2015-commencement-order-2016.md) | first version |  |

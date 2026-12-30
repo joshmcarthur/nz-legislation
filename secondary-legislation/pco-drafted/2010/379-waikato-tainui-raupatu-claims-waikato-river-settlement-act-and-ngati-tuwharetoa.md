@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e48c9760d16eda1d0ffafbefc5240882d738ef/secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md) | first version |  |
+| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbfd1f6d12302dbfb1e06cb4d1d52383faad8827/secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 November 2010: [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b7a0f807dcf84e3e4b27a668711752bbaf68d58))
-- 25 November 2010: [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87ef0c8cf5ac0eba2c2379006ec74424532c42af))
+- 25 November 2010: [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a9e983e63e10dfc694af43314971106bd0cd81a))
+- 25 November 2010: [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be8617b0b652e72e458bdf08abe8552928beca96))

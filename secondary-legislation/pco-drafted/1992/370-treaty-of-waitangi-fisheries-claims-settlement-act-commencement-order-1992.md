@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a75df9a2a72350ea1ca8d60c5d8ef3dccf9f8e69/secondary-legislation/pco-drafted/1992/370-treaty-of-waitangi-fisheries-claims-settlement-act-commencement-order-1992.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91cfc2375313d60edb252a1723bf9320cb4f8c46/secondary-legislation/pco-drafted/1992/370-treaty-of-waitangi-fisheries-claims-settlement-act-commencement-order-1992.md) | first version |  |

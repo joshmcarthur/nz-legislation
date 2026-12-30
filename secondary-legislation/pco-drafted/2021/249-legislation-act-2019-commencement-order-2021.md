@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238f60e6116b369a74cd33eaf948e52074145960/secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md) | first version |  |
+| 17 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bc05811330435d1debd72cd009a70714906e7a2/secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2021: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe22180da02f8825b28f6b38a5f555712c01dc04))
+- 28 October 2021: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/200e5d6d6499af36b894274a4d98ed6643aec125))

@@ -1,6 +1,6 @@
 # Aorangi Maori Trust Board Order 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/419d8ef423251c1d5a0fa207e154535820fe6b6c/134-aorangi-maori-trust-board-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/134-aorangi-maori-trust-board-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/134/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79b33cee164706c56d982d0c77ed591f9b50cb01/134-aorangi-maori-trust-board-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/134-aorangi-maori-trust-board-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/134/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/134** · Ended on 6 November 2008. Not on `main` · Te Puni Kōkiri
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/419d8ef423251c1d5a0fa207e154535820fe6b6c/134-aorangi-maori-trust-board-order-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bbb3f4f1237941bb806784bb355ed2f81495fcda) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/990b60f587c97cc258ec4b87021aa8f203db118f/secondary-legislation/pco-drafted/2005/134-aorangi-maori-trust-board-order-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b43fe7378b7c8cfa4deb95350f04bef051b4c4d..419d8ef423251c1d5a0fa207e154535820fe6b6c) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/79b33cee164706c56d982d0c77ed591f9b50cb01/134-aorangi-maori-trust-board-order-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c940768e7b2bcfc758621b4dba1894097a89da0) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3697e6b82c184547196a4d70c3f410cc2f8ebcc/secondary-legislation/pco-drafted/2005/134-aorangi-maori-trust-board-order-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dae801acc638c39817e481067d00557fd090764e..79b33cee164706c56d982d0c77ed591f9b50cb01) |

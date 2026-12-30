@@ -1,6 +1,6 @@
 # Judicial Salaries and Allowances Determination 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b1f0bf7cabf75a1003eac64b6bd2d6c962245940/41-judicial-salaries-and-allowances-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b990431c3a26c1437a1c5f87b7421313a6979713/41-judicial-salaries-and-allowances-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/41/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/41** · Ended on 16 November 2017. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1f0bf7cabf75a1003eac64b6bd2d6c962245940/41-judicial-salaries-and-allowances-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a80473db067ef115b0413b5e7c60891968208593) |  |
-| 30 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03e908554cb4c2d1ba5903f4d226262b32043161/41-judicial-salaries-and-allowances-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/765cc72a5ee5c85032f65893ab4610360371ee8c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03e908554cb4c2d1ba5903f4d226262b32043161..b1f0bf7cabf75a1003eac64b6bd2d6c962245940) |
-| 24 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7791698e2607b3a0fd6af3cb1ced7994ba18f893/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5450a13a337926940a06147f8bfcbd617c743653..b1f0bf7cabf75a1003eac64b6bd2d6c962245940) |
+| 16 November 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b990431c3a26c1437a1c5f87b7421313a6979713/41-judicial-salaries-and-allowances-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1911f44bae60125ad8811d54be16a5d03038f290) |  |
+| 30 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51d4754ec01e69bf891f515fdec9fddd7341d8d5/41-judicial-salaries-and-allowances-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4265ac8578827b15366d312bf472841e39aa80a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51d4754ec01e69bf891f515fdec9fddd7341d8d5..b990431c3a26c1437a1c5f87b7421313a6979713) |
+| 24 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e59b567d721d03fb42989eede2dc4c9e53450ea/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/261ec20d45c18230c37ecadb4107bd274d8b3650..b990431c3a26c1437a1c5f87b7421313a6979713) |
 
 ## What this law changed (1)
 
-- 2 March 2017: [Judicial Salaries and Allowances Determination (No 2) 2015](../../../secondary-legislation/pco-drafted/2015/322-judicial-salaries-and-allowances-determination-no-2-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b6bf0453117f38f902f2cc2c5c466d6000104c8))
+- 2 March 2017: [Judicial Salaries and Allowances Determination (No 2) 2015](../../../secondary-legislation/pco-drafted/2015/322-judicial-salaries-and-allowances-determination-no-2-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dd5fb5ada465d521e8650c2ebbb71825664bb43))

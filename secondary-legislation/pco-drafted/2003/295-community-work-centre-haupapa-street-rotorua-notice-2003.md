@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c6d29a97328ce9e63b32a0c0c50e1d84c9376af/secondary-legislation/pco-drafted/2003/295-community-work-centre-haupapa-street-rotorua-notice-2003.md) | first version |  |
+| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/360abcf0fdcfd542b9919615ed97a4582213cbf7/secondary-legislation/pco-drafted/2003/295-community-work-centre-haupapa-street-rotorua-notice-2003.md) | first version |  |

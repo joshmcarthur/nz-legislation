@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d5609f357ccdc05c1adbd1cb6ed312f96dd40d5/act/public/2010/47-animal-products-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b03cdfab904d08e3ee0d6fd80af8b622bdc958/act/public/2010/47-animal-products-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5a724bd85e6294f016da4965201d97a1806693e))
+- 7 July 2010: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b340c55ba98c3b4b6fcea07ba64b276ed268cde))

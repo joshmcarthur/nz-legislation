@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/375285f59342c7e97f55b198c52062889523ddca/act/public/2005/70-telecommunications-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/375285f59342c7e97f55b198c52062889523ddca) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20d96faab8fb7d1ed088f4a276dff19e9ac09453/act/public/2005/70-telecommunications-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/769dbbef29bd6b74ed22ba0f42aff2513d4a624b..8a8b6f3eab47b6724a5212870b7e295ce18c2531) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cc7cb3a80f9edc605348983e35d9e5ca09ec0f1/act/public/2005/70-telecommunications-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc7cb3a80f9edc605348983e35d9e5ca09ec0f1) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fe10294bf50a378f10c94be6248da5e0ae104b9/act/public/2005/70-telecommunications-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c066592b42510ce6b487c8b992e365597c50e7a6..5b2101df16167dee97986ec92c2689dd0b31fc31) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1d666adf6a38b8c91ebf21eb575d8a8b6b75884))
+- 3 September 2007: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/305f734963099bfce913426e37524baab0f9fcf9))

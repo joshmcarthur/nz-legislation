@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35d14ab09494ad6248debcb173e2e0e3456e7c31/secondary-legislation/pco-drafted/2023/70-radiation-safety-amendment-regulations-2023.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b782aa6a4861ff0e7bd5bd2defb7cebf2d69fd26/secondary-legislation/pco-drafted/2023/70-radiation-safety-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 June 2023: [Radiation Safety Regulations 2016](../../../secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b25951a58edccf2f795e5942ff479ed6b052f78))
+- 28 June 2023: [Radiation Safety Regulations 2016](../../../secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4bb01fa36ebd8ed9d65bbcb945fa3d0b97fe6cf))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fefd8ade7c6845cf7d0463d4ca05b07be051d61/secondary-legislation/pco-drafted/1982/150-new-zealand-railways-corporation-capital-of-the-corporation-order-1982.md) | first version |  |
+| 4 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/581da16cb9588a4e982531bf9695d18a071171a4/secondary-legislation/pco-drafted/1982/150-new-zealand-railways-corporation-capital-of-the-corporation-order-1982.md) | first version |  |

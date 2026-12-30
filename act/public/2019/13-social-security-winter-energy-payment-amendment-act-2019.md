@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e48fc09df5ba4f6e70433fba7e0a76b4e3151f3a/act/public/2019/13-social-security-winter-energy-payment-amendment-act-2019.md) | first version |  |
+| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94f10e2d0b6d3e8cf51b36bbf814fc8c92a0f4b/act/public/2019/13-social-security-winter-energy-payment-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 April 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6aec7b6a33deea213b0adc68a0dfaada2b7ab3d))
-- 1 May 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff8571c5f20e8133df13be889f7daaa6c292dba9))
+- 12 April 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7fa936c9b52b8520581efb508f42504840ec97c))
+- 1 May 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c9a7d27b20bdc5d182569b0c3bf000858b4d80e))

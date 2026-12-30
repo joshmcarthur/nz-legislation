@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe1369696396a0a395165c18b14d9a01a7ee7c7e/act/public/2025/83-te-ture-whakahoki-i-a-kororipo-pa-2025-kororipo-pa-vesting-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe1369696396a0a395165c18b14d9a01a7ee7c7e) |  |
-| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0660cc60ffbc92d4ddb6753ddf3e33ca8d9b9ddd/act/public/2025/83-te-ture-whakahoki-i-a-kororipo-pa-2025-kororipo-pa-vesting-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0eba1d9665dd940509761130be1935bdbeb71aae..4e34266306e60604a9def9923186b3a10042b83c) |
+| 19 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a0f6d9e051de24a26230f37c47278ad9d4261bf/act/public/2025/83-te-ture-whakahoki-i-a-kororipo-pa-2025-kororipo-pa-vesting-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7a0f6d9e051de24a26230f37c47278ad9d4261bf) |  |
+| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/065539fc34371f8d714cfdb5593e84e1ab3eff4a/act/public/2025/83-te-ture-whakahoki-i-a-kororipo-pa-2025-kororipo-pa-vesting-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/400fb5c8a30b1b8a3e28af19387c4acc6108bf1d..1393af50380fbfdaf7ca112e2f4dc7d8adb4453b) |

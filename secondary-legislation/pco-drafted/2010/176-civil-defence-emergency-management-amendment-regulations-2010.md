@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15766d05f7cba26f803127744ba41fbf7be4bc44/secondary-legislation/pco-drafted/2010/176-civil-defence-emergency-management-amendment-regulations-2010.md) | first version |  |
+| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15ce91f1cb6977d3c94d6e4487399dfb9f469beb/secondary-legislation/pco-drafted/2010/176-civil-defence-emergency-management-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2010: [Civil Defence Emergency Management Regulations 2003](../../../secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/722d236c08adbb5adffac1367546d2803db3e143))
+- 1 August 2010: [Civil Defence Emergency Management Regulations 2003](../../../secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4db9759554b2309f1282bdad77fa25ae4e2d80ba))

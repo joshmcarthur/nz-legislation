@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4513b799a9fdf3fb4f7833d32a167104477d8204/act/public/2000/55-burial-and-cremation-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4513b799a9fdf3fb4f7833d32a167104477d8204) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50ca58e3a24718d0fb0f31870acbca69c38dea20/act/public/2000/55-burial-and-cremation-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3e1d289f142889455a0567b8928a4fb0d40c0d5..d755dafe35ec875f8e14630f59b869437c047491) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88388f58839fb2e619754475edd72680d477a2cd/act/public/2000/55-burial-and-cremation-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88388f58839fb2e619754475edd72680d477a2cd) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd9e1b631be3eec1d4e657dab47ec1d0d83ac792/act/public/2000/55-burial-and-cremation-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db29b4c6a0364e8aa418ba76cb0662762aaf788a..365c3ce185b1eee33bb045862694205948195d9a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Burial and Cremation Act 1964](../../../act/public/1964/75-burial-and-cremation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d1d3c42e066eca5dc322a40c18eadaa28e8205b))
+- 3 September 2007: [Burial and Cremation Act 1964](../../../act/public/1964/75-burial-and-cremation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0266733ab68e5735fe49e14a0529ccc333049111))

@@ -1,6 +1,6 @@
 # Otago Harbour Board Empowering Act 1909
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5a94c9eee64a20d97b6be5f8ae94b0f602aa307b/17-otago-harbour-board-empowering-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/17-otago-harbour-board-empowering-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e364d9a92fdf1bea3421aadb718bccfcc5a5174/17-otago-harbour-board-empowering-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/17-otago-harbour-board-empowering-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/17/en/latest/) · [All legislation](../../../README.md)
 
 **1909 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/099b6df4eb676cb17eb33ba11a5c0844ebed234c/act/local/1909/17-otago-harbour-board-empowering-act-1909.md) | first version |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cd8ce62716c2cedf073bf41643ca34a0f66e48e/act/local/1909/17-otago-harbour-board-empowering-act-1909.md) | first version |  |

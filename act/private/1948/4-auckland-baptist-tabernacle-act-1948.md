@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 | [Supreme Court Act 2003](../../../act/public/2003/53-supreme-court-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e33217dc5e394e247ac8509ccea5894ca67c42b7/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e33217dc5e394e247ac8509ccea5894ca67c42b7) |  |
-| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce505a87a0ae91f6de698c3c557b50f11d6d9b3c/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b71d02f678b2ded1048eb337aed748a9e96e1a6a..6ae9cc3bec94b5c83f02d55bca567feaa98366d1) |
+| 1 January 2004 | [Supreme Court Act 2003](../../../act/public/2003/53-supreme-court-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a93e149549ad4371f140e9883d9992c216de171/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9a93e149549ad4371f140e9883d9992c216de171) |  |
+| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/972a0f4f82a16326893d17e2646069a757295684/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/460ff71d062de2f2bd83e252e5f3dc9e6d04bf15..73805e821e10f2cf84e7166160945f42484913e3) |

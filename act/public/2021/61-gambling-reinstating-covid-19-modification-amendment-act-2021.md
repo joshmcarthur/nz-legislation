@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aeac06705d7bf191570ec68acab94098c649861a/act/public/2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md) | first version |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a828bde52f461cb71cbf050589e9241f9f50c5/act/public/2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 December 2021: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d46be7b51b3e88123b54ecf7403d09118ba5ae8e))
+- 21 December 2021: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e28da28c907e6dca1c4962c95cfcd9f5b9d6be97))

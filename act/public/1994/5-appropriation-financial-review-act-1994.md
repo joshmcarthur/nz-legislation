@@ -1,6 +1,6 @@
 # Appropriation (Financial Review) Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb5a33eb60dab043bdc712ac4b04ea22cddbc200/5-appropriation-financial-review-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/5-appropriation-financial-review-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b98622553d9a941a5bb1f28a378d399885fc99a0/5-appropriation-financial-review-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/5-appropriation-financial-review-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/5/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bdc18138b44047ea8c4b083bcb9c4a88f4ff926/act/public/1994/5-appropriation-financial-review-act-1994.md) | first version |  |
+| 27 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2228f202210abf4cb88ea934693f34697916451/act/public/1994/5-appropriation-financial-review-act-1994.md) | first version |  |

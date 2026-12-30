@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba36cfb93838a4281560211c76fa1b8181c5c16/secondary-legislation/pco-drafted/2021/402-food-amendment-regulations-2021.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3352a3eb861bdd3247a91cf131cfba641afcc9f5/secondary-legislation/pco-drafted/2021/402-food-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2022: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53f22fcb00a71509c606adbae2663b24d8a4dd3c))
-- 1 July 2023: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6608e9dd5327bda5939e9d02ba01dd1e0ea20d2a))
+- 1 July 2022: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fc91b313dfb9a4278f2e02865df85317128cdad))
+- 1 July 2023: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77d98aff039c497ebdd4e6bf26e0b815b1768595))

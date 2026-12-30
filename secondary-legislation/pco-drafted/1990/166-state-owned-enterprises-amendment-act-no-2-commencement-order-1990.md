@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/933aeaa0143c2ea25025effc41c86d9c56cda559/secondary-legislation/pco-drafted/1990/166-state-owned-enterprises-amendment-act-no-2-commencement-order-1990.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3ff5026666518ecec246390d58133495e95461d/secondary-legislation/pco-drafted/1990/166-state-owned-enterprises-amendment-act-no-2-commencement-order-1990.md) | first version |  |

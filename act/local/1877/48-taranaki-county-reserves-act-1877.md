@@ -1,6 +1,6 @@
 # Taranaki County Reserves Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f94d87a17414966b39531ec93b52cdc17ff55153/48-taranaki-county-reserves-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/48-taranaki-county-reserves-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/48/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/daa4a8be8f6cba822a788a6a1423cdf010c91dbb/48-taranaki-county-reserves-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/48-taranaki-county-reserves-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/48/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 48** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/215ee7d2745b07c0c9ebf4488776dfb9df485262/act/local/1877/48-taranaki-county-reserves-act-1877.md) | first version |  |
+| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8276a4b456fbeab9fb5141e169b6df64e5088d88/act/local/1877/48-taranaki-county-reserves-act-1877.md) | first version |  |

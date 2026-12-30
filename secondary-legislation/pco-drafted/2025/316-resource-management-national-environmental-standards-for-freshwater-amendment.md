@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8d6247f9fb419205c94c541a9e250a894ea5548/secondary-legislation/pco-drafted/2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cb3a0f01933eb62ff9e492d2469ceeaf909b95f/secondary-legislation/pco-drafted/2025/316-resource-management-national-environmental-standards-for-freshwater-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 January 2026: [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9b3ecae76c9507788f0f0ed8cfb171e6f3e133c))
+- 15 January 2026: [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f6488f8cf2d55578d5681097a93609d25829529))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/096e61184121bb6ae234bbb5c432cf207c6ecdf6/secondary-legislation/pco-drafted/2009/407-building-amendment-act-2009-commencement-order-2009.md) | first version |  |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d6dbfbee38799ae55c8f2101ac879f1466c3b9a/secondary-legislation/pco-drafted/2009/407-building-amendment-act-2009-commencement-order-2009.md) | first version |  |

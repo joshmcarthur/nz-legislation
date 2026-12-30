@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4c041db3825b23a576bf8c08320e36c02c5e0f2/secondary-legislation/pco-drafted/1958/21-fireguards-regulations-1958.md) | first version |  |
+| 31 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71e163e17a20d52152f8f5e91ec8f2427e6267b9/secondary-legislation/pco-drafted/1958/21-fireguards-regulations-1958.md) | first version |  |

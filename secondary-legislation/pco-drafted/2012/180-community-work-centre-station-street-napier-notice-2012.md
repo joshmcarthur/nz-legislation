@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87d4d80a01b4673a198700c09d3bdde7e7ae1790/secondary-legislation/pco-drafted/2012/180-community-work-centre-station-street-napier-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/145c9667862631271c2c6846f2a6b5cadb61eef7/secondary-legislation/pco-drafted/2012/180-community-work-centre-station-street-napier-notice-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2012: [Community Work Centre (Wakefield Street (Napier)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/388-community-work-centre-wakefield-street-napier-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e12022c74a74c2fbe5a4ae40258437e4c16ad76))
+- 13 July 2012: [Community Work Centre (Wakefield Street (Napier)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/388-community-work-centre-wakefield-street-napier-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51ebf0d806d211ebe527c5d8d9f460ed92a66494))

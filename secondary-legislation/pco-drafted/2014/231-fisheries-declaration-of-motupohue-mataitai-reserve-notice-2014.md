@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb079390bfa9555d74414c8272f2109193dd28c9/secondary-legislation/pco-drafted/2014/231-fisheries-declaration-of-motupohue-mataitai-reserve-notice-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f5e064abc03091307ed2d53747179afa8abc056/secondary-legislation/pco-drafted/2014/231-fisheries-declaration-of-motupohue-mataitai-reserve-notice-2014.md) | first version |  |

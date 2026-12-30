@@ -1,6 +1,6 @@
 # Public Revenues Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d475328863f389dc3f8a88085840acd1b8388b4/43-public-revenues-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/43-public-revenues-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4607f9cd9f42569ae264872bba3edc178081e29/43-public-revenues-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/43-public-revenues-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/43/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de0656fd6441a3f9b44ff25ec1eb01be4a3f5127/act/public/1910/43-public-revenues-act-1910.md) | first version |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/006763429e662d51a4ee104e29c0d725ef13e252/act/public/1910/43-public-revenues-act-1910.md) | first version |  |

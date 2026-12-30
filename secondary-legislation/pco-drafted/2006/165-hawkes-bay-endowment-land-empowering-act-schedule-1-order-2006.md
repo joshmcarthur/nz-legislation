@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39407dcedd077a3332e77fd56d70b902225e96d7/secondary-legislation/pco-drafted/2006/165-hawkes-bay-endowment-land-empowering-act-schedule-1-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36944c1c10b38ff4c4b59e1a7f8057f96098afaa/secondary-legislation/pco-drafted/2006/165-hawkes-bay-endowment-land-empowering-act-schedule-1-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2006: [Hawke's Bay Endowment Land Empowering Act 2002](../../../act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c899fbb91a06c7b5fe2db368f46f80b48add610f))
+- 27 July 2006: [Hawke's Bay Endowment Land Empowering Act 2002](../../../act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6acf409f271ff0f79d684d67332d2080d125654f))

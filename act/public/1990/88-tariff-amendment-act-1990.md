@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f70abc1f004ffe3fdc4b820924d28a43ff6c4c6c/act/public/1990/88-tariff-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f70abc1f004ffe3fdc4b820924d28a43ff6c4c6c) |  |
-| 8 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b7319f42eabb4d698a56d831848be7885cdb284/act/public/1990/88-tariff-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81a82d2f318fbec7b4668f23ae6371b531479e4a..c87d18db600c0c69467546bbde776d1abca95cce) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a913b6255fff1bc15a90b8c5b334dbdc28677a2/act/public/1990/88-tariff-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7a913b6255fff1bc15a90b8c5b334dbdc28677a2) |  |
+| 8 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fb46ae8c1a60135dee8ba3edd740af788379c47/act/public/1990/88-tariff-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6392b5dfbd31ee9cdfa56eeb457f079c40e6d577..ae64c8ce8662dbe6ba866a3dcdd0d4a6ca2a315d) |
 
 ## What this law changed (2)
 
-- 1 April 1997: [Finance Act 1989](../../../act/public/1989/13-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d56ce3805440b09905917937dbd85d19e836980))
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fcb30c55aa80c1e7d57d48da7692ea98ad3a85))
+- 1 April 1997: [Finance Act 1989](../../../act/public/1989/13-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12545a2006dea0e3b4bdabe2cbafb67e07db232f))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcce52dd9621451e01979b39acf3287394296ad7))

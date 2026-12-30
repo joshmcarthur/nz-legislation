@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e6cbf76d9ccd092008db710f64a7c2ab0282138/secondary-legislation/pco-drafted/2022/261-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | first version |  |
+| 21 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d68f1c6fa362a9ad8d498736dd307414d20f2b6/secondary-legislation/pco-drafted/2022/261-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | first version |  |

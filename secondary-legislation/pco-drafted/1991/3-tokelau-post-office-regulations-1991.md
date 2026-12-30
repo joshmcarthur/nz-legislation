@@ -1,6 +1,6 @@
 # Tokelau Post Office Regulations 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1bf522ecbd96167bb1097fd1bfe237fd5bb9a6fd/3-tokelau-post-office-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/3-tokelau-post-office-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d56c1b42fd7264f6be039f8c22cbc8abcc123bc/3-tokelau-post-office-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/3-tokelau-post-office-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/3/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1991/3** · Ended on 20 September 2007. Not on `main` · Ministry of Foreign Affairs and Trade
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bf522ecbd96167bb1097fd1bfe237fd5bb9a6fd/3-tokelau-post-office-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4b88aba9ca9edec9ac5a581f091c79d645610a03) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59221a86ad5709daf2c4eaa4c004d77969c16f76/secondary-legislation/pco-drafted/1991/3-tokelau-post-office-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c46ab8e335086977bcc23e576fc0689b37043458..1bf522ecbd96167bb1097fd1bfe237fd5bb9a6fd) |
+| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d56c1b42fd7264f6be039f8c22cbc8abcc123bc/3-tokelau-post-office-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47e4d5756195e39ee584101bdc757a88c81a6a69) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e8249a11f21c89f0ea9eb91515278b729041d31/secondary-legislation/pco-drafted/1991/3-tokelau-post-office-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e010bd5eeb8348bdc5df0a7a4bf38a66a594e6ae..8d56c1b42fd7264f6be039f8c22cbc8abcc123bc) |

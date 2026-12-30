@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f1dc6e193e71c24dcee87ae717fc8adf7688b8f/secondary-legislation/pco-drafted/2021/435-tariff-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md) | first version |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c93ecf1282a5ae986c4e41b572b029f241bef17b/secondary-legislation/pco-drafted/2021/435-tariff-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2022: [Tariff (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/396663bab919abf1533bd3ca4637e8c76c95ea25))
+- 1 February 2022: [Tariff (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93496f47573792f8337533d35bab01003f229a17))

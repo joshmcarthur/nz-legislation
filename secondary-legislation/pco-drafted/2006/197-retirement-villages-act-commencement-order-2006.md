@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1da94d61ecd253a941dedda08e376bc9b85d7a5b/secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa920184ff5800c34eb38bca861a11d2f34eff1e/secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md) | first version |  |

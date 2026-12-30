@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 1996 | [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md)<br>Maori Purposes Act 1975<br>[Maori Trustee Amendment Act 1996](../../../act/public/1996/34-maori-trustee-amendment-act-1996.md)<br>[Maori Trustee Amendment Act 1979](../../../act/public/1979/4-maori-trustee-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/53f442c152cca953e9fb3b3a95fc08aa72266e48/act/public/1971/151-maori-purposes-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53f442c152cca953e9fb3b3a95fc08aa72266e48) |  |
-| 17 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2086a05ed63bc91f35d5ebb424b51a81363453be/act/public/1971/151-maori-purposes-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dfd9253bc673bd898124fe816a05f11970d62b96..cc90fe56c297d1ef0fc570e4c21943d9311dfc23) |
+| 24 June 1996 | [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md)<br>Maori Purposes Act 1975<br>[Maori Trustee Amendment Act 1996](../../../act/public/1996/34-maori-trustee-amendment-act-1996.md)<br>[Maori Trustee Amendment Act 1979](../../../act/public/1979/4-maori-trustee-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3df588e4132d70b8572e6ddd50dbf3bcba37d8f/act/public/1971/151-maori-purposes-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3df588e4132d70b8572e6ddd50dbf3bcba37d8f) |  |
+| 17 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61d0abc052e93adcbbc6fe4929cff77485818420/act/public/1971/151-maori-purposes-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6de64bd9d53c59610ed4f1b948c5bfc7b8fe2fb..bf51449cbee67d551aa67a3a40192f0eb870aad7) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02133ff2d95b665847a1db4c5ab2ec8486171245))
-- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af05af3fd05150a64e28cadd0925ec2d9d7509d8))
-- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a26c6e048649275e8a7e5b6078daa39cdeabf21))
-- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cf4170986a8456409d1b68d47a81f37fa8e8ebe))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/677874a8d1b4be26a79f2f3e3173bda7e93078b4))
+- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c08973c8303123f4cdf68590f12e55cec095d83a))
+- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acff401c35bcc0377445113e934b2dafe9c206e7))
+- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f83e82e40a3738c7a70e7c708e874e61e8151c9))

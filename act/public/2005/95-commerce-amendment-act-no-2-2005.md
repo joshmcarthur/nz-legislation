@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf581577ee1ba11755b5fd8cdf23fe740fb337f1/act/public/2005/95-commerce-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf581577ee1ba11755b5fd8cdf23fe740fb337f1) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b7fe280f5520ee6bc325b2e9d350fdfedc1a6d5/act/public/2005/95-commerce-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55a02eb8e6a92483ba1c08e29cad28ac87e97aca..a4908ead8325acbe8725472e9ac8db173c5653b5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8245360d336dfd5d5824b42302e1c7f491c9d28/act/public/2005/95-commerce-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8245360d336dfd5d5824b42302e1c7f491c9d28) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/699d4e9c8ced53b0cf0c4b634f3e8d3d4727fa69/act/public/2005/95-commerce-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e2314045ec03db759643c0346961498fd015a57..43db565a43119a1f2f52d38eed53527a48184d11) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7dd8bfb62e8c94e75e4d9a3720077d78eb5e1e6))

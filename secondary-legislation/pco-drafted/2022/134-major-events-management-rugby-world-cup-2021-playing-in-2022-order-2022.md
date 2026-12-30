@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a36e6935527044ff6988dc82e67df6fcb363a33/secondary-legislation/pco-drafted/2022/134-major-events-management-rugby-world-cup-2021-playing-in-2022-order-2022.md) | first version |  |
+| 9 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/089955085727d6bcea46b595b3adcfd934c7cf80/secondary-legislation/pco-drafted/2022/134-major-events-management-rugby-world-cup-2021-playing-in-2022-order-2022.md) | first version |  |

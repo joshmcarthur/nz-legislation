@@ -1,6 +1,6 @@
 # Health Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9832811d841b7434cc04ecd17e71e1de0cc8060b/34-health-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/34-health-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16761407fb5cbbfb5b7f845e5d53f08eafeff2d6/34-health-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/34-health-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/34/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 34** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/484cb4857d79bbeae12ace4fc5fd291236e63f0d/act/public/1982/34-health-amendment-act-1982.md) | first version |  |
+| 29 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e56ab741a3467517a2b645eb1ef9fe5ea21af7f4/act/public/1982/34-health-amendment-act-1982.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce4fbc345a0153b04caa6ae78eb6e106ffb62c))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ad2ee0ccd09a924eb5b4f1e396ffb570c21980e))

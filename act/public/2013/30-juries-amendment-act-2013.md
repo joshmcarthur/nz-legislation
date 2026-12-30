@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f32c266aa75925f86b648b4f4010c10b6d3d5ad4/act/public/2013/30-juries-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91b5c7b9c62ebc54695dd3e352381870d23294a1/act/public/2013/30-juries-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2013: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec390d14412149866a83ce8fb4d4fddc47ae7b4))
-- 1 July 2013: [Juries Amendment Act 2011](../../../act/public/2011/90-juries-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8210f9d920fa8d1a8cdbed7adbbba6b365ac0bc4))
+- 1 July 2013: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ead889452658cd55232987b0c889a700aa817d10))
+- 1 July 2013: [Juries Amendment Act 2011](../../../act/public/2011/90-juries-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56a0f8ec9468c0cfc7eba6b3ef1da9ffefc74016))

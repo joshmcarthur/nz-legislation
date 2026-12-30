@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c08a4f26c2738d373aae68ced6ad4a4419960d95/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c08a4f26c2738d373aae68ced6ad4a4419960d95) |  |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39c51f6a9105a1847678cd624aa9608935432a7/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a15c6e24123ed69363170e87529289c2dc3ddca7..19efc3b1e95d16f3404459da8aed0a443d451f41) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/80ecadabccd2c9d923d4037910321d247d28f057/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80ecadabccd2c9d923d4037910321d247d28f057) |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/774d43be161b79ddd67b13a5d70c48c47617fb5c/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a75e60988defbe82122a3d3f6ac09a91be20713c..fcd170f268d8300c2830d688cec4cec4a569d875) |
 
 ## What this law changed (1)
 
-- 18 August 2026: [Commodity Levies (Summerfruit) Order 2020](../../../secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd7249382e782c6cb43813e5b13e069b6b4202db))
+- 18 August 2026: [Commodity Levies (Summerfruit) Order 2020](../../../secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dba129ba9e49d9dc5542592995b77745f5df588f))

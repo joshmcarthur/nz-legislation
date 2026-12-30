@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/662c4f2e13e6e19ac93eeeb2ec404ffe1e134606/secondary-legislation/pco-drafted/2019/112-maritime-charges-amendment-regulations-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8408f368e70f7e22dbe176af655ee46b666d98f2/secondary-legislation/pco-drafted/2019/112-maritime-charges-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6353b472d1d43213dbebfb85ca9bbf3e0ffbdd3))
+- 1 July 2019: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a74c55ebce6f3a191deb3a8a0c0e769ad11e8d94))

@@ -1,6 +1,6 @@
 # Agricultural Produce Lien Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b0af52a6c8ffbddcd4fb7262b4b6357b6bbdeba0/46-agricultural-produce-lien-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/46-agricultural-produce-lien-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/117482e3554f598455fba3412e47e4dc2863d3cb/46-agricultural-produce-lien-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/46-agricultural-produce-lien-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/46/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/044c4c26e6504698feec78efafb7d557c68a39a4/act/public/1870/46-agricultural-produce-lien-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5e29a329278fd79d70420f68150fb0d80dbba00/act/public/1870/46-agricultural-produce-lien-act-1870.md) | first version |  |

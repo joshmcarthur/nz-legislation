@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed3a88ec73cb696e9fa89190f1ee179fff0c9ec7/secondary-legislation/pco-drafted/2018/276-new-zealand-general-service-medal-afghanistan-primary-operational-area.md) | first version |  |
+| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d44541c488c2e2f01e3d6e39a3ee55bbea95ca70/secondary-legislation/pco-drafted/2018/276-new-zealand-general-service-medal-afghanistan-primary-operational-area.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 January 2019: [New Zealand General Service Medal (Afghanistan) Regulations 2002](../../../secondary-legislation/pco-drafted/2003/2-new-zealand-general-service-medal-afghanistan-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed083e63b91145750174e48bf46bad047dc72c08))
+- 17 January 2019: [New Zealand General Service Medal (Afghanistan) Regulations 2002](../../../secondary-legislation/pco-drafted/2003/2-new-zealand-general-service-medal-afghanistan-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d8ef18b3c3e81414fa81bfc3634c8c1cb079643))

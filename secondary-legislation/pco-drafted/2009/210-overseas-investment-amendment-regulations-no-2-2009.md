@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c9bedd23c6802137063b35f137a74583b9118bb/secondary-legislation/pco-drafted/2009/210-overseas-investment-amendment-regulations-no-2-2009.md) | first version |  |
+| 3 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9518147bce496d04f1a6337a0d31d53e2953ca3/secondary-legislation/pco-drafted/2009/210-overseas-investment-amendment-regulations-no-2-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2009: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97c6f9c22df211a73f25ae79ca28a4ed6de48ba8))
+- 3 September 2009: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f60718b7ea269574f3baac01a849945c6dd59bb5))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf91cd70e7f0abd693465b74014ef46668cc26e5/secondary-legislation/pco-drafted/1993/143-energy-companies-wairarapa-electricity-limited-vesting-order-1993.md) | first version |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae8205cb76a0cac203629378cf5709dc2334e668/secondary-legislation/pco-drafted/1993/143-energy-companies-wairarapa-electricity-limited-vesting-order-1993.md) | first version |  |

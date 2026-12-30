@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e4d1ce34b9743d8679940bed20d6315f3747255/secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5c4be7d25682de36a880942eb2eb2c170f0f1a0/secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md) | first version |  |

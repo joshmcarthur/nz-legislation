@@ -1,6 +1,6 @@
 # Medical and Dental Auxiliaries Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e3cbc535503b6ac0adffaf9bd4e4c2bc67e3edd/42-medical-and-dental-auxiliaries-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/42-medical-and-dental-auxiliaries-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7227fabc06e1c6864e68106956a3bb8abad79c61/42-medical-and-dental-auxiliaries-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/42-medical-and-dental-auxiliaries-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/42/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfb13c75ff8163ca779aafc53ea0a30bbd8cde57/act/public/1966/42-medical-and-dental-auxiliaries-act-1966.md) | first version |  |
+| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4e0b26207b7db97fe236f701c32c429a11bc9ee/act/public/1966/42-medical-and-dental-auxiliaries-act-1966.md) | first version |  |

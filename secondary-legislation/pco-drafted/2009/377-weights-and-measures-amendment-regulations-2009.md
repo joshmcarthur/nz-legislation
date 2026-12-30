@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65c8633494259333ce5843eb43e90a503b04955b/secondary-legislation/pco-drafted/2009/377-weights-and-measures-amendment-regulations-2009.md) | first version |  |
+| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a27aec24cbea2e0a60f9127a79f0f308c017afec/secondary-legislation/pco-drafted/2009/377-weights-and-measures-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2010: [Weights and Measures Regulations 1999](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0562c8391e9d66a03673c942249dd402418ded48))
+- 1 April 2010: [Weights and Measures Regulations 1999](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b3c846a67b7e3b02470f3df5d1653f3fbb9e26d))

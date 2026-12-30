@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/450443f0bbd7f88c4f416d31cd420012f1d4edbc/secondary-legislation/pco-drafted/2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md) | first version |  |
+| 6 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c52bb6edc854141a8af83d6227304d909986bf0/secondary-legislation/pco-drafted/2015/172-united-nations-sanctions-yemen-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 August 2015: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/701efc22f4170f91d52cabf231d0029a64c30460))
+- 6 August 2015: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99ab87dfc739ff5fccbf116dd9a3a369bc901c18))

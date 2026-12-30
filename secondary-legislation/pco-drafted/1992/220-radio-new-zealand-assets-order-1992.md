@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/924a6a7aa822cb08d8d7b9d3b08ed31af2f0c9ee/secondary-legislation/pco-drafted/1992/220-radio-new-zealand-assets-order-1992.md) | first version |  |
+| 7 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96814457691b257d67dc533a2007ec873180176b/secondary-legislation/pco-drafted/1992/220-radio-new-zealand-assets-order-1992.md) | first version |  |

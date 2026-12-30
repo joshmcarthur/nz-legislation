@@ -1,6 +1,6 @@
 # Registration of Aliens Suspension Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1b0af3a99f8ca0480743896ef5345b524d34132/7-registration-of-aliens-suspension-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/7-registration-of-aliens-suspension-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e20dac6563863b434fb0b6120a99aade3bd6c38/7-registration-of-aliens-suspension-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/7-registration-of-aliens-suspension-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/7/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e544fb89ed5106a93cbbd7a29ce05500a86744c/act/public/1923/7-registration-of-aliens-suspension-act-1923.md) | first version |  |
+| 20 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51838269973f2e7db083c705927c97e5db57432b/act/public/1923/7-registration-of-aliens-suspension-act-1923.md) | first version |  |

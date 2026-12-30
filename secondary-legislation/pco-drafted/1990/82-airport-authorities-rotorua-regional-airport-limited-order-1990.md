@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71e6c6d324a6ebd2efa1b5b04005b106471dfbf9/secondary-legislation/pco-drafted/1990/82-airport-authorities-rotorua-regional-airport-limited-order-1990.md) | first version |  |
+| 11 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b429954375be6a62df4b3f2951a76af8cba49538/secondary-legislation/pco-drafted/1990/82-airport-authorities-rotorua-regional-airport-limited-order-1990.md) | first version |  |

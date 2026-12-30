@@ -1,6 +1,6 @@
 # St Peter's Parish Endowment Fund Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c9ae22b3e1d123f22e5d672699fd17cbc60516ca/2-st-peters-parish-endowment-fund-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/private/1927/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/303a7e9c63a59c19ac0942bc48114d79e0d1e195/2-st-peters-parish-endowment-fund-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/private/1927/2/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 2** · Ended on 1 September 2023. Not on `main`
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2023 | [St Peter’s Parish Endowment Fund Trust Act 2023](../../../act/private/2023/4-st-peters-parish-endowment-fund-trust-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9ae22b3e1d123f22e5d672699fd17cbc60516ca/2-st-peters-parish-endowment-fund-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/835a6552f220add7067996450b97b60acbc2a68c) |  |
-| 22 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2818ea392b2adbd7a04523606cc6f335412d17de/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2818ea392b2adbd7a04523606cc6f335412d17de) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/654d92d2032215b5276e0d4b39181b59aab01d94..c9ae22b3e1d123f22e5d672699fd17cbc60516ca) |
-| 21 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72fbdd3a616c176dc0a7a22f9807781becced50e/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/411221bc595558036ee9fbdbd2541381c75cb278..c9ae22b3e1d123f22e5d672699fd17cbc60516ca) |
+| 1 September 2023 | [St Peter’s Parish Endowment Fund Trust Act 2023](../../../act/private/2023/4-st-peters-parish-endowment-fund-trust-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/303a7e9c63a59c19ac0942bc48114d79e0d1e195/2-st-peters-parish-endowment-fund-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1c083ee62bc66a8b6804aba55310e7de1691287) |  |
+| 22 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/659e45f9e887c847d5f6d0438c1a76548adab095/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/659e45f9e887c847d5f6d0438c1a76548adab095) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/caab143086bcf09d6d2c3dacc50a0b21dcd51a1f..303a7e9c63a59c19ac0942bc48114d79e0d1e195) |
+| 21 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88fd3cd7497786484b9f514ab2cf1bfb55e61cb5/act/private/1927/2-st-peters-parish-endowment-fund-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfc55c1ad026b5da4c24212af4ff1406bc8b63f3..303a7e9c63a59c19ac0942bc48114d79e0d1e195) |

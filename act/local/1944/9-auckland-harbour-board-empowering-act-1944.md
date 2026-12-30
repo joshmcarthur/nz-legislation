@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b4ca1af0a63721a8175ac20a9cfa9f232bfff48/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b4ca1af0a63721a8175ac20a9cfa9f232bfff48) |  |
-| 30 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82c255beb4f0e23bd377a65340b431c71384f2df/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4a3081f634327bffe14a1783adb78eb5aca301c..a0242ebc8d297b8f0b9a4b07865e16c73c0b7503) |
+| 31 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d3b363011dea369463d9bdf3ec49e96ea7ba2ac/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d3b363011dea369463d9bdf3ec49e96ea7ba2ac) |  |
+| 30 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88797177ec9df22d7280144a05c0b234eb4d558c/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6bb2068146a1c541a49259b8de109473a29f711..04f63c112a47b0b681aee8a8287c481ee8a6e400) |

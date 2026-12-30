@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bc8ce3b1c272b41bf5853f60b49bf16ab9c328c/act/public/2002/48-trustee-companies-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5bc8ce3b1c272b41bf5853f60b49bf16ab9c328c) |  |
-| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac2b2f957bc943cba92047a07fa5caba91f5a9dd/act/public/2002/48-trustee-companies-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fedf3df0a29a494bedc57339757aa13bcf6bf6a..cfd1be7fef6ed5f19c7a59a38e61b10b7b5ee4f2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb1004535d83eb11451f5b84da0da4c7fb8da4d3/act/public/2002/48-trustee-companies-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1004535d83eb11451f5b84da0da4c7fb8da4d3) |  |
+| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0906a7765eca4adfeb2e197d3d01b39649a95be3/act/public/2002/48-trustee-companies-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aeb2b39f2e6f981ba44da2ea8b7f356244093310..dfb9fbb3d00eb6ce82747571508bfc223e780e93) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb920490493832bf4fb7d7f6f2f49ff61adc03b4))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2069296a9eb13dc158d80695e5f9f75340b70802))

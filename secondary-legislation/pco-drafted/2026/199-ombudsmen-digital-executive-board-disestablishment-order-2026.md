@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c18ffff234363b9be67b158db484affb688b6af3/secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d8ddd459127c7da52b1d420724ddf1159ed3ec9/secondary-legislation/pco-drafted/2026/199-ombudsmen-digital-executive-board-disestablishment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa903062c9a1ddee5c240a8687bcc478eccc20cf))
+- 30 July 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/792bae50565c16433d005eabc6612da22c21f55c))

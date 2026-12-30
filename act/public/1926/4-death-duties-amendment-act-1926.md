@@ -1,6 +1,6 @@
 # Death Duties Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2eb81119a9577c69235d7286f3bf7afe38bb02ca/4-death-duties-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/4-death-duties-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4fc64841a91acb4a1479b6ee90afe206a3948f70/4-death-duties-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/4-death-duties-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/4/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/785136aee1be0bebeb397fb0b913ffe6e97cb371/act/public/1926/4-death-duties-amendment-act-1926.md) | first version |  |
+| 28 July 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8ffdf26235d0590ba26a4df036029fcd1d32f1d/act/public/1926/4-death-duties-amendment-act-1926.md) | first version |  |

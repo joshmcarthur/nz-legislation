@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8376d0ebf95e5126c6804cc2c7391d602ff181d4/secondary-legislation/pco-drafted/2002/67-penal-institutions-kings-crescent-lower-hutt-police-jail-notice-2002.md) | first version |  |
+| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfda77f80cf61efba29c4bf60e9319bea944b365/secondary-legislation/pco-drafted/2002/67-penal-institutions-kings-crescent-lower-hutt-police-jail-notice-2002.md) | first version |  |

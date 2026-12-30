@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf6703cd7d6166be12d58f99d5177243137f3237/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf6703cd7d6166be12d58f99d5177243137f3237) |  |
-| 11 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/069164e0e33c7e7ac37ea0c903a7df551447407d/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/91c49edb7c266f8c81f46d88b75f598af74891e9..0c618334a3a9717a4572b7f503515ad570b1c51b) |
+| 12 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7e0763e8bca1bb8005971e0e6e00b9489ab8a1a/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b7e0763e8bca1bb8005971e0e6e00b9489ab8a1a) |  |
+| 11 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2f05d6045cf717fff95d3f73101071ae059162/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ace748f3f507514cda8662b0cd85cd18f3eb1410..dffbae1c16bec703e4f23c1541e3de52c34d3f67) |

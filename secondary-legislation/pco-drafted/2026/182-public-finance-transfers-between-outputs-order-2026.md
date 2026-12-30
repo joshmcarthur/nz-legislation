@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8691a609d30b09cabe7e0342b4cfccf9533d6fe0/secondary-legislation/pco-drafted/2026/182-public-finance-transfers-between-outputs-order-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee4fdd2b0cd7ae801d3dfdd5a7c62204c087fa2e/secondary-legislation/pco-drafted/2026/182-public-finance-transfers-between-outputs-order-2026.md) | first version |  |

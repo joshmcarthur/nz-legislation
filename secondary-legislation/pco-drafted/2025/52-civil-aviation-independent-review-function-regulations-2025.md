@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc6649fafd6457357763225197b828c25b8fc606/secondary-legislation/pco-drafted/2025/52-civil-aviation-independent-review-function-regulations-2025.md) | first version |  |
+| 17 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19235c5f6e27597b6086197ca80463167cf23372/secondary-legislation/pco-drafted/2025/52-civil-aviation-independent-review-function-regulations-2025.md) | first version |  |

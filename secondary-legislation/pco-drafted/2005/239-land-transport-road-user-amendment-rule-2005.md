@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cf6795b80a08c25b07cb21f8b4a9b0ad9a827b3/secondary-legislation/pco-drafted/2005/239-land-transport-road-user-amendment-rule-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ce3eadc163c8ac3c6e3a20ab8ce12a11d52b380/secondary-legislation/pco-drafted/2005/239-land-transport-road-user-amendment-rule-2005.md) | first version |  |

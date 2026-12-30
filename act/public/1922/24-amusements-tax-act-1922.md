@@ -1,6 +1,6 @@
 # Amusements-tax Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe995bbe30bc7c9f9c31efc9828efe2111cf0951/24-amusements-tax-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/24-amusements-tax-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7086c3ee61c04503402a7ed2ab95d232f4785c3c/24-amusements-tax-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/24-amusements-tax-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/24/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2f662668299336c044fd2252774f318b62fd089/act/public/1922/24-amusements-tax-act-1922.md) | first version |  |
+| 17 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df09c55ab401bd7d159fdd1b768e65c5ba26ed5/act/public/1922/24-amusements-tax-act-1922.md) | first version |  |

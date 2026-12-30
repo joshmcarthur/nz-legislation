@@ -1,6 +1,6 @@
 # Judicial Salaries and Allowances Determination 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c526a3c1089cc6136c0ee0643fcb2fc9cd2a95de/6-judicial-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/6-judicial-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3985d039868563801d7fd22af700dab11cbefc97/6-judicial-salaries-and-allowances-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/6-judicial-salaries-and-allowances-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/6/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/6** · Ended on 17 December 2015. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c526a3c1089cc6136c0ee0643fcb2fc9cd2a95de/6-judicial-salaries-and-allowances-determination-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a37dca35c9b31be6ebeaa2dcda4c24455a3111c5) |  |
-| 30 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b343ac471fa93fe67e276d69f93a4f38ae56f40f/6-judicial-salaries-and-allowances-determination-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1969d442613bd957a564b730ae02ee4589f3b3ec) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b343ac471fa93fe67e276d69f93a4f38ae56f40f..c526a3c1089cc6136c0ee0643fcb2fc9cd2a95de) |
-| 21 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/368a2cd15ba7f5af56720856cf0e083e41c44c83/secondary-legislation/pco-drafted/2015/6-judicial-salaries-and-allowances-determination-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6df01e5c4b36598184210e99e7afefbbe15e56c2..c526a3c1089cc6136c0ee0643fcb2fc9cd2a95de) |
+| 17 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3985d039868563801d7fd22af700dab11cbefc97/6-judicial-salaries-and-allowances-determination-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02196aaa4f0902d9770713ae3cf4b4534faa64f4) |  |
+| 30 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff2d4d246454feb9208416cc8d1f5b1797f19b51/6-judicial-salaries-and-allowances-determination-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42be4ecee8c72854c18282bb520a51320313812d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff2d4d246454feb9208416cc8d1f5b1797f19b51..3985d039868563801d7fd22af700dab11cbefc97) |
+| 21 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0a29911be956b034fc7d312110face036324f1d/secondary-legislation/pco-drafted/2015/6-judicial-salaries-and-allowances-determination-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0d1747e7c6d442b94a5d86a00699f0f47afad0c..3985d039868563801d7fd22af700dab11cbefc97) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa7762226c210f4713a02202960f03b11a42514/secondary-legislation/pco-drafted/2023/250-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) | first version |  |
+| 7 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e4a13eaa73f1200d65eeac0e5fe20e1802de678/secondary-legislation/pco-drafted/2023/250-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2023: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2261054b8e2661ddf3057119bf5b06364f5e4e))
+- 8 September 2023: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73a165a81d0868b306053e0e66df67b287c0fc65))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82a81c69c14ff21a43b0ba701685019d54982cd7/secondary-legislation/pco-drafted/2018/99-community-trusts-boundary-adjustment-order-2018.md) | first version |  |
+| 18 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e25beb2732c3088c53b0228e70389539ed3589a9/secondary-legislation/pco-drafted/2018/99-community-trusts-boundary-adjustment-order-2018.md) | first version |  |

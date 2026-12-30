@@ -1,6 +1,6 @@
 # Arms (Extension of Licences and Endorsements) Amendment Regulations 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ae79cf907390a2972115855bec6015d686e28e7b/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f13e26de4165c4963abcfdcce0f91a20f7544c11/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/55/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/55** · Ended on 23 September 2026. Not on `main` · Ministry of Justice
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2026 | [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae79cf907390a2972115855bec6015d686e28e7b/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d1c82abedf0a7c5a6644c7a6b00128c3d5a04d5) |  |
-| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35a39843efafc2e49ff508df34f529b800d6dcbc/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e7f9b28d4922c3a97c134562dc3dbf3baf065406..ae79cf907390a2972115855bec6015d686e28e7b) |
+| 23 September 2026 | [Arms Act 2026](../../../act/public/2026/47-arms-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f13e26de4165c4963abcfdcce0f91a20f7544c11/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9c49bcebb8e66ba0931d05fa8b15854a3235ddc) |  |
+| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46c65099cdf21c4ffee0fb3e804d1694a37dafd9/secondary-legislation/pco-drafted/2023/55-arms-extension-of-licences-and-endorsements-amendment-regulations-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9539cbc43a53d33c2991ff6b99ab393ea3d403b..f13e26de4165c4963abcfdcce0f91a20f7544c11) |
 
 ## What this law changed (1)
 
-- 14 April 2023: [Arms Regulations 1992](../../../secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e329cfb92b3f5f7a926910f13c5de9802e887795))
+- 14 April 2023: [Arms Regulations 1992](../../../secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2522c0ce80dd2a18842e9e637b1d1ec3d76ad5ba))

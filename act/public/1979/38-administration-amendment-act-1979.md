@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Administration Amendment Act (No 2) 1982](../../../act/public/1982/56-administration-amendment-act-no-2-1982.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/62c6375817d6613cf0a45cf2df4058309d212aeb/act/public/1979/38-administration-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62c6375817d6613cf0a45cf2df4058309d212aeb) |  |
-| 2 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8309cf85a3798c1d9d2e8fd13f5bd3749976f53/act/public/1979/38-administration-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f51ad4cd8af86cafce20715469f692b7970e1f6..c952f910c9a3ab8b493eef6358f4624f1cc50191) |
+| 3 September 2007 | [Administration Amendment Act (No 2) 1982](../../../act/public/1982/56-administration-amendment-act-no-2-1982.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e1d49d7888be9e907b7e8c305e48228605ab6c7/act/public/1979/38-administration-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e1d49d7888be9e907b7e8c305e48228605ab6c7) |  |
+| 2 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08d27e3e6d01750325dd23e2eab949c8869e2c83/act/public/1979/38-administration-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b6f13c06390c9613e4bd3c3d67e4529091c7e77..0073fd00ba7bfe50929d54337f639369972d53fc) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14db6fc9efdbed623cd323f0252348578e459d79))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14db6fc9efdbed623cd323f0252348578e459d79))

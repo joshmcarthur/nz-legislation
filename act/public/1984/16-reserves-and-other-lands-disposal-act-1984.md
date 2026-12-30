@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fceb928274715c6a15863b1fdcc63203d2aa341a/act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fceb928274715c6a15863b1fdcc63203d2aa341a) |  |
-| 13 December 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49019d819d3ff23041accfe7af5e50dcfe0e8087/act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e7a9a80d421fcff029cf78e313f891364db51ff4..c34d78955d1ccd4a51eea2bc86f78d2fe3a0be09) |
+| 14 December 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef73ac28f093b0d61aa01c26286df5ee715045f0/act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef73ac28f093b0d61aa01c26286df5ee715045f0) |  |
+| 13 December 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c51a2b85e322fe65c53f58bc79e9d1c61b0d7db/act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00435746b16d94843231051c1d70f4432de15761..9b884b045c9b4f4cb85436b5affac80f0daf980e) |

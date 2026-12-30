@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9bf5a898182222d294bdf633081b4144c7e999/secondary-legislation/pco-drafted/1987/313-higher-salaries-commission-jurisdiction-order-no-3-1987.md) | first version |  |
+| 8 October 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1451c80b48719df19e43f5ad04f07ea582f60efc/secondary-legislation/pco-drafted/1987/313-higher-salaries-commission-jurisdiction-order-no-3-1987.md) | first version |  |

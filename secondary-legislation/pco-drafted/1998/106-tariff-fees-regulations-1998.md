@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da15f6bb1b9d63953fc211d3dffa667a4419d361/secondary-legislation/pco-drafted/1998/106-tariff-fees-regulations-1998.md) | first version |  |
+| 29 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3b63c693b1a5487d215c0376f7e193768d7bab/secondary-legislation/pco-drafted/1998/106-tariff-fees-regulations-1998.md) | first version |  |

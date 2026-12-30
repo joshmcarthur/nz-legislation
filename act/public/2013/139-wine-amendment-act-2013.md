@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37b78d13eb88211c8b12933acb8c1e8c7772a6f8/act/public/2013/139-wine-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80252ee2aa7d3308a34437598c76f23ef8b1293f/act/public/2013/139-wine-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1f63279fa3bb7705bb0b43ab8937ce955e043a7))
+- 5 December 2013: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efdda19c3b6ea9cbe5e5b6f27f779147894a17c6))

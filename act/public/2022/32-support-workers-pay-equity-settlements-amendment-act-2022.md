@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/137bf9a66cf4a839273729b4ba77d74edd0f248f/act/public/2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md) | first version |  |
+| 28 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da2bd92fd0b426c58e4a1ea458efc30225e4eed5/act/public/2022/32-support-workers-pay-equity-settlements-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Support Workers (Pay Equity) Settlements Act 2017](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/484fb328c488ffc4a93ef1cea79101e87f1f9092))
+- 1 July 2022: [Support Workers (Pay Equity) Settlements Act 2017](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f258f5ec6baff620cd1ee567804b656bf489ac6f))

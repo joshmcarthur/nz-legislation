@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0d9de4af027e4defa2eab956b6acf85876991ac/secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/572086d3f4706f12cac65d8120d21ddb96e65b96/secondary-legislation/pco-drafted/2012/317-commonwealth-countries-membership-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 October 2012: [Commonwealth Countries Act 1977](../../../act/public/1977/31-commonwealth-countries-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735b94b18af5b07f16cb7e4c9e4821d292176ca4))
+- 26 October 2012: [Commonwealth Countries Act 1977](../../../act/public/1977/31-commonwealth-countries-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fab39300c2b872f770d5473d80d82fe403f7567))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf3994813b2385eefd7afca47ed60ac890959496/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf3994813b2385eefd7afca47ed60ac890959496) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4618327e99507b84aa5f17f5b10f5b97df54fa/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1bd9a833607c65394b025a60dbdea19429ff624..1d4522a74e1c7b46da3af74277cca95cf1b6d378) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3eff63ec2c41dd69d5e8ee789e13f55fff04c48/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3eff63ec2c41dd69d5e8ee789e13f55fff04c48) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dce01e47421a6bd8efdd1d67619c6792d7a3738b/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/161997bf61f22aeb3fb4c16c34fdaff36c4026cd..4e105d5962868c4d77b0a55b7df3e4bf26c5c458) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a8504819b050109b4f0c736c07af4c05b404681))
+- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02de82353c7463fc22b60d4e04973abed888a0c9))

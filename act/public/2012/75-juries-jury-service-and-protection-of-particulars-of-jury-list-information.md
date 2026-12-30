@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 2013 | Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act Commencement Order 2013 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4c4745fc244345f717f74eea34e988d31faf5fc/act/public/2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4c4745fc244345f717f74eea34e988d31faf5fc) |  |
-| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eba9fa45aad8d18aff7c089129d5cc086abbded0/act/public/2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b046237d9c041163741e7717800ac3158c564e82..c6b095a12429d63c7e616b119db77698a23473fb) |
+| 29 April 2013 | Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act Commencement Order 2013 | [text](https://github.com/joshmcarthur/nz-legislation/blob/919a7777d92f81e29ae401373a12fc378cff98bd/act/public/2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/919a7777d92f81e29ae401373a12fc378cff98bd) |  |
+| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17a5dce627267cbaa04d40bde849fb5939ab06ce/act/public/2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dabadc9411364b14e81819e7dd6681a99d8b0f34..c3e7d91657b57b2d3759bbd33fdece9c3ab38a27) |
 
 ## What this law changed (1)
 
-- 29 April 2013: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24ae5d867b67890544f3c6912e0234d5aced2faf))
+- 29 April 2013: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/128c3b544a0cbd903b6766902641d8cf6a4e274f))

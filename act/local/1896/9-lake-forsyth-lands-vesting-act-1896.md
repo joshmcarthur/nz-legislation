@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eba8fecca6cf1c6620f179d5ca421a5735619e6f/act/local/1896/9-lake-forsyth-lands-vesting-act-1896.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eba8fecca6cf1c6620f179d5ca421a5735619e6f) |  |
-| 30 September 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a25f62239661dfb3b483b8cc04400de6fb422f57/act/local/1896/9-lake-forsyth-lands-vesting-act-1896.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcbe1b01436c14f45f90bb4c26c9a91da9d8b571..2897c58fac4dc0cd2fa3d027b89db7212a7c6965) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f41284bc5e2b17ff5e1e5c7ddcab4a3c541ee3c6/act/local/1896/9-lake-forsyth-lands-vesting-act-1896.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f41284bc5e2b17ff5e1e5c7ddcab4a3c541ee3c6) |  |
+| 30 September 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9f61738a977c4e7db40036409dc8482d0e4aa8f/act/local/1896/9-lake-forsyth-lands-vesting-act-1896.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/39ed4ad48fc8c5a83130d1fd6dc9a77b0ebe164b..e78950d62e1ec26c0f4e5ab98712eb438b12b411) |

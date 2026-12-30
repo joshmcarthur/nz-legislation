@@ -1,6 +1,6 @@
 # Whakatane Harbour Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cf37df16f5cebf71aa15ac03d873747a739b9b32/9-whakatane-harbour-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1950/9-whakatane-harbour-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/local/1950/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f987780500889316b2b8e599dde0540cefe9d8e0/9-whakatane-harbour-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1950/9-whakatane-harbour-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/local/1950/9/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f48244aac9b3800d5dd5545b1f64879be258598d/act/local/1950/9-whakatane-harbour-amendment-act-1950.md) | first version |  |
+| 6 October 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b27db2c1b414e4d5689caf0ce48af7d337e33813/act/local/1950/9-whakatane-harbour-amendment-act-1950.md) | first version |  |

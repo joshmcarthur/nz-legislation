@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbee235872c1b078e07cd35573d0a1629f5d683a/secondary-legislation/pco-drafted/2017/306-mental-health-forms-amendment-regulations-2017.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87d651d66245b97c87985605490c9746c92b769d/secondary-legislation/pco-drafted/2017/306-mental-health-forms-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Mental Health (Forms) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bb74a510ca001d3289239e6538342165c7c751a))
+- 31 January 2018: [Mental Health (Forms) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9ea3c5157963cec70796374beeeaa872e2fb996))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07e847ddf21a2e4c9169d31dddc28c7e6ae933fd/act/local/2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1387efe0a70fffc7e1b8069e4bdc235bb8be422/act/local/2008/3-auckland-domain-auckland-tennis-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 24 June 2008: [Reserves and Other Lands Disposal Act 1974](../../../act/public/1974/139-reserves-and-other-lands-disposal-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85164e2256eb98caac1dd23e1ac0fd0e7761d931))
-- 24 June 2008: [Auckland Domain Act 1987](../../../act/local/1987/7-auckland-domain-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f9584ebdb2fb95190c69481a5f921b0460d9412))
+- 24 June 2008: [Reserves and Other Lands Disposal Act 1974](../../../act/public/1974/139-reserves-and-other-lands-disposal-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6c2634c53d916dd94e22318e43cfb93e95528a4))
+- 24 June 2008: [Auckland Domain Act 1987](../../../act/local/1987/7-auckland-domain-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4aae941fd81df8985114f2873251ee71280a010c))

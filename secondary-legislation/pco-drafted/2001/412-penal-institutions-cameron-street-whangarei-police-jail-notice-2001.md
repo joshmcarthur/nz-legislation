@@ -1,6 +1,6 @@
 # Penal Institutions (Cameron Street (Whangarei) Police Jail) Notice 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96cefc3bded6b86e556b87939a61477f77bed4ca/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/412/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f0e15070d34c7b77f4230cb18f4c351c58c5d43/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/412/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/412** · Ended on 2 August 2014. Not on `main`
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2014 | [Corrections (Cameron Street (Whangarei) Police Jail) Notice 2014](../../../secondary-legislation/pco-drafted/2014/224-corrections-cameron-street-whangarei-police-jail-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/96cefc3bded6b86e556b87939a61477f77bed4ca/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9027da0463de7822d087c2ac2edec35d79d0fda) |  |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5bca3621108eb87548bcb5dc42c141f3fbbffb0/secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e92c27ae47c2bd8989484cfe74ec12c6b008cce4..96cefc3bded6b86e556b87939a61477f77bed4ca) |
+| 2 August 2014 | [Corrections (Cameron Street (Whangarei) Police Jail) Notice 2014](../../../secondary-legislation/pco-drafted/2014/224-corrections-cameron-street-whangarei-police-jail-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f0e15070d34c7b77f4230cb18f4c351c58c5d43/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3cf9a9e3388e256a8fe1bec73e436edb40eea8a0) |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ad8f0bc5317525e336839cf4ee15c55776bacff/secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d2ba619d17beb6dd11e890f6c0ccb9a9070dfa5..1f0e15070d34c7b77f4230cb18f4c351c58c5d43) |

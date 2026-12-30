@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59cf7c158730c1e2e0326a96c5852d94b93c7799/secondary-legislation/pco-drafted/2024/169-corporations-investigation-and-management-du-val-group-order-2024.md) | first version |  |
+| 21 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/596979958ee2156cb386a2ff6b81eb088776155f/secondary-legislation/pco-drafted/2024/169-corporations-investigation-and-management-du-val-group-order-2024.md) | first version |  |

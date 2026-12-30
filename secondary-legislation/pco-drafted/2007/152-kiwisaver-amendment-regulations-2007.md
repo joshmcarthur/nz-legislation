@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b871719381134904946bc68496ffb0cf275c6f4b/secondary-legislation/pco-drafted/2007/152-kiwisaver-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d355ce70abb761a110d47064df50b745c0687831/secondary-legislation/pco-drafted/2007/152-kiwisaver-amendment-regulations-2007.md) | first version |  |

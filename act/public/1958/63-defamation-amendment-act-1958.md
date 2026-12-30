@@ -1,6 +1,6 @@
 # Defamation Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f34a7b116b0f507f0d187140032888948530d41/63-defamation-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/63-defamation-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4b5ded87e3cbdc296d84786a51b89933ff79d5a/63-defamation-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/63-defamation-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/63/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 63** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a3ebc75abc217c62087d374881b8770a2aa22e7/act/public/1958/63-defamation-amendment-act-1958.md) | first version |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ff7c206b1bf8112cf66fbd3b19f26dd38cad109/act/public/1958/63-defamation-amendment-act-1958.md) | first version |  |

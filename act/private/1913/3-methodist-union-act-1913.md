@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3166785b9e2519011a1fe601c48b2cca0b3ddd5f/act/private/1913/3-methodist-union-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3166785b9e2519011a1fe601c48b2cca0b3ddd5f) |  |
-| 3 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f20e37fb8798291c8e0582fe1e07d628e4bf176b/act/private/1913/3-methodist-union-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f279d65a60e0fd41753535e997add1401d6961a4..250cb7351347ac39d3399b32de18f7be8df69959) |
+| 4 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a43e4270d0b61b6c37e52aa70360b8ae796409f2/act/private/1913/3-methodist-union-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a43e4270d0b61b6c37e52aa70360b8ae796409f2) |  |
+| 3 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66b27cb6314759c1bb2f7f660c1f6c4e1fe71aa4/act/private/1913/3-methodist-union-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8a993880d4c84cbf991a60980f0ad53e212b561..90b8ffd8a869b1d5b874aaf32ee7656bd2929ce7) |

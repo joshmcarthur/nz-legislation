@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dae02e1c47b95556476bf684a06c9818fa2795c5/secondary-legislation/pco-drafted/2013/163-criminal-procedure-mentally-impaired-persons-amendment-act-2011-commencement.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/251c51ed029af9a13d0c49364df7bf6f35c93a2c/secondary-legislation/pco-drafted/2013/163-criminal-procedure-mentally-impaired-persons-amendment-act-2011-commencement.md) | first version |  |

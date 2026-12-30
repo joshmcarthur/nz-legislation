@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/742a2611532f2915bc8f6a7f51cf65bc98dd00ae/secondary-legislation/pco-drafted/2023/210-whakahau-matauranga-te-wananga-o-raukawa-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef1628e5b243abfd6b1f33424af76c4f235efa98/secondary-legislation/pco-drafted/2023/210-whakahau-matauranga-te-wananga-o-raukawa-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2024: [Education (Te Wananga o Raukawa) Order 1993](../../../secondary-legislation/pco-drafted/1993/184-education-te-wananga-o-raukawa-order-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01fc21a70fdbc1a61417140313e3498d8d708346))
+- 1 January 2024: [Education (Te Wananga o Raukawa) Order 1993](../../../secondary-legislation/pco-drafted/1993/184-education-te-wananga-o-raukawa-order-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a6cc0556e283256ba29c50104047a0d892aa88d))

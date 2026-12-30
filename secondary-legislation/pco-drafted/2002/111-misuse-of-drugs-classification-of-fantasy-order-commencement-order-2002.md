@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a757642bfa1ad510b67bce6de32a37222f44800e/secondary-legislation/pco-drafted/2002/111-misuse-of-drugs-classification-of-fantasy-order-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0c45aeefd786b8199ec948a2d1f1910f7101dca/secondary-legislation/pco-drafted/2002/111-misuse-of-drugs-classification-of-fantasy-order-commencement-order-2002.md) | first version |  |

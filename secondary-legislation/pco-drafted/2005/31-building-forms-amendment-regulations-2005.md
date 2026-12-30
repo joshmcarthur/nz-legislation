@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba572587441c1f97020accdd3e63cdac2f6e6cf8/secondary-legislation/pco-drafted/2005/31-building-forms-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09da29fc1435905324356dedf8e2c9eb516873c6/secondary-legislation/pco-drafted/2005/31-building-forms-amendment-regulations-2005.md) | first version |  |

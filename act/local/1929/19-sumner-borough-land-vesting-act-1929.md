@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1950](../../../act/public/1950/34-harbours-act-1950.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b96896654036e7092cf6936814d0234812f7a5a/act/local/1929/19-sumner-borough-land-vesting-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b96896654036e7092cf6936814d0234812f7a5a) |  |
-| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57ced21bf8e5bae5ff2223700eae71eb92a813e7/act/local/1929/19-sumner-borough-land-vesting-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/198adcfc931131866cc15430f5216f87f92ce6c1..58b80a6ef758a08bcd0b9e5878f44015df5f665b) |
+| 3 September 2007 | [Harbours Act 1950](../../../act/public/1950/34-harbours-act-1950.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/419579f8be2f1e6fe4d1610edc9d4ecbfd8c4502/act/local/1929/19-sumner-borough-land-vesting-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/419579f8be2f1e6fe4d1610edc9d4ecbfd8c4502) |  |
+| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/969228cc38f57b7b1aa87cf187a130a5c612d95b/act/local/1929/19-sumner-borough-land-vesting-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24a7c49fc5d85da59bdf704ab4f41b7d75fc0840..1823ef2702dac78971e97ee1a30929704f058ec9) |

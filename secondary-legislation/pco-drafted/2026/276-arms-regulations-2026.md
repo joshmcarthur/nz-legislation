@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7368e796eaa58a9d4a1569deb20456e7b877fa36/secondary-legislation/pco-drafted/2026/276-arms-regulations-2026.md) | first version |  |
+| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e6f89b5af9d61a82600089da6ca8e06930c24a7/secondary-legislation/pco-drafted/2026/276-arms-regulations-2026.md) | first version |  |

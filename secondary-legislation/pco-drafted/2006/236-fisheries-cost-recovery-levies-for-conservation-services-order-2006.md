@@ -1,6 +1,6 @@
 # Fisheries (Cost Recovery Levies for Conservation Services) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a9deba3c70e1fb6958deea60b1e523cf85afb61/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/236/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5117347c2d2c3c076b5813ce95b183fdac08ddcb/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/236/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/236** · Ended on 1 October 2007. Not on `main` · Ministry of Fisheries
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2007 | [Fisheries (Cost Recovery Levies for Conservation Services) Order 2007](../../../secondary-legislation/pco-drafted/2007/245-fisheries-cost-recovery-levies-for-conservation-services-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a9deba3c70e1fb6958deea60b1e523cf85afb61/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9a6dee193505b6e4e2d5cea5fa7d5aa602f0cc62) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bb0a15fe6d5dceea96e706ecc352c48529c2ca8/secondary-legislation/pco-drafted/2006/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a68b824d3687be0a70abcd21320eadbb49c84f29..1a9deba3c70e1fb6958deea60b1e523cf85afb61) |
+| 1 October 2007 | [Fisheries (Cost Recovery Levies for Conservation Services) Order 2007](../../../secondary-legislation/pco-drafted/2007/245-fisheries-cost-recovery-levies-for-conservation-services-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5117347c2d2c3c076b5813ce95b183fdac08ddcb/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f6341e05af96fa2a81d499c9b12e7833c0d74d7) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffdd14876a69c0f7e3bde0eb4f9837fc46123439/secondary-legislation/pco-drafted/2006/236-fisheries-cost-recovery-levies-for-conservation-services-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b4cb6e6cd4d52860eaa85ef7fe0dfb641dd34b8..5117347c2d2c3c076b5813ce95b183fdac08ddcb) |

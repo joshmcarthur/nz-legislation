@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b0c6288f526cc2e5febf5b729c0dc4ad83b39f/act/public/2007/44-care-of-children-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfbffcc135a09e2ceffe2fc3e058bbea2612dd7b/act/public/2007/44-care-of-children-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf925652eaa088a05aae14260bdcda9529b614c5))
+- 20 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3f31dc7fd01691af709fe6325f52ac7e5ae09f2))

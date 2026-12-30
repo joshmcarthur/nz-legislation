@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2026 | [Healthy Futures (Pae Ora) Amendment Act 2026](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb4a807b9942fc4330ed18ae9bb25a830a76c626/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb4a807b9942fc4330ed18ae9bb25a830a76c626) |  |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a81512558fa4693f7f36adbe12bcabdd1005838b/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a571c9ecc4e78708468c73f869a2c72a8e892c52..41025f26ff0240d1ee3d932578c81aaae3fed60c) |
+| 10 July 2026 | [Healthy Futures (Pae Ora) Amendment Act 2026](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46c0bab1a228cf21ddaddce9ce1bf15476ce4ad7/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/46c0bab1a228cf21ddaddce9ce1bf15476ce4ad7) |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c82d5a792a112a03a17cbd6bacbccb63522cde07/secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3aa83005d964817e01539507a0d57fa631de848..64cfcfe0edd687b0077901f166c2d5051602ab5b) |
 
 ## What this law changed (1)
 
-- 20 April 2023: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50e724f142d8144293570db364fdf49d33366f17))
+- 20 April 2023: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b64760b8c6b5b7920ca5e67e6a1a91d8bcef96f2))

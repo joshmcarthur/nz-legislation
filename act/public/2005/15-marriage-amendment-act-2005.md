@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2599370cc3ebce45d4dae2e0843c42b531918ddb/act/public/2005/15-marriage-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2599370cc3ebce45d4dae2e0843c42b531918ddb) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f15401c694253f8377d05d13b96ca8f2c144a697/act/public/2005/15-marriage-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3dcdcdfadd809c802198f1496a7c8c9734fb5266..331a37e32699220a3bef7ed8d0479ac3185f079c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b179ec88a1783c538e731b7c247182293fbc2662/act/public/2005/15-marriage-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b179ec88a1783c538e731b7c247182293fbc2662) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ae1bc0cb0a0cc1196614f30fe9f30102f1a5bd/act/public/2005/15-marriage-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c296fde9c2bc8fd258364aec9d6263e9e1c1619..a8c07b4f18559fa99c5cecaae31603706194da4c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a87f3f8807719cd49fa7be67681726e4a50f12))
+- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcf3d55e62ea0bd1b94d1ebd1f5061a28383e244))

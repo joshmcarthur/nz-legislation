@@ -1,6 +1,6 @@
 # Minimum Wage Amendment Act 1952
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cee5fb804860dba044671a7ff621e76b90a244b3/18-minimum-wage-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/18-minimum-wage-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/963ccaadc965fe89b8a37252a4a54529454a7255/18-minimum-wage-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/18-minimum-wage-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/18/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b478b8c89c2452cf76b1cda6417734cad79b1c72/act/public/1952/18-minimum-wage-amendment-act-1952.md) | first version |  |
+| 19 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a92694f1829c7c3ee68c331101aa93f34aa4f362/act/public/1952/18-minimum-wage-amendment-act-1952.md) | first version |  |

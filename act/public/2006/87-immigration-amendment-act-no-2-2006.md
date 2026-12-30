@@ -1,6 +1,6 @@
 # Immigration Amendment Act (No 2) 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c1bf51164b8231bdf36494c63b9080afd848560/87-immigration-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/87-immigration-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/87/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be941f7d28d12fe57717ed7bce83a3ebabd4e241/87-immigration-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/87-immigration-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/87/en/latest/) · [All legislation](../../../README.md)
 
 **2006 No 87** · Ended on 29 November 2010. Not on `main` · Department of Labour
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c1bf51164b8231bdf36494c63b9080afd848560/87-immigration-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a3505ca8911b67058bb0d3710e5a5d4dacb3092) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f69e0842440268f34d1829f7350f34ff0cad0fcc/act/public/2006/87-immigration-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f69e0842440268f34d1829f7350f34ff0cad0fcc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b8425eb4ed527ae366c852c1690e8b25bb61fd8..5c1bf51164b8231bdf36494c63b9080afd848560) |
-| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a701fdb8e7382a21544cbb3a48b8aadd236e6e1/act/public/2006/87-immigration-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2d58a89d9a8e25dde9d87c93f9c977a9ca403b7..5c1bf51164b8231bdf36494c63b9080afd848560) |
+| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be941f7d28d12fe57717ed7bce83a3ebabd4e241/87-immigration-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c287da004c96648a8bf2c20908662923c23f129b) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/573eda27eaf9c62328684af7166d9221471faa2e/act/public/2006/87-immigration-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/573eda27eaf9c62328684af7166d9221471faa2e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2d946f710d217148f8cd661d3fbc2243744af14..be941f7d28d12fe57717ed7bce83a3ebabd4e241) |
+| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d84aee1358104c4067e47862412146214bd0dcc/act/public/2006/87-immigration-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a13a04e1a24fa94e5cc911252937e78dc3b78ca..be941f7d28d12fe57717ed7bce83a3ebabd4e241) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9eead4ae833f7dd3b143551bd7f7b8341900530))
+- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37d65d3fab05f09f9fa69389b7feef94447ea23a))

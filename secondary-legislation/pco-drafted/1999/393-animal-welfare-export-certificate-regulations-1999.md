@@ -1,6 +1,6 @@
 # Animal Welfare Export Certificate Regulations 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56e63b4eee124f69d3b85fb1eba6d7e9e569f629/393-animal-welfare-export-certificate-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/393/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54e61601a0b82fb1305b9160e9f3b43519abb7a5/393-animal-welfare-export-certificate-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/393/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1999/393** · Ended on 1 July 2015. Not on `main` · Ministry for Primary Industries
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2015 | [Animal Welfare (Cost Recovery) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/56e63b4eee124f69d3b85fb1eba6d7e9e569f629/393-animal-welfare-export-certificate-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1f372dddf146cf64c93764d5325358ed435a8ed) |  |
-| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24465ad0297f49bdaf2f80b26b9e461fe633c3f8/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e64901eef84225834ece7fbe8afa2d864afb6ab..56e63b4eee124f69d3b85fb1eba6d7e9e569f629) |
+| 1 July 2015 | [Animal Welfare (Cost Recovery) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/54e61601a0b82fb1305b9160e9f3b43519abb7a5/393-animal-welfare-export-certificate-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e17b139911fa45d1ecedb8502f0a55c6e48c099) |  |
+| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c63768f5d330b828c478df2cfe786a5e7a149bd/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fe3f8fc7e89a89c7ef203f204eae482fd4c014d..54e61601a0b82fb1305b9160e9f3b43519abb7a5) |

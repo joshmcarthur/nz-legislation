@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65c5abc749393dffc2baaa7479260d4b87f170b6/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65c5abc749393dffc2baaa7479260d4b87f170b6) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6719d99e666609c2ea8d52e6ba07972761569438/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8478fa1d20187d25cb8ba61c2b94d29cf79d1b5..dc2e0d3d222d5e86a5f052c6f93c82f3da993718) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056089e4d8bf63a085e2103235f231202d9ff16e/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/056089e4d8bf63a085e2103235f231202d9ff16e) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a543a29990336ca05a5241cbcf5d467619dd7654/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0959d022ba4fac7762f71499ae3fa2859371ad4b..972ecba19fe67254a0398eb2a63c1d7924ac3fb9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d171d476ea281142682b590918687999ff8e476d))
-- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d79814969e89ca4a1a3daec27fe08a326e0d7358))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc5abd6e86774adb741f1b34a983ce88bfa4059d))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3430e7b9da8f67c90e80109e36a347c7c25534a))

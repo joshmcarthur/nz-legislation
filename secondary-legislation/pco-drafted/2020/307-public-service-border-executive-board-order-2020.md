@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25fa8003939f0c17c0a84485e1f64d68c8015cc9/secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8aae32c6580af286fe7356788e393436ea7f3ed/secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 January 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61d934ee2aad316c17febad05c1bb657c794adb6))
+- 11 January 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4acdade9f5a0ca3bbc4561ac55fea73d7b16aa29))

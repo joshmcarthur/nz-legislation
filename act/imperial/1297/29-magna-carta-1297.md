@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62e9a0a17d171d21c0e677481ff755d4a2cf7987/act/imperial/1297/29-magna-carta-1297.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f7504bf48abe9bd26b61e9996b081b5f84dd138/act/imperial/1297/29-magna-carta-1297.md) | first version |  |

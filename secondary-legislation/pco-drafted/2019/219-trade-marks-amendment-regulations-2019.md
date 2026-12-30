@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a3fc2134331bc8bf003157658076b14a9365750/secondary-legislation/pco-drafted/2019/219-trade-marks-amendment-regulations-2019.md) | first version |  |
+| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfae76b74b8cea2d607cc90fc9ab3b262b04ce9f/secondary-legislation/pco-drafted/2019/219-trade-marks-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 February 2020: [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b06fdc478a6633399db9d8ceb34773df8266341))
+- 13 February 2020: [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1481d91b14303420fec99e3b15e3120a9336baf6))

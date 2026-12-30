@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/695b33d2d36dbb00304df02e15af547a68cf7451/act/private/1879/2-primitive-methodist-temporal-affairs-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/695b33d2d36dbb00304df02e15af547a68cf7451) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/741ad500d876e0c6658206a1416904f07d1c760f/act/private/1879/2-primitive-methodist-temporal-affairs-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d88a7a51b655faeecfb1e643d62ea1c0d7b122bd..da190422cc63d66c973ca02f933312abdc41662f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ae80d08adf7efab778b2c8459ace0826bc1f5b4/act/private/1879/2-primitive-methodist-temporal-affairs-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ae80d08adf7efab778b2c8459ace0826bc1f5b4) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0b107d9f193ab9bbbc73a29d37c54fb955d5918/act/private/1879/2-primitive-methodist-temporal-affairs-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6c783a8c9b3d9f17efd716d7f3d298bc7e26063..322e8bd5ed698d75e82f95ced56beec90b5c3f8a) |

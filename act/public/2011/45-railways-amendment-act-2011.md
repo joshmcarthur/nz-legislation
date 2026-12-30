@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f922c07d82ee0aa5382ab4598b9ef09594405910/act/public/2011/45-railways-amendment-act-2011.md) | first version |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dda163fc9ac12035d6f07100aec4039adf8e4e6b/act/public/2011/45-railways-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 July 2011: [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fc5cde8a81e3791418584a18e4e699e4ccebb01))
+- 23 July 2011: [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a68d9b064ba7618e2ad95946f237fd11217548d4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe2b1e9e69ebf5231e660ad1bd46caef4361189a/secondary-legislation/pco-drafted/2004/397-water-conservation-mohaka-river-order-2004.md) | first version |  |
+| 19 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b4893343e096b680a220b36c2601d7a9597a415/secondary-legislation/pco-drafted/2004/397-water-conservation-mohaka-river-order-2004.md) | first version |  |

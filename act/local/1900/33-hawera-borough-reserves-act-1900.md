@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6b599bad1f7438289cb638344b3f64da2834151/act/local/1900/33-hawera-borough-reserves-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6b599bad1f7438289cb638344b3f64da2834151) |  |
-| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58f636af0420618267f4caf22168f05ffdd909b1/act/local/1900/33-hawera-borough-reserves-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2bda2a90af3640320ee7f58c9a2e42575b06694b..66bab34be5a6dc3379ab4ea4e5d46e6db4a536cd) |
+| 3 September 2007 | [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4daada6463dbc2413fe31b89809231a84f4f76ac/act/local/1900/33-hawera-borough-reserves-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4daada6463dbc2413fe31b89809231a84f4f76ac) |  |
+| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a8ad31e80b9822746da573c50297dcdf0348650/act/local/1900/33-hawera-borough-reserves-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15b6894f768f7c1ecee26bd9db33829d9caadb5e..961631a80e97512d106c1cf3887629d39172cf62) |

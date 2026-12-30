@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc5fe71836f4d6f8d667904a675f831149b45cc4/secondary-legislation/pco-drafted/2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md) | first version |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3585cdcde5bfc3198a23060c5003fad6d3f0d5a/secondary-legislation/pco-drafted/2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2017: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f54a8c9bcc247a017e750a4daffd054c812d8040))
+- 30 June 2017: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b60045d6978a3c8c316d5c1d48a1f2be266a211))

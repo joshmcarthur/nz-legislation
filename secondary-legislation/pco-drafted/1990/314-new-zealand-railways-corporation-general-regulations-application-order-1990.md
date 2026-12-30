@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c86e2f139733aeb7f1abe8f0c2b84104209737c/secondary-legislation/pco-drafted/1990/314-new-zealand-railways-corporation-general-regulations-application-order-1990.md) | first version |  |
+| 26 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97e561f0dc66c5023cd24c3510068a4a4e9c8a08/secondary-legislation/pco-drafted/1990/314-new-zealand-railways-corporation-general-regulations-application-order-1990.md) | first version |  |

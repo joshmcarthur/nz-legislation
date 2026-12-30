@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db157c16adcc86123bf18444367a1fd6cabb1d72/act/provincial/1870/300-university-of-otago-endowment-ordinance-1870-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bbc6f0279d9bbe6690b94b871d17a3265db0f59/act/provincial/1870/300-university-of-otago-endowment-ordinance-1870-o.md) | first version |  |

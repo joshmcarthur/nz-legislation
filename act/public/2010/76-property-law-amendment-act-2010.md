@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab889a1dd9d319d8a93c476b93185c6428ae9838/act/public/2010/76-property-law-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac3c650b5e7e633269088832d41cf54cf444d589/act/public/2010/76-property-law-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29d7b9d4bba415d0bcd9f1b0e1fad46e7151c6e4))
+- 7 July 2010: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/609fe8ada69f5d4c1043ecb9b27063c5f39fcd38))

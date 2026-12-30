@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d85f4dce346bbd729d8df5bda73b3478b07b9d8/secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03aaa51f0868a6c1f5a685626acdc65e53353108/secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/365cf179c9a183142378c3e744f911fb892192a8))
+- 15 May 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02abb0fcb30cb865dc8862c0e20304032bf51573))

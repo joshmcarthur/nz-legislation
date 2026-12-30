@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/725b2386ad2a3c293b0326ebcc9f642e11c5df86/secondary-legislation/pco-drafted/2004/48-community-work-centre-commerce-street-whakatane-notice-2004.md) | first version |  |
+| 12 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c91db82ffaf1713cef9755631ce4b7bb50fcdfe3/secondary-legislation/pco-drafted/2004/48-community-work-centre-commerce-street-whakatane-notice-2004.md) | first version |  |

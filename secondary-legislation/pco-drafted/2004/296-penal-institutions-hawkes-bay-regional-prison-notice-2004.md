@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ed476f69b556d17be84345112e89d394b91a53f/secondary-legislation/pco-drafted/2004/296-penal-institutions-hawkes-bay-regional-prison-notice-2004.md) | first version |  |
+| 8 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52003988e7b65cb294f08cd94a205570b8ead67a/secondary-legislation/pco-drafted/2004/296-penal-institutions-hawkes-bay-regional-prison-notice-2004.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58426d4c950fb824ce3eca368ad43dc27b8a2013/act/local/1899/9-wellington-city-streets-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58426d4c950fb824ce3eca368ad43dc27b8a2013) |  |
-| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b899d69366908586feba714bf44695c90e10573/act/local/1899/9-wellington-city-streets-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/86dca5088480bf7e9ab0c7da4135023ba5c681eb..21b7ff3d05c733d4a91fb4dc9c16b67671bcb8d1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed181d6e6e4fd495ea44b9c0c2f05bc9f1b9db19/act/local/1899/9-wellington-city-streets-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed181d6e6e4fd495ea44b9c0c2f05bc9f1b9db19) |  |
+| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8e2acf7ac467e57791baee046d85f75b375e230/act/local/1899/9-wellington-city-streets-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b838efa31ada6379e3b1ff5d873eb758d68ad68..ec2a0cc44a3b18649b49a492df18826ed80beb99) |

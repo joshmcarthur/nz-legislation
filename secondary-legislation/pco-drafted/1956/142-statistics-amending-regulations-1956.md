@@ -1,6 +1,6 @@
 # Statistics Amending Regulations 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0657b6438993c9ef9325ea507eb1dcade89a89e4/142-statistics-amending-regulations-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/142-statistics-amending-regulations-1956.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/142/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c6696f579d2a7cffe02b5c35cb03a1b38c5dad8/142-statistics-amending-regulations-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/142-statistics-amending-regulations-1956.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/142/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1956/142** · Ended on 12 May 2011. Not on `main`
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0657b6438993c9ef9325ea507eb1dcade89a89e4/142-statistics-amending-regulations-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd2f940474b6614814f4e98fb37d6546233d1f17) |  |
-| 5 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a7bc425adb1a83f63f846c10a05e68be4d0a6a4/secondary-legislation/pco-drafted/1956/142-statistics-amending-regulations-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17e6ecf92f15afb6a1cac50cf41b9d56b3fd5a11..0657b6438993c9ef9325ea507eb1dcade89a89e4) |
+| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c6696f579d2a7cffe02b5c35cb03a1b38c5dad8/142-statistics-amending-regulations-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/76b30c6eab77741be4a140bbca3d6615bccf40dd) |  |
+| 5 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c01e7bca95439d5d9bcaeff737653cacaba7ced/secondary-legislation/pco-drafted/1956/142-statistics-amending-regulations-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d49aa31d83c82300d78d6e6cb9645307bd817af4..4c6696f579d2a7cffe02b5c35cb03a1b38c5dad8) |

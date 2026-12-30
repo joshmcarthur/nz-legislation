@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd1055f0db75e392ee71c1ca881f3c1d2b5824db/secondary-legislation/pco-drafted/2026/357-financial-markets-conduct-non-bank-deposit-takerscapital-disclosure-exemption.md) | first version |  |
+| 14 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3818f7d02005ece2e853472a6c7aaeaca233418/secondary-legislation/pco-drafted/2026/357-financial-markets-conduct-non-bank-deposit-takerscapital-disclosure-exemption.md) | first version |  |

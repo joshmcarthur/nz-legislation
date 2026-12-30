@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0abc6c545868986e50a4d3bf322e66a5210afd5/act/public/2012/13-marriage-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c19b4223872d5e8e3df6c54a19b31ee3f8809287/act/public/2012/13-marriage-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 February 2012: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1599f5715dc5faa1bb68c7bef4566b1a5203ee2))
-- 25 February 2012: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3719a4262fb955008e302e94eb0db18011d045d2))
+- 25 February 2012: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1625b17ae953e73fb9f3b5491a964febf72126ff))
+- 25 February 2012: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16e303a2c9d1818d81a6fac167bc60bd84b1d847))

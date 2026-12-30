@@ -1,6 +1,6 @@
 # Fisheries (Umupuia Beach Temporary Closure) Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8023e4cbc853d8e9ab1132302edf8f36d857e3c2/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/314/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ddfd8429ae29ba33fc1354bdae98b8110cb15628/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/314/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/314** · Ended on 26 October 2012. Not on `main` · Ministry for Primary Industries
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8023e4cbc853d8e9ab1132302edf8f36d857e3c2/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eccda5ba02413465835dc87a75ee4c9bc7d40447) |  |
-| 16 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6dc4dc5eed52684de989bf79fcf142d5eec88d1/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca04b64c82f6ccf49848e6b31917f4b986fd4397) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6dc4dc5eed52684de989bf79fcf142d5eec88d1..8023e4cbc853d8e9ab1132302edf8f36d857e3c2) |
-| 14 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/364d9f2d57e28cc0bc36bd2a76fb3f299fd298a0/secondary-legislation/pco-drafted/2010/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4ddf280cb8d61cb4d06c216393867d304a222f1..8023e4cbc853d8e9ab1132302edf8f36d857e3c2) |
+| 26 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddfd8429ae29ba33fc1354bdae98b8110cb15628/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fc7375e8f6dd34bf751b78060dd8bcf1a3ed4d4) |  |
+| 16 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/410bc476ed15e68ddbc1055b3d60dac0e471f3e5/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33a8668b85b7ea103626c71d17315d02f715c8cb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/410bc476ed15e68ddbc1055b3d60dac0e471f3e5..ddfd8429ae29ba33fc1354bdae98b8110cb15628) |
+| 14 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881112d33b91d74eea86dfc783a599aa2255bafd/secondary-legislation/pco-drafted/2010/314-fisheries-umupuia-beach-temporary-closure-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1825892c8779a30627326f9fdcbbf0f192afba26..ddfd8429ae29ba33fc1354bdae98b8110cb15628) |
 
 ## What this law changed (1)
 
-- 16 October 2010: [Fisheries (Umupuia Beach Temporary Closure) Notice 2008](../../../secondary-legislation/pco-drafted/2008/363-fisheries-umupuia-beach-temporary-closure-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03c346977613a436a25cdacf96cc3fac8ec77fc0))
+- 16 October 2010: [Fisheries (Umupuia Beach Temporary Closure) Notice 2008](../../../secondary-legislation/pco-drafted/2008/363-fisheries-umupuia-beach-temporary-closure-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdfbdc2a8381387e633e41af9fb5cfd02fa5607e))

@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f036151bfcc5c6987247f6e1ffbc85d603c52ef/22-parliamentary-annuities-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73ffab2d719ab28f11b6139804c258d6cdd55b37/22-parliamentary-annuities-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/22/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/22** · Ended on 2 March 2017. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2017 | [Parliamentary Annuities Determination 2017](../../../secondary-legislation/pco-drafted/2017/38-parliamentary-annuities-determination-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f036151bfcc5c6987247f6e1ffbc85d603c52ef/22-parliamentary-annuities-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dfe111876f513028c2fa0e3bb870f48ea6a140a4) |  |
-| 31 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7265ce9c4b3520ea3abac7dba737b2d7a4572835/22-parliamentary-annuities-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/06cb708c6b4a7164240319e199c60a2f604deccf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7265ce9c4b3520ea3abac7dba737b2d7a4572835..2f036151bfcc5c6987247f6e1ffbc85d603c52ef) |
-| 9 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc48e32d3716fd8faa20109009106bcd91dd2a99/secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa8d4893727090b348aa4698e145ffe10d8432af..2f036151bfcc5c6987247f6e1ffbc85d603c52ef) |
+| 2 March 2017 | [Parliamentary Annuities Determination 2017](../../../secondary-legislation/pco-drafted/2017/38-parliamentary-annuities-determination-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/73ffab2d719ab28f11b6139804c258d6cdd55b37/22-parliamentary-annuities-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6c2ce7f848d0b565af854a48661a26ec93ea8a5) |  |
+| 31 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6670f0ec78940cdd30747e1087af89bf88749ea8/22-parliamentary-annuities-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edcf6ac70d304e9c1d8c0beed30730712eb90a88) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6670f0ec78940cdd30747e1087af89bf88749ea8..73ffab2d719ab28f11b6139804c258d6cdd55b37) |
+| 9 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e4f9723fa975445794e7117a95b3009771d101a/secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c3d2365a6704404eb55055e6b078489520c53d8..73ffab2d719ab28f11b6139804c258d6cdd55b37) |
 
 ## What this law changed (1)
 
-- 18 February 2016: [Parliamentary Annuities Determination 2015](../../../secondary-legislation/pco-drafted/2015/143-parliamentary-annuities-determination-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1097bcb6159e8474d72ccd52880a388ab29a9bf0))
+- 18 February 2016: [Parliamentary Annuities Determination 2015](../../../secondary-legislation/pco-drafted/2015/143-parliamentary-annuities-determination-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/365f8486491d74fb59ea1db99592f825be27bfaf))

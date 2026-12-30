@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b8d662144d4933f5a547040a1cbf987b8f1a8b5/secondary-legislation/pco-drafted/2016/172-animal-welfare-amendment-act-no-2-2015-commencement-order-2016.md) | first version |  |
+| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5389952004cf1d4a08686a50ec4c99dcbc09be8/secondary-legislation/pco-drafted/2016/172-animal-welfare-amendment-act-no-2-2015-commencement-order-2016.md) | first version |  |

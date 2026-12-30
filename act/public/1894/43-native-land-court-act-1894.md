@@ -1,6 +1,6 @@
 # Native Land Court Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/204a310eb0ff3621c3436e55489eee7951f82f3a/43-native-land-court-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/43-native-land-court-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e41d4f8e888314642ad3fccb55e473080b9e1c1f/43-native-land-court-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/43-native-land-court-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/43/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cefab47d685961d1a9969deea26012d78d08535/act/public/1894/43-native-land-court-act-1894.md) | first version |  |
+| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3fccfc362a37d2946d845e5bbae0fc957131c58/act/public/1894/43-native-land-court-act-1894.md) | first version |  |

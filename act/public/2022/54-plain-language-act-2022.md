@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7f559f16335176f39b29c61ad07c90cf558ad89/act/public/2022/54-plain-language-act-2022.md) | first version |  |
+| 21 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56ac1731098040cac9bc0f45152cd756017622b8/act/public/2022/54-plain-language-act-2022.md) | first version |  |

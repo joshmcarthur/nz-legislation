@@ -1,6 +1,6 @@
 # Public Reserves and Domains Amendment Act 1912
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3f731da64499e224bb3fbcb8266c008d62c1c493/39-public-reserves-and-domains-amendment-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/39-public-reserves-and-domains-amendment-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b351e4a579f58a98de941a3b94927c3c92817a3/39-public-reserves-and-domains-amendment-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/39-public-reserves-and-domains-amendment-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/39/en/latest/) · [All legislation](../../../README.md)
 
 **1912 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0265ecfb9fc609c5136064fd724ea40e268c018e/act/public/1912/39-public-reserves-and-domains-amendment-act-1912.md) | first version |  |
+| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36a3af79b28208869bccc7b3696011b6ef538317/act/public/1912/39-public-reserves-and-domains-amendment-act-1912.md) | first version |  |

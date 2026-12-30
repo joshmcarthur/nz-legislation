@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2015dce89b479e6c241a7f0d21d36adc273efce/secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md) | first version |  |
+| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/740dfd0980c9b13bc00f0cc19035f8f62bed34b5/secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfd1968895686a533acb28d6be101b5773ed4738))
+- 1 March 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09d468aaeb62c14918a274dc1fca899dad4c83cd))

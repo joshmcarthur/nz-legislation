@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6877653994967c0dbb267af25f73707be4fcbf/secondary-legislation/pco-drafted/2006/208-dog-control-amendment-act-2003-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c8c6a3d66de01b3fbbf8dd04bbe5df896d195be/secondary-legislation/pco-drafted/2006/208-dog-control-amendment-act-2003-commencement-order-2006.md) | first version |  |

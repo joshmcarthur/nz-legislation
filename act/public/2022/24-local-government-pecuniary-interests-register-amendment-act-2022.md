@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ed85dc170a946cf2d8787013c028ea4414e81f1/act/public/2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md) | first version |  |
+| 20 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca58b5c8aa640630e882bde62b5e5836b4eecd7a/act/public/2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2022: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7450114c42498074ef02cb556336b8327b19322a))
+- 20 November 2022: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85f48e60519ad0a44539a3280424ca77ebf2ba4b))

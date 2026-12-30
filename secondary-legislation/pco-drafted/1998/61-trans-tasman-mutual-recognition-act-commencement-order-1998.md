@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f2a1e07e3557816d5a075266de2a4171a3d694e/secondary-legislation/pco-drafted/1998/61-trans-tasman-mutual-recognition-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98f2ad2d504b478cf0fe8789882c8a697781a512/secondary-legislation/pco-drafted/1998/61-trans-tasman-mutual-recognition-act-commencement-order-1998.md) | first version |  |

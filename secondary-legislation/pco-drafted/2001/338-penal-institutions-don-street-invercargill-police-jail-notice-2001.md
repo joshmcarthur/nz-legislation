@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbea405f1de1917fb55a6c6d1368e7b352fd9816/secondary-legislation/pco-drafted/2001/338-penal-institutions-don-street-invercargill-police-jail-notice-2001.md) | first version |  |
+| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a70bf9b477fde7d9714ded656ec764772a3fbe46/secondary-legislation/pco-drafted/2001/338-penal-institutions-don-street-invercargill-police-jail-notice-2001.md) | first version |  |

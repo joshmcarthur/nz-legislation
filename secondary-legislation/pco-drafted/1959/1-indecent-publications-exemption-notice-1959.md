@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 January 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3f8e05150c6cf6003e94778bfaaa006da75534c/secondary-legislation/pco-drafted/1959/1-indecent-publications-exemption-notice-1959.md) | first version |  |
+| 16 January 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2407db06e55ced14b0bdedaaa2a85aae702eabb/secondary-legislation/pco-drafted/1959/1-indecent-publications-exemption-notice-1959.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7adb02a2fd731893221ab8803eb94a3e0302d1ff/secondary-legislation/pco-drafted/2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1638eb63b2d5d034dc1ca70771dd6a01d9d4b091/secondary-legislation/pco-drafted/2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md) | first version |  |

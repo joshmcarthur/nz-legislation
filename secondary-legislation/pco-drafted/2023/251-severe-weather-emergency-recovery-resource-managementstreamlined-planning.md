@@ -1,6 +1,6 @@
 # Severe Weather Emergency Recovery (Resource Management—Streamlined Planning Process) Order 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/970d7cdea629f5d9b7b4d21c394d452d787dd82e/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/251/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1876dd6351e2a9e110007a9e3817507281d8ab22/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/251/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/251** · Ended on 21 September 2026. Not on `main` · Ministry for the Environment
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/970d7cdea629f5d9b7b4d21c394d452d787dd82e/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67247e83a5afe0082e514ce540f57960e167bfdd) |  |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee4cddff9b192eb615f5fdeef4473c04f63d3562/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/462b35625d2b6df8b9f3bc214e3dd984d6a292bc..970d7cdea629f5d9b7b4d21c394d452d787dd82e) |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1876dd6351e2a9e110007a9e3817507281d8ab22/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00f216f6c1cca903f4b68ad5a54f348fae3bf0e6) |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64b0762e96b1f0ff59c39262d3b9bad7d66a1c93/secondary-legislation/pco-drafted/2023/251-severe-weather-emergency-recovery-resource-managementstreamlined-planning.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0e30634753e77aabae03df478ff40c92e15b790..1876dd6351e2a9e110007a9e3817507281d8ab22) |

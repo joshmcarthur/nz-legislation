@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/421968463eb8d1e3c8bd20d5001f87c8a0e88e38/secondary-legislation/pco-drafted/2026/191-civil-aviation-amendment-act-2023-commencement-order-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb357e9fafe0fc749f5dc7c60f2992eeb40e0495/secondary-legislation/pco-drafted/2026/191-civil-aviation-amendment-act-2023-commencement-order-2026.md) | first version |  |

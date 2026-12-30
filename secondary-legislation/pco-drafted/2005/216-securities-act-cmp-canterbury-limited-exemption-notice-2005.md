@@ -1,6 +1,6 @@
 # Securities Act (CMP Canterbury Limited) Exemption Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fdd96ef43e0070c4aef1e1d53f7fbb4d31f1dddd/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/216/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20c35f4749d346613442cd17ee28f47747f2346d/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/216/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/216** · Ended on 1 August 2010. Not on `main` · Securities Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdd96ef43e0070c4aef1e1d53f7fbb4d31f1dddd/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d66679ba48ecdc8a5a1fb45237c419d64632399) |  |
-| 29 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4934a585548bc1481cfb6a433eba121cee38d4/secondary-legislation/pco-drafted/2005/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e381effe0243ddc1b0540ec90e2a1ad72ae4063..fdd96ef43e0070c4aef1e1d53f7fbb4d31f1dddd) |
+| 1 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20c35f4749d346613442cd17ee28f47747f2346d/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0db7bd4479fa5556da868d4f2906983530d6a653) |  |
+| 29 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78d638fd4ab5b2874d86875006f29498a408887e/secondary-legislation/pco-drafted/2005/216-securities-act-cmp-canterbury-limited-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0362b4d8e9bf2c5c16a5ef845a95b0b89f59c27f..20c35f4749d346613442cd17ee28f47747f2346d) |

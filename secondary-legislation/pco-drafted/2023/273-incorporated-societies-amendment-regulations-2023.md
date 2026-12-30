@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3ae0152acdf1a65d5efa14ca443c3460d46a64c/secondary-legislation/pco-drafted/2023/273-incorporated-societies-amendment-regulations-2023.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2ce563e9f566084227d55f8fc81ef8e701ad20f/secondary-legislation/pco-drafted/2023/273-incorporated-societies-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 October 2023: [Incorporated Societies Regulations 2023](../../../secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd585c81012fa3dc72fda30a269f7a768c844c1a))
+- 5 October 2023: [Incorporated Societies Regulations 2023](../../../secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8309715aac7b39ec1839f14a24b737eafc4d99c))

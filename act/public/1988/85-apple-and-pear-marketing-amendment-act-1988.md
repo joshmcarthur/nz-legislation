@@ -1,6 +1,6 @@
 # Apple and Pear Marketing Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b1e1c6b030ccc199c49dfdec299b9e8456a5ddd/85-apple-and-pear-marketing-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/85-apple-and-pear-marketing-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/85/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1531ebf6a113a938fed150f592d662d27af39fee/85-apple-and-pear-marketing-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/85-apple-and-pear-marketing-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/85/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 85** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af61a79a3141960eb1a1053ef03f17c6f932bcff/act/public/1988/85-apple-and-pear-marketing-amendment-act-1988.md) | first version |  |
+| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0aa97cb049f41b41b437e138d346fa8b7840e928/act/public/1988/85-apple-and-pear-marketing-amendment-act-1988.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2c19328511ebc121f9283f2144fa41a65b0e059/act/public/2001/43-ministry-of-energy-abolition-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2c19328511ebc121f9283f2144fa41a65b0e059) |  |
-| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33a1fea76554790535661606e7ed567aa0e3a688/act/public/2001/43-ministry-of-energy-abolition-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edf20a850c751dd64f7b1a297784e37832c06a3f..961830f9e76d296e60fabc346e494666c2a03bfe) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8d5a00804e9281049d6d8c71f1294287db4a7a3/act/public/2001/43-ministry-of-energy-abolition-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8d5a00804e9281049d6d8c71f1294287db4a7a3) |  |
+| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3016cd4d5c9fd188c9f8a27b667cb55db35349c/act/public/2001/43-ministry-of-energy-abolition-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/038dffecd0abb38fc13e33d8ce0cd1da4af8204f..2cfdd5272268d6350b2f4c1f879fcdedda5646d4) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3a3c0db354807f52ba869093f8f2d5510b8fba2))
+- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46be2e8cdbbb129dcfc634258a47f17e8f4a2759))

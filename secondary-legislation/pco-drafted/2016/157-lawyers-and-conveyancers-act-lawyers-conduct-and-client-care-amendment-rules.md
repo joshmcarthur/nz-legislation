@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/909f9093d05f285aa0ebc2f34c1b4e1a7a034514/secondary-legislation/pco-drafted/2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md) | first version |  |
+| 26 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50f8ecd67277df3155cad128f8668385f58e1816/secondary-legislation/pco-drafted/2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2016: [Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008](../../../secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/967013c46b66f1d6c40dfa418c2c19c5c374b2d1))
+- 1 July 2016: [Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008](../../../secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ffa7f232194ad0739449a6cf8bc182990e938aa))

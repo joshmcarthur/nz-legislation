@@ -1,6 +1,6 @@
 # Pacific Cable Extension Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb21228258735f467b4837c39d8dec53c8e5d28c/33-pacific-cable-extension-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/33-pacific-cable-extension-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3bd22f166c32aab457832fb791d9434f1cc51113/33-pacific-cable-extension-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/33-pacific-cable-extension-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/33/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d954de7abdc65fff3ae8dafd03d175845c408ff/act/public/1902/33-pacific-cable-extension-act-1902.md) | first version |  |
+| 1 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a037e7bc0a9a68ab42c4634a32216c541842819/act/public/1902/33-pacific-cable-extension-act-1902.md) | first version |  |

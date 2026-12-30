@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd5f5c0a0d4e3bbb9a0e747898c720fb8c8d5167/secondary-legislation/pco-drafted/2023/90-financial-market-infrastructures-act-2021-commencement-order-2023.md) | first version |  |
+| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/575f5671fb4e012862abfd8766dd769e9d7674a0/secondary-legislation/pco-drafted/2023/90-financial-market-infrastructures-act-2021-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2024: [Financial Market Infrastructures Act 2021](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0874a35e0f1d1dda03896cae6a73e578b5dd724))
+- 1 March 2024: [Financial Market Infrastructures Act 2021](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8a7c5e082858770e70837af4b05e3a0577baf7b))

@@ -1,6 +1,6 @@
 # Appropriation (2024/25 Confirmation and Validation) Act 2026
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7dd97c1f87a21d3d8f5bc31a80145ba4cb6d0cce/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0da57d96539bc9180bfcf26faa072f3855ce8012/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/13/en/latest/) · [All legislation](../../../README.md)
 
 **2026 No 13** · Ended on 12 September 2026. Not on `main` · The Treasury
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2026 | [Appropriation (2026/27 Estimates) Act 2026](../../../act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dd97c1f87a21d3d8f5bc31a80145ba4cb6d0cce/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e43cfaf6eb2c144663c8e7cca485558dc89049f9) |  |
-| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a155d207cf752038394a95623f30182cd6585303/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a155d207cf752038394a95623f30182cd6585303) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4667d3e6086acab1da301237944969c7446b9fa2..7dd97c1f87a21d3d8f5bc31a80145ba4cb6d0cce) |
-| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afe5f7198bf539fa0e43a4626e53ad4a82a7a956/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/66a92eb444286916c8b90fdd4956f3fab3bc4ef6..7dd97c1f87a21d3d8f5bc31a80145ba4cb6d0cce) |
+| 12 September 2026 | [Appropriation (2026/27 Estimates) Act 2026](../../../act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0da57d96539bc9180bfcf26faa072f3855ce8012/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c843ea0de5d3c1f633b7a893fe48838e1850ac3) |  |
+| 28 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/320e35152bf907f65d4d5b59907df7ae5d29c6e2/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/320e35152bf907f65d4d5b59907df7ae5d29c6e2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eeed2429a96118a39207716bdff6362f87dc7112..0da57d96539bc9180bfcf26faa072f3855ce8012) |
+| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8477a2089244676733e35164810e6aadbd763001/act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbeab7e4d2b793093535f05dae2b696dd77bb6fc..0da57d96539bc9180bfcf26faa072f3855ce8012) |
 
 ## What this law changed (1)
 
-- 29 April 2026: [Public Finance (Transfers Between Outputs) Order 2025](../../../secondary-legislation/pco-drafted/2025/138-public-finance-transfers-between-outputs-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8047dda1f526c11ead462df1163703533e7eb97a))
+- 29 April 2026: [Public Finance (Transfers Between Outputs) Order 2025](../../../secondary-legislation/pco-drafted/2025/138-public-finance-transfers-between-outputs-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5686dc07f4c9cc75aba140b90aff013cd30c7ad))

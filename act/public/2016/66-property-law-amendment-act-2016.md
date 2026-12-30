@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/561d7f7b202120baf778699e41f3206b2992a06a/act/public/2016/66-property-law-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9034f1c27da54b91407a10284c13721ac188293/act/public/2016/66-property-law-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 March 2017: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c50e66cd2ea134c529a456248cbb38e8c7f0cd8))
-- 1 March 2017: [Energy Resources Levy Act 1976](../../../act/public/1976/71-energy-resources-levy-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b298947c734ab1db839331a7cf449df2bc58376))
-- 1 March 2017: [Contractual Mistakes Act 1977](../../../act/public/1977/54-contractual-mistakes-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/494fab60338b368c2d8bc7b1b9c83a1fb140d3b5))
-- 1 March 2017: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59805ee4b3a3936945d396979c08dd3d80f5c2b0))
+- 1 March 2017: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/776502575395b0644195a2cdc8b37e60b000b9a3))
+- 1 March 2017: [Energy Resources Levy Act 1976](../../../act/public/1976/71-energy-resources-levy-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/026a12c93aff5eae2ffef378afaa5408944cd97b))
+- 1 March 2017: [Contractual Mistakes Act 1977](../../../act/public/1977/54-contractual-mistakes-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/088807cb616961a87f117362b9ceb456a42e26bf))
+- 1 March 2017: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c8d9759d940b50d59cf295935cdaae83456b069))

@@ -1,6 +1,6 @@
 # Wanganui Hospital Board Empowering Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/74e697bb1aabfdb902e337fae4e3cbb1a0cef249/5-wanganui-hospital-board-empowering-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/5-wanganui-hospital-board-empowering-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e28d68a59ad20e120a13d30052d76de96d2674fd/5-wanganui-hospital-board-empowering-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/5-wanganui-hospital-board-empowering-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/5/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb297e339cc9bfad1d8525bb0a7eb1126d8eab1/act/local/1893/5-wanganui-hospital-board-empowering-act-1893.md) | first version |  |
+| 2 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bcb6d51eeac5208e09b74e3304ed8213fd17d68/act/local/1893/5-wanganui-hospital-board-empowering-act-1893.md) | first version |  |

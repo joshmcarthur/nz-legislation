@@ -1,6 +1,6 @@
 # English Acts Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abe249c03ecc452bf3f9e68f9af90a63b19c5880/6-english-acts-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/6-english-acts-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5db9ea7b88c8341008b2c48d4f4c101e50a3f267/6-english-acts-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/6-english-acts-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/6/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71f620a255f88987e05c7f56371d713861ec857b/act/public/1856/6-english-acts-act-1856.md) | first version |  |
+| 7 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8152d93837b2e1236683fdfcfd9417c54ae21109/act/public/1856/6-english-acts-act-1856.md) | first version |  |

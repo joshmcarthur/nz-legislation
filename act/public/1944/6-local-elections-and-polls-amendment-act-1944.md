@@ -1,6 +1,6 @@
 # Local Elections and Polls Amendment Act 1944
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/260918ffb8ef400f1475f77edcc73d7cd5572d88/6-local-elections-and-polls-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/6-local-elections-and-polls-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5615a71820ca70c09d21bcbc8569cda186fd8301/6-local-elections-and-polls-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/6-local-elections-and-polls-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/6/en/latest/) · [All legislation](../../../README.md)
 
 **1944 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30e29f75d8061be5e2d7fca2c829c684f52d1b98/act/public/1944/6-local-elections-and-polls-amendment-act-1944.md) | first version |  |
+| 4 April 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85166b6d4842ea5bb84afa1f96c97d997da06574/act/public/1944/6-local-elections-and-polls-amendment-act-1944.md) | first version |  |

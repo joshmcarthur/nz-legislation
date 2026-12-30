@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7997c6450a843eb6e792a437b3b7df992b41e036/secondary-legislation/pco-drafted/2023/154-overseas-investment-amendment-regulations-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47afd6f51bba780191c865678743462d7ce1b58b/secondary-legislation/pco-drafted/2023/154-overseas-investment-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d657d3dee91f0977fc477b4d20248e6ede89a30))
+- 27 July 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/795d2353f730e52ccb9400fa546831911a4e6b10))

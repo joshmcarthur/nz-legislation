@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72ee10d2c658bc741ec3e7e98228122db3616c14/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72ee10d2c658bc741ec3e7e98228122db3616c14) |  |
-| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dedb5f30de8ee6f9d3548ee4bbeb3fbfda537ca/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d2ceb95f4851d9bad84b04096a99e364cb532374..a1452c5f6e84864b88a4b7f76fd14f9ea4067816) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/228ef5a6fbccaa2f11b9f2697be1eff663a80451/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/228ef5a6fbccaa2f11b9f2697be1eff663a80451) |  |
+| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/022d52a21f147e8edb4751864c9a6676814173d3/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f70e08426c3dbfb01253257f45eaa92b1d677076..ac54afba5e74639f00ca426235bb50da3fc75821) |

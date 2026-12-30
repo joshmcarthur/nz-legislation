@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0a1b8a365149678eb40f00229cc7076092e8f30/secondary-legislation/pco-drafted/2021/272-exclusive-economic-zone-and-continental-shelf-environmental.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6303acafdbbd326af622bae370c0cc2987389b7c/secondary-legislation/pco-drafted/2021/272-exclusive-economic-zone-and-continental-shelf-environmental.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2021: [Exclusive Economic Zone and Continental Shelf (Fees and Charges) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/284-exclusive-economic-zone-and-continental-shelf-fees-and-charges-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aff378d262056d9c7404c96052cfa36067a7bc2))
+- 28 October 2021: [Exclusive Economic Zone and Continental Shelf (Fees and Charges) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/284-exclusive-economic-zone-and-continental-shelf-fees-and-charges-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a862b848de1b8613d5c8cd64f2099ab76c1b42f1))

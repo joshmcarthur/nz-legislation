@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5aad1a5801f4c324da1f9d0998fc8bfea5b08b2/act/local/1878/36-mount-cook-reserve-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5aad1a5801f4c324da1f9d0998fc8bfea5b08b2) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6ef552eb2c5d24c287ff5c41009f0daefb8b671/act/local/1878/36-mount-cook-reserve-sale-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/523c82a2bfb2afed5b71b21742bf31029b70427b..34b0cbbaf4f5a800fb05356cdba57b102fdfdce1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a4e4be8ac61f0492f8a824b4031896bde856887/act/local/1878/36-mount-cook-reserve-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a4e4be8ac61f0492f8a824b4031896bde856887) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6b022058a610ef55f1f936e91cfef3c4257c4cb/act/local/1878/36-mount-cook-reserve-sale-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aedfbd88e7b06bc83ec8590f18926351af3a43be..a04a8ed63dbfe229b427bb23237b9a45f23cd3fe) |

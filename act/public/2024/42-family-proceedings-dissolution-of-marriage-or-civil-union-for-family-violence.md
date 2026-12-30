@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2950ce85fcbc771e424470e86985ffcf28b06d52/act/public/2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md) | first version |  |
+| 17 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb42b060ea9a1f86f6c6f11d1dffd33f0f1676ee/act/public/2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 October 2025: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e50774e817bab7ece2cb07b1a1147fd01ad4870))
+- 17 October 2025: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc6d82eb547504d99aed41c7381798c547451630))

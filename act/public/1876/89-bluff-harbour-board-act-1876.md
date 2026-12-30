@@ -1,6 +1,6 @@
 # Bluff Harbour Board Act 1876
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c056ef9cb4c063ab0b106023079bbb35d4fd27da/89-bluff-harbour-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/89-bluff-harbour-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7db7e78beba316532c5a7b2e9d1c2b3693a2dd72/89-bluff-harbour-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/89-bluff-harbour-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/89/en/latest/) · [All legislation](../../../README.md)
 
 **1876 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a28a5b770534fd46e8a34b0ee013b7d310721ce/act/public/1876/89-bluff-harbour-board-act-1876.md) | first version |  |
+| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75be41d29707aa7218406bb7f112cf5accd5293a/act/public/1876/89-bluff-harbour-board-act-1876.md) | first version |  |

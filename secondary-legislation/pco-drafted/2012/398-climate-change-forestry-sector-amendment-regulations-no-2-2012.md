@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8a4df747707f76c02fac08d299e48ae7e7f46c8/secondary-legislation/pco-drafted/2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/967e6b03e77deb47db53321243315658c3b91980/secondary-legislation/pco-drafted/2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2013: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81209c2f22d3cbc87f8880eb9c650f8faa6e4709))
+- 1 January 2013: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d912fcfd46bee35a26438689af5f1f43bb45b593))

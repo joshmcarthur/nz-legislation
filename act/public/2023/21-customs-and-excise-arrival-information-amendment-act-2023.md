@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43cd65f40480be8afa01ee3f07a1ca80e3fc3897/act/public/2023/21-customs-and-excise-arrival-information-amendment-act-2023.md) | first version |  |
+| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dd45ec002f0b3e3efbfafd96c2d8e7fe72e5589/act/public/2023/21-customs-and-excise-arrival-information-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 June 2023: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f00e1fd7d509af12d7f8183bbeb01a68894232c0))
+- 21 June 2023: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6069b0af8d656f8cbf90239ccca09f905656b9c5))

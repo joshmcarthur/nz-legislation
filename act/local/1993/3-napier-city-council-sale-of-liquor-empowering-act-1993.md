@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48780fcba74f284656268504a3949bf7d41f42dc/act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48780fcba74f284656268504a3949bf7d41f42dc) |  |
-| 30 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbde64944f3093177a72d3d311a735a52c7ab992/act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d42978bf128075ab854497677ca4b4efef1d13bd..79b56f7d106ea47166af91e8963997c710ffbfae) |
+| 31 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42d81bed3e7d52530552f4312e52868ad27a8785/act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42d81bed3e7d52530552f4312e52868ad27a8785) |  |
+| 30 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a1a3d6da0148ebb4914089772861f162208c29/act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50ca973beeb06291f795fa7b7974916d58dadc7f..8bfc63fb443e492cd0923238017a9c89f2ae1dbd) |

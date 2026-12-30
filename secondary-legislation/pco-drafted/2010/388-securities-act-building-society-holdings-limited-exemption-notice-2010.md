@@ -1,6 +1,6 @@
 # Securities Act (Building Society Holdings Limited) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e2d6ece93bb59fd00134eb7152221eda1ce17f7e/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/388/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00b2533b465f64b732b0c5a66f910924fa3fb6d5/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/388/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/388** · Ended on 1 January 2012. Not on `main` · Securities Commission
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d6ece93bb59fd00134eb7152221eda1ce17f7e/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3233e790eb85404a18760a6f4ba1f3af96c3c088) |  |
-| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c08887f59d6ab42ee48a1a1a3904b8d5c1cb803/secondary-legislation/pco-drafted/2010/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ec7c7c7154790f6de7cb9b070c64ae0d7562b36..e2d6ece93bb59fd00134eb7152221eda1ce17f7e) |
+| 1 January 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00b2533b465f64b732b0c5a66f910924fa3fb6d5/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e1a65d14c83ec1c20d154c2814b76fc9dca71c9) |  |
+| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c84a57040400f20d2ddccb8a29f51c7a930dff10/secondary-legislation/pco-drafted/2010/388-securities-act-building-society-holdings-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/630451d548b69f58845cc835e899730542318887..00b2533b465f64b732b0c5a66f910924fa3fb6d5) |

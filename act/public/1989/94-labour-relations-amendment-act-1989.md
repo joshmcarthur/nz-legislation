@@ -1,6 +1,6 @@
 # Labour Relations Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04d67ca8ae241a10dd47cfe80bacd448a4caf0f5/94-labour-relations-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/94-labour-relations-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6cee330d747d5f402ad420c6b2ea1b28fef4c841/94-labour-relations-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/94-labour-relations-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/94/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 94** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f91380f02c2e5c5eb0dab3216375b9169e51d4ce/act/public/1989/94-labour-relations-amendment-act-1989.md) | first version |  |
+| 25 October 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a5aabc151ccf98eb2de196b0d20069342ada471/act/public/1989/94-labour-relations-amendment-act-1989.md) | first version |  |

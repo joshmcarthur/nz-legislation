@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93435592973c38f10f0a5d513bbbbb5d08ef67d0/secondary-legislation/pco-drafted/2002/131-international-crimes-and-international-criminal-court-act-commencement-order.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a9b9ceceedd09a12934012101eedbba88e0554e/secondary-legislation/pco-drafted/2002/131-international-crimes-and-international-criminal-court-act-commencement-order.md) | first version |  |

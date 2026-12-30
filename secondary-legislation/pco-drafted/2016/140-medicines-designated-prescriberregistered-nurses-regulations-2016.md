@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8124697fdee93b8370ead2afebefd64189848530/secondary-legislation/pco-drafted/2016/140-medicines-designated-prescriberregistered-nurses-regulations-2016.md) | first version |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7ef292c44fc618c37cca5d83a51ff64b12f2db6/secondary-legislation/pco-drafted/2016/140-medicines-designated-prescriberregistered-nurses-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2016: [Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17a686d66944241b0d9703c377bd3f911ef63d17))
+- 1 December 2016: [Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97c7518419aaa5f4132561d928f21d2d4d29b6ef))

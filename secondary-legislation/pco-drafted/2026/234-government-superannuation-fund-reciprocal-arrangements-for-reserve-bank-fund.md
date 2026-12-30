@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a937335b172c232d552114afd938b16aaaffa65/secondary-legislation/pco-drafted/2026/234-government-superannuation-fund-reciprocal-arrangements-for-reserve-bank-fund.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99b85f58e664ad9a73c0e935e9a166a122b7eba7/secondary-legislation/pco-drafted/2026/234-government-superannuation-fund-reciprocal-arrangements-for-reserve-bank-fund.md) | first version |  |

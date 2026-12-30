@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc0c6310149138e4fa97519de5dcab3465a67eb6/secondary-legislation/pco-drafted/2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5d0a95546805f720a55c28f06fea06eedd6978e/secondary-legislation/pco-drafted/2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 August 2024: [Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3c9494dccc61b3ad3c20e68d3945507ffdd1c9b))
+- 29 August 2024: [Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62a5c1cfab9ef2ae293976ce0b2ebe2f7b2ff6ff))

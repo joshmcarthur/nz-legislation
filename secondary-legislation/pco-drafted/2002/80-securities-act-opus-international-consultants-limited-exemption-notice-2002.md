@@ -1,6 +1,6 @@
 # Securities Act (Opus International Consultants Limited) Exemption Notice 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c09724a7a684804dcc120e9eab580e94359d664/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bdb5ff2540c7013dbf9a188490398944685556c/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/80/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/80** · Ended on 1 April 2009. Not on `main` · Securities Commission
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c09724a7a684804dcc120e9eab580e94359d664/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22cda74a26c617f02921063327be7346cad22bd8) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09bca6b59a2ed27e7581977e9831070bf2e3df4e/secondary-legislation/pco-drafted/2002/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/833756d3efc2cd81ebfa55c1a5ee92fe55c20892..3c09724a7a684804dcc120e9eab580e94359d664) |
+| 1 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bdb5ff2540c7013dbf9a188490398944685556c/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cc25ee723c732768e85089a3ba67dc0fd27d1063) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dd966fcfafbe4e76571870016a6fb49268bf385/secondary-legislation/pco-drafted/2002/80-securities-act-opus-international-consultants-limited-exemption-notice-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a37df4489a718e436fa35d588e55b94ff565b0a2..4bdb5ff2540c7013dbf9a188490398944685556c) |
 
 ## What this law changed (1)
 
-- 1 April 2009: [Securities Act (Opus International Consultants Limited) Exemption Amendment Notice 2004](../../../secondary-legislation/pco-drafted/2004/78-securities-act-opus-international-consultants-limited-exemption-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7cc3e7bf18e146fa904080a97ade7dda8cef2556))
+- 1 April 2009: [Securities Act (Opus International Consultants Limited) Exemption Amendment Notice 2004](../../../secondary-legislation/pco-drafted/2004/78-securities-act-opus-international-consultants-limited-exemption-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1b8b1c042662e6305c651e34c02f26d4d389a9c))

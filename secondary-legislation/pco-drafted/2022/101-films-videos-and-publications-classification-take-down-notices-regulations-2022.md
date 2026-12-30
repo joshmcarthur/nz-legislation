@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/392d78e86f60193bad79818cb03563f00496b4e4/secondary-legislation/pco-drafted/2022/101-films-videos-and-publications-classification-take-down-notices-regulations-2022.md) | first version |  |
+| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/095a3c680eb447020d7ab24e4f643a8206de5662/secondary-legislation/pco-drafted/2022/101-films-videos-and-publications-classification-take-down-notices-regulations-2022.md) | first version |  |

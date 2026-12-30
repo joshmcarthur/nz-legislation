@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md)<br>Wellington City Trading Departments' Reserve and Renewal Funds Amendment Act 1950 | [text](https://github.com/joshmcarthur/nz-legislation/blob/51042f4498e42de048319781e03ee6a95a34e5ac/act/local/1938/10-wellington-city-empowering-and-amendment-act-1938.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51042f4498e42de048319781e03ee6a95a34e5ac) |  |
-| 14 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/febd1c95a183b3536f2317b32c4236f6f0c323f2/act/local/1938/10-wellington-city-empowering-and-amendment-act-1938.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61d1b161b5076905080eefdd62cbb8f4534267f3..2782bedf9cf4818dff7debe0a9f868332e327637) |
+| 3 September 2007 | [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md)<br>Wellington City Trading Departments' Reserve and Renewal Funds Amendment Act 1950 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a132963e3274a4b33218a14666fb97dfa786482/act/local/1938/10-wellington-city-empowering-and-amendment-act-1938.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a132963e3274a4b33218a14666fb97dfa786482) |  |
+| 14 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90c4eb2f6b87c11fe83460e36ad3c7cd2d62aa2e/act/local/1938/10-wellington-city-empowering-and-amendment-act-1938.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/501001a40fb30802b4952e0a892f9c340e016a53..98cd1da301e6260fab23d8f9daafaf94d4a4ddfb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70f1a52dd9470466361fa8ac772f9ead698e4137))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fa12c0cee6eb28759f278a87a842de9174d3c6f))

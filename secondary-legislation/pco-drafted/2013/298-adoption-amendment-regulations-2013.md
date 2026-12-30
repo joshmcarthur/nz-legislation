@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c8b091b3afc942ff3426036704d28d941604c4d/secondary-legislation/pco-drafted/2013/298-adoption-amendment-regulations-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d04584f41338cd99cad8d626db3d029945947a1d/secondary-legislation/pco-drafted/2013/298-adoption-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 August 2013: [Adoption Regulations 1959](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ff0cbd415f5e66bc4dc169b43a7cd2968acf524))
+- 19 August 2013: [Adoption Regulations 1959](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df86aba8ffa13725af015383c0e9ea5326632e72))

@@ -1,6 +1,6 @@
 # Criminal Justice Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5407227f152c59bccf4cc1e8087212a2583e5665/68-criminal-justice-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/68-criminal-justice-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5facb3d11e079fc69fa565b36270a7e716774345/68-criminal-justice-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/68-criminal-justice-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/68/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 68** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b36bd5c3c54611d89df7b6ee1d51d87143a6287e/act/public/1955/68-criminal-justice-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82faf00611fb8d46ff81fc16ab3bb41ca938fc79/act/public/1955/68-criminal-justice-amendment-act-1955.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08790070bd9ed04997c4a4704349aa0f6ababfbc/secondary-legislation/pco-drafted/2025/233-hauraki-gulf-tikapa-moana-marine-protection-ring-net-fishing-regulations-2025.md) | first version |  |
+| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dad5722534e291e1aa3bedea0233c9b27efa3a42/secondary-legislation/pco-drafted/2025/233-hauraki-gulf-tikapa-moana-marine-protection-ring-net-fishing-regulations-2025.md) | first version |  |

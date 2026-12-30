@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9a37d07e1233849544eb411b351f3c77c3ee7a/act/provincial/1875/10-reserve-no-168-ordinance-1875-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b13e228b4d9ef7e8c845022532614fbbe3d2a7f8/act/provincial/1875/10-reserve-no-168-ordinance-1875-c.md) | first version |  |

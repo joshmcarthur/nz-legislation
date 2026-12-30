@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bdeee7822a86f196a77ded66df5e6168c9b684d/act/public/2003/24-minimum-wage-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bdeee7822a86f196a77ded66df5e6168c9b684d) |  |
-| 16 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d6ea9a54f3eea0df4f47f930a46959b133e74c4/act/public/2003/24-minimum-wage-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/087f4b19f2a76c9da35bfab98f1ca3c1979f92ba..78017cde37513c0296051c6d181609f352daa6d1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15d283d3abdbf8715e65afb5461f2118c04a2b78/act/public/2003/24-minimum-wage-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15d283d3abdbf8715e65afb5461f2118c04a2b78) |  |
+| 16 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d77a2aacff5affbce25723b16f5cc8e04f21ca9/act/public/2003/24-minimum-wage-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c6aec91a2ae96eef45cd1eb8339538fd2fb481c..dd99d1a000f314da8d386ae45227ff8885c09cd3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a6bc828e1a7fab78d5ae79eea3383ba10bb772))
+- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f13ca888fc2abdc8fc266ce2cf5eee951072ec7))

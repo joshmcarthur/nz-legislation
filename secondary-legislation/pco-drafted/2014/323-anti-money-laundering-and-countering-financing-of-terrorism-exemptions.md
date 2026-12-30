@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac4ac737937e887a4391d818f8dde9f24de6afbb/secondary-legislation/pco-drafted/2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc2c95bf23c9cab9981826377fdd9833030508d7/secondary-legislation/pco-drafted/2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2014: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07a60da5398e2056ed186c2cec80233d9603cae9))
+- 1 December 2014: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f50e8c9ea1ea40d5c1ed4db1ed10a34a79598d65))

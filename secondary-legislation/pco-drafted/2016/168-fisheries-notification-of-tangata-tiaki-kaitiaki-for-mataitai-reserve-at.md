@@ -1,6 +1,6 @@
 # Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mātaitai Reserve at Kaihoka Point and Anatori) Notice 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd49427b9e266658994e1a0d0c2820dc4445a6c1/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/168/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54d3f4e26ab3cab16028b7f10edd1667debd3bbd/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/168/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/168** · Ended on 22 July 2021. Not on `main` · Ministry for Primary Industries
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd49427b9e266658994e1a0d0c2820dc4445a6c1/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00ea8aa9308c2855bf5efe21959af5a886f6c701) |  |
-| 18 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/704397004279901ff94984bbab632b21208cc82c/secondary-legislation/pco-drafted/2016/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57d0f6795993fd54606c821723d72ec21551a71b..bd49427b9e266658994e1a0d0c2820dc4445a6c1) |
+| 22 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54d3f4e26ab3cab16028b7f10edd1667debd3bbd/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/caf7ab8388c406f4268869b35e8cf9e217c0c1f6) |  |
+| 18 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f5b639721e394993539cfb1f0a30100054705e0/secondary-legislation/pco-drafted/2016/168-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db4ac092a1b85b4cd8062bd7efa6db4cf0f582d3..54d3f4e26ab3cab16028b7f10edd1667debd3bbd) |

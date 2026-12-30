@@ -1,6 +1,6 @@
 # Dunedin Corporation Borrowing Powers Extension and Debentures Act 1875
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e27aa3f486a66da6b1523713b3a0d660be88e8cf/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df5b901557d242d156af23619241f11ec231f163/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/58/en/latest/) · [All legislation](../../../README.md)
 
 **1875 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd8a53213c6bebde4223985917b967f04f48fa6f/act/public/1875/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) | first version |  |
+| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d28e707b23388386f10b5f6f9b28168b4e0a6ac/act/public/1875/58-dunedin-corporation-borrowing-powers-extension-and-debentures-act-1875.md) | first version |  |

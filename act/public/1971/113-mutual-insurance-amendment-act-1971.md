@@ -1,6 +1,6 @@
 # Mutual Insurance Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72f9820d2367499436ba7d0259492cf6e7707d51/113-mutual-insurance-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/113-mutual-insurance-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/113/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/777c937896242fdc81ca8a2a67f7d5c9dc567590/113-mutual-insurance-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/113-mutual-insurance-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/113/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 113** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20c8d0f66f6463388ff9c27f726a1531ee55d8bb/act/public/1971/113-mutual-insurance-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dc39974b4bd912e71c3d6bde03f2e0dfb94fe83/act/public/1971/113-mutual-insurance-amendment-act-1971.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mutual Insurance Act 1955](../../../act/public/1955/23-mutual-insurance-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16823ccbebdac31241dd7df414da90f84ebcb102))
+- 3 September 2007: [Mutual Insurance Act 1955](../../../act/public/1955/23-mutual-insurance-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/326c090a802ab55abc9356a9e09fbf604f6380f2))

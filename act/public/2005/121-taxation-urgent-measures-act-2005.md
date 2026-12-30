@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d40aeee8df7970ce75885302db241aadce397ec0/act/public/2005/121-taxation-urgent-measures-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d40aeee8df7970ce75885302db241aadce397ec0) |  |
-| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/688674f20999a723b859372003273ff115f936f3/act/public/2005/121-taxation-urgent-measures-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a81662a76e278645db7b87c6ed41c2c2b1e437f..2a6c212c42e244cb39387ba62ddd65b532818c30) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13cc8cf01fabdbfcb3fddf71806e11697199e56e/act/public/2005/121-taxation-urgent-measures-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13cc8cf01fabdbfcb3fddf71806e11697199e56e) |  |
+| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c2f9243460ff57ebc038dd5a98cb777645c7ca6/act/public/2005/121-taxation-urgent-measures-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ddb61d4fcc6d173793fb8aaae95447fcb2605e2..76ee5740c1b8473d22c232b2429f3d1b711b85e4) |
 
 ## What this law changed (2)
 
-- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02ddca5dfc86bcd960fba73d1c1f48299063e0fa))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f73f342b6a5d86e5c0977b4960466f7b6c269733))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

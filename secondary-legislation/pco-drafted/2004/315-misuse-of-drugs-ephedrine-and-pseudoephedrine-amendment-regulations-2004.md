@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebec76d995c9dbaf04535400a45f29703bf847d1/secondary-legislation/pco-drafted/2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8bb9e47447e383a9815826bf6587d3d110cbbd8/secondary-legislation/pco-drafted/2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md) | first version |  |

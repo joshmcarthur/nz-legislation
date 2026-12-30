@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37928bca3233aeb0094a305028eabaf6267aac71/act/public/2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md) | first version |  |
+| 30 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/170015b609d5af00a06a9c64f5ea83448586a963/act/public/2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36ff6f44617926e7034103158b9bd4da7ecbf79b))
-- 1 July 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aad22fee96d6fbdc4bae1443adf998ecbf874349))
-- 8 December 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ccddfc81334cce11096e874aa03144ca5969bc4))
+- 1 July 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecd5094a10260d0ce0c2560913dbe886831da5c7))
+- 1 July 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f97608fe67cf6d72bde1527f9220baff4f2dbdf8))
+- 8 December 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c789c31d08f0ac47e4d91754424ba6bcfeea4f55))

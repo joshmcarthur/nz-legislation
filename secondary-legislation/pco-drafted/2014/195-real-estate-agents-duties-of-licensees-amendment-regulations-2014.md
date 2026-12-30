@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d40050eb5183990a6c3b32819a048f094b51679/secondary-legislation/pco-drafted/2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e5f02ca410bc2be82a12ebace81ff021c3149d9/secondary-legislation/pco-drafted/2014/195-real-estate-agents-duties-of-licensees-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 July 2014: [Real Estate Agents (Duties of Licensees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52f11d6bf1174f2d016c421ce0d416f4cc005f6f))
+- 31 July 2014: [Real Estate Agents (Duties of Licensees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/281-real-estate-agents-duties-of-licensees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c672d4b5f6afcbf529d63ac8077c30fcd837b5d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6633cc1098f4ac981f79a9ec6c9b2715d0128a21/secondary-legislation/pco-drafted/1958/72-boxing-and-wrestling-regulations-1958.md) | first version |  |
+| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca0f7ad247be4f58d8e4cc0901f613e647c70ec1/secondary-legislation/pco-drafted/1958/72-boxing-and-wrestling-regulations-1958.md) | first version |  |

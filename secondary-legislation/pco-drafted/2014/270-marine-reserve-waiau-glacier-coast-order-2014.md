@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bfa30a0129cd97cdb3b8216dfe2178dd06797ff/secondary-legislation/pco-drafted/2014/270-marine-reserve-waiau-glacier-coast-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54f48016e034f371ae6f17799b9b1bcc2a9c2c67/secondary-legislation/pco-drafted/2014/270-marine-reserve-waiau-glacier-coast-order-2014.md) | first version |  |

@@ -1,6 +1,6 @@
 # Dental Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cdfecc26e2f90ae3bfbb8a3e497b669ac83dec46/58-dental-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/58-dental-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f31a98d878454dd346d0a0b3798313c229434d4b/58-dental-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/58-dental-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/58/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2dd238a747e64f3de09b7921f2013d9f66cc292/act/public/1966/58-dental-amendment-act-1966.md) | first version |  |
+| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25b76f7de914d5ff1eef90498cca162c78508ebf/act/public/1966/58-dental-amendment-act-1966.md) | first version |  |

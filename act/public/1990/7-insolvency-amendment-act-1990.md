@@ -1,6 +1,6 @@
 # Insolvency Amendment Act 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b55069025e48ae1e68c9437d7e0bfe9b6b4c541/7-insolvency-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/7-insolvency-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7ee456e74a1018e56f146bcd49b2cbde8b295954/7-insolvency-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/7-insolvency-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/7/en/latest/) · [All legislation](../../../README.md)
 
 **1990 No 7** · Ended on 3 December 2007. Not on `main` · Department of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b55069025e48ae1e68c9437d7e0bfe9b6b4c541/7-insolvency-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/880cbaaca3a315ee2d3bc9f9664480b5ae3ca87d) |  |
-| 3 September 2007 | [Insolvency Amendment Act 1994](../../../act/public/1994/40-insolvency-amendment-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4097d72bbcedde3501c04fd3a7b55b497b072440/act/public/1990/7-insolvency-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4097d72bbcedde3501c04fd3a7b55b497b072440) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f6b7c49b6fed01622b496db045c91c85a88c02f..8b55069025e48ae1e68c9437d7e0bfe9b6b4c541) |
-| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8c85a9881abc46b393a9e2b38cd71dd7c2b62d8/act/public/1990/7-insolvency-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/706e9b27c918ed2230f5ea08ac1b95155bd7293c..8b55069025e48ae1e68c9437d7e0bfe9b6b4c541) |
+| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee456e74a1018e56f146bcd49b2cbde8b295954/7-insolvency-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3683133662363aff617f56d57ba670422c0e05f6) |  |
+| 3 September 2007 | [Insolvency Amendment Act 1994](../../../act/public/1994/40-insolvency-amendment-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bab1b44eff41c088d275b87516d07b2b1bd3cc6f/act/public/1990/7-insolvency-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bab1b44eff41c088d275b87516d07b2b1bd3cc6f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e506de528cd75bbf08d1b4d080eafb4aa5ef5969..7ee456e74a1018e56f146bcd49b2cbde8b295954) |
+| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e7755028ee8c647a8428424bb34bd55be78fdf7/act/public/1990/7-insolvency-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b2662d1fd3f601b50c85584d5cbeccec294bcb4d..7ee456e74a1018e56f146bcd49b2cbde8b295954) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c6c5fba31d69cf6cb347309288a6398d73b062))
+- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/585359aa452796db60c051356e50f7af97ab2cf7))

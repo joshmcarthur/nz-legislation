@@ -8,18 +8,18 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4afa00152ddcf21e91a564a50c8afdf2cd35bc9b/act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md) | first version |  |
+| 12 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/201059575aaad478a8ae2f8d1b7317bd79a733a6/act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (11)
 
-- 13 April 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4364d5719dcd799f13f2444664ce61e048850f15))
-- 13 April 2021: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b2bb97a3931584c9044b4f67217dcb150d3e315))
-- 13 April 2021: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f755cadf6b1ed4dae2f468dad92a14770be43b0))
-- 13 April 2021: [Urban Development Act 2020](../../../act/public/2020/42-urban-development-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aac4939c1472c9d027ddc66a08c0d8ccf5e1d289))
-- 13 April 2021: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5eae72a9b5d8f79d16549a2e62e8de0178cb12b2))
-- 13 April 2021: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8de4bb9bb3dc7dae8c87fe53527c67ad58648be5))
-- 1 July 2021: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a13cb0953db59d70f886f17a234d0d2344b45e8d))
-- 1 July 2021: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee9a693796b791e097d970c86db133392ba056b))
-- 1 July 2021: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a97dbf6683d23fa587b63bec6528f392e90993b))
-- 1 July 2021: [Urban Development Act 2020](../../../act/public/2020/42-urban-development-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3514dc2ef56b2c3f7a9d024f989695fcfba6cf29))
-- 1 July 2021: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbd81156dd8e2a77b1a406f20daa5b8b3a8d0d57))
+- 13 April 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf61d4af2d1835c36f0acbc845c76e913092ef2c))
+- 13 April 2021: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb574475866f58636484e62dee5a8688eb0173df))
+- 13 April 2021: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5e6787ce9d39d92c6a67e57877e72754370d6db))
+- 13 April 2021: [Urban Development Act 2020](../../../act/public/2020/42-urban-development-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2bfd800812623ce465ec1544329c5ad2bff9349))
+- 13 April 2021: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6e40f8b845430cea678888d3f6282e5e7bfa617))
+- 13 April 2021: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fe4e5a691edac9f9022f50e6a4c67a51871a477))
+- 1 July 2021: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f251f745cf5c3b2c05f93220af489d8e1291cc6d))
+- 1 July 2021: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d68e00196642358face54e0712ce16380e37afff))
+- 1 July 2021: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fcf183a88b539a47917ebd18044914534347920))
+- 1 July 2021: [Urban Development Act 2020](../../../act/public/2020/42-urban-development-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b3d2d5b659a149fb131faaeebb2e2d5ea89e57b))
+- 1 July 2021: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7800f959c99d8c3d70c71510cff17881f6a88a76))

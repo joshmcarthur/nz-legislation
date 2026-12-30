@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3d917f14f67540f5a8cf36a23d87003c3531813/secondary-legislation/pco-drafted/2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64e8401680e32acfaa884ae880180a7aac43b210/secondary-legislation/pco-drafted/2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2021: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/599c8f3e422c16e75064b9a28a2700b98652873f))
+- 11 June 2021: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5911b4eb2a169f37ba1731ea5c90c5442b26557))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/527ad01b109cd3ad7b2879bbf930863f672ae81f/act/public/2010/14-conservation-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/639f315875e803c51404ad232758d86be4762ea4/act/public/2010/14-conservation-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 April 2010: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72b8b8ab5d5bf3eb27b2bbaa267f95964184a9dd))
+- 20 April 2010: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/399a612269dfd51afb1548a82fe6ebdd03c43cbc))

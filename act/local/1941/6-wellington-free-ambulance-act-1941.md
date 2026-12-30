@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d517262be3a1c087e3a07fc7cf47ca8c18f33e35/act/local/1941/6-wellington-free-ambulance-act-1941.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d517262be3a1c087e3a07fc7cf47ca8c18f33e35) |  |
-| 13 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e435f76f317badb900add474c17e512c3ecbd652/act/local/1941/6-wellington-free-ambulance-act-1941.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/057d708b60795f30b7e5e6e8b2072f90a1c6fd66..38b5b202f0f921a8f00d01d5ad53d1229d99caba) |
+| 14 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e52e87667a07268454e72b3730b93b1690d26622/act/local/1941/6-wellington-free-ambulance-act-1941.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e52e87667a07268454e72b3730b93b1690d26622) |  |
+| 13 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de5c0697f66528a62f6253940a3dfc90566b0eca/act/local/1941/6-wellington-free-ambulance-act-1941.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14e9002cee07e1787342f0e9a7b79532f4c2c332..86f9246119f3f5338ede45b6035050a8f90e5cf9) |

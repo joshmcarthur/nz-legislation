@@ -1,6 +1,6 @@
 # Railways Authorisation Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e198e2b1a32be72e678a351f48fec709d68fa9e5/68-railways-authorisation-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/68-railways-authorisation-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70a280fea614da0b3ee0a52554e1869a7da84d43/68-railways-authorisation-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/68-railways-authorisation-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/68/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 68** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21e93a50c479ded339a4e5be7fbf66915472004a/act/public/1907/68-railways-authorisation-act-1907.md) | first version |  |
+| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9798ed2f140f4537b94ede16a3e1a5f864d5444/act/public/1907/68-railways-authorisation-act-1907.md) | first version |  |

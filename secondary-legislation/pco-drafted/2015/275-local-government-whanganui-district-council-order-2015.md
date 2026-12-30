@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0a3c77eef57618849b7a92fa1c14f59b60343d3/secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/820a110a7effa3f1f0adc48474075369e11bcb78/secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2015: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e204fc3806d868156c3fd4ee9e06ba03a83b23b1))
+- 1 December 2015: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8b51a5017a39b8456e1794f9f7e4507243bab74))

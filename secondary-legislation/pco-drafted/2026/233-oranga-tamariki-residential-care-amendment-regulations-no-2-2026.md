@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0434fbad031ffe3ea09cbad1eed1f397f6b1e423/secondary-legislation/pco-drafted/2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cf37b6c1f5ecd409fe3f515476757622f7d685e/secondary-legislation/pco-drafted/2026/233-oranga-tamariki-residential-care-amendment-regulations-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2026: [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e964d41d861f7247f86753c76b5da57acfcdd42))
+- 24 October 2026: [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd980468fddfb05bd805e289d1113ccb3a803f77))

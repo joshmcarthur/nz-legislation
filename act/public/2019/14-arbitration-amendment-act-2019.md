@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af1c2afccbeff8a606e3b39fc021e1469091941c/act/public/2019/14-arbitration-amendment-act-2019.md) | first version |  |
+| 7 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e598daccbc04a2add04a5fb1d02455df8373471a/act/public/2019/14-arbitration-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 May 2019: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54a456b4bc870fb24097f9d3327ce7f313297d11))
+- 8 May 2019: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bca1054ee88ad321940dc69151b0b67829be319))

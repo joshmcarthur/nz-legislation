@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44d439562afd808c6b16651db81d2e58486f72ea/secondary-legislation/pco-drafted/2026/250-local-government-continuity-and-transfer-of-auckland-transport-assets-and.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e00521e3d0ce8e85883c60290fb62d23bd6cd86/secondary-legislation/pco-drafted/2026/250-local-government-continuity-and-transfer-of-auckland-transport-assets-and.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/450d9b1eb194bbaf6fb58838b7ed80a6ab011cc1/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/450d9b1eb194bbaf6fb58838b7ed80a6ab011cc1) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8b9f539c4f0b16a0672655c04def2881ffc5ae/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d48ad0bbe216b8a06531112b190b837f1903cc5..b2b1f460432ee6218f2a8af8878f0a928fecedc5) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8962d71e0a2e65178c109b1f5617457d0117ac96/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8962d71e0a2e65178c109b1f5617457d0117ac96) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/225250972661300e51509e29960bccc8e4ca1564/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76a5f864ad8a5f8ea1148f0c2660536224263d46..52ca1587f8cbd113abcd7b2f5f7cd9a03e239763) |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/045c1f4203bd49e354a1ba53fba865b86d52afcd))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd9854405f4e63cf681188932874aa53cdd27f43))

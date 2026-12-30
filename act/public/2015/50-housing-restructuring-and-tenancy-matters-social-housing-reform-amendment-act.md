@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63aa48b3223de8fde3b2f3c97ac18a7b15069b23/act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58e9dcec6980cfff2220140d52aebc542f36ed4f/act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |
 
 ## What this law changed (3)
 
-- 28 May 2015: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46065f63000693fd3125f623cddd246d05d53f8d))
-- 28 May 2015: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4559d982b64f73c185db83d22a1a0668813d980b))
-- 28 May 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cf85d2a1345bf3b80259e1f231a9b7722fd8ea8))
+- 28 May 2015: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b21fb46e28eede64aaa4ce337654ae30145fec6c))
+- 28 May 2015: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/945d4c1819a1b7ce1954d7edb0e7491410a0ec50))
+- 28 May 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50287fec6996990e8f958cdc8362b3ca7c8a7be1))

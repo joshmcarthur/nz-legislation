@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a0cc924f02b4e1400d80e6cec2894f5d3930bb8/act/public/2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md) | first version |  |
+| 30 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d86d6bfbe498de6734b5addd0e34a4d5c19303e/act/public/2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (3)
 
-- 30 May 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/758dfd48739ebf23da2fe1fa7ef54b80b2cc6394))
-- 30 May 2017: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/300e95f0455b378168927ff044df8704d3139ebe))
-- 30 May 2017: [Building Amendment Act 2012](../../../act/public/2012/23-building-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d670316d584766dcc7ae2b5774964c08e9a31ae1))
+- 30 May 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/409e9384953c882116676db7f403083725177f19))
+- 30 May 2017: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1b097b074a50757f624f554d43b52684f5a2b06))
+- 30 May 2017: [Building Amendment Act 2012](../../../act/public/2012/23-building-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d6a387fde78dcac53468f77410554cc90fa732))

@@ -154,15 +154,15 @@
 | [Accident Insurance (Insurer Returns) Regulations 1999](../secondary-legislation/pco-drafted/1999/163-accident-insurance-insurer-returns-regulations-1999.md) | SR 1999/163 | 1 | 2007-04-01 | yes |
 | [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Amendment Regulations (No 2) 1999](../secondary-legislation/pco-drafted/1999/352-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | SR 1999/352 | 1 | 2004-04-01 |  |
 | [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/192-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | SR 1999/192 | 1 | 2004-04-01 |  |
-| [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/387-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | SR 2001/387 | 1 | 2004-04-01 |  |
+| [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/387-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | SR 2001/387 | 2 | 2004-04-01 |  |
 | [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/186-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | SR 2002/186 | 1 | 2007-09-03 | yes |
 | [Accident Insurance (Insurer's Liability to Pay Cost of Treatment) Regulations 1999](../secondary-legislation/pco-drafted/1999/104-accident-insurance-insurers-liability-to-pay-cost-of-treatment-regulations-1999.md) | SR 1999/104 | 1 | 2007-09-03 |  |
-| [Accident Insurance (Interest on Crown Advances) Regulations 1999](../secondary-legislation/pco-drafted/1999/413-accident-insurance-interest-on-crown-advances-regulations-1999.md) | SR 1999/413 | 1 | 2002-04-01 |  |
+| [Accident Insurance (Interest on Crown Advances) Regulations 1999](../secondary-legislation/pco-drafted/1999/413-accident-insurance-interest-on-crown-advances-regulations-1999.md) | SR 1999/413 | 2 | 2002-04-01 |  |
 | [Accident Insurance (Interim Indexation) Regulations 1999](../secondary-legislation/pco-drafted/1999/355-accident-insurance-interim-indexation-regulations-1999.md) | SR 1999/355 | 2 | 2008-11-06 |  |
 | [Accident Insurance (Interim Indexation) Regulations 2000](../secondary-legislation/pco-drafted/2000/99-accident-insurance-interim-indexation-regulations-2000.md) | SR 2000/99 | 2 | 2008-11-06 |  |
 | [Accident Insurance (Interim Indexation) Regulations 2001](../secondary-legislation/pco-drafted/2001/93-accident-insurance-interim-indexation-regulations-2001.md) | SR 2001/93 | 2 | 2008-11-06 |  |
 | [Accident Insurance (Motor Spirits Duty) Order 2001](../secondary-legislation/pco-drafted/2001/54-accident-insurance-motor-spirits-duty-order-2001.md) | SR 2001/54 | 2 | 2008-11-06 |  |
-| [Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/354-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | SR 1999/354 | 1 | 2002-04-01 |  |
+| [Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/354-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | SR 1999/354 | 2 | 2002-04-01 |  |
 | [Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | SR 2010/425 | 1 | 2010-11-22 | yes |
 | [Accident Insurance (Payment for Public Health Acute Services) Regulations 2000](../secondary-legislation/pco-drafted/2000/115-accident-insurance-payment-for-public-health-acute-services-regulations-2000.md) | SR 2000/115 | 2 | 2008-11-06 |  |
 | [Accident Insurance (Payment for Public Health Acute Services) Regulations 2001](../secondary-legislation/pco-drafted/2001/92-accident-insurance-payment-for-public-health-acute-services-regulations-2001.md) | SR 2001/92 | 2 | 2008-11-06 |  |
@@ -211,7 +211,7 @@
 | [Acts Interpretation Amendment Act 1988](../act/public/1988/113-acts-interpretation-amendment-act-1988.md) | 1988 No 113 | 1 | 1988-07-28 |  |
 | [Acts Interpretation Amendment Act 1994](../act/public/1994/22-acts-interpretation-amendment-act-1994.md) | 1994 No 22 | 1 | 1994-07-01 |  |
 | [Acts Interpretation Amendment Act 1996](../act/public/1996/70-acts-interpretation-amendment-act-1996.md) | 1996 No 70 | 1 | 1996-07-26 |  |
-| [Acts Interpretation Amendment Act Commencement Order 1983](../secondary-legislation/pco-drafted/1983/228-acts-interpretation-amendment-act-commencement-order-1983.md) | SR 1983/228 | 1 | 1999-11-01 |  |
+| [Acts Interpretation Amendment Act Commencement Order 1983](../secondary-legislation/pco-drafted/1983/228-acts-interpretation-amendment-act-commencement-order-1983.md) | SR 1983/228 | 2 | 1999-11-01 |  |
 | [Additional Statutes of The New Zealand Order of Merit](../secondary-legislation/pco-drafted/2000/84-additional-statutes-of-the-new-zealand-order-of-merit.md) | SR 2000/84 | 1 | 2000-05-26 | yes |
 | [Additional Statutes of The New Zealand Order of Merit](../secondary-legislation/pco-drafted/2009/90-additional-statutes-of-the-new-zealand-order-of-merit.md) | SR 2009/90 | 1 | 2009-03-23 | yes |
 | [Adhesive Stamps Act 1939](../act/public/1939/10-adhesive-stamps-act-1939.md) | 1939 No 10 | 1 | 1939-09-22 |  |
@@ -1010,7 +1010,7 @@
 | [Appropriation (2003-04 Financial Review) Act 2005](../act/public/2005/29-appropriation-2003-04-financial-review-act-2005.md) | 2005 No 29 | 1 | 2005-04-04 |  |
 | [Appropriation (2003-04 Supplementary Estimates) Act 2004](../act/public/2004/53-appropriation-2003-04-supplementary-estimates-act-2004.md) | 2004 No 53 | 1 | 2004-06-25 |  |
 | [Appropriation (2004-05 Financial Review) Act 2006](../act/public/2006/15-appropriation-2004-05-financial-review-act-2006.md) | 2006 No 15 | 1 | 2006-04-09 |  |
-| [Appropriation (2004/05 Estimates) Act 2004](../act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) | 2004 No 73 | 1 | 2007-08-17 |  |
+| [Appropriation (2004/05 Estimates) Act 2004](../act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) | 2004 No 73 | 2 | 2007-08-17 |  |
 | [Appropriation (2004/05 Supplementary Estimates) Act 2005](../act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) | 2005 No 75 | 3 | 2008-08-13 |  |
 | [Appropriation (2005-06 Estimates) Act 2005](../act/public/2005/85-appropriation-2005-06-estimates-act-2005.md) | 2005 No 85 | 1 | 2005-08-09 |  |
 | [Appropriation (2005-06 Supplementary Estimates) Act 2006](../act/public/2006/21-appropriation-2005-06-supplementary-estimates-act-2006.md) | 2006 No 21 | 1 | 2006-06-22 |  |
@@ -1263,8 +1263,8 @@
 | [Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011](../act/public/2011/67-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2011.md) | 2011 No 67 | 1 | 2011-09-12 | yes |
 | [Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2013](../act/public/2013/107-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2013.md) | 2013 No 107 | 1 | 2013-12-04 | yes |
 | [Arbitration (Foreign Agreements and Awards) Act 1982](../act/public/1982/21-arbitration-foreign-agreements-and-awards-act-1982.md) | 1982 No 21 | 1 | 1982-10-07 |  |
-| [Arbitration (Foreign Agreements and Awards) Order 1983](../secondary-legislation/pco-drafted/1983/43-arbitration-foreign-agreements-and-awards-order-1983.md) | SR 1983/43 | 1 | 1997-07-01 |  |
-| [Arbitration (Foreign Awards) Order 1977](../secondary-legislation/pco-drafted/1977/331-arbitration-foreign-awards-order-1977.md) | SR 1977/331 | 1 | 1997-07-01 |  |
+| [Arbitration (Foreign Agreements and Awards) Order 1983](../secondary-legislation/pco-drafted/1983/43-arbitration-foreign-agreements-and-awards-order-1983.md) | SR 1983/43 | 2 | 1997-07-01 |  |
+| [Arbitration (Foreign Awards) Order 1977](../secondary-legislation/pco-drafted/1977/331-arbitration-foreign-awards-order-1977.md) | SR 1977/331 | 2 | 1997-07-01 |  |
 | [Arbitration (International Investment Disputes) Act 1979](../act/public/1979/39-arbitration-international-investment-disputes-act-1979.md) | 1979 No 39 | 2 | 2000-11-15 | yes |
 | [Arbitration (International Investment Disputes) Amendment Act 2000](../act/public/2000/52-arbitration-international-investment-disputes-amendment-act-2000.md) | 2000 No 52 | 2 | 2007-09-03 | yes |
 | [Arbitration Act 1890](../act/public/1890/10-arbitration-act-1890.md) | 1890 No 10 | 1 | 1890-09-01 |  |

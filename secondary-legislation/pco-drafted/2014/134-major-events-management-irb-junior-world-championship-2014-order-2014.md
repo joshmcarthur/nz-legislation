@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc9d2e388ebd992ec988a060cde5b7e53304e29c/secondary-legislation/pco-drafted/2014/134-major-events-management-irb-junior-world-championship-2014-order-2014.md) | first version |  |
+| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/835413afbe6d3de1d7a5d5b30efe81cfbc20bfb6/secondary-legislation/pco-drafted/2014/134-major-events-management-irb-junior-world-championship-2014-order-2014.md) | first version |  |

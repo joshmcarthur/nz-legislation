@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e48fb2831a6a1022da1fbc2c18cf71f4c78920a/secondary-legislation/pco-drafted/2003/286-securities-markets-nzax-conduct-rules-approval-order-2003.md) | first version |  |
+| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4623e7e38b9f84bc09ff7345492e902c0df4f25/secondary-legislation/pco-drafted/2003/286-securities-markets-nzax-conduct-rules-approval-order-2003.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/191185f23181cac6ff6344649d1a9f98e4f1a81d/secondary-legislation/pco-drafted/2026/119-residential-tenancies-fees-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c9e9e4ed884caca203db0bf9304fda4b1db2103/secondary-legislation/pco-drafted/2026/119-residential-tenancies-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Residential Tenancies (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8342aa1e67bda7f8308bd4f26688fb50688cca74))
+- 1 July 2026: [Residential Tenancies (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c211c5d72ed402f36145bd06f79ece5520c3ccba))

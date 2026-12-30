@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/238d951ae14a7d5f6bdb90f81bab6a80b526d4ea/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/238d951ae14a7d5f6bdb90f81bab6a80b526d4ea) |  |
-| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a676719e1e7d55b6908fc59356d55db68392c5cd/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40cab680b97111930b8055e076e0aac4ead8c4c4..b7f06dcb9af7f43f86d3987b58c3c8f80fa5e278) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5181a8308f674b0023eb7da27618f8f1dd50a4c2/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5181a8308f674b0023eb7da27618f8f1dd50a4c2) |  |
+| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1968d2abafe20be07ad330d9e0aa7cad67fd47b/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92332ae059da73be0269a00d5aa535b22c161517..f7b7f997dca1c0852a68f77753faeec11b25329a) |
 
 ## What this law changed (1)
 
-- 1 April 2025: [Commodity Levies (Fresh Tomatoes) Order 2019](../../../secondary-legislation/pco-drafted/2019/42-commodity-levies-fresh-tomatoes-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3d5ae89df17f0e6636ae27762393c2e3ff86e7c))
+- 1 April 2025: [Commodity Levies (Fresh Tomatoes) Order 2019](../../../secondary-legislation/pco-drafted/2019/42-commodity-levies-fresh-tomatoes-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07f056ce458e987e98a573e0ba0e309277a4652e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ec2d0f13fb13f8d1d4391424b886c773549719b/secondary-legislation/pco-drafted/2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73377cc6fedb031f111a29382d4903aaf8a08d6e/secondary-legislation/pco-drafted/2026/315-local-government-local-authority-reporting-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2026: [Local Government (Local Authority Reporting) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd7045cb30bb70f1baaaaa042210eeea50bcc13e))
+- 1 November 2026: [Local Government (Local Authority Reporting) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7317e43d17759cd183b5919a6ed55bae1a87c90))

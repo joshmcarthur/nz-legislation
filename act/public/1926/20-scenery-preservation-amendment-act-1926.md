@@ -1,6 +1,6 @@
 # Scenery Preservation Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9cc9deb7aee229738ea05cc9c0c3234ecb737f5/20-scenery-preservation-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/20-scenery-preservation-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/353039948b6cc12c9316685bbf6ef6c41c4c278c/20-scenery-preservation-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/20-scenery-preservation-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/20/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94c36c9030c48fb03a99b0473855742ee9fe079/act/public/1926/20-scenery-preservation-amendment-act-1926.md) | first version |  |
+| 23 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0933f7a611df760408dd594a83abc4292366a2f/act/public/1926/20-scenery-preservation-amendment-act-1926.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2017 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5164e915b53a7a4ba8d1338c4c41979d7e7ce1cb/act/private/1989/1-pgg-trust-limited-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5164e915b53a7a4ba8d1338c4c41979d7e7ce1cb) |  |
-| 29 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2db794ea1e8e941f702ffcf2a7a5b7f14fe81ed/act/private/1989/1-pgg-trust-limited-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d2db794ea1e8e941f702ffcf2a7a5b7f14fe81ed) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28473f22537c24b237dee449710fa3dfa9ae6d27..75db816c5670de792c37545dae95c0d23a9babf0) |
-| 28 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6531f798569dd8690e2509fa2910190b9706179/act/private/1989/1-pgg-trust-limited-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53d187c53a6b9e1e7668ca9a1e77dcbb40744897..75db816c5670de792c37545dae95c0d23a9babf0) |
+| 1 March 2017 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/57436815530c9ba05f0f84617cebf982a7f19e60/act/private/1989/1-pgg-trust-limited-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57436815530c9ba05f0f84617cebf982a7f19e60) |  |
+| 29 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04de4cc5fe05d09bc205c683b83c16ccf728f0b4/act/private/1989/1-pgg-trust-limited-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04de4cc5fe05d09bc205c683b83c16ccf728f0b4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8913855b440d1c70644cc01590cbca9e582b0430..9f893f2d512914f78b395d96b42b3342dea5bc0c) |
+| 28 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d29e84bab85be0661eda09bbc3b6f68957474ed7/act/private/1989/1-pgg-trust-limited-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a036b97fdcd76c9e28a5ff2740778c02911d910..9f893f2d512914f78b395d96b42b3342dea5bc0c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb920490493832bf4fb7d7f6f2f49ff61adc03b4))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2069296a9eb13dc158d80695e5f9f75340b70802))

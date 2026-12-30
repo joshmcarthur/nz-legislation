@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a506d798ffb40e55161e80faae0cb0d793fa34f/secondary-legislation/pco-drafted/2003/248-penal-institutions-bell-street-wanganui-police-jail-notice-2003.md) | first version |  |
+| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4447a40f84c53b73861a53b28931ee03ff6708ca/secondary-legislation/pco-drafted/2003/248-penal-institutions-bell-street-wanganui-police-jail-notice-2003.md) | first version |  |

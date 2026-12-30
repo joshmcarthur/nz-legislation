@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11b2caed2e4958beea547664e1c4e65d3ae8cf20/secondary-legislation/pco-drafted/2015/149-medicines-designated-prescriberdietitians-regulations-2015.md) | first version |  |
+| 22 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef4f5b8057ad439119e86679bd2bc02af7612a4/secondary-legislation/pco-drafted/2015/149-medicines-designated-prescriberdietitians-regulations-2015.md) | first version |  |

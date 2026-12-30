@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ce7a69c1912ac47ab6a023bcee280ed63c68a7/act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md) | first version |  |
+| 29 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca22f0cab62b830d94696f99735de765e82efeb0/act/public/2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md) | first version |  |
 
 ## What this law changed (4)
 
-- 2 March 2026: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/188500916739281cc74cd15d461e7d591ca81eea))
-- 2 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdb955a068d88be882422e2eec95f4bf1ab70ad4))
-- 2 March 2026: [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91e58a0a7881f1076c60f20bc524f38a8cf4180e))
-- 2 March 2026: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37e223a5416441e007c2038c40a2619a37c66b94))
+- 2 March 2026: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdd14648deb2d74752b3b2ee7912ad58a6bafa78))
+- 2 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/492b82f9d52b3af79b3d45daeb5b1746c72cf205))
+- 2 March 2026: [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53f5e902902c992d3bb5075b160708830407c29d))
+- 2 March 2026: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80fbdd4bffb8b8e374808db97637d53061069216))

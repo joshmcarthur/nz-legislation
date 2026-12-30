@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2140985b496eb91f3205eeda99cb1733f3625597/secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/720be7f70d6ee8321ec70674397f83404a149464/secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 June 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff2731e49c6a414bb1960efae0a4545b0b201cbf))
+- 12 June 2009: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ded08bcf5897b5a7b9138828221c8832d80d70e9))

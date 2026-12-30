@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f77e3ae25e9e50ef242d4b366720aa2bfb51d2eb/act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f77e3ae25e9e50ef242d4b366720aa2bfb51d2eb) |  |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35e5376a1d4783218ac4bc1554fe0025b7b0fe6c/act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7e3ca2c9f2011a0bbdf16f11593ab24aae853b9c..3b1912c25e90cc46cb021dcbe8297b1d31c7cbf1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a9e46d559bf476f815c706ec92eb7d4e2cf750e/act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a9e46d559bf476f815c706ec92eb7d4e2cf750e) |  |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/347f66b049658049a765a758aa17e4e0cc2702f2/act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ca32681a4024ef40fcd6debd01ef49cd3e46796..9b1cace1f0f152fa841105d6f57a8563e09493f3) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27be028c0c0c92b2190c08c9bbb28563cfcac8c))
-- 3 September 2007: [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../../../act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d498438c4cf9d92ef0c92e52d1f77e5337c7b2e8))
-- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0628f77c6d0273c94dcfe216b324c4664987559))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4ddfb42fb0bc845dacd22c83a7e082c1c4c1c22))
+- 3 September 2007: [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../../../act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eeeb801469a4accb675896e2606e04b52395182))
+- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f21db405dd2b868dab3d1333181fd7d67528d14))

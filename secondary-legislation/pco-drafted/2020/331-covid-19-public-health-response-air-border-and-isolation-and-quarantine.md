@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1107199a014cc9687c68963644d6ec597c56ab61/secondary-legislation/pco-drafted/2020/331-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) | first version |  |
+| 18 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f559faf21523ef576d072b332c69da280f46da7/secondary-legislation/pco-drafted/2020/331-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2020: [COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67fec3794c8243f03dc8e3deb223a368d70e0ff8))
+- 20 December 2020: [COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0729d7425f9e27c8e0e3f00e13d50ccb12c37923))

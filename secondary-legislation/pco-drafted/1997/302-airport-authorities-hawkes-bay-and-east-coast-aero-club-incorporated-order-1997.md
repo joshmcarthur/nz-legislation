@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/734c4619ada84ac6caa1290cf224780c5d9e4791/secondary-legislation/pco-drafted/1997/302-airport-authorities-hawkes-bay-and-east-coast-aero-club-incorporated-order-1997.md) | first version |  |
+| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15b43275559db5caa705517e73805c6880096eb1/secondary-legislation/pco-drafted/1997/302-airport-authorities-hawkes-bay-and-east-coast-aero-club-incorporated-order-1997.md) | first version |  |

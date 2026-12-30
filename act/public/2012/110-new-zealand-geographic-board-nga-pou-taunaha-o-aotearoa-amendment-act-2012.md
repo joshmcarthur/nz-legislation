@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9fd2adf3bbece8156b3406fa856d22fc4f6357d/act/public/2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1eefaeac588097a1c0f698b24ccca60b916903df/act/public/2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../../../act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c144daf2c3f82b435a6d9a039b2f53671d146a41))
+- 12 December 2012: [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../../../act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3bac4b452bb3aa82f67fea85b67cbc008165dfb))

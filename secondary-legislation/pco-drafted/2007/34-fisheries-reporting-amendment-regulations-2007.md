@@ -1,6 +1,6 @@
 # Fisheries (Reporting) Amendment Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce615eb633313ec3b24a48b4234cd8d02a174571/34-fisheries-reporting-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/339fd520bee0bf9fabf0e44214133fe5a40eedf6/34-fisheries-reporting-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/34/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/34** · Ended on 1 October 2017. Not on `main` · Ministry for Primary Industries
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2017 | [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce615eb633313ec3b24a48b4234cd8d02a174571/34-fisheries-reporting-amendment-regulations-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da8710664a54f38abb8aa8fc58bd1dd4bf98ec55) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67751e571dec182a48fc369f90486085ea238476/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d4e70057d0380c1e97e8fb328c9efaff97f5f587..ce615eb633313ec3b24a48b4234cd8d02a174571) |
+| 1 October 2017 | [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/339fd520bee0bf9fabf0e44214133fe5a40eedf6/34-fisheries-reporting-amendment-regulations-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c4b631c9a8e8b37f1c76fe68590d6ecfceea799) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8abf27d7569febe81d7d01b6b7e9f05ceb05743d/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fa2fecc7e1e9fc1d869b12fad570d69fab2d04c..339fd520bee0bf9fabf0e44214133fe5a40eedf6) |

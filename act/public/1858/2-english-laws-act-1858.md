@@ -1,6 +1,6 @@
 # English Laws Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7deff2b50697c43673607724c9d778880646f6e4/2-english-laws-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/2-english-laws-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f0b17985563d03fc3c37c2304e171e0b1872209e/2-english-laws-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/2-english-laws-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/2/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9df9417e15d9d2ca792a0912bebdd49dd978667f/act/public/1858/2-english-laws-act-1858.md) | first version |  |
+| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a1b4045c31f6a9f9f873b98653103adb4343e5d/act/public/1858/2-english-laws-act-1858.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7af1eb8cddfcbe1a9ad36afadf1ffa4d609857a/secondary-legislation/pco-drafted/1996/60-gas-operator-rockgas-limited-order-1996.md) | first version |  |
+| 5 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac064d43be68e3c4b7f9491a9fc1dc9c7da6efc6/secondary-legislation/pco-drafted/1996/60-gas-operator-rockgas-limited-order-1996.md) | first version |  |

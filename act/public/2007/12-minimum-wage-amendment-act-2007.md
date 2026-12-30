@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4b819f345e7db4b371b822f35b79800fc4e3881/act/public/2007/12-minimum-wage-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/046209bdcb900a81293c0c84e3c038bebedfeca1/act/public/2007/12-minimum-wage-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a6bc828e1a7fab78d5ae79eea3383ba10bb772))
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27034cc203fbb047b40092150b9e666cb30fcef6))
+- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f13ca888fc2abdc8fc266ce2cf5eee951072ec7))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0abc86a9b6e104d04dba131854bb560f806df63))

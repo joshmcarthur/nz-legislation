@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1ad65aa12e4d8d777c9af3ef0a288268b0281a/act/public/1995/4-adoption-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c1ad65aa12e4d8d777c9af3ef0a288268b0281a) |  |
-| 23 March 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc835d2a762a21b2541e26bf36bd9ed37b3a8c28/act/public/1995/4-adoption-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdf88954f8ec45e8632ad3fa27fd4ac63c47ff76..13c9bf876b9fb1b8cc2cba517c56d64ee2c2fbe0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86a97cbaf75c9b284c57ad2ed16ae6320eb68a47/act/public/1995/4-adoption-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86a97cbaf75c9b284c57ad2ed16ae6320eb68a47) |  |
+| 23 March 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1185638b5519590e92f3f9751c703ec5c5cf1983/act/public/1995/4-adoption-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7564581f73bf455753cf51e1a503a8c9a7ef1739..7038c215861f571b68ff5affd624250442b734ec) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d870268c8a302dfba859500cffdad0fedadc426f))
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41096d8c0126d2e76dd28648b62baf593861be58))

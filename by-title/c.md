@@ -1185,10 +1185,10 @@
 | [Coal-mines Amendment Act 1947](../act/public/1947/42-coal-mines-amendment-act-1947.md) | 1947 No 42 | 1 | 1947-11-25 |  |
 | [Coal-mines Amendment Act 1949](../act/public/1949/10-coal-mines-amendment-act-1949.md) | 1949 No 10 | 1 | 1949-09-30 |  |
 | [Codlin Moth Act 1884](../act/public/1884/44-codlin-moth-act-1884.md) | 1884 No 44 | 1 | 1884-11-08 |  |
-| [Coinage (Kakapo Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/208-coinage-kakapo-dollar-regulations-1986.md) | SR 1986/208 | 1 | 1990-02-01 |  |
-| [Coinage (National Parks Centennial Dollar) Regulations 1987](../secondary-legislation/pco-drafted/1987/256-coinage-national-parks-centennial-dollar-regulations-1987.md) | SR 1987/256 | 1 | 1990-02-01 |  |
-| [Coinage (Royal Visit Commemorative Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/22-coinage-royal-visit-commemorative-dollar-regulations-1986.md) | SR 1986/22 | 1 | 1990-02-01 |  |
-| [Coinage (Yellow-eyed Penguin Dollar) Regulations 1988](../secondary-legislation/pco-drafted/1988/219-coinage-yellow-eyed-penguin-dollar-regulations-1988.md) | SR 1988/219 | 1 | 1990-02-01 |  |
+| [Coinage (Kakapo Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/208-coinage-kakapo-dollar-regulations-1986.md) | SR 1986/208 | 2 | 1990-02-01 |  |
+| [Coinage (National Parks Centennial Dollar) Regulations 1987](../secondary-legislation/pco-drafted/1987/256-coinage-national-parks-centennial-dollar-regulations-1987.md) | SR 1987/256 | 2 | 1990-02-01 |  |
+| [Coinage (Royal Visit Commemorative Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/22-coinage-royal-visit-commemorative-dollar-regulations-1986.md) | SR 1986/22 | 2 | 1990-02-01 |  |
+| [Coinage (Yellow-eyed Penguin Dollar) Regulations 1988](../secondary-legislation/pco-drafted/1988/219-coinage-yellow-eyed-penguin-dollar-regulations-1988.md) | SR 1988/219 | 2 | 1990-02-01 |  |
 | [Coinage Act 1933](../act/public/1933/12-coinage-act-1933.md) | 1933 No 12 | 1 | 1933-11-27 |  |
 | [Coinage Offences Act 1867](../act/public/1867/2-coinage-offences-act-1867.md) | 1867 No 2 | 1 | 1867-09-04 |  |
 | [Coinage Proclamation 1939](../secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) | SR 1939/283 | 2 | 2011-05-12 |  |
@@ -1686,22 +1686,22 @@
 | [Companies Special Investigations Amendment Act 1959](../act/public/1959/88-companies-special-investigations-amendment-act-1959.md) | 1959 No 88 | 1 | 1959-10-22 |  |
 | [Companies Special Investigations Amendment Act 1963](../act/public/1963/34-companies-special-investigations-amendment-act-1963.md) | 1963 No 34 | 1 | 1963-10-18 |  |
 | [Companies Special Investigations Amendment Act 1980](../act/public/1980/89-companies-special-investigations-amendment-act-1980.md) | 1980 No 89 | 1 | 1981-01-21 |  |
-| [Companies Special Investigations Order (No 2) 1976](../secondary-legislation/pco-drafted/1976/91-companies-special-investigations-order-no-2-1976.md) | SR 1976/91 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/8-companies-special-investigations-order-no-2-1989.md) | SR 1989/8 | 1 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 2) 1976](../secondary-legislation/pco-drafted/1976/91-companies-special-investigations-order-no-2-1976.md) | SR 1976/91 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/8-companies-special-investigations-order-no-2-1989.md) | SR 1989/8 | 2 | 1989-03-22 |  |
 | [Companies Special Investigations Order (No 2) 1995](../secondary-legislation/pco-drafted/1995/189-companies-special-investigations-order-no-2-1995.md) | SR 1995/189 | 2 | 2025-10-28 |  |
-| [Companies Special Investigations Order (No 3) 1976](../secondary-legislation/pco-drafted/1976/114-companies-special-investigations-order-no-3-1976.md) | SR 1976/114 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order (No 3) 1988](../secondary-legislation/pco-drafted/1988/268-companies-special-investigations-order-no-3-1988.md) | SR 1988/268 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order (No 3) 1989](../secondary-legislation/pco-drafted/1989/49-companies-special-investigations-order-no-3-1989.md) | SR 1989/49 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order (No 4) 1989](../secondary-legislation/pco-drafted/1989/65-companies-special-investigations-order-no-4-1989.md) | SR 1989/65 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order (No 5) 1989](../secondary-legislation/pco-drafted/1989/66-companies-special-investigations-order-no-5-1989.md) | SR 1989/66 | 1 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 3) 1976](../secondary-legislation/pco-drafted/1976/114-companies-special-investigations-order-no-3-1976.md) | SR 1976/114 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 3) 1988](../secondary-legislation/pco-drafted/1988/268-companies-special-investigations-order-no-3-1988.md) | SR 1988/268 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 3) 1989](../secondary-legislation/pco-drafted/1989/49-companies-special-investigations-order-no-3-1989.md) | SR 1989/49 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 4) 1989](../secondary-legislation/pco-drafted/1989/65-companies-special-investigations-order-no-4-1989.md) | SR 1989/65 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order (No 5) 1989](../secondary-legislation/pco-drafted/1989/66-companies-special-investigations-order-no-5-1989.md) | SR 1989/66 | 2 | 1989-03-22 |  |
 | [Companies Special Investigations Order (No 6) 1989](../secondary-legislation/pco-drafted/1989/71-companies-special-investigations-order-no-6-1989.md) | SR 1989/71 | 2 | 2025-10-28 |  |
-| [Companies Special Investigations Order 1959](../secondary-legislation/pco-drafted/1959/182-companies-special-investigations-order-1959.md) | SR 1959/182 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1972](../secondary-legislation/pco-drafted/1972/111-companies-special-investigations-order-1972.md) | SR 1972/111 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1975](../secondary-legislation/pco-drafted/1975/288-companies-special-investigations-order-1975.md) | SR 1975/288 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1976](../secondary-legislation/pco-drafted/1976/81-companies-special-investigations-order-1976.md) | SR 1976/81 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1978](../secondary-legislation/pco-drafted/1978/253-companies-special-investigations-order-1978.md) | SR 1978/253 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1988](../secondary-legislation/pco-drafted/1988/1-companies-special-investigations-order-1988.md) | SR 1988/1 | 1 | 1989-03-22 |  |
-| [Companies Special Investigations Order 1989](../secondary-legislation/pco-drafted/1989/1-companies-special-investigations-order-1989.md) | SR 1989/1 | 1 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1959](../secondary-legislation/pco-drafted/1959/182-companies-special-investigations-order-1959.md) | SR 1959/182 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1972](../secondary-legislation/pco-drafted/1972/111-companies-special-investigations-order-1972.md) | SR 1972/111 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1975](../secondary-legislation/pco-drafted/1975/288-companies-special-investigations-order-1975.md) | SR 1975/288 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1976](../secondary-legislation/pco-drafted/1976/81-companies-special-investigations-order-1976.md) | SR 1976/81 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1978](../secondary-legislation/pco-drafted/1978/253-companies-special-investigations-order-1978.md) | SR 1978/253 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1988](../secondary-legislation/pco-drafted/1988/1-companies-special-investigations-order-1988.md) | SR 1988/1 | 2 | 1989-03-22 |  |
+| [Companies Special Investigations Order 1989](../secondary-legislation/pco-drafted/1989/1-companies-special-investigations-order-1989.md) | SR 1989/1 | 2 | 1989-03-22 |  |
 | [Companies Special Investigations Order 1995](../secondary-legislation/pco-drafted/1995/162-companies-special-investigations-order-1995.md) | SR 1995/162 | 2 | 2025-10-28 |  |
 | [Companies Special Investigations Order 2000](../secondary-legislation/pco-drafted/2000/90-companies-special-investigations-order-2000.md) | SR 2000/90 | 2 | 2025-10-28 |  |
 | [Companies Special Investigations Order 2004](../secondary-legislation/pco-drafted/2004/274-companies-special-investigations-order-2004.md) | SR 2004/274 | 2 | 2025-10-28 |  |
@@ -2030,15 +2030,15 @@
 | [Coromandal Tunnel Company Act 1872](../act/local/1872/1-coromandal-tunnel-company-act-1872.md) | 1872 No 1 | 1 | 1872-10-05 |  |
 | [Coromandel County Council Ambulance Levy Act 1962](../act/local/1962/1-coromandel-county-council-ambulance-levy-act-1962.md) | 1962 No 1 | 1 | 1962-08-07 |  |
 | [Coromandel County Council Ambulance Levy Act 1969](../act/local/1969/9-coromandel-county-council-ambulance-levy-act-1969.md) | 1969 No 9 | 1 | 1969-10-24 |  |
-| [Coromandel County Foreshore Licence Order 1973](../secondary-legislation/pco-drafted/1973/278-coromandel-county-foreshore-licence-order-1973.md) | SR 1973/278 | 1 | 1999-04-29 |  |
+| [Coromandel County Foreshore Licence Order 1973](../secondary-legislation/pco-drafted/1973/278-coromandel-county-foreshore-licence-order-1973.md) | SR 1973/278 | 2 | 1999-04-29 |  |
 | [Coromandel Harbour Board Dissolution Act 1900](../act/local/1900/14-coromandel-harbour-board-dissolution-act-1900.md) | 1900 No 14 | 1 | 1900-10-20 |  |
 | [Coroners (Access to Body of Dead Person) Amendment Act 2018](../act/public/2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md) | 2018 No 60 | 1 | 2018-12-20 | yes |
 | [Coroners (Coronial Cap) Amendment Act 2022](../act/public/2022/29-coroners-coronial-cap-amendment-act-2022.md) | 2022 No 29 | 1 | 2022-05-24 | yes |
 | [Coroners (Doctors Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/149-coroners-doctors-fees-amendment-regulations-2024.md) | SL 2024/149 | 1 | 2024-07-29 | yes |
 | [Coroners (Doctors Fees) Regulations 2022](../secondary-legislation/pco-drafted/2022/164-coroners-doctors-fees-regulations-2022.md) | SL 2022/164 | 2 | 2024-09-01 | yes |
 | [Coroners (Fees) Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/361-coroners-fees-amendment-regulations-1997.md) | SR 1997/361 | 1 | 2007-09-03 | yes |
-| [Coroners (Fees) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) | SR 1999/361 | 1 | 2007-07-01 |  |
-| [Coroners (Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) | SR 2007/165 | 1 | 2007-07-01 |  |
+| [Coroners (Fees) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) | SR 1999/361 | 2 | 2007-07-01 |  |
+| [Coroners (Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) | SR 2007/165 | 2 | 2007-07-01 |  |
 | [Coroners (Fees) Regulations 1992](../secondary-legislation/pco-drafted/1992/66-coroners-fees-regulations-1992.md) | SR 1992/66 | 1 | 2007-07-01 |  |
 | [Coroners (Forms) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/150-coroners-forms-amendment-regulations-2024.md) | SL 2024/150 | 1 | 2024-07-29 | yes |
 | [Coroners (Forms) Regulations 2008](../secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) | SR 2008/416 | 3 | 2024-09-01 | yes |
@@ -2079,8 +2079,8 @@
 | [Coroners Amendment Act 1970](../act/public/1970/57-coroners-amendment-act-1970.md) | 1970 No 57 | 1 | 1970-11-27 |  |
 | [Coroners Amendment Act 1976](../act/public/1976/85-coroners-amendment-act-1976.md) | 1976 No 85 | 1 | 1976-12-10 |  |
 | [Coroners Amendment Act 1996](../act/public/1996/117-coroners-amendment-act-1996.md) | 1996 No 117 | 1 | 1996-09-02 |  |
-| [Coroners Amendment Act 2003](../act/public/2003/67-coroners-amendment-act-2003.md) | 2003 No 67 | 1 | 2007-07-01 |  |
-| [Coroners Amendment Act 2004](../act/public/2004/40-coroners-amendment-act-2004.md) | 2004 No 40 | 1 | 2007-07-01 |  |
+| [Coroners Amendment Act 2003](../act/public/2003/67-coroners-amendment-act-2003.md) | 2003 No 67 | 2 | 2007-07-01 |  |
+| [Coroners Amendment Act 2004](../act/public/2004/40-coroners-amendment-act-2004.md) | 2004 No 40 | 2 | 2007-07-01 |  |
 | [Coroners Amendment Act 2010](../act/public/2010/56-coroners-amendment-act-2010.md) | 2010 No 56 | 1 | 2010-07-06 | yes |
 | [Coroners Amendment Act 2016](../act/public/2016/29-coroners-amendment-act-2016.md) | 2016 No 29 | 1 | 2016-06-21 | yes |
 | [Coroners Amendment Act 2023](../act/public/2023/8-coroners-amendment-act-2023.md) | 2023 No 8 | 1 | 2023-04-04 | yes |

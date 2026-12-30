@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1998 | [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md)<br>Selwyn Plantation Board Empowering Act 1992 | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad438f97941818f5288fc2708b9d3c0c1350f57d/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad438f97941818f5288fc2708b9d3c0c1350f57d) |  |
-| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2176acfb3ce27c2fa149014038a00853156a5f8/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e52b4ddade1e8a9073a145c7590be67dd9402b3..1fa721b145570c8bc68a57ccc6ffcef0b7481448) |
+| 8 October 1998 | [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md)<br>Selwyn Plantation Board Empowering Act 1992 | [text](https://github.com/joshmcarthur/nz-legislation/blob/530e80f285da98989d79926bf371509c665ce1c1/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/530e80f285da98989d79926bf371509c665ce1c1) |  |
+| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6b7907570b7c312a6be821a05655862c498e6b4/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83b272659013441769f80f4612522fcbec69d774..18b0553c0a373913a67e158809c23be9a8a9dc57) |
 
 ## What this law changed (1)
 
-- 24 May 1989: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e68c9ce098ade4f8a8d90e61e64f082f1b252b9))
+- 24 May 1989: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53fc8ccb9b327cfe772833e8dd9addd823a0e917))

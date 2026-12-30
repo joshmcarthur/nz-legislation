@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d532c0b9a647b2f57992f9668bc16a2722c450/secondary-legislation/pco-drafted/1993/234-the-new-zealand-suffrage-centennial-medal-1993.md) | first version |  |
+| 9 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a19530f6871aae9c9f02086be887b3c3eae5714b/secondary-legislation/pco-drafted/1993/234-the-new-zealand-suffrage-centennial-medal-1993.md) | first version |  |

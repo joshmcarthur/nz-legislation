@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/18c49ceb58eef844d7b319111853d5f3efdcf8e5/secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18c49ceb58eef844d7b319111853d5f3efdcf8e5) |  |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44a50cb211968e948c135e7f404acbe489e208ff/secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e88206d29c4e373563e34591804699ac110b4c65..b9deb14ae513031cfa98d7367b6bb101b847e258) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0bbf10ce13a8bfa0a8d85a91531124e0f75c052/secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0bbf10ce13a8bfa0a8d85a91531124e0f75c052) |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08272fc9272a1169857576a813517048e8a8edf5/secondary-legislation/pco-drafted/2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77005db6e2e702f2a22b36aeda258cdc89b48efd..984e4b1897a6fc7bd0c84bc4cbcffc43d1574429) |
 
 ## What this law changed (1)
 
-- 8 December 2026: [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020](../../../secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e3c49a795f7615fc1e5b134211766f1e9ac8546))
+- 8 December 2026: [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020](../../../secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05480665787eb1ee1db8ecc48ce58fa972165646))

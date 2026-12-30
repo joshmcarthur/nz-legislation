@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eefe1c5d936903fbba7d31e6eae07ada1d1979fd/secondary-legislation/pco-drafted/2020/30-judicial-officers-superannuation-amendment-determination-2020.md) | first version |  |
+| 3 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba24d38c202e686205d542dc5ddb9c6a6b64c717/secondary-legislation/pco-drafted/2020/30-judicial-officers-superannuation-amendment-determination-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 March 2020: [Judicial Officers Superannuation Determination 2019](../../../secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/462f4bd16766844966d3653ee3b328d704082e15))
+- 5 March 2020: [Judicial Officers Superannuation Determination 2019](../../../secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4ad0f2f6101909a631b2a72821ff1f92c759562))

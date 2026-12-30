@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6838334a1e7d09c3216e9cf880df46e7e4aa7bb3/secondary-legislation/pco-drafted/1967/198-lake-rotomahana-wildlife-refuge-order-1967.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61116503c98b27e446a00319d9360b74d43a4b7a/secondary-legislation/pco-drafted/1967/198-lake-rotomahana-wildlife-refuge-order-1967.md) | first version |  |

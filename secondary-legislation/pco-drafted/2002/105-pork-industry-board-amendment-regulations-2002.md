@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e570a9e3a9248131d9a9a586e854987102f2553b/secondary-legislation/pco-drafted/2002/105-pork-industry-board-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4814d5148ef32e9244a76adc8fd044b23ccbd0f8/secondary-legislation/pco-drafted/2002/105-pork-industry-board-amendment-regulations-2002.md) | first version |  |

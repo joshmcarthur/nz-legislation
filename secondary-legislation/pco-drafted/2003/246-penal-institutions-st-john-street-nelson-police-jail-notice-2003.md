@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04ded332b5514e5750aa7fc178749f79a73617a2/secondary-legislation/pco-drafted/2003/246-penal-institutions-st-john-street-nelson-police-jail-notice-2003.md) | first version |  |
+| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd88cbe9fa7ac62e3d51fdb5c52adbecdefd3bd2/secondary-legislation/pco-drafted/2003/246-penal-institutions-st-john-street-nelson-police-jail-notice-2003.md) | first version |  |

@@ -1,6 +1,6 @@
 # Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c133bd0e5a8ee4160fa421f4cf2e80577dff5e62/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/206/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb87a6b9a2b04163c86f05213af358368484bd36/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/206/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/206** · Ended on 1 July 2015. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2015 | [Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c133bd0e5a8ee4160fa421f4cf2e80577dff5e62/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc5b2a2b12607f568f5f93fb8c384e2381ab4d65) |  |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec0de1b31d4d6900eaeb4be7132f92669365e395/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8dbc32d50762dbdafaf5d766d6f14ccd3cc2570f..c133bd0e5a8ee4160fa421f4cf2e80577dff5e62) |
+| 1 July 2015 | [Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb87a6b9a2b04163c86f05213af358368484bd36/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/865cdea62caa2a7c600df0668e0b0ef3a22ac22d) |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58463c02651c277757841b17718e1db75b431ebf/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a2db00ec9580b59ec415d909f1acd3446c8dea48..bb87a6b9a2b04163c86f05213af358368484bd36) |
 
 ## What this law changed (1)
 
-- 1 September 2014: [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/454e99c74ec07168269f17c30f8b5f5cb75f1709))
+- 1 September 2014: [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f9a868887ad9666f4a09b590002c22b925f5ed4))

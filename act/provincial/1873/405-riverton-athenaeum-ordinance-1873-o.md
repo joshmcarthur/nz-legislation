@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3627c6ff90054d617009b46d04d3f740e26087db/act/provincial/1873/405-riverton-athenaeum-ordinance-1873-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/593f56495b6d1516844c9f8a836e54e1b16e5a2d/act/provincial/1873/405-riverton-athenaeum-ordinance-1873-o.md) | first version |  |

@@ -1,6 +1,6 @@
 # Wildlife Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/279dd77ee78b9346ffc54430a8d0042f7728dced/107-wildlife-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/107-wildlife-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/107/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96bd4d813eadff1ba89cd34aba811a09fbf1d0a4/107-wildlife-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/107-wildlife-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/107/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 107** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2efb3f4cb261513af9c342473413760e85730518/act/public/1981/107-wildlife-amendment-act-1981.md) | first version |  |
+| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf89be3d1c497c0e0b5c9d6a0aeec45c9aa479b/act/public/1981/107-wildlife-amendment-act-1981.md) | first version |  |

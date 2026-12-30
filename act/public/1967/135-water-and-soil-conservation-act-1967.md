@@ -1,6 +1,6 @@
 # Water and Soil Conservation Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4bdc2ea2fe48d4027247d8e0f5c1fce1369bf97/135-water-and-soil-conservation-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/135-water-and-soil-conservation-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/135/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b8152782c0b883117a72c90f5112eed2aaf73e18/135-water-and-soil-conservation-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/135-water-and-soil-conservation-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/135/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 135** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae36cef0df274d57d381f11c5ac044f1d06017ce/act/public/1967/135-water-and-soil-conservation-act-1967.md) | first version |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae039507b63f171392f175e6f37dd4041405aacd/act/public/1967/135-water-and-soil-conservation-act-1967.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bce6a610955806fc0eabecc8c96ded1157d2bc3f))
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a54f2af2ed0e28a7487b824c3a30432568fb2727))
+- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fac5546f22a752de4767cb3dea2ae83987833189))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d32ea1d8e11813093c90eca4a96fb5a81effc34d))

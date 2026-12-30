@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0d748ee6c7c7870afa52feda1e244a7964347a8/act/local/1907/6-waipukurau-county-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0d748ee6c7c7870afa52feda1e244a7964347a8) |  |
-| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15154493e1afc7c4959f6e73ebda17da3568b862/act/local/1907/6-waipukurau-county-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17c9b4d3e9f4813154bcfaa4564a66c562430fa0..7be4223f8da84a1aba8da59bf869a6628855623a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4467e45e0f72fb2b139b88998950324402075210/act/local/1907/6-waipukurau-county-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4467e45e0f72fb2b139b88998950324402075210) |  |
+| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20f8b6c6e7e487b25dd7c9cf910018b444f3df7c/act/local/1907/6-waipukurau-county-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/73ee5558d579b40016b2d131c118b36a4d46a941..9eb3b104dceca1625f909c3b4a444e376efbabad) |

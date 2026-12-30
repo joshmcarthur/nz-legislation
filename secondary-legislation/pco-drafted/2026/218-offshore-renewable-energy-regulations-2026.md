@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f5d0fb911968c7a6a6432e1144ad3f1897feae9/secondary-legislation/pco-drafted/2026/218-offshore-renewable-energy-regulations-2026.md) | first version |  |
+| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44694605d7fb05b1ca05347f4f28cdd654cc5b7a/secondary-legislation/pco-drafted/2026/218-offshore-renewable-energy-regulations-2026.md) | first version |  |

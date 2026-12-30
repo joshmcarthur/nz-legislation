@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/287dad0ad65a66c93ac081848dd675ab32fb9896/secondary-legislation/pco-drafted/2017/212-consumer-information-standards-water-efficiency-regulations-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f5c5c5853d763b4f250a9b7c409fb6efe7877f6/secondary-legislation/pco-drafted/2017/212-consumer-information-standards-water-efficiency-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2019: [Consumer Information Standards (Water Efficiency) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2bc0fc4888d7b512f61dd9fe0d00f945aa7228ae))
+- 1 October 2019: [Consumer Information Standards (Water Efficiency) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cf7ab6969cfcf0079f5ca5f15671cde5fc0d297))

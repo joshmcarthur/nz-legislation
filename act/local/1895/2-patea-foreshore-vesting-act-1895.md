@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/989262e6fbfab0fbe91c733d79239f3fcb39d2cf/act/local/1895/2-patea-foreshore-vesting-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/989262e6fbfab0fbe91c733d79239f3fcb39d2cf) |  |
-| 20 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7cdbae8cb815b92ea69d52a9cc78fa0e15a5f3e/act/local/1895/2-patea-foreshore-vesting-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51c747bf9de7566f089522a8992413fed7002e4c..2538e7f840c0a6c6a94b6b2702b3375761be4aa1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262025c569461774df87dcb8072cdee6e31fd67f/act/local/1895/2-patea-foreshore-vesting-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/262025c569461774df87dcb8072cdee6e31fd67f) |  |
+| 20 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73bee2b76ba87a2a90d3db425c0e78ca1675c7a3/act/local/1895/2-patea-foreshore-vesting-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1949aea3b71f8a51c178255c05f65f99575cffc9..9abdfe3ac68e63e3a8362ca153ca053292d7ed57) |

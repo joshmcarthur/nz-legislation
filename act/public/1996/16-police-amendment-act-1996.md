@@ -1,6 +1,6 @@
 # Police Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ea5cf3b9a0720755247e9a9370d643ad09e11914/16-police-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/16-police-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/16/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/031bed005292ce46555646ce955080f96a8ee705/16-police-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/16-police-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/16/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 16** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9f5595aa18d5fb3122b16d93d2ed4ece84c179/act/public/1996/16-police-amendment-act-1996.md) | first version |  |
+| 2 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d5afd01fc4e0a784f30f93f2077246a9a462aff/act/public/1996/16-police-amendment-act-1996.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55b5dc41cc454c7250b97976aa7896c4174a3eed))

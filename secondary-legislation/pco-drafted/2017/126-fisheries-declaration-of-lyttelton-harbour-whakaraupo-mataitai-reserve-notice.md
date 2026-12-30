@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7153bbbb5880a87f0348d8c264707260ccfd876a/secondary-legislation/pco-drafted/2017/126-fisheries-declaration-of-lyttelton-harbour-whakaraupo-mataitai-reserve-notice.md) | first version |  |
+| 19 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f117918d746b5f457a117f1dd7466c1e2007fc8/secondary-legislation/pco-drafted/2017/126-fisheries-declaration-of-lyttelton-harbour-whakaraupo-mataitai-reserve-notice.md) | first version |  |

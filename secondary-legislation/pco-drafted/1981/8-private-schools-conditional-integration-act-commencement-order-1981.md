@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a153e20f434d8851ab0eedab6dd7e9deeb0e42bb/secondary-legislation/pco-drafted/1981/8-private-schools-conditional-integration-act-commencement-order-1981.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/984b111c0dffcda083dafd29a08a43be38d5bca4/secondary-legislation/pco-drafted/1981/8-private-schools-conditional-integration-act-commencement-order-1981.md) | first version |  |

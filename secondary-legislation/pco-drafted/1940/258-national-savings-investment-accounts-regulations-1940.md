@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ea71698c19db509a39cfa3e5b0b584b76cf29e0/secondary-legislation/pco-drafted/1940/258-national-savings-investment-accounts-regulations-1940.md) | first version |  |
+| 10 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa78343c88fcebb171545c50a19ee443216aff3/secondary-legislation/pco-drafted/1940/258-national-savings-investment-accounts-regulations-1940.md) | first version |  |

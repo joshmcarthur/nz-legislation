@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dec84fbb22ce0f104be9cc6456fc5a861ecb25e/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1dec84fbb22ce0f104be9cc6456fc5a861ecb25e) |  |
-| 29 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4dfdde0ca347300fcaa7aa6463a0a27eb41aac/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04603c4f381a59e5aaeea680dd0c191a182f55bc..72adf744ec56893a30875e2f63d3f1d6804ea521) |
+| 1 March 2002 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7fa766bf7e9aed75c668375000192c8faec3501/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a7fa766bf7e9aed75c668375000192c8faec3501) |  |
+| 29 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19fe8bf8d3a10db9b6768bb5faaf4d2b16e86d5a/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e35e015469baaf143f4333d4dc9a3dede045ec05..c1657d0cf328a21825a50d7c1125cc5fdf06b5cb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb920490493832bf4fb7d7f6f2f49ff61adc03b4))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2069296a9eb13dc158d80695e5f9f75340b70802))

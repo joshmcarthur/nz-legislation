@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c33d0d90e392c9f850cd50557c5f6881b200060/secondary-legislation/pco-drafted/2023/166-racing-industry-negotiations-for-transfer-of-surplus-venue-regulations-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/517bc49eb04e06abda3545a69ab477cbd939df24/secondary-legislation/pco-drafted/2023/166-racing-industry-negotiations-for-transfer-of-surplus-venue-regulations-2023.md) | first version |  |

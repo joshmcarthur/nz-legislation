@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a9ed7c3cbb818b8fee2f59eb432c3b0543fcb8/act/private/1938/2-cornwall-park-trustees-rating-exemption-act-1938.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4a9ed7c3cbb818b8fee2f59eb432c3b0543fcb8) |  |
-| 16 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6812ae99bd61a0bbb931243645b8df7f281b7a7f/act/private/1938/2-cornwall-park-trustees-rating-exemption-act-1938.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b399e91a37201cac15bd1e2da8713e6dab29481..e26ddcc177bea970a04c247e6fd0f1365d39b522) |
+| 17 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f59a2371fdc81bc65aea0b134d219d7c68aa97c5/act/private/1938/2-cornwall-park-trustees-rating-exemption-act-1938.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f59a2371fdc81bc65aea0b134d219d7c68aa97c5) |  |
+| 16 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f896d460ddba2db0fd8d5071c54611c28f01fa4b/act/private/1938/2-cornwall-park-trustees-rating-exemption-act-1938.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/522ddc0a5782919bb67760654fe5f80d13419fe1..fd5979781629b0d406883ff1e474556dc2c239bb) |

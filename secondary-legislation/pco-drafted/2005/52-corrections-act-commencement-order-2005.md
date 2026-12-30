@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/681fca016b2ffed98d55fd3323cab13cabd65895/secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcc236298886496f201e66cce9185a69dcd9c73a/secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85a67f2b20eb5366e22b098aeede5d864b965260/secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b25665159b7ca793f75cc0acc5b1720bb5789e52/secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md) | first version |  |

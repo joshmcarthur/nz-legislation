@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62b3c18fe6ad6b719246de251a50d3ec19a58281/act/public/2005/54-geneva-conventions-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62b3c18fe6ad6b719246de251a50d3ec19a58281) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87a91de1058afff0f16dc6fa3a10c8ffbde873f6/act/public/2005/54-geneva-conventions-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26df992f94030e50d8d2716f38a04240631fcae3..d7736c0b81e640eceabbd2a22baeefef5904b13d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c797aaa38f2ddafe4fd090dfd4d6157f6b57b6b/act/public/2005/54-geneva-conventions-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c797aaa38f2ddafe4fd090dfd4d6157f6b57b6b) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cffb25a5b18e24f5a7263500a463aab9062b9e9/act/public/2005/54-geneva-conventions-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f92f725649613690159376b2140e94a22df5a8e9..08ef4c56cc645ab92e6e5bae5b1819519ce76ea8) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Geneva Conventions Act 1958](../../../act/public/1958/19-geneva-conventions-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93aa2133bbdcdf1a91c22a51284286457cc61504))
+- 10 September 2007: [Geneva Conventions Act 1958](../../../act/public/1958/19-geneva-conventions-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef6a4d2d7313c2e17c4477e3d6e083acdcc6142e))

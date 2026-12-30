@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f6f3928b2950bc6b1ded08fce602c2a505fc65a/secondary-legislation/pco-drafted/2025/59-commodity-levies-potatoes-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4f6f3928b2950bc6b1ded08fce602c2a505fc65a) |  |
-| 31 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0efd1a14b1e300cd53b2b2c849b008012222a4c8/secondary-legislation/pco-drafted/2025/59-commodity-levies-potatoes-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f85c8a97a4748f0afe25a25ba6d3cc740369506a..875682facd3f597cf140f725b94b9d870268ab47) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee73d7b6867561644a93f3db157031e8fa7d4e66/secondary-legislation/pco-drafted/2025/59-commodity-levies-potatoes-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee73d7b6867561644a93f3db157031e8fa7d4e66) |  |
+| 31 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b623449cfba2f13b3c727df6d5d753a2cc935f2/secondary-legislation/pco-drafted/2025/59-commodity-levies-potatoes-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f26e3f0117f4a3eacc217d24a957b82b055136c3..f1c671c305d3d53ae893b6aa4d86cbf32daa0677) |
 
 ## What this law changed (1)
 
-- 10 June 2025: [Commodity Levies (Potatoes) Order 2019](../../../secondary-legislation/pco-drafted/2019/87-commodity-levies-potatoes-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5674e48bb849a0d697b881d0dbd181236ec9b1de))
+- 10 June 2025: [Commodity Levies (Potatoes) Order 2019](../../../secondary-legislation/pco-drafted/2019/87-commodity-levies-potatoes-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be94f114f080c3b6fbf106b841fb69e02aa03858))

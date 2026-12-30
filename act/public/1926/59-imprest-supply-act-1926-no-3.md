@@ -1,6 +1,6 @@
 # Imprest Supply Act 1926 (No 3)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8089b3ce7a22e1f4348601b6b488adc528a8daf3/59-imprest-supply-act-1926-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/59-imprest-supply-act-1926-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/350ac4ba53c1107f631d0cf72f051a1a60a09d85/59-imprest-supply-act-1926-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/59-imprest-supply-act-1926-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/59/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b55c6fe9383787663d9e0e8583c68d00b8bcfd6/act/public/1926/59-imprest-supply-act-1926-no-3.md) | first version |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90c36fdd4e467bff54943d2359fe36d0bd111136/act/public/1926/59-imprest-supply-act-1926-no-3.md) | first version |  |

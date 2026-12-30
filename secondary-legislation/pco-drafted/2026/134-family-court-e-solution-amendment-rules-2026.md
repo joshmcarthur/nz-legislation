@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca8d35bc2724baa758a9457fe5ab3f7439f00e55/secondary-legislation/pco-drafted/2026/134-family-court-e-solution-amendment-rules-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8c0c1308ebe30596c49364dabfac79f49e62c9f/secondary-legislation/pco-drafted/2026/134-family-court-e-solution-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 August 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b32d864df55962431395972e860dcaf5a6076b3))
+- 3 August 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71a4e8f3e1094e5c217c6637828145e48cc906e2))

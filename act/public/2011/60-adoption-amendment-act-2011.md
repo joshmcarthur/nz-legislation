@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e1b3008960f97d8ad6e56bbc54ede0eae1edaa4/act/public/2011/60-adoption-amendment-act-2011.md) | first version |  |
+| 16 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ade240d6f6064645d0ea8361f11e4c2fa62eef9/act/public/2011/60-adoption-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (4)
 
-- 17 August 2011: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1403874c6309e8b489f4465f72b35687b5e1be11))
-- 17 August 2011: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cabb81bb8759312b99bf37f45201489d3f22fb7))
-- 17 August 2011: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0c8123b885b15b75d06c3bc08bd898681383fec))
-- 17 August 2011: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67e9e5b221f9a3a75c8d7b6a6d5c87d1b2e5c61f))
+- 17 August 2011: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/660655822b8d18e56db6ad0483ba4fa679c63721))
+- 17 August 2011: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72ffe5e3e22adf2e3a5f3c2e9ac4b7ad656e3dd5))
+- 17 August 2011: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a6e5e2e5b03afa6bc4104234984858251385fdb))
+- 17 August 2011: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6748979ded99ec0a8cf4c1c316f4567873dbf8d9))

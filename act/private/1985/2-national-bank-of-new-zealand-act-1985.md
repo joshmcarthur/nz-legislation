@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a5987a664283620b8a50063e803ee86b765a044/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a5987a664283620b8a50063e803ee86b765a044) |  |
-| 2 April 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b23f4a8677cbc2aaae86b0d909eb0195cb7bd40b/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b53dd844e1966a9f3f3920788770a2775d52573..750d9318c0a4aa9c368e7c4eff120da16ab21624) |
+| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/147d6156ba068ec28c4772498291de1b39668e18/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/147d6156ba068ec28c4772498291de1b39668e18) |  |
+| 2 April 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fb76bfc6715b8d3b21e12ad25e5abf9fe55fce8/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a70acddf1022c6b2a0ec1ae70a720a945881dc4f..a6f9aecc1eede86f7020de0aba62414e512418d1) |
 
 ## What this law changed (1)
 
-- 2 April 1985: [Finance Act 1955](../../../act/public/1955/8-finance-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/827ba4c90f4ec9e473ad45478f49544046b185af))
+- 2 April 1985: [Finance Act 1955](../../../act/public/1955/8-finance-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a09799c6ae32e645b050f346c621805a054fea9))

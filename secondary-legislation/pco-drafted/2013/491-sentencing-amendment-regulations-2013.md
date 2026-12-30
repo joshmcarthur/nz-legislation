@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56fc9e56a460b272b337e888c1e08f7397c7aebf/secondary-legislation/pco-drafted/2013/491-sentencing-amendment-regulations-2013.md) | first version |  |
+| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e56fb9b6da9159b6a1d1887344fb13a618af8f13/secondary-legislation/pco-drafted/2013/491-sentencing-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 January 2014: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af00c8d87766e794b824d02ac8fe5a07df0411ba))
+- 22 January 2014: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12cf484d41846ff2caf580160c954fbbed5f45ff))

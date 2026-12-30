@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2a2847c11c36b26a6d73cce04e10d94adc62709/secondary-legislation/pco-drafted/1990/142-state-insurance-act-vesting-order-1990.md) | first version |  |
+| 27 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f73a3522517383465a3d724e2125dcd1c07e38f8/secondary-legislation/pco-drafted/1990/142-state-insurance-act-vesting-order-1990.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [State Insurance Act 1990](../../../act/public/1990/36-state-insurance-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbee0fc5585b590cdc2e6acbe5ecea6d3f8dfbce))
+- 3 September 2007: [State Insurance Act 1990](../../../act/public/1990/36-state-insurance-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0df432e54f7f1d2d0e7fa6620f9ae517b79704f3))

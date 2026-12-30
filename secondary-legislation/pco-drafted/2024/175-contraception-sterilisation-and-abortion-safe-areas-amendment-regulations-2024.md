@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c91c5e17ad439a390bd5785bbb463ebdc5d5e22/secondary-legislation/pco-drafted/2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45f06da4ce7f215bade4cc15403a125303eaa7ea/secondary-legislation/pco-drafted/2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md) | first version |  |

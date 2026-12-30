@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/733cf59d0b1793dfa7b28b024838ffcb0b24364c/act/local/1905/34-invercargill-cemetery-vesting-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/733cf59d0b1793dfa7b28b024838ffcb0b24364c) |  |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/314ab1898fb2b69ff1ae5ba5aa0c94193d6fb54e/act/local/1905/34-invercargill-cemetery-vesting-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67661c61b239ff909a1ec5388ff58139ab86a07f..130959e683cacef42cd0697a8b68b1e25874e6cc) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6e29ffea287680d7949d75c6db852b0a90133be/act/local/1905/34-invercargill-cemetery-vesting-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6e29ffea287680d7949d75c6db852b0a90133be) |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c29e3f42298be1546e29bc6f4f6983260438ad9/act/local/1905/34-invercargill-cemetery-vesting-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d628d7b0d8b55459dca4ecf155ea6b13203a8d3f..93a2aabe927f198e97d21b58f6a53c59b1df7229) |

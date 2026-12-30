@@ -1,6 +1,6 @@
 # Waikato Hospital Reserves Exchange Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ff6cc3357e84f96077488a508c8647135739f50/60-waikato-hospital-reserves-exchange-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/60-waikato-hospital-reserves-exchange-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/60/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aa8e003456b9ebf2c5f63c1921d2001d64064e57/60-waikato-hospital-reserves-exchange-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/60-waikato-hospital-reserves-exchange-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/60/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 60** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ee395d35e0bcc1e22ae04c31bcd3478d4d97fe1/act/local/1877/60-waikato-hospital-reserves-exchange-act-1877.md) | first version |  |
+| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d52e23d0947efd6756517dc18d4e4266b23fb48d/act/local/1877/60-waikato-hospital-reserves-exchange-act-1877.md) | first version |  |

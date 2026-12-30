@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcb2faa45942c08a397563baece1805e1b9490ee/secondary-legislation/pco-drafted/2000/220-medicines-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01c86c25821b6da1f4326b117e1e5229d07dbf0b/secondary-legislation/pco-drafted/2000/220-medicines-amendment-regulations-2000.md) | first version |  |

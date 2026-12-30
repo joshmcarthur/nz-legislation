@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df3d6a82ea94f8ddd55ce36389f0b4f91343e86f/act/local/1907/9-petone-water-supply-conservation-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df3d6a82ea94f8ddd55ce36389f0b4f91343e86f) |  |
-| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba0bfecf8554d479bc9c50cb98e19f9cb1de2097/act/local/1907/9-petone-water-supply-conservation-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02afb8100a6b1025522741932aa3ed9572ea4473..1905b9a61cf20438c1f06d54593b924027418d98) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4340744fbb52e7ebbbcc8af9b97fb36cd770bd1/act/local/1907/9-petone-water-supply-conservation-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4340744fbb52e7ebbbcc8af9b97fb36cd770bd1) |  |
+| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/313759ae065db1cc8b2facdaf001b260550649bb/act/local/1907/9-petone-water-supply-conservation-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ede7b981d504521eafc627de99c9ad958dd06703..dfb9f29115ade8bb3146fc99e79efbb39d5c0c6d) |

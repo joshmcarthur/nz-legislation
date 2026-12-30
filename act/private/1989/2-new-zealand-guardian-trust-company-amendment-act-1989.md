@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/742f7bea0b90f0c915949951e32c86399c216e6d/act/private/1989/2-new-zealand-guardian-trust-company-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/742f7bea0b90f0c915949951e32c86399c216e6d) |  |
-| 28 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/985c9566521dde423179ba3d158af84e4e287fcd/act/private/1989/2-new-zealand-guardian-trust-company-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcebf36feb36ce1c3fda4d230a5a44954d2d6367..51a5ffadfa800d2138d854352cfbab1be6c0d58e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86995902d7f558615f6061c6adce8d81ea6b38ce/act/private/1989/2-new-zealand-guardian-trust-company-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86995902d7f558615f6061c6adce8d81ea6b38ce) |  |
+| 28 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c750f2cd06ccabaf56c94302de21e25f2759c94b/act/private/1989/2-new-zealand-guardian-trust-company-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/258ed207f7b6c5acd2c4d916ec5ccad5212df0f2..399062ee277edda908504e192a3f471cbc4a8e34) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Guardian Trust Company Act 1982](../../../act/private/1982/3-new-zealand-guardian-trust-company-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa4652d74bcb2307f3697510243e9a3f4dd22a16))
+- 3 September 2007: [New Zealand Guardian Trust Company Act 1982](../../../act/private/1982/3-new-zealand-guardian-trust-company-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b49f423bb1cf3b6eaa03a172cce14e5a23bf89a))

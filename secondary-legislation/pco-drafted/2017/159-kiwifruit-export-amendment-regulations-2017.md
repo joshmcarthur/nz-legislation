@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3fbd237af86e68568440160a033aecbe5d80d7/secondary-legislation/pco-drafted/2017/159-kiwifruit-export-amendment-regulations-2017.md) | first version |  |
+| 10 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c64ee3cb498678f0d9f96282be9221ed0c2ea270/secondary-legislation/pco-drafted/2017/159-kiwifruit-export-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2017: [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61ae72196c87ede698c4de8f2768f093dac9623d))
+- 1 August 2017: [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/562c349c19e09cdc35c8bd10e7b821228eef126e))

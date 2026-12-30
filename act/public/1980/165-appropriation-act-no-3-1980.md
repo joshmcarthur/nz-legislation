@@ -1,6 +1,6 @@
 # Appropriation Act (No. 3) 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc2e5b2dc49bf3c14aa41b792aacc00af2e467aa/165-appropriation-act-no-3-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/165-appropriation-act-no-3-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/165/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93dfb4d19449abd160a89382d07842c88e8d4cbb/165-appropriation-act-no-3-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/165-appropriation-act-no-3-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/165/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 165** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/829a5d44c7a31e80a8e3a42ce41fa41d9f04d8f1/act/public/1980/165-appropriation-act-no-3-1980.md) | first version |  |
+| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6539f1c8624997aa3ec2c75e0ee877e0f96d2516/act/public/1980/165-appropriation-act-no-3-1980.md) | first version |  |

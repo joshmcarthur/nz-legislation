@@ -1,6 +1,6 @@
 # Railways Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9078de325d3a6e42358261d703e75df437a59359/21-railways-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/21-railways-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d67e0e62067c4a1e7459ac2783bfffc73b96a4ed/21-railways-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/21-railways-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/21/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 21** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab4547ddc853c667b3d0deb9353bf3a669d0bf9b/act/public/1872/21-railways-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49413e77fa4527c0360896d2f51aa186adf5b32/act/public/1872/21-railways-act-1872.md) | first version |  |

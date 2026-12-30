@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/42379946174863dcfaf0752acafe7a8913fdc535/act/public/1952/48-river-boards-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42379946174863dcfaf0752acafe7a8913fdc535) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4314eb3fa4867e37957bd28de76043f3acf97307/act/public/1952/48-river-boards-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4314eb3fa4867e37957bd28de76043f3acf97307) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0dfe6605f85501b4a3e47b337630f9630a881324..20d93569b25c90772600360907b9f367d06e2ddb) |
-| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afd34ec14d3e3fe938154b612372cfdc95d906db/act/public/1952/48-river-boards-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38b2dcd7eb491faaf7fbcce7729d6043d3116b9d..20d93569b25c90772600360907b9f367d06e2ddb) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ccafe5fec5a30571514351e0f71813424b50adc/act/public/1952/48-river-boards-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ccafe5fec5a30571514351e0f71813424b50adc) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e315d01d294b18e2d5b03a4987812ba98904072b/act/public/1952/48-river-boards-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e315d01d294b18e2d5b03a4987812ba98904072b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f91ca3ecdcb2ccfa167864ab8114103133215d43..678e516214f27edddf63ba945ae5e80a863c24bf) |
+| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d03b188c11e3f83d68e0a2fd2be58e45f76c073e/act/public/1952/48-river-boards-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b58d49d486fefe099f6565764fda90950950705..678e516214f27edddf63ba945ae5e80a863c24bf) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [River Boards Act 1908](../../../act/public/1908/165-river-boards-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30c6f17d2fdbbe9906981e8a210e904c36fec0ef))
+- 3 September 2007: [River Boards Act 1908](../../../act/public/1908/165-river-boards-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce4ea413f1a4dc509f0fb1ed9c75e73aec8c77aa))

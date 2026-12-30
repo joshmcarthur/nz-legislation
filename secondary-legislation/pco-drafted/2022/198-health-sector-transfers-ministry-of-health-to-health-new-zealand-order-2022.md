@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aad28f231946beec3c78a4fdb707abb6de8d025/secondary-legislation/pco-drafted/2022/198-health-sector-transfers-ministry-of-health-to-health-new-zealand-order-2022.md) | first version |  |
+| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/411c4b19f37c0dd2ba0f51ebfc6f4f0f1c196b38/secondary-legislation/pco-drafted/2022/198-health-sector-transfers-ministry-of-health-to-health-new-zealand-order-2022.md) | first version |  |

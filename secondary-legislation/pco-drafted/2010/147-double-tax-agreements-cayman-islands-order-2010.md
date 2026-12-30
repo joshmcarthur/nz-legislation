@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/013c07c7567cc0853cf97be481057eb2095c4d0b/secondary-legislation/pco-drafted/2010/147-double-tax-agreements-cayman-islands-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17e4178e4c2cd8504da747b88912d41ea5cdd25f/secondary-legislation/pco-drafted/2010/147-double-tax-agreements-cayman-islands-order-2010.md) | first version |  |

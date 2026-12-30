@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a079621bf3c282ea960836e9ba739eccfecd56ec/secondary-legislation/pco-drafted/2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md) | first version |  |
+| 2 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17d74f8469e119f31a0019fbf4cbaa218c2a1c75/secondary-legislation/pco-drafted/2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 March 2015: [Employment Relations (Prescribed Matters) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68f2fcee18f3c6e7f9b7ea1bdecfd8e439919401))
+- 12 March 2015: [Employment Relations (Prescribed Matters) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da7ae52e50a133dbf2a36a47d352935195db23ed))

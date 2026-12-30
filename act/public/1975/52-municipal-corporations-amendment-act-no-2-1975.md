@@ -1,6 +1,6 @@
 # Municipal Corporations Amendment Act (No. 2) 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d07dbe37bb796177859fdf55549bc2796c4b07e7/52-municipal-corporations-amendment-act-no-2-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/52-municipal-corporations-amendment-act-no-2-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bd1dae3e75b0d3ed9a7c85bbaace85eda8e0c63/52-municipal-corporations-amendment-act-no-2-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/52-municipal-corporations-amendment-act-no-2-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/52/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14e46c76238cb5961b330e40e1e6f13019beef77/act/public/1975/52-municipal-corporations-amendment-act-no-2-1975.md) | first version |  |
+| 25 September 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/494b8fa9f1049886b8c56037fd103a010898f443/act/public/1975/52-municipal-corporations-amendment-act-no-2-1975.md) | first version |  |

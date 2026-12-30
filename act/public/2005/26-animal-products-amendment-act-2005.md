@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc39c571be7ce4304c93010faf08fa6ae1318a22/act/public/2005/26-animal-products-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc39c571be7ce4304c93010faf08fa6ae1318a22) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fabfc253a3de378045632fafa4150b0ea48889dd/act/public/2005/26-animal-products-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d7d7c6ffa45f567e5d042febbb2fdc233bc7d1d..15e8245f3d5e8deff6390b00aff92b9e65127cf2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6ee0b49bcc7fab34de1af5a55a5ea7e11560e5c/act/public/2005/26-animal-products-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6ee0b49bcc7fab34de1af5a55a5ea7e11560e5c) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a61e0a884a89412bff9504b10b0cd277d1a0a13c/act/public/2005/26-animal-products-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/748be70a56f8c8e39b715f4d72986da7ca829311..9989913cf501a015062202230fa8acaed443a1eb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9f804b0b6c51902a6a416093651820a0141639d))
+- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42630781cf34053143e2dd1b73cb2ba5de66694a))

@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2371d0d3338a16f31d415b5777640c9a0e241d68/act/public/2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md) | first version |  |
+| 1 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/693cd507971c9b74f9cee853f6e63ff035303e33/act/public/2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (4)
 
-- 2 December 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4205fd7d847b27f63d6c78163f4fd1bdd73c97f7))
-- 2 December 2021: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/305b327a048c1aff5595f16badad40756208ffe6))
-- 2 December 2021: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc552109b59e60bb614457499ec8dab2541b4caf))
-- 1 December 2023: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea492011e82da6df2ccede0170a03200b66d777c))
+- 2 December 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2e2003040ddfdd4e27eb38969667700de0cf239))
+- 2 December 2021: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85b3ed9c9e7093d80d49aa452bce479ee41325f8))
+- 2 December 2021: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de0241b7cfc5c3e874dc25865ade78cd1283551b))
+- 1 December 2023: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7550028b510cc3098cf4357f342e89d1a0a68d20))

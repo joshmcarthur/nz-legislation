@@ -1,6 +1,6 @@
 # Sale of Liquor Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92fd2c47f344fca6ae0d4f146c0382a24f85aad4/53-sale-of-liquor-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/53-sale-of-liquor-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5eb3fd7383d68a93ab8b495f02526f574f105f2c/53-sale-of-liquor-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/53-sale-of-liquor-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/53/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/777cad944c0c2bfafcdc7e230bf1485a9e0e6b09/act/public/1976/53-sale-of-liquor-amendment-act-1976.md) | first version |  |
+| 19 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/401a341c9d19df7a25f297353af0a2cf27fc4272/act/public/1976/53-sale-of-liquor-amendment-act-1976.md) | first version |  |

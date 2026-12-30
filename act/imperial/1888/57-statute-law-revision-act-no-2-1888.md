@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0538fee036e6e81ca456c5756330df5187a92361/act/imperial/1888/57-statute-law-revision-act-no-2-1888.md) | first version |  |
+| 24 December 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6120feaf8189fa06e98bdf49a5b3de1032c50d4f/act/imperial/1888/57-statute-law-revision-act-no-2-1888.md) | first version |  |

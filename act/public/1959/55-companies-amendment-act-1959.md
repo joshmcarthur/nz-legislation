@@ -1,6 +1,6 @@
 # Companies Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c29150d3529da3b1c985e05ecdd30b6feb27816/55-companies-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/55-companies-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/de2e8705bb6d9dfada83d210f7b38191f9c446bf/55-companies-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/55-companies-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/55/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 55** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62b3b014efb3eabb03cb92ca0efec2c01ea33815/act/public/1959/55-companies-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a51715b8c63d8adfc867fe3b798c34dfeabdca8e/act/public/1959/55-companies-amendment-act-1959.md) | first version |  |

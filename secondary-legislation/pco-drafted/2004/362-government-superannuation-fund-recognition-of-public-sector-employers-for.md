@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1747111cd3bcfb61531b8788917915bba748779e/secondary-legislation/pco-drafted/2004/362-government-superannuation-fund-recognition-of-public-sector-employers-for.md) | first version |  |
+| 22 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d3d209ff1061a45884d8851b695812a6fd25d8a/secondary-legislation/pco-drafted/2004/362-government-superannuation-fund-recognition-of-public-sector-employers-for.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/512ca4fddbd25fb4fc5427004d06201855511d62/secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md) | first version |  |
+| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8795fcffa864e6f22d17b466ca0f4eec5dd001a/secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021](../../../act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94da779eb984ae6927a3cef8560ca5e56b2a528a))
+- 1 January 2022: [Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021](../../../act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7416e5a316440181fde705f645ef34d4eaa892a6))

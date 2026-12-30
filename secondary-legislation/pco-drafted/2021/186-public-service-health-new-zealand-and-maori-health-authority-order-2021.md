@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f7b9ce40eca8bedb2416e0f4918c6cdbddcba5c/secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md) | first version |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4b62cb23f59540402d06792bf91f896ca0c369c/secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7508808bce862a850e00b62866500aa692051bd))
+- 1 September 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b5988163075e7b65418e95428795429c89e500a))

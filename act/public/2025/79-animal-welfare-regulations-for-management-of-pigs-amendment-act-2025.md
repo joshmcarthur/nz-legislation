@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58e7e0b6dc16f5dbc0ec1ca264766bb7808f7228/act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58e7e0b6dc16f5dbc0ec1ca264766bb7808f7228) |  |
-| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bbe7d5cd53abfe0ccbde9325de2c977ba07c74e/act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d866adc9cb3a53e6c50a2090d76ec9f92513cbce..1057f77e262e961e2a973c8bdfc726bb87a6356d) |
+| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fddcee7e0e31d38f3d934461a64fbf603732c30/act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fddcee7e0e31d38f3d934461a64fbf603732c30) |  |
+| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09064acf9cfe9731d1637f08395cfe67bea8b641/act/public/2025/79-animal-welfare-regulations-for-management-of-pigs-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e2c28b37a6f714524c2d65da696a2e542c093bd..27ff4c6b7368103d92be97637fadae76991152e7) |
 
 ## What this law changed (2)
 
-- 17 December 2025: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf76cb40832261ffcb6160bbaf7e488d8f3ec22b))
-- 17 December 2025: [Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af814ce59507e409b68dcae9c7049e1c08236684))
+- 17 December 2025: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/721818c0002054c2d3e6559c357e114413cb951e))
+- 17 December 2025: [Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1981ba25467fefed9f6f5bb46a15c99f28af2d77))

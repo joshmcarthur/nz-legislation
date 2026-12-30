@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67265dfa2ee4c73e88af6b737bd66372f01f2ac9/secondary-legislation/pco-drafted/2011/370-electricity-safety-amendment-regulations-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/860be91e42d29844c9ff946806b0903829f80bc4/secondary-legislation/pco-drafted/2011/370-electricity-safety-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 November 2011: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8e097d2b58b47424ae6f60495c17dfe73167828))
+- 10 November 2011: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fda259623abb3442be6c7b15604abf92dd0b745e))

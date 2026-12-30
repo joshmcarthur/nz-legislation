@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8817fe159aa6c340e33f97a704ea1ad81be0344d/secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da0ae000e4fabead211a03cf920cebd27e420062/secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6e7993861022234da8bf2b320fa35aaf4dbef26/secondary-legislation/pco-drafted/2013/447-local-government-alcohol-ban-breaches-regulations-2013.md) | first version |  |
+| 29 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d10fd51547a5639354488c20f34185914c0fc454/secondary-legislation/pco-drafted/2013/447-local-government-alcohol-ban-breaches-regulations-2013.md) | first version |  |

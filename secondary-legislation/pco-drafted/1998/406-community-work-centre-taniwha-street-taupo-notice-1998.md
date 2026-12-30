@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e0fbcdda27f39bcbb8761711060581d9f134498/secondary-legislation/pco-drafted/1998/406-community-work-centre-taniwha-street-taupo-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0166e2692cb5bbcf5d489cced069e3a41febe149/secondary-legislation/pco-drafted/1998/406-community-work-centre-taniwha-street-taupo-notice-1998.md) | first version |  |

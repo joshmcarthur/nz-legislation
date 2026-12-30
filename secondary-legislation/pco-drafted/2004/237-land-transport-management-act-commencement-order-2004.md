@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e84a1d2a96c6c765e78de6e7e2e09b4b093c75ed/secondary-legislation/pco-drafted/2004/237-land-transport-management-act-commencement-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12f4b14cce313aa2bf6a3fa15ae361da0ed45980/secondary-legislation/pco-drafted/2004/237-land-transport-management-act-commencement-order-2004.md) | first version |  |

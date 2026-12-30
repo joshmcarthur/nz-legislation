@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2e5a3e6d19e72b16d39aad2d8ce8ee22333607a/secondary-legislation/pco-drafted/1992/103-new-zealand-general-service-medal-kuwait-regulations-1992.md) | first version |  |
+| 15 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ee80f9fbc0469aea15d4691f0b25f3f364f276/secondary-legislation/pco-drafted/1992/103-new-zealand-general-service-medal-kuwait-regulations-1992.md) | first version |  |

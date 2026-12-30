@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc422f8dae1c030e7d0f6006bf751621b6dbcde4/secondary-legislation/pco-drafted/2013/437-double-tax-agreements-mutual-administrative-assistance-order-2013.md) | first version |  |
+| 21 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/684de30b45afc1df11ff97c533356a9f5ea63d92/secondary-legislation/pco-drafted/2013/437-double-tax-agreements-mutual-administrative-assistance-order-2013.md) | first version |  |

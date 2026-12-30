@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e31d7cd8b88d6563521115e27e16bdca2890fcc0/secondary-legislation/pco-drafted/2021/334-diplomatic-privileges-nauru-intergenerational-trust-fund-order-2021.md) | first version |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/711ad0288c17d796754d7271e6fc91703c4163a3/secondary-legislation/pco-drafted/2021/334-diplomatic-privileges-nauru-intergenerational-trust-fund-order-2021.md) | first version |  |

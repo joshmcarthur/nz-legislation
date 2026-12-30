@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41f7328c45baad10ac99f926d44fcae35dd56b2d/secondary-legislation/pco-drafted/1994/159-consular-immunities-niue-order-1994.md) | first version |  |
+| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6daa1fa962f925cd8592073bdff0056127440636/secondary-legislation/pco-drafted/1994/159-consular-immunities-niue-order-1994.md) | first version |  |

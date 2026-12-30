@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e25308d43aedf3e80077fab7fa7c92c21919de38/secondary-legislation/pco-drafted/2011/362-climate-change-general-exemptions-amendment-order-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d122fc94b56ed6e472243f691cc3c868592bcf90/secondary-legislation/pco-drafted/2011/362-climate-change-general-exemptions-amendment-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2012: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7d57652bb307adef7c79a69eedfeafd3ba0e0e2))
+- 1 January 2012: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c23e3fac32e3117f3177e082acccdb4225c32f4))

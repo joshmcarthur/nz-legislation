@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfae6de4714c635078acba9e1210c22a1c0b63a1/secondary-legislation/pco-drafted/1993/316-marine-reserve-te-awaatu-channel-the-gut-order-1993.md) | first version |  |
+| 1 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1eafa536f126686598163d58727248ce4932a57d/secondary-legislation/pco-drafted/1993/316-marine-reserve-te-awaatu-channel-the-gut-order-1993.md) | first version |  |

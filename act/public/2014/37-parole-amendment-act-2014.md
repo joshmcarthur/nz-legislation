@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ba44ca303158bc0240662533501a7ef0ca89a5d/act/public/2014/37-parole-amendment-act-2014.md) | first version |  |
+| 6 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2652386b88fb4fced294a5ae269d976d9c83be19/act/public/2014/37-parole-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 6 December 2014: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39315a954c17f9bf1490e91172a5f4349a036e7d))
-- 6 December 2014: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39315a954c17f9bf1490e91172a5f4349a036e7d))
+- 6 December 2014: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53bfca5fe13e45973ae4544b2974ad26c1f0d81f))
+- 6 December 2014: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53bfca5fe13e45973ae4544b2974ad26c1f0d81f))

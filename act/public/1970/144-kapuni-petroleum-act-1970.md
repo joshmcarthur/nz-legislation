@@ -1,6 +1,6 @@
 # Kapuni Petroleum Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6429bd591c82efbf4ab1b7ad45ff601fdb33791/144-kapuni-petroleum-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/144-kapuni-petroleum-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/144/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a60ba492747cd0293873dbb8971d79188393636/144-kapuni-petroleum-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/144-kapuni-petroleum-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/144/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 144** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49cc6623b9d6700d7fa3de1ab395cf1e6ca1441/act/public/1970/144-kapuni-petroleum-act-1970.md) | first version |  |
+| 2 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e9c3e6107de1ae495964e41365a95db4c4cb329/act/public/1970/144-kapuni-petroleum-act-1970.md) | first version |  |

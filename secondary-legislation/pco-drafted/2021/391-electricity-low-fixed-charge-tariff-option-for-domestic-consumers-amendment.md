@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1096319165e1214af444a06bc8f1d45ed183006e/secondary-legislation/pco-drafted/2021/391-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version |  |
+| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f704813b25630157924335ee3987a0cc754b93af/secondary-legislation/pco-drafted/2021/391-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2021: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be983362432ae03701963c7ab3f50249d49a23db))
+- 30 December 2021: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/941e82c5703a642b7031d00be668ea7d8dc11280))

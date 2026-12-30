@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4293314192d2375ddeb80d54b146eeb41f386c85/secondary-legislation/pco-drafted/2025/202-financial-service-providers-fees-amendment-regulations-2025.md) | first version |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d41e336b8982c4993d0f9b17c4bd0188f8ee359/secondary-legislation/pco-drafted/2025/202-financial-service-providers-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2025: [Financial Service Providers (Fees) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d0a52b25dc6c8bb999f17ca4cde9fba0ab63eb0))
+- 16 October 2025: [Financial Service Providers (Fees) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13bab21e8032770c23d8023b50b105759c1ab9b1))

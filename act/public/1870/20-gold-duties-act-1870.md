@@ -1,6 +1,6 @@
 # Gold Duties Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0328372bc7e846a6ba537918cae4ff6f776c685/20-gold-duties-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/20-gold-duties-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6beb398d3367362a5b942ca225bf85c1928db679/20-gold-duties-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/20-gold-duties-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/20/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e0dc0730e5ef56641c910691cd99c48a9714342/act/public/1870/20-gold-duties-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7785b75edab2dfb9d9471416471d60059c628f9c/act/public/1870/20-gold-duties-act-1870.md) | first version |  |

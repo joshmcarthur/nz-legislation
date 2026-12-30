@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a7c52b71abee716f65813d5226fb811db16fc48/act/public/1989/122-official-information-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a7c52b71abee716f65813d5226fb811db16fc48) |  |
-| 1 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/694e60028f9d9458604b01d92a215b02de4c5c75/act/public/1989/122-official-information-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/33bedd5ea4b8e43abdbdbda85524d3ff084b66f7..09fb390a7927b00b408c694e86506d40d8eff922) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4de425d2f547992c1ab4b7cb216d862d1dadff84/act/public/1989/122-official-information-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4de425d2f547992c1ab4b7cb216d862d1dadff84) |  |
+| 1 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20624915c57cc923dc0d5a72ccd0dda08e80e51d/act/public/1989/122-official-information-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d0d10859203e0f4f04365884ee1378ae3c021aa..48a999862085d2a4f1178b7e6b010305343bbba5) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db5a6585e626b8d916014af6b474b0572f4147e))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db5a6585e626b8d916014af6b474b0572f4147e))
-- 3 September 2007: [Official Information Amendment Act 1987](../../../act/public/1987/8-official-information-amendment-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9da2802472a3b96c1723bd80af1d31a6bff4ccc1))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f37c2a6cff6e2f36acbc83710174483796a030f))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f37c2a6cff6e2f36acbc83710174483796a030f))
+- 3 September 2007: [Official Information Amendment Act 1987](../../../act/public/1987/8-official-information-amendment-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a00c3691b138c11f4ead6e773c2f56591ac783d))

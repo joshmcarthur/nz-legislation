@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc38d6fb4e7e8d12937250bc3698c8520284a683/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/207/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/450a7da876b9c758e9cac40b06d0b5ac6219701c/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/207/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/207** · Ended on 26 September 2022. Not on `main` · Ministry of Health
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2022 | [COVID-19 Public Health Response (Revocations) Order 2022](../../../secondary-legislation/pco-drafted/2022/254-covid-19-public-health-response-revocations-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc38d6fb4e7e8d12937250bc3698c8520284a683/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e09ba611dfb06b2feaf958b4f65fc731167daeda) |  |
-| 30 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4c0ce34437d264e2c56cd082819ce068d31be35/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b63f9f9eae26288160f9f81139af37e4c720fbee..bc38d6fb4e7e8d12937250bc3698c8520284a683) |
+| 26 September 2022 | [COVID-19 Public Health Response (Revocations) Order 2022](../../../secondary-legislation/pco-drafted/2022/254-covid-19-public-health-response-revocations-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/450a7da876b9c758e9cac40b06d0b5ac6219701c/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3790e1bfdb795d299cf2c2ce90d574881bafbf6) |  |
+| 30 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/652fb5e296a3f80aed6c5c6c241953dedee54188/secondary-legislation/pco-drafted/2022/207-covid-19-public-health-response-vaccinations-amendment-order-no-5-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/73ba28a9103ba99d1cf5cdd1e540c552e4be5f40..450a7da876b9c758e9cac40b06d0b5ac6219701c) |
 
 ## What this law changed (3)
 
-- 2 July 2022: [COVID-19 Public Health Response (Vaccinations) Order 2021](../../../secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66c2b3314e955c608e9ed0a9453ad6c0ec3b2699))
-- 2 July 2022: [COVID-19 Public Health Response (Protection Framework) Order 2021](../../../secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e12b2f7a0649616c5c39e4d0d0d9a818f87ec44))
-- 7 July 2022: [COVID-19 Public Health Response (Vaccinations) Order 2021](../../../secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4b14b9944aba888fd3039307f3ab5ae2c51fd65))
+- 2 July 2022: [COVID-19 Public Health Response (Vaccinations) Order 2021](../../../secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cbfc507cc5ba2a81827f6bdf68ed1d1c007a7e8))
+- 2 July 2022: [COVID-19 Public Health Response (Protection Framework) Order 2021](../../../secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4359e5c2d7de11391e9d7a9b3ed0c0bbc7a89cda))
+- 7 July 2022: [COVID-19 Public Health Response (Vaccinations) Order 2021](../../../secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6375af9236bc7629552e107ede18ebd691dc512a))

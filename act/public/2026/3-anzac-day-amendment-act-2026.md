@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea35632b67731fd8aecef905c64a42c4fcaa4de8/act/public/2026/3-anzac-day-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea35632b67731fd8aecef905c64a42c4fcaa4de8) |  |
-| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d41b8e3efaaf9c4210b7f9847624af801948c02/act/public/2026/3-anzac-day-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/64d0e07cb4bac4478515f929cfcfc7ce8a657639..cdd9407ed9a654ca332872cc336934d6ca75fadb) |
+| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b174577a89e3d32db8e466e49a6397844e914daa/act/public/2026/3-anzac-day-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b174577a89e3d32db8e466e49a6397844e914daa) |  |
+| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88dd45f5c3ee0bb0480eb64425d83a782453d266/act/public/2026/3-anzac-day-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28f6f1800e38c7e7ccae54c8aa8bb4d2abd7a0e5..0a5a7aa62c1e7d54c7ff9f6d8e48324ee35bb17a) |
 
 ## What this law changed (1)
 
-- 21 February 2026: [Anzac Day Act 1966](../../../act/public/1966/44-anzac-day-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16bac357e017b12636d93319ee3b84e7db37b3ab))
+- 21 February 2026: [Anzac Day Act 1966](../../../act/public/1966/44-anzac-day-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/291c7c2afec0092547e4a7f8f84ab60947565d58))

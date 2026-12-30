@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 July 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eff17bf215ffda367050ba565736db18dfc70b4/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8eff17bf215ffda367050ba565736db18dfc70b4) |  |
-| 24 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6816ea2ca24a64f85078631543d406d8a4c3c37e/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6816ea2ca24a64f85078631543d406d8a4c3c37e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a597f34e3481806dcb5da7b499cbc3f32df271b..de4f2737c9e0fa3468fae5393b9da0919269862d) |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d04bc9f3431bf0da7ce57357bab6100d242174/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfa91fd5fe6ca6e3b28f53a92f1d7dd6a13a4992..de4f2737c9e0fa3468fae5393b9da0919269862d) |
+| 24 July 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/786ffe2b3ebf5e5b7e9945e9fa1869dc4e459347/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/786ffe2b3ebf5e5b7e9945e9fa1869dc4e459347) |  |
+| 24 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28f5e2ffcda9caae49c8a373cf665acff7733a42/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28f5e2ffcda9caae49c8a373cf665acff7733a42) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6412c7b462b7dfde82e20fa999ed8da93ab267e8..5c62ca767a4ccc9205e4c93823e8c65048590fed) |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f01ec019a00c503fee601659d86de01541516fb1/secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0006c4ddf79703d25f80e925d28670f392b33e8..5c62ca767a4ccc9205e4c93823e8c65048590fed) |
 
 ## What this law changed (3)
 
-- 1 November 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c150f5e038215bddca1369d2c41d4a9b36221ad5))
-- 3 December 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42e46c260cd8cdf33fc1f264809ffbf68a02b5c5))
-- 24 July 2008: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8f31ac0038cffaaf5a091f5f929bc2f1babd2f))
+- 1 November 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c053501df5fe4a3a21d12fd325878076ae38c260))
+- 3 December 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73e90076b800a6c52c2daeb5007e055b3488ad74))
+- 24 July 2008: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5b0cd45e66d6f72a133a12af2a7975e006eeca8))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4af3fc33326b7837b816cf11cd03f545090f148e/act/local/1905/28-masterton-public-park-extension-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4af3fc33326b7837b816cf11cd03f545090f148e) |  |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14d6aab3d7c0ff7c5e08cc59c100dcd12dba23a5/act/local/1905/28-masterton-public-park-extension-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfd989c91b86562b79b44c8adc468fd108eb9695..2b55a3e3e150a53b75de0c7aeb31fba2d2b2404c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f426cc73a523238f6f9e28ef653a9ba51fae701/act/local/1905/28-masterton-public-park-extension-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f426cc73a523238f6f9e28ef653a9ba51fae701) |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5bf713c3cbb258f04ab1c4ded024cd2bdd8d980/act/local/1905/28-masterton-public-park-extension-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45e3c04d12daa1b919e81dd4302d3871e9bde892..ef495d817ce98c550df52b31ba04e1e11e4e0a80) |

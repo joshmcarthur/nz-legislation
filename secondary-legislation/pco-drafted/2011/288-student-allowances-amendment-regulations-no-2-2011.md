@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1252ccb727655738eb7006ecdf76880206ebafbf/secondary-legislation/pco-drafted/2011/288-student-allowances-amendment-regulations-no-2-2011.md) | first version |  |
+| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15d4f6b7cf0aa814965e92c163263d8bce95de1c/secondary-legislation/pco-drafted/2011/288-student-allowances-amendment-regulations-no-2-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2011: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75acd860dcc2397cfa956b0d324b40b4e1b55aca))
+- 1 October 2011: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bb36fb8be12e17dbba4f69ec975d4561b9a322c))

@@ -1,6 +1,6 @@
 # Revocation of Fumigation Regulations 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9110a68c0615851ee74e8e6d10433508bf65f92b/71-revocation-of-fumigation-regulations-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/71-revocation-of-fumigation-regulations-1967.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ba86ffd1b4788d7a4dfe1d5f7baa84f07f733a0/71-revocation-of-fumigation-regulations-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/71-revocation-of-fumigation-regulations-1967.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/71/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/71** · Ended on 1 May 2005. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9110a68c0615851ee74e8e6d10433508bf65f92b/71-revocation-of-fumigation-regulations-1967.md) | first version |  |
+| 1 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ba86ffd1b4788d7a4dfe1d5f7baa84f07f733a0/71-revocation-of-fumigation-regulations-1967.md) | first version |  |

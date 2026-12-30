@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed171ed8e51991ebe218848a4d5f5272ba095266/secondary-legislation/pco-drafted/2023/162-criminal-proceeds-recovery-amendment-act-2023-commencement-order-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25976bc8a489947f2794b2d730163337c0ccd2f7/secondary-legislation/pco-drafted/2023/162-criminal-proceeds-recovery-amendment-act-2023-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2023: [Criminal Proceeds (Recovery) Amendment Act 2023](../../../act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d840085fe887d2261b59552a61c0d39420639bc))
+- 27 July 2023: [Criminal Proceeds (Recovery) Amendment Act 2023](../../../act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b3bcd85661a676578cbc92088428a753e30ee0e))

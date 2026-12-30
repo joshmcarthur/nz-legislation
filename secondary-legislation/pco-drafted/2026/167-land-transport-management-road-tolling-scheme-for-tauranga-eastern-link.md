@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68a3545af0f44b5987b2338e7a59ecba5e84978c/secondary-legislation/pco-drafted/2026/167-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/124ebba3b047d7c21c35500df12bbdc34846c0d2/secondary-legislation/pco-drafted/2026/167-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 July 2026: [Land Transport Management (Road Tolling Scheme for Tauranga Eastern Link) Order 2015](../../../secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e78ef6f1d7b2520b1642ccb00f89052ec40e671))
+- 2 July 2026: [Land Transport Management (Road Tolling Scheme for Tauranga Eastern Link) Order 2015](../../../secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3757d1aac086ff120d28a618e5518c677d73dd6))

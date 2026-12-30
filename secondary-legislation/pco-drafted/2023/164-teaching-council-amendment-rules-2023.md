@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/508af473ea1d9f5f8e7bbf2ae9dd36e15a0d804e/secondary-legislation/pco-drafted/2023/164-teaching-council-amendment-rules-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06491e07add27cf70965216eb8e39b8e950d57a7/secondary-legislation/pco-drafted/2023/164-teaching-council-amendment-rules-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 July 2023: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e76c1bd89772ee7c862024ae50e31daf0f1b2495))
+- 29 July 2023: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2573f1c7be1c1a08ecb71a8ebfeb1c3cf4b77d32))

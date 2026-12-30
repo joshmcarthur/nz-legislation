@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a3690ba3d455a7dcf1c2af7a1323ca98867bb2b/secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75cf2e68bfa47655ca9da0890850b0c049f105e0/secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/529dc05a2cf9178fbd0f8e7866905aa2268bf027))
+- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaee98c5344bcf68c333c5758970730acc5fc9d0))

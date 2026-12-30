@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa704aaab73048909c961f1ef348479ee37c2b7f/secondary-legislation/pco-drafted/2007/339-new-zealand-general-service-medal-timor-leste-regulations-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1f45231d38b5570b27dd4069d7ffafbfe8480c/secondary-legislation/pco-drafted/2007/339-new-zealand-general-service-medal-timor-leste-regulations-2007.md) | first version |  |

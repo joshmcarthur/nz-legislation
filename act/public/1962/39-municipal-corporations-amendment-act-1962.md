@@ -1,6 +1,6 @@
 # Municipal Corporations Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c0d765e46d417bcb2945e170f713a34e05263f7/39-municipal-corporations-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/39-municipal-corporations-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c0257cb58aab99ca0cd6c0aae2531e0c5608aaf/39-municipal-corporations-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/39-municipal-corporations-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/39/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/433d6a284c3991bf07e1846f3e402cfdf4df6e9f/act/public/1962/39-municipal-corporations-amendment-act-1962.md) | first version |  |
+| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/968826aa0168180b65c287837b10d135ec9fa31f/act/public/1962/39-municipal-corporations-amendment-act-1962.md) | first version |  |

@@ -1,6 +1,6 @@
 # Stamp Act Amendment Act 1876
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/76e57deb13a6b482ceb42093d1fb5e482214c6fd/17-stamp-act-amendment-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/17-stamp-act-amendment-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8565f9eb54e7f799feb1817d5df8240459cf9493/17-stamp-act-amendment-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/17-stamp-act-amendment-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/17/en/latest/) · [All legislation](../../../README.md)
 
 **1876 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1161897f280cf09a5560b6900a0d89657753205a/act/public/1876/17-stamp-act-amendment-act-1876.md) | first version |  |
+| 29 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96cd276aef7cae7ae5ec28caaac82395fe1988f7/act/public/1876/17-stamp-act-amendment-act-1876.md) | first version |  |

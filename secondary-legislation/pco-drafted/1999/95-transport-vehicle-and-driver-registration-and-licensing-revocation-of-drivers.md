@@ -1,6 +1,6 @@
 # Transport (Vehicle and Driver Registration and Licensing) (Revocation of Drivers Licensing Regulations) Order 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a9833bd14481ae68e0e63b06e7808a1a1838f00/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/283ea8dd626acec8eb36b5eb329e9ef627344266/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/95/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1999/95** · Ended on 6 November 2008. Not on `main` · Ministry of Transport
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a9833bd14481ae68e0e63b06e7808a1a1838f00/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2fa76399b041a57cb35ade4f937a0256519f4a05) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6dc7694fbdc38acfa2ba069fbd545e9bb2e6a46/secondary-legislation/pco-drafted/1999/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01d63e0f4beb6608cb3a67c1c1b31ff6066d134a..3a9833bd14481ae68e0e63b06e7808a1a1838f00) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/283ea8dd626acec8eb36b5eb329e9ef627344266/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e2f479a5b2498fba80fb30c1b3b3bc5afb0b629f) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d5ae56d381ecb5955a63ae69ad62043f1f74ad3/secondary-legislation/pco-drafted/1999/95-transport-vehicle-and-driver-registration-and-licensing-revocation-of-drivers.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57632c0d993dfefd781dea903f348c51c0e51906..283ea8dd626acec8eb36b5eb329e9ef627344266) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23e5e8366bcc0f818d1219a2b7d13cf8235568e2/secondary-legislation/pco-drafted/2010/226-community-work-centre-broadway-stratford-revocation-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c6b9607081bd36a0772e7d7d5ec1b484b6c2707/secondary-legislation/pco-drafted/2010/226-community-work-centre-broadway-stratford-revocation-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2010: [Community Work Centre (Broadway (Stratford)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/430-community-work-centre-broadway-stratford-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c50a43f4886aaf50b2ce55a4dd698736c3b0d29e))
+- 7 August 2010: [Community Work Centre (Broadway (Stratford)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/430-community-work-centre-broadway-stratford-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a06afc1028571fa8a75a94f4eec7522b65041928))

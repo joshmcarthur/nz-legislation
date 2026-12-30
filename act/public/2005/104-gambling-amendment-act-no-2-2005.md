@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45b5ea6968f72753b9220ee2489d9e1f36d2b2b6/act/public/2005/104-gambling-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/45b5ea6968f72753b9220ee2489d9e1f36d2b2b6) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deb6d428c1d9f3abf1781ad4bc09b217b130618e/act/public/2005/104-gambling-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df79e6c5cc037f796837d16fe59c2a45b486b587..b158a6d358cefbd7fb565e7b733b001fc711a8c4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c762baf96c4fdffc58e747b795465793b1e60712/act/public/2005/104-gambling-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c762baf96c4fdffc58e747b795465793b1e60712) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b96afb56f52408acd833b8a2375f507700a0be6e/act/public/2005/104-gambling-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eaee7349483c5258c6c0c2c8e07469c697d0f194..856dce80d9b0ff90746f8e043c6505d8d6b72307) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6eb63ae5a0614e6e5659c54dd4171e592c3cf6a2))
+- 3 September 2007: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df11e67dc1aa22b596abe9e51c2ec71f63917c61))

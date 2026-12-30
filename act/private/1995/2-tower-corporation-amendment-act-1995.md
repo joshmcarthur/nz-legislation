@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fed52bdf380f2ac9db0e2f78f54767b7bbc765ee/act/private/1995/2-tower-corporation-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fed52bdf380f2ac9db0e2f78f54767b7bbc765ee) |  |
-| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e4eb9d6811a15a14073e588039d20b7ad8a4f27/act/private/1995/2-tower-corporation-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/706a71c5fab98f2a0396e9b3d20a888e38b8299d..af1f633e7194175625f4e436b6933941e1d98cf2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99c07698d0f291941cba110bdae875287b45ee5d/act/private/1995/2-tower-corporation-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99c07698d0f291941cba110bdae875287b45ee5d) |  |
+| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd3bd028aa29e4502fca0beba67f63fa7b28ae29/act/private/1995/2-tower-corporation-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b73adcde07b79b2da4eaa87de2b125b39d683408..f169a1c19c33edf33f23ec4e6d673f67e56f54ce) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tower Corporation Act 1990](../../../act/private/1990/2-tower-corporation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75dc37207cf29f1b3c6fe835e39161531fd2341b))
+- 3 September 2007: [Tower Corporation Act 1990](../../../act/private/1990/2-tower-corporation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a7b1067fd5037312f8faa448e3396c362f04ffc))

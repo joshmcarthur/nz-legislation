@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/685bd831b98fe9b7b01dde5566c59da7bd38ef6f/secondary-legislation/pco-drafted/1993/14-resource-management-approval-of-auckland-international-airport-limited-as.md) | first version |  |
+| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcf27c9bb4f2881bd1428367addb26737007652b/secondary-legislation/pco-drafted/1993/14-resource-management-approval-of-auckland-international-airport-limited-as.md) | first version |  |

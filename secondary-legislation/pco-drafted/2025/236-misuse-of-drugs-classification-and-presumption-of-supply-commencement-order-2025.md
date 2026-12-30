@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71bccf55dae06853d4a2a4087e20a7184be4597d/secondary-legislation/pco-drafted/2025/236-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a5ab7f7c33f0105264f3bb08aba044376f0fff8/secondary-legislation/pco-drafted/2025/236-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2025.md) | first version |  |

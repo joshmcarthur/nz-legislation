@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a239b4f88aab47a5fbdeaaea729f68ea5bafa413/secondary-legislation/pco-drafted/2010/438-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | first version |  |
+| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d772651c424f3a16e35edb66d4a3f81ab7d05da/secondary-legislation/pco-drafted/2010/438-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2010: [Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010](../../../secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3179b868aa0731493680516f7f566f596a3444f))
+- 1 December 2010: [Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010](../../../secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3f11c6f9a42bc72c774b4833d63b8c0e50e1f8a))

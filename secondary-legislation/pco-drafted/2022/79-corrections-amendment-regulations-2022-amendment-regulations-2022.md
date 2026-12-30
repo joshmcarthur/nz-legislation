@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ca7dc1e044fe70d1c9a596b96a9a12c14c64acf/secondary-legislation/pco-drafted/2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md) | first version |  |
+| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e240a31727679a9a7cb749e86f1b1271be239ae/secondary-legislation/pco-drafted/2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 March 2022: [Corrections Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db863b8de0ad001ebc15a4a3fc12268a47b99d90))
+- 25 March 2022: [Corrections Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9e6cc87a366343acb53c8799c8aad4cfaa356e8))

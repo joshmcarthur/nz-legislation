@@ -1,6 +1,6 @@
 # Bank of New Zealand Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ea4f3999d67947dfbc53d4b3ef7c13bd4e0d7a5/130-bank-of-new-zealand-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/130-bank-of-new-zealand-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c1715326a3309019ab8bd59866c92aa50c13067/130-bank-of-new-zealand-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/130-bank-of-new-zealand-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/130/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 130** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edee45bed26eeb134179eff1bbbf70892c6bd155/act/public/1986/130-bank-of-new-zealand-amendment-act-1986.md) | first version |  |
+| 19 December 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21765643257418e5ccdf283038f63bf856d17578/act/public/1986/130-bank-of-new-zealand-amendment-act-1986.md) | first version |  |

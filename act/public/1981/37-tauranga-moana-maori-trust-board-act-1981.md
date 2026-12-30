@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af4339b2ee2d28820e61dae31de84b8004e252e9/act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af4339b2ee2d28820e61dae31de84b8004e252e9) |  |
-| 3 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0316f87375111431941169bcc761d3bc3d4bb69b/act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/485d0e13be9458bf0c1593e7f06069b01e1231f2..31c7c2a707370516999eb167f59b23c40095d59c) |
+| 4 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69f2ed13962b6114bc7db2d3f0f50f7f63e0de0c/act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69f2ed13962b6114bc7db2d3f0f50f7f63e0de0c) |  |
+| 3 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a955b2bcd8c16c51a6141bbe10749be57301133f/act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d68224c127eb5a22fcc0db730dbf18063d67527d..6df5ff66203e6263ca2fcd71c490ab0fef91fadf) |

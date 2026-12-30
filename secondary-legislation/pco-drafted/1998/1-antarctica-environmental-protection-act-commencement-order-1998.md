@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13093e268fd01e491cb9416261221ce5404bdd2a/secondary-legislation/pco-drafted/1998/1-antarctica-environmental-protection-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98d5e98b8015b56b9640a9ce99a32615ef52e5ee/secondary-legislation/pco-drafted/1998/1-antarctica-environmental-protection-act-commencement-order-1998.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/561357b2f8f9421ac4938e0ecaccc4f0d8943ae3))
+- 3 September 2007: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea4ae58c3b9b4b28e89a80c4cb0361917f8a9fde))

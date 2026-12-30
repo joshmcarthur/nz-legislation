@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85c64db134b4cf3d299ef436c7288dfd19345291/act/public/2013/15-conservation-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85c64db134b4cf3d299ef436c7288dfd19345291) |  |
-| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ecad208916a33b56e0f57adf45afca3c78af70/act/public/2013/15-conservation-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3463e8f78bde4409c3e8c881d867ec1047768cf..df258ce0179d40d14d469b58e921e82ffd975a4d) |
+| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42c092c0e08f3e985d39dddecc43f3d3267ea5ef/act/public/2013/15-conservation-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42c092c0e08f3e985d39dddecc43f3d3267ea5ef) |  |
+| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33debecf744d2210d9f8f5c21e65d03a5e54e47e/act/public/2013/15-conservation-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bacc907d7a11fe65a063109edd2542419099c3d6..c147531302f04dfa0491848e88f4b9aa72eb975f) |
 
 ## What this law changed (1)
 
-- 24 May 2013: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/833b40ef20e6c0961d356028345aa2472a11f6af))
+- 24 May 2013: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f20d923ca3b8cd1ee3e60a7b73e1240fe9a8b1c7))

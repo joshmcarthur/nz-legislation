@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/132a3daece82aa50bf4e0346d88207375633f396/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/132a3daece82aa50bf4e0346d88207375633f396) |  |
-| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2a0a7239d4d0fbb736e43892bd7490b6cfd3a76/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a1fbfc0b2858ca31d11600796ecebf0ab40ca20..42bbd435e1f3234809e7b0c698f0ac5030bb01e5) |
+| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69227e78edcd0fc69161181c4bf639ad7cd8117e/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69227e78edcd0fc69161181c4bf639ad7cd8117e) |  |
+| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/862cea495c37cab6370d14640710a494df254da1/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d7a62d02bc6acc892776cfeec0fc39675bbbc5a..68ddb01db64896afcaed2acd9d2854fcd3c294ba) |
 
 ## What this law changed (1)
 
-- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1419d89210a2f7b3a7be99b7e1d7be32d85eb88))
+- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/626385a69627dd209a45e0a2e0a35ada12caad1f))

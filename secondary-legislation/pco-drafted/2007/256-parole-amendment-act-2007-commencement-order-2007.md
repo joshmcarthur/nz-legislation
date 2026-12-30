@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75873b13dd2e0019d44ca001663f6cb3ee70012a/secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac5f913acf22bc7c2be84970184725f2014c6867/secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c432f190605a250c4f0dfb61c3ab67ca3e266cc))
+- 1 October 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/862b0647f3cd34a80fbeca702852216f04097a38))

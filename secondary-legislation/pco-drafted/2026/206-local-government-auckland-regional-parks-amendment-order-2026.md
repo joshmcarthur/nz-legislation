@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dbfc837e2f6f619987c0b0a3609afbe5c2cdcfc/secondary-legislation/pco-drafted/2026/206-local-government-auckland-regional-parks-amendment-order-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2398437b8eb28feba294f4d88ec4d067588d6e47/secondary-legislation/pco-drafted/2026/206-local-government-auckland-regional-parks-amendment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2026: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1693b58f07bc285cc725925242a0335f93501062))
+- 30 July 2026: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09ca169fc4c37bbe2d36396677dcd93352b5b47e))

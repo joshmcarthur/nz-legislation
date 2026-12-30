@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e143c8314b2e19bd363f7b321336d7d5363daa18/act/local/1950/4-hutt-valley-electric-power-board-empowering-act-1950.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e143c8314b2e19bd363f7b321336d7d5363daa18) |  |
-| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1de752c7a73355853dacafd516427fc5e0f936c9/act/local/1950/4-hutt-valley-electric-power-board-empowering-act-1950.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/998290c18f77270a204af5970384819e306ff6eb..811d02fcdecaacf0ee808ae6aeedcdf7c19f0465) |
+| 5 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7666c2060237196b83b4ac907e346015cc80b20/act/local/1950/4-hutt-valley-electric-power-board-empowering-act-1950.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7666c2060237196b83b4ac907e346015cc80b20) |  |
+| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3f045cb3d76927c10e406c2e55cfb4b4afc644e/act/local/1950/4-hutt-valley-electric-power-board-empowering-act-1950.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9cd286c68ed28b107b8bdf85f200e83faada0a7b..ef1d79ce8d30c264d2ff5e837e50a042e85ba414) |

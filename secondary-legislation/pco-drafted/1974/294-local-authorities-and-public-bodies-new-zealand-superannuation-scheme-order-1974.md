@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbde1c644b4af00de58d1380e3005e127824748d/secondary-legislation/pco-drafted/1974/294-local-authorities-and-public-bodies-new-zealand-superannuation-scheme-order-1974.md) | first version |  |
+| 13 December 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c2ec368c439bbcf11b83abc4fed37a3f6e438ab/secondary-legislation/pco-drafted/1974/294-local-authorities-and-public-bodies-new-zealand-superannuation-scheme-order-1974.md) | first version |  |

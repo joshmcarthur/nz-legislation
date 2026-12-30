@@ -1,6 +1,6 @@
 # Inland Revenue Department Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89777aa64aba86b2c3c78f626455e9357ea6e180/80-inland-revenue-department-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/80-inland-revenue-department-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05bc4d64189f49f933b81b618c3a6d5a0d979fe1/80-inland-revenue-department-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/80-inland-revenue-department-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/80/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 80** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02f368683f11b9fa1d1c26d991807470ba3276d9/act/public/1994/80-inland-revenue-department-amendment-act-1994.md) | first version |  |
+| 14 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c9501746c38992e1f85e65f6c4f564b5b04c4b8/act/public/1994/80-inland-revenue-department-amendment-act-1994.md) | first version |  |

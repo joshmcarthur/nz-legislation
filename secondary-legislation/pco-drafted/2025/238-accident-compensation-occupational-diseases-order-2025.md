@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e688826ebeae611533f778ebfefcb6cdd7f1099a/secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94a7e69a06acfc1331ed6b114915c380e7a42ee/secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 November 2025: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/210b1eac1e69edbe8f89408b32ca5dca77a34533))
+- 27 November 2025: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a52edd2bbd22a2929a7ac696cb7b66ee50ea6490))

@@ -8,17 +8,17 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0c6859b5c8681754597a4476037deb8e29a464c/act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f9fb9bf5cc3a09128a99ef7c69b9d93875dc346/act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md) | first version |  |
 
 ## What this law changed (10)
 
-- 6 February 2021: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edd1249dc61eaceb5544f28290b92b47a00d9fd6))
-- 6 February 2021: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7ff9649fc1ae69d3e5150330db4a8e9fd1cccb7))
-- 6 February 2021: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23c0bdbd3e25dcdff7eb96945f4df86d4dcf7b0f))
-- 6 February 2021: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/beb7b107c1951a41397b4ee729bff43b668e7c9a))
-- 6 February 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78ae743c6c39ad1b62a0c54be3223c28e9c7546d))
-- 6 February 2021: [Maori Incorporations Constitution Regulations 1994](../../../secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7253daae4abb781335d6e35926c36f9a576ba78f))
-- 6 February 2021: [Maori Assembled Owners Regulations 1995](../../../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/befdc875fbbd258a08462e2d492934edb65983ec))
-- 6 February 2021: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9327df0de8c5a22c1d89104bff4e4e3358baff5))
-- 13 April 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4364d5719dcd799f13f2444664ce61e048850f15))
-- 30 April 2026: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/166095961e8a9360ecc704bec986abffc449787f))
+- 6 February 2021: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f202008c171b6104166aac146a057e2eddcf68b))
+- 6 February 2021: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8747f2a931b14ed80a36caad38d6d2653c36a087))
+- 6 February 2021: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a08c9494182951a2ea207a9708dd550a90c164b1))
+- 6 February 2021: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f635d29e9a7d0474462af2870b05fc2b822bc09))
+- 6 February 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e84f9902246c58f9733d0092bb74608e11d3b2e))
+- 6 February 2021: [Maori Incorporations Constitution Regulations 1994](../../../secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bb19302b6610dfb9723038a6879136a7053f8c0))
+- 6 February 2021: [Maori Assembled Owners Regulations 1995](../../../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/793b2b2c79260924bc9bdf584a0cacf56bbe6e40))
+- 6 February 2021: [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/740bd27e4c70cd4e5dadd15633cf2ff3977b3bb0))
+- 13 April 2021: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf61d4af2d1835c36f0acbc845c76e913092ef2c))
+- 30 April 2026: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/082b527cdaf8ba924d5f8d5054a26546daf0b261))

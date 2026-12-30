@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4fdda2d8d5f3a5602031b107cbdacb4aba5b61f/secondary-legislation/pco-drafted/2026/204-horticultural-prescribed-products-tamarillos-amendment-order-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/140ae4ac2fe7e224cdc0243fdff0ead941a6483b/secondary-legislation/pco-drafted/2026/204-horticultural-prescribed-products-tamarillos-amendment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2026: [Horticultural Prescribed Products (Tamarillos) Order 1991](../../../secondary-legislation/pco-drafted/1991/32-horticultural-prescribed-products-tamarillos-order-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6abb636d36c18e5c594a1e01e4160ad98a96bc5d))
+- 30 July 2026: [Horticultural Prescribed Products (Tamarillos) Order 1991](../../../secondary-legislation/pco-drafted/1991/32-horticultural-prescribed-products-tamarillos-order-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9315237f84cbfdbe77bf8428ba14d65b5647f5e))

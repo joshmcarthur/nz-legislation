@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f58a9688783115e5fef1f1743949c45e0495356/secondary-legislation/pco-drafted/2013/3-ngati-whatua-orakei-claims-settlement-act-commencement-order-2013.md) | first version |  |
+| 4 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c98720eb7a985eda3869e73f24ca2c468579a1cb/secondary-legislation/pco-drafted/2013/3-ngati-whatua-orakei-claims-settlement-act-commencement-order-2013.md) | first version |  |

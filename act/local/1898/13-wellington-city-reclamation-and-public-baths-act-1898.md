@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63ce27eb999809ae37c0d7bcb588fa51acff7c03/act/local/1898/13-wellington-city-reclamation-and-public-baths-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63ce27eb999809ae37c0d7bcb588fa51acff7c03) |  |
-| 28 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6229f8e47cc7640490a76a7033f2f5a3bba06b49/act/local/1898/13-wellington-city-reclamation-and-public-baths-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95ae22cdb74b36aa9319a4e801967fc289de75c4..e78ef4c97c2bfde8e6beffd7bcde9f36c3fa6bf5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2cd411efb5bf1a8ad370c7e84fd8c763a7c6572/act/local/1898/13-wellington-city-reclamation-and-public-baths-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2cd411efb5bf1a8ad370c7e84fd8c763a7c6572) |  |
+| 28 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba70282e7c668d52e8bba602fef1a9c2daec357/act/local/1898/13-wellington-city-reclamation-and-public-baths-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf334b2a1ea26a5fe05de5ae56c298fbd487e932..694bd692b55a8e6248b8f192c07601d88a38271d) |

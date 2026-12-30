@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d254c5640db0f64ce866c25413af75f080b0925/secondary-legislation/pco-drafted/2008/424-central-north-island-forests-land-collective-settlement-act-commencement-order.md) | first version |  |
+| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8019a70f3a3cb308b67466eb7a556f7d45f73b0/secondary-legislation/pco-drafted/2008/424-central-north-island-forests-land-collective-settlement-act-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 December 2008: [Central North Island Forests Land Collective Settlement Act 2008](../../../act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0174600d8798c15aa66aee6b3b8cf7e23671c689))
+- 31 December 2008: [Central North Island Forests Land Collective Settlement Act 2008](../../../act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f16ba11e80f766c04f0a433791b68269c4022c01))

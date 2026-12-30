@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ae6f4c6a90dfc6f6b6e2dba83a5287ef5a6a489/secondary-legislation/pco-drafted/2012/410-income-tax-development-companies-in-niue-order-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1d74d4662e820db15b8c63a5c89fad0db40dd9d/secondary-legislation/pco-drafted/2012/410-income-tax-development-companies-in-niue-order-2012.md) | first version |  |

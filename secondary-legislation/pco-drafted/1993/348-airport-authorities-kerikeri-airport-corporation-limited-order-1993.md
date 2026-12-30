@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5f25957c3d68b95d03b929c10639bfe32dd026b/secondary-legislation/pco-drafted/1993/348-airport-authorities-kerikeri-airport-corporation-limited-order-1993.md) | first version |  |
+| 23 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11ddde7b34855f3d88bd1d1841cf399ffcd0aa70/secondary-legislation/pco-drafted/1993/348-airport-authorities-kerikeri-airport-corporation-limited-order-1993.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe70530fd28ec36e51e238c1a555d61fd03a0b93/secondary-legislation/pco-drafted/1960/128-the-new-zealand-memorial-cross.md) | first version |  |
+| 26 August 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6c75cbd5bf971808f51c1adb22371ebcc67d655/secondary-legislation/pco-drafted/1960/128-the-new-zealand-memorial-cross.md) | first version |  |

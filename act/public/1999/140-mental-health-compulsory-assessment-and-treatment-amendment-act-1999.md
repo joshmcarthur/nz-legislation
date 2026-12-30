@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/464586dc591a052370e019164cddc530e95d71da/act/public/1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/464586dc591a052370e019164cddc530e95d71da) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbaf221bcf692e029b4be86c4a4d9d62b5922202/act/public/1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ead0a47a2defbb51e8538087aefd4b44aefb80a..73c3c9cdbb1dd0cb3f418a93444009b691209332) |
+| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/95fe0f06d5b8484de5029a032fc3281873cf4e1b/act/public/1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95fe0f06d5b8484de5029a032fc3281873cf4e1b) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5974dce27de8f252a01d5b736de163241e2ef707/act/public/1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5837eb7cb8ac706bac26beba0134c10534ce5d7f..315021340e1e77e2c5965f2eff5393156dd8f7c3) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
-- 3 September 2007: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb3300dfffb0bbe31fb88bf6d6eb8bdf8d20d2af))
-- 3 September 2007: [Coroners Act 1988](../../../act/public/1988/111-coroners-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e5f29b658cf5995d25ece06c76a3deb5485bd49))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fce5c8996ec9fbf2eb289d4af792f58da9f125))
+- 3 September 2007: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ed1183c184392af03083ed6decc6dc7f0ddb924))
+- 3 September 2007: [Coroners Act 1988](../../../act/public/1988/111-coroners-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfccaa2cf8099a7d4676e184b6dc3398b46f1abd))

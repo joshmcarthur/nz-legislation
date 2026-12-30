@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bef357db5fa9c6b5920a299518a412eefbc0f28/act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd5c1a404ae617e3f2c78398b0953114e7a08437/act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (4)
 
-- 8 December 2009: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71270d6f1009a3c40e2ec34c3e8839df3aeb2dd6))
-- 8 December 2009: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/358b2911b28151c45ac8226537c6a05b8ed56c2b))
-- 8 December 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98edadf8304b177ffe696f038f805814af473c76))
-- 8 December 2009: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d94cc9959b8457896ea23832153b052607e154d))
+- 8 December 2009: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87ce957d28faf2f3c528ce0a51469e297267a345))
+- 8 December 2009: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40a38f95c79ad28984abf8bc2f7dc69f71e24e86))
+- 8 December 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa92e21be8fa5037c80c749a6c7c311b08769309))
+- 8 December 2009: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a16553a4cbf4b82cf929d3ada184a50dd92d46d))

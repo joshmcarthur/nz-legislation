@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adf841495ba54c1cd9538bc7f22eda1e07802d13/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adf841495ba54c1cd9538bc7f22eda1e07802d13) |  |
-| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/103972b62d11af5f25ed5646dc62bd47bb94fdae/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61db13085cddacc5dd38b88b3d924ca6697c1e05..5ba0a56589b3699fbed66f2503c33be5149a7169) |
+| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e951831242455e1c363667663304515587fbeb4/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e951831242455e1c363667663304515587fbeb4) |  |
+| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ff006000d631ae181ec3993a05a7f2e4713b93/act/public/2026/43-regulatory-systems-occupational-regulation-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df0c1885a10efe093a3743bce4770706a275a283..2d9613e703d0ad19e58c09da72419026a46e2a4a) |
 
 ## What this law changed (4)
 
-- 10 July 2026: [Prostitution Reform Act 2003](../../../act/public/2003/28-prostitution-reform-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce2b70f88156b5846b3bea5b560173b9ba138804))
-- 10 July 2026: [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72d23e38207ff23874b709b1f67bad96a121442f))
-- 10 July 2026: [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d3d4f8b58860867f6271a19b729ece61c8befa4))
-- 10 July 2026: [Lawyers and Conveyancers Act (Lawyers: Complaints Service and Standards Committees) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7161a5654007fee8ac10b54e66f13b3f9a7404c5))
+- 10 July 2026: [Prostitution Reform Act 2003](../../../act/public/2003/28-prostitution-reform-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5f4c522f3f06b9659bdf9c7496e36d6a0e499bd))
+- 10 July 2026: [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ccab1794c1798c4e83a69d0419e170e062e729b))
+- 10 July 2026: [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b4aae1af931d6a343c8289020fbd64824f14325))
+- 10 July 2026: [Lawyers and Conveyancers Act (Lawyers: Complaints Service and Standards Committees) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/186-lawyers-and-conveyancers-act-lawyers-complaints-service-and-standards.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fec6faa3ce05c74546cc6ada8149835342163d2))

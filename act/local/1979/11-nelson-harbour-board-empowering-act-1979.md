@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81f12f032d4ddab15b14206014e1db2c950fd4af/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/81f12f032d4ddab15b14206014e1db2c950fd4af) |  |
-| 5 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/032ec98ae4599543af4cff1143dfe37b6f9d270c/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0cc83e498bc578fd9d85e4909e127d593cb9848b..670185f34a706bf157c4c9412a962b24abd41314) |
+| 6 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9cb000793ccd6375a2d4d3ce3a38af940f1c316/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9cb000793ccd6375a2d4d3ce3a38af940f1c316) |  |
+| 5 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71cf83b12f08bebae435c253677d365160bfc386/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b803d961fe73867ac0954e0757443f09ac2be83..384ffb0c66961621abb42b366fd9a44b941d83c2) |
 
 ## What this law changed (1)
 
-- 1 July 1993: [Nelson Harbour Board Empowering Act 1970](../../../act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e03630895ab6bc3bcc2c9c787c2f04e957137833))
+- 1 July 1993: [Nelson Harbour Board Empowering Act 1970](../../../act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ed9583a6f191af25f5418b1708742d0b00100e6))

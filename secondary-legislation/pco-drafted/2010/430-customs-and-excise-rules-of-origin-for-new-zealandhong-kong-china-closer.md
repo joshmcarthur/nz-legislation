@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e2487f876635280c7aff74f96fceb3bbd4910f/secondary-legislation/pco-drafted/2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aff8f43e1f257596dfc2f1d838e2536eaba36ee1/secondary-legislation/pco-drafted/2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1196384e7862e96c12edd8f027e842432c2b5692))
+- 1 January 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13ebf3cbdab6cc28ec2debf157463b9bbf126d41))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/415ad6a77d3951346a8183aa2168b8668052ee7e/secondary-legislation/pco-drafted/2018/259-fisheries-reporting-amendment-regulations-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec58407a456b065549c0a4eab3e483a8de231310/secondary-legislation/pco-drafted/2018/259-fisheries-reporting-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 January 2019: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7355cc9b1d1d6866181d8ed637a1dcb15669a1f0))
+- 10 January 2019: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/605585cfb39e7e0489379e0a3948e5deb6a4c7aa))

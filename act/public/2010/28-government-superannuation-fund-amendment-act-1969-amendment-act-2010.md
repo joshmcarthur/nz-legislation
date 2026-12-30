@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a04fd57d9e030a50589ffd7a4b474ecab175215/act/public/2010/28-government-superannuation-fund-amendment-act-1969-amendment-act-2010.md) | first version |  |
+| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e45327e7c6dfb1f723b25809cdbcf7a3bf3ddf9/act/public/2010/28-government-superannuation-fund-amendment-act-1969-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2010: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85bbea42aa038114077fc5a507934eee9f462471))
+- 28 May 2010: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf308a6cc005ff71d960856910eadecff72b304b))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/931b188433996c451fb00e5ab9ad0077fce091f9/act/public/2010/121-summary-proceedings-amendment-act-no-2-2010.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f822374e1ff37558f3d04ae8f19aa93fffeb6d51/act/public/2010/121-summary-proceedings-amendment-act-no-2-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 October 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39a50ce756e4404d480ad06454aa469db11c9db2))
+- 30 October 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f02d1d0df571a3ef9d38e637872840adac75bce))

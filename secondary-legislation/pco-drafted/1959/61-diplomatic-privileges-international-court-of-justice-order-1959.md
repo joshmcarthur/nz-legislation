@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3aa9b9d2413bb021f83aed52523748dcffa2d8f/secondary-legislation/pco-drafted/1959/61-diplomatic-privileges-international-court-of-justice-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5746ed081565fc7839ac8e693a71f68362568794/secondary-legislation/pco-drafted/1959/61-diplomatic-privileges-international-court-of-justice-order-1959.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f740db4df4f81d1d03273aebc12a73cc62e4428e/secondary-legislation/pco-drafted/1993/121-energy-companies-scanpower-limited-vesting-order-1993.md) | first version |  |
+| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51c7c042300e61ff2a8fc106a37700fb88802a00/secondary-legislation/pco-drafted/1993/121-energy-companies-scanpower-limited-vesting-order-1993.md) | first version |  |

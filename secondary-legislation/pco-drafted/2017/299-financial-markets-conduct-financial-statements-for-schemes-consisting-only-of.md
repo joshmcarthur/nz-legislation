@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Financial Statements for Schemes Consisting Only of Separate Funds) Exemption Notice 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d776759f2f01238d30a3946c54c489f43d3af814/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/299/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04e8594fa40f93a552ad4f57fc0b4617e76bc55a/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/299/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/299** · Ended on 18 December 2022. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d776759f2f01238d30a3946c54c489f43d3af814/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bad9263e7f860f3407d2f80680a0122b9f63a68) |  |
-| 14 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08529eb3b8b913bbb9474b83a0925c50b592989b/secondary-legislation/pco-drafted/2017/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/683cf1f26bc11b8f3a646892938ae42763c833ea..d776759f2f01238d30a3946c54c489f43d3af814) |
+| 18 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04e8594fa40f93a552ad4f57fc0b4617e76bc55a/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8a1adbc21fa7b6da703de4972720405dfc9e036) |  |
+| 14 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a7b929de6528cf17390d38d77e3d093e9bf8578/secondary-legislation/pco-drafted/2017/299-financial-markets-conduct-financial-statements-for-schemes-consisting-only-of.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e36e7e62229421d6aa7d7fcd629d8066181f2d67..04e8594fa40f93a552ad4f57fc0b4617e76bc55a) |

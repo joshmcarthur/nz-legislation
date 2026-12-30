@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97c555771a8bf37eeed685523367098f85e24b5a/secondary-legislation/pco-drafted/2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md) | first version |  |
+| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcbc0df20190d03d96dc6978270cbf01c9327131/secondary-legislation/pco-drafted/2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 March 2023: [Land Transport (Infringement and Reminder Notices) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b0624b39581e4eec5b1de6fbb5014a463bef72e))
+- 11 March 2023: [Land Transport (Infringement and Reminder Notices) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60f435eb7c38658e4c3a9602a5b24fe5d8c76dd3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87d6a5a8b70e88051b9e9f78a1b630dcb99a7701/secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19f19b2f079da35be8dee8a0e7ec26b83d8e5c1f/secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md) | first version |  |

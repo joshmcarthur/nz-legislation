@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da3fde1ab0229d31560665fd3379ebcb6722c9fa/act/imperial/1945/7-british-settlements-act-1945.md) | first version |  |
+| 11 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62632a51b8793cf6e16dbb4a9de29c5f4a51cffd/act/imperial/1945/7-british-settlements-act-1945.md) | first version |  |

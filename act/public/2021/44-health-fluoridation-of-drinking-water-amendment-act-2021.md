@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbbcc57c2519d956f6ee47ad9be5499951fc0d73/act/public/2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md) | first version |  |
+| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08dedac0409912aeb1edfebefc69d18386e76812/act/public/2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2021: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3dee60e47649213012faa67b34f09c407ab59662))
+- 13 December 2021: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d8a895d475dc4001a5e5fddf4659bbe16d03ad4))

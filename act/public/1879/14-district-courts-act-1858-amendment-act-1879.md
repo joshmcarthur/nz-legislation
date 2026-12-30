@@ -1,6 +1,6 @@
 # District Courts Act 1858 Amendment Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee0cfd939c8cc0dc881492718802a5e22fb47663/14-district-courts-act-1858-amendment-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1879/14-district-courts-act-1858-amendment-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/public/1879/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ff0f0bceec15618170938174880c3ea94c8e9c2/14-district-courts-act-1858-amendment-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1879/14-district-courts-act-1858-amendment-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/public/1879/14/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15711f8102d8d90ec55b1406c9c59e2bfe0fb226/act/public/1879/14-district-courts-act-1858-amendment-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/027421cde303d2d7af9fd4f2f9f22a86f038413c/act/public/1879/14-district-courts-act-1858-amendment-act-1879.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/512b2d454316a4b2b8d7e003e8fcfcb71c344c0e/act/public/2012/9-criminal-proceeds-recovery-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec91900c3bf79175511904a81b747e0a18568044/act/public/2012/9-criminal-proceeds-recovery-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec2e30954ce4329cbb40e1f14dc3e32c501bc7f1))
+- 25 February 2012: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/527392774b5adeec8407a93ba211b895c686e613))

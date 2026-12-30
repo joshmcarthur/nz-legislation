@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb9e4ebb25c2a47b96f15043c4b711e6e6befc81/secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md) | first version |  |
+| 29 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6052c4ab88f109111d6916c52d4f9c4e7c78201/secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md) | first version |  |

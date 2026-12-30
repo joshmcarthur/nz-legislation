@@ -1,6 +1,6 @@
 # Trustee Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bbed450a93efcc6ce5c5217a0f644ff411928b1a/200-trustee-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/200-trustee-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/200/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/99c24126777f24f928b2348bc055e976f42a3e7b/200-trustee-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/200-trustee-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/200/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 200** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca0bc46debe2fbc5ff0da6a78c0c8e09a2fdb97/act/public/1908/200-trustee-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07b3d3efeae8c06bf6de75475dfbf977ba5b9d14/act/public/1908/200-trustee-act-1908.md) | first version |  |

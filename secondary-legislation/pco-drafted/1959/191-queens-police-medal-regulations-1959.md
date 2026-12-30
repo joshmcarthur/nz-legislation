@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c99f2b84e22acef7ce563695789ec9e1051bd827/secondary-legislation/pco-drafted/1959/191-queens-police-medal-regulations-1959.md) | first version |  |
+| 27 November 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94a8d8cfa9545e0107f9bab49dee99522ac474fd/secondary-legislation/pco-drafted/1959/191-queens-police-medal-regulations-1959.md) | first version |  |

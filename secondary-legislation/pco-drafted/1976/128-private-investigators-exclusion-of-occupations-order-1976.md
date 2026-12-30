@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f01bf0334cc3749645a243bce6963d35b7048e48/secondary-legislation/pco-drafted/1976/128-private-investigators-exclusion-of-occupations-order-1976.md) | first version |  |
+| 21 May 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a60b75ee195bf46b0f18b7c0b1d3ada152e0432b/secondary-legislation/pco-drafted/1976/128-private-investigators-exclusion-of-occupations-order-1976.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/976e0c952d07712ae1326c2c2b2f0815829ea4bb/secondary-legislation/pco-drafted/2020/213-the-new-zealand-armed-forces-award.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd445fb7da4f64a4626814b14399eb9dd837e76d/secondary-legislation/pco-drafted/2020/213-the-new-zealand-armed-forces-award.md) | first version |  |

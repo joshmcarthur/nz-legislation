@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/046c4b429ba1789522b285e9ad3a1b2f976a8529/secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef9c2d33f1117ee2301be88ff9d56811dc47aa8f/secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56cc5463bbc43cd066cdcf3477116a5a3a09ee90))
+- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fe2d4aa99dff26c450714758c51e97b5135d525))

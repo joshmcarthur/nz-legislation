@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd260b351fa6955d21d1e0f4388e9b30ef691ee/secondary-legislation/pco-drafted/2004/285-fisheries-recordkeeping-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3314183023e41a5d5da58c9a8922784eb93b8020/secondary-legislation/pco-drafted/2004/285-fisheries-recordkeeping-amendment-regulations-2004.md) | first version |  |

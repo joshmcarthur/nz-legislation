@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e5c19706871cbb4dd2fc0deeec072c56a4d630b/act/private/1969/4-manawatu-patriotic-society-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e5c19706871cbb4dd2fc0deeec072c56a4d630b) |  |
-| 29 September 1969 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9ebcadae95f3615adcd323ef70c2ad5909830c/act/private/1969/4-manawatu-patriotic-society-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f5ccad3fdfde6c70bac0159696692308b08e9cb..3f165c5d6d447fdfe7c61a032e7d06bb3613c8ab) |
+| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5874a91c90a5e3ab1a682f3493456edd8a94026e/act/private/1969/4-manawatu-patriotic-society-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5874a91c90a5e3ab1a682f3493456edd8a94026e) |  |
+| 29 September 1969 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/816a6b8d2e4f9ddf703b256bfa8d4eb80d3b6b7c/act/private/1969/4-manawatu-patriotic-society-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe3c2edf7923465ff4ec27c97836be7e7e8a0e89..3c9ee588aedcc817413a3ed7280a965118013344) |

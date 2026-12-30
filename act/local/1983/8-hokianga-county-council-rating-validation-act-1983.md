@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae6c590412319500509007c8e5ec105d05a8eac6/act/local/1983/8-hokianga-county-council-rating-validation-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae6c590412319500509007c8e5ec105d05a8eac6) |  |
-| 16 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/538ec1b1ebd7e54115e27e0de1f63d9ae522abd8/act/local/1983/8-hokianga-county-council-rating-validation-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca9222137bcbd8f81b1d2aac8d97080aef1819cc..3a7bd9476edf2791eebe02d304cef953983c0413) |
+| 17 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df2d61101dac00df59f4bb0a322df15cbcb72064/act/local/1983/8-hokianga-county-council-rating-validation-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df2d61101dac00df59f4bb0a322df15cbcb72064) |  |
+| 16 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9bcb05f16da8b7481fa27b3e1759a691131e463/act/local/1983/8-hokianga-county-council-rating-validation-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7f4ecbab10f3a4279a6b9b22626c8fa1cd90b1c..e280b2a17aa770fe9625a9d3c2cbcaaef34f9f44) |

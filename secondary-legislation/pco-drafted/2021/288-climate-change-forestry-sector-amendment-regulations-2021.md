@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86eea5c8ae3e26d53bf48081a9a1c6021842b03b/secondary-legislation/pco-drafted/2021/288-climate-change-forestry-sector-amendment-regulations-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa5a9f91dca736e1a5de3c28bb331d9a87255bb8/secondary-legislation/pco-drafted/2021/288-climate-change-forestry-sector-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 November 2021: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d502994499286f5b68007fc5753d852dbc20a186))
-- 1 January 2022: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/690124467dce535d73149119bde60ec80aa8546f))
+- 1 November 2021: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c884fffa9ab0f8fc438d5215b59691eac47d4b4))
+- 1 January 2022: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0470a3222af09634f9e20d908c69df1f960651a4))

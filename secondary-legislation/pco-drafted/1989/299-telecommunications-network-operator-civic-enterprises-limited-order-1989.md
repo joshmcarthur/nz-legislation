@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ff6a72804a01a7eb661dce9e8e36702a1a76239/secondary-legislation/pco-drafted/1989/299-telecommunications-network-operator-civic-enterprises-limited-order-1989.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9047c053eeec65e8fe46a3c7bc0d88d742c51fe1/secondary-legislation/pco-drafted/1989/299-telecommunications-network-operator-civic-enterprises-limited-order-1989.md) | first version |  |

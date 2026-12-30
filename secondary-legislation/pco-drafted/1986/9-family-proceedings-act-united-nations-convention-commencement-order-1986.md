@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5f352f1d5481113b61c8b3b8b1b13ebd8924ba7/secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b54fc4640b1e2018cb32939138b44090ea5b65e/secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md) | first version |  |

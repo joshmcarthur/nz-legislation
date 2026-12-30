@@ -1,6 +1,6 @@
 # Community Mediation Service (Pilot Project) Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f0f7505b02a4569caad19dca997dd995af24bfe3/102-community-mediation-service-pilot-project-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/102-community-mediation-service-pilot-project-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5518618fdd13945b3724b0515722b082754053a5/102-community-mediation-service-pilot-project-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/102-community-mediation-service-pilot-project-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/102/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce5c5a79e3d7834fb96d0b0892779f35d2a9084c/act/public/1983/102-community-mediation-service-pilot-project-act-1983.md) | first version |  |
+| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9f05543943af9811e2f1f6073348d96d87061e5/act/public/1983/102-community-mediation-service-pilot-project-act-1983.md) | first version |  |

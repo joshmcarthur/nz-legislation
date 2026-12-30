@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a71496f7793f98b9f573be289800f05373fe32e3/secondary-legislation/pco-drafted/2005/74-injury-prevention-rehabilitation-and-compensation-accredited-employers.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c963cc1ebd74aec6b9a0a4ad026a009ec74d479/secondary-legislation/pco-drafted/2005/74-injury-prevention-rehabilitation-and-compensation-accredited-employers.md) | first version |  |

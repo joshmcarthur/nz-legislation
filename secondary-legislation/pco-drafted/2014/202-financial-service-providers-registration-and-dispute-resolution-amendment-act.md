@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9b77c969ee05040d0c62ed8fe50757fb9608f22/secondary-legislation/pco-drafted/2014/202-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cbc6a329d264fb88223d8b85f9d170d14e583d0/secondary-legislation/pco-drafted/2014/202-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version |  |

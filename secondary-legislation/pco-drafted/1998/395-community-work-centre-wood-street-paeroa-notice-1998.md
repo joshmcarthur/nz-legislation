@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4b64b0fc56a8b4b9473d532357084cd74f47ae/secondary-legislation/pco-drafted/1998/395-community-work-centre-wood-street-paeroa-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e6d74f3aaba0a896c947f43cd5c596696a6659a/secondary-legislation/pco-drafted/1998/395-community-work-centre-wood-street-paeroa-notice-1998.md) | first version |  |

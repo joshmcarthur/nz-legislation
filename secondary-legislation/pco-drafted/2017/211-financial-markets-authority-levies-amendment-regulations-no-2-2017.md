@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf1db1e40fc278ad72128de37dc0f1e439cee943/secondary-legislation/pco-drafted/2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f893c7bdef86849fe719fea436d4a38498f0a78/secondary-legislation/pco-drafted/2017/211-financial-markets-authority-levies-amendment-regulations-no-2-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2017: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef25ad0fec85dd723a0dc6630083ce42bc8df66d))
+- 8 September 2017: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/223b4e1ac8458c9bbe36a4e079c56c9eca45ce01))

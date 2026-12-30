@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9eeec4908ae7aa981d06f059044a429ae898e322/secondary-legislation/pco-drafted/2020/195-human-rights-review-tribunal-amendment-regulations-2020.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f2561fb1570271d07d88765dbbc2c97229cc9be/secondary-legislation/pco-drafted/2020/195-human-rights-review-tribunal-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2020: [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3001e74626d04cd6fa65190e0b144747b70ebfbe))
+- 1 December 2020: [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b26b1c2ea08a13e4af7bfb2668b8eafe4ddf772))

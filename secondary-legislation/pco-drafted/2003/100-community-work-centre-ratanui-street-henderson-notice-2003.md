@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32ccbbb7e52db012b14fbf8e7695c413e9cee51/secondary-legislation/pco-drafted/2003/100-community-work-centre-ratanui-street-henderson-notice-2003.md) | first version |  |
+| 16 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abce2b41b7c3d112f47cbc605e29b2f6413fb3af/secondary-legislation/pco-drafted/2003/100-community-work-centre-ratanui-street-henderson-notice-2003.md) | first version |  |

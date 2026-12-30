@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/639e3a67e62608cac9d42c4bedf57cdaf3f136ed/secondary-legislation/pco-drafted/2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b42392840c50dd976c9e87a8d89c710d9cac122/secondary-legislation/pco-drafted/2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2022: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/066114a21a102080b459931c58bd72d36ba68b33))
+- 30 December 2022: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1058c08cac2eeaa1ad26af78ce6909e94f3051f5))

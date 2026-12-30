@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035040ebd78f599fa7446e9aac27513ca04cdeb6/act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/035040ebd78f599fa7446e9aac27513ca04cdeb6) |  |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc0f3b792cfaf15b455d03548787932b58726608/act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4aa19705628a6347a1880a265f3acc43f9273be..6d5be19ee41984a3a6960d811d8770ca724e4675) |
+| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cddc21d99429bfa63e0bd50a69769aab4628383b/act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cddc21d99429bfa63e0bd50a69769aab4628383b) |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c36eaaee2ecb1238a73c7ad33d967f4c674e041f/act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc41900018f1b954711c44cdf1978ba722f57b75..8b3a926d84c738bdece281f7437a7c43dd3812b6) |

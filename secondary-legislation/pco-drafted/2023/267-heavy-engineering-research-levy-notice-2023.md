@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c336cad2b8fb3171393b8e4a8315c84f27f4157e/secondary-legislation/pco-drafted/2023/267-heavy-engineering-research-levy-notice-2023.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7620e8fabc3e4f7448b8db7a862dc2698c48210d/secondary-legislation/pco-drafted/2023/267-heavy-engineering-research-levy-notice-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 December 2023: [Heavy Engineering Research Levy Notice 2018](../../../secondary-legislation/pco-drafted/2018/278-heavy-engineering-research-levy-notice-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc3650fa3fb829b2bd8cf2740f20a1d56d970fea))
+- 11 December 2023: [Heavy Engineering Research Levy Notice 2018](../../../secondary-legislation/pco-drafted/2018/278-heavy-engineering-research-levy-notice-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08fcfcfc68e69dcc4a0632e39d2b72a02e0016dd))

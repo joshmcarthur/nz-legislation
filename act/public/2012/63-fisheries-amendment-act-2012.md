@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/138a3d660b0cde82b98f9d6364d0866ab5e1b2f6/act/public/2012/63-fisheries-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16a3a9150e19d1bfda1368174cdf648647f39cbc/act/public/2012/63-fisheries-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5065ac58b0c0b74b8d5e33e7c1dbeb499d4e1343))
+- 31 August 2012: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8a93ed0c1113f5c198d68990d3545591e11cfdb))

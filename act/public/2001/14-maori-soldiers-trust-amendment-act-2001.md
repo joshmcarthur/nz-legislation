@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0645b3d10a577e5444624deadd2728de734c2de6/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0645b3d10a577e5444624deadd2728de734c2de6) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af9b2d2c2a9fb6c1882a3406011e0e515de2e90e/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/444a184ce6fa5d65fafcf9c43225715fd8076ce6..4e8c6aada7215b95c4449c2b5d7a71b4c51ed352) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4ef8d5d6398caa4e9bf156dd425c42b3e2eac4/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df4ef8d5d6398caa4e9bf156dd425c42b3e2eac4) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efa83a228e158e961948935c6c48cfd220050d15/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/309b4d12571d7b9f0ea7a3d9be2993666987e659..cec77573f6f625756a78168b608d5cdb3c32b8ba) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5c4496be602340d9f3b2409bec2117c67cc9346))
+- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83547b0684db4fd79631d168c6d9c3e5d670ea85))

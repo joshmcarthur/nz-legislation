@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d82618df256b296e128f5965bce2db36ded6924a/secondary-legislation/pco-drafted/2021/266-medicines-assisted-dying-medications-amendment-regulations-2021.md) | first version |  |
+| 20 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14fea2e4e365b015d52f00b08789655c3fa4556a/secondary-legislation/pco-drafted/2021/266-medicines-assisted-dying-medications-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd38b8d3a434d6eeab02fd4d6fd25470ba411511))
+- 7 November 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19bec2b5d1517590dd28bfbdac8ad52f380942f6))

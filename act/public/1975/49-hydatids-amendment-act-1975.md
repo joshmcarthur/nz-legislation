@@ -1,6 +1,6 @@
 # Hydatids Amendment Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72154dd752a712e6b01261b102822f2562d16623/49-hydatids-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/49-hydatids-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/278efeaf2ec26003ee113d3416fbec0e934f26a4/49-hydatids-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/49-hydatids-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/49/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c9e98a0ed33a2dd6f30f1af6d4b9cd8dd0b05b9/act/public/1975/49-hydatids-amendment-act-1975.md) | first version |  |
+| 19 September 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3937753a672f88315669d98f01385f40b6977171/act/public/1975/49-hydatids-amendment-act-1975.md) | first version |  |

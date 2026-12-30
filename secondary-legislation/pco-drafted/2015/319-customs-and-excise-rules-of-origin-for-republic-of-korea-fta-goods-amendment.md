@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5640b9d7e3107c670cfca55293fa9aa9d228281/secondary-legislation/pco-drafted/2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md) | first version |  |
+| 10 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/730e1f916c4f933ed6363c95c4868d8c2e79fde1/secondary-legislation/pco-drafted/2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2015: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/882def560ad9fdc386962f2a850bd8c075707b3d))
+- 20 December 2015: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e71bc35ef1edaf8d0fc4d4de4c0c376367014584))

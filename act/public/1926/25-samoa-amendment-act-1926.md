@@ -1,6 +1,6 @@
 # Samoa Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7cbd2276238febbb519e54ffeca5b500966a3e09/25-samoa-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/25-samoa-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24591c638b5d04b77febc0e796b855df18287642/25-samoa-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/25-samoa-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/25/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ebe7d3941899ee2c72baef6c0e4bc975701e4c9/act/public/1926/25-samoa-amendment-act-1926.md) | first version |  |
+| 23 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1791617c8788bd890e803f3e362c33d97ff5dec6/act/public/1926/25-samoa-amendment-act-1926.md) | first version |  |

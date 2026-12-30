@@ -1,6 +1,6 @@
 # Fisheries (Cost Recovery Levies for Conservation Services) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/60f4034971ffb917d0d4d875a436d240e57936ff/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/198/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8d67aff8cff13c6c835097bf8bc30e83d619b5e/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/198/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/198** · Ended on 1 October 2021. Not on `main` · Ministry for Primary Industries
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2021 | [Fisheries (Cost Recovery Levies for Conservation Services) Order 2021](../../../secondary-legislation/pco-drafted/2021/233-fisheries-cost-recovery-levies-for-conservation-services-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/60f4034971ffb917d0d4d875a436d240e57936ff/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8dbea01985f5c67462eccb93ab135d46c183ab7) |  |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14b33ecfc2df6a91a50b8c38d7f108672deb8d97/secondary-legislation/pco-drafted/2020/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0753f2ccc06fb3321986bc71a0e4e3d8e29869c7..60f4034971ffb917d0d4d875a436d240e57936ff) |
+| 1 October 2021 | [Fisheries (Cost Recovery Levies for Conservation Services) Order 2021](../../../secondary-legislation/pco-drafted/2021/233-fisheries-cost-recovery-levies-for-conservation-services-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8d67aff8cff13c6c835097bf8bc30e83d619b5e/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ab9c3623bb1829b870f71e061c0ea6881f406bb) |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54e0e699de4c9b0818f120b1000077f8feb20490/secondary-legislation/pco-drafted/2020/198-fisheries-cost-recovery-levies-for-conservation-services-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0adea3b1e16612ab4b6a77debb0a21a17a21e1a3..d8d67aff8cff13c6c835097bf8bc30e83d619b5e) |
 
 ## What this law changed (2)
 
-- 1 October 2020: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2019](../../../secondary-legislation/pco-drafted/2019/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4b773f92b4c5a7aa5cee9878019063bb3a91a0a))
-- 1 October 2020: [Fisheries (Cost Recovery Levies for Conservation Services) Order 2019](../../../secondary-legislation/pco-drafted/2019/206-fisheries-cost-recovery-levies-for-conservation-services-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91a8cf2c89745ddf6fd9be015dc35e548c113514))
+- 1 October 2020: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2019](../../../secondary-legislation/pco-drafted/2019/205-fisheries-cost-recovery-levies-for-fisheries-services-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a00ad7a9f9bdbb7f0f9e064de4e65c95d47834d4))
+- 1 October 2020: [Fisheries (Cost Recovery Levies for Conservation Services) Order 2019](../../../secondary-legislation/pco-drafted/2019/206-fisheries-cost-recovery-levies-for-conservation-services-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c31ff9c2aee20757ac057d958ac17ccb755ff7))

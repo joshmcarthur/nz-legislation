@@ -1,6 +1,6 @@
 # Land Valuation Court Amendment Act (No 2) 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3bf448532080dbacdd903e732cb8c2b29f085f76/88-land-valuation-court-amendment-act-no-2-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/88-land-valuation-court-amendment-act-no-2-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/88/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fa17b6ceff853a417d1318c4fefa92da352250bc/88-land-valuation-court-amendment-act-no-2-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/88-land-valuation-court-amendment-act-no-2-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/88/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 88** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9f60baf977cf2d2825a0c43d24c74016cdfcd56/act/public/1967/88-land-valuation-court-amendment-act-no-2-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e746cb4e0eeb0507262fd66edab4443e6f216aa/act/public/1967/88-land-valuation-court-amendment-act-no-2-1967.md) | first version |  |

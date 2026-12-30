@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3ce94ce0926533bf70ab889ac472d92e5b2e3e9/secondary-legislation/pco-drafted/2026/246-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | first version |  |
+| 27 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c606db5aa1652499dd8e25f5672c5127bb526c74/secondary-legislation/pco-drafted/2026/246-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | first version |  |

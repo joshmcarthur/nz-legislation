@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65333112662cfa4c0761d220e89f2df283bd3ab9/secondary-legislation/pco-drafted/1960/141-diplomatic-privileges-imco-order-1960.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28f55d5aab5c3c04c2c0a533547ee132f346b830/secondary-legislation/pco-drafted/1960/141-diplomatic-privileges-imco-order-1960.md) | first version |  |

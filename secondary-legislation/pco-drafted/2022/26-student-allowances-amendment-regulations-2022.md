@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6b282532e87d42c7a873b838fe79a678b475bc6/secondary-legislation/pco-drafted/2022/26-student-allowances-amendment-regulations-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/050d4f756b9fd95d2deaac97634f36dded36001c/secondary-legislation/pco-drafted/2022/26-student-allowances-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ccaae26c4bf646b1f222af3de248a952e5b0343))
+- 1 April 2022: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aab0fbd1d9fdbffb765743c8a8f7db9659634ab4))

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1a4e68903a76498435ce84c11f4e377b7e1268b/act/public/1989/108-imprisonment-for-debt-limitation-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b1a4e68903a76498435ce84c11f4e377b7e1268b) |  |
-| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14049fd6762150b53f1248e4752dc502d7733f89/act/public/1989/108-imprisonment-for-debt-limitation-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85c586762a3873b9af2516368315c6d4a53f1541..a262561ed7571d660ee1737db6361191f4a563b7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2f567695ecbd8c1fe3a24c6733bb3ff1b1a1569/act/public/1989/108-imprisonment-for-debt-limitation-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2f567695ecbd8c1fe3a24c6733bb3ff1b1a1569) |  |
+| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43653d8b1339eb00ad23a6cf62de1c269fb0e626/act/public/1989/108-imprisonment-for-debt-limitation-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9fdbd22270f900a5eb14a250eb1f7ad5e08ccbe1..a5fd1e725d4074dac324a1de5b04e726b0c2800f) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Imprisonment for Debt Limitation Act 1908](../../../act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e2d8e9e61e26f64412e8a811c4efacde0bcae9d))
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))
+- 3 September 2007: [Imprisonment for Debt Limitation Act 1908](../../../act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a20e6af6d246ccdac79b813a00b11878b67f0345))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96f5e16ab5bbd66167e33e0ac0f52f85ef99a719))

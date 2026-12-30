@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/864bbeba62116a8f5c6b6b5b7c06c130d586d0d8/secondary-legislation/pco-drafted/2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md) | first version |  |
+| 25 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ba049bf64f46a1443c1847e4bf6000e6313edf9/secondary-legislation/pco-drafted/2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 May 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca271449b07921562d84caebbed2ae635564bd11))
+- 29 May 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ec3ead66ee256ad2d8a40cd816ce741d4eacd16))

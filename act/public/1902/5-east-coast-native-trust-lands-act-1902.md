@@ -1,6 +1,6 @@
 # East Coast Native Trust Lands Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c31bb92bf97ed6059e96d156abf25e994a683b4/5-east-coast-native-trust-lands-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/5-east-coast-native-trust-lands-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/276ac1ef5bd9cb97a5ba0d985181edd0a72c39ea/5-east-coast-native-trust-lands-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/5-east-coast-native-trust-lands-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/5/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6abaf903207ad589d6b2b1cdd036c9a66473ebf/act/public/1902/5-east-coast-native-trust-lands-act-1902.md) | first version |  |
+| 28 August 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d153453701e4a294e8a26f1682110e6e580feef5/act/public/1902/5-east-coast-native-trust-lands-act-1902.md) | first version |  |

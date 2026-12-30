@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e9fb7c6b038c562771188e37a701a688679bf64/secondary-legislation/pco-drafted/2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md) | first version |  |
+| 23 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5a043eab4a16f54be6032e98abcd47ae51ce43d/secondary-legislation/pco-drafted/2025/149-high-court-improved-access-to-civil-justice-amendment-rules-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bc1f54409dc74bdd5e909fead80a25aa0425a8e))
+- 1 January 2026: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f1db78243265606992421957785d45d0d01bcc6))

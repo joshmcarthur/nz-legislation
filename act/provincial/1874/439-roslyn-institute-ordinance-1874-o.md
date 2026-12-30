@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a498b59b063c9bb84f6621aede810f9c6cfb87cf/act/provincial/1874/439-roslyn-institute-ordinance-1874-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12efb46997ad6e18e8111bd3ef035fb36c5dab04/act/provincial/1874/439-roslyn-institute-ordinance-1874-o.md) | first version |  |

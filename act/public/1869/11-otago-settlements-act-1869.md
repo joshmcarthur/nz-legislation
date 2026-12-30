@@ -1,6 +1,6 @@
 # Otago Settlements Act 1869
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/613a7e5e7b2316bb35d3313c495f42881846c3dd/11-otago-settlements-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/11-otago-settlements-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5f167f3f67c4f4f279298d836311ff3dca01353/11-otago-settlements-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/11-otago-settlements-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/11/en/latest/) · [All legislation](../../../README.md)
 
 **1869 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3978dde008ea51b1e241ebe7b83206ec61664299/act/public/1869/11-otago-settlements-act-1869.md) | first version |  |
+| 6 August 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42d457ed6e4d0f73edb3f7665d74fb7d309c9964/act/public/1869/11-otago-settlements-act-1869.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/912b3d21cbc2f809c41545c4a264faa08cfe8a62/secondary-legislation/pco-drafted/2006/87-maori-commercial-aquaculture-claims-settlement-aquaculture-settlement-register.md) | first version |  |
+| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b33b5661e11fbd90acd52d2d9d90d957f7b06970/secondary-legislation/pco-drafted/2006/87-maori-commercial-aquaculture-claims-settlement-aquaculture-settlement-register.md) | first version |  |

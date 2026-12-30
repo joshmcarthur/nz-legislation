@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff58c7aaba3ae7b2a9b71a05785a877199cccd46/act/public/2001/89-commerce-clearance-validation-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff58c7aaba3ae7b2a9b71a05785a877199cccd46) |  |
-| 6 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad335cb9eb89738063c3008f1c20b0e239cb9370/act/public/2001/89-commerce-clearance-validation-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85c67f3b00011a1f4a3bf3656534215450c9c423..7807e6fb61ee6c2670ff561dedbde5973a934ea8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c834bca757cbe1850aaade55ba0d680db22eb8c/act/public/2001/89-commerce-clearance-validation-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c834bca757cbe1850aaade55ba0d680db22eb8c) |  |
+| 6 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3efa3adf30407cdf43efc851f37186782aa677fd/act/public/2001/89-commerce-clearance-validation-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/610c1749e733518a7656acf0c46cd42d7ffd6bef..57b221fa5a5eac5a9508dca8118919442f03aae8) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1573d6910e0764e58d54977aaed37ff6490f344a/secondary-legislation/pco-drafted/2018/89-biosecurity-border-processing-levy-amendment-order-2018.md) | first version |  |
+| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0350ffb77f324fd80f64baa658a5d8950ed81a04/secondary-legislation/pco-drafted/2018/89-biosecurity-border-processing-levy-amendment-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2018: [Biosecurity (Border Processing Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe27d6ce978d5f1574f2e8361e0451aee219d8a7))
+- 1 July 2018: [Biosecurity (Border Processing Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f17543e8ce2e43bfb4fe967d089fb3d03ac68ab))

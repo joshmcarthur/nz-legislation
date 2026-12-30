@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89cad99d18a83d5d9b9237a4869c83d9a576699/secondary-legislation/pco-drafted/2025/261-citizenship-amendment-regulations-2025.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a090aab7022f09b1be45605e942707658088de9/secondary-legislation/pco-drafted/2025/261-citizenship-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2025: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/558b26c2033761aadfb93e57f2ea8b2397a70cf3))
+- 21 November 2025: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caafab898b2d59c1c2b0d34ba4afd07922d73272))

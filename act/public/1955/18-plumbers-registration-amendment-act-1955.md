@@ -1,6 +1,6 @@
 # Plumbers Registration Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/77e029fc826da39d02488e7b6de785cb30854755/18-plumbers-registration-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/18-plumbers-registration-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e830dbed2a2e2d6af4f77b158fadcc782f9bb3fe/18-plumbers-registration-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/18-plumbers-registration-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/18/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4247fe2fc6ba675d59c722d41b5c0837ab534d3a/act/public/1955/18-plumbers-registration-amendment-act-1955.md) | first version |  |
+| 7 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3b898243434386cb47233a36a8020ab1f707d60/act/public/1955/18-plumbers-registration-amendment-act-1955.md) | first version |  |

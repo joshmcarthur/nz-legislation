@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8027207b0c29d6709e00495bbdba7a3bd3dae5e2/secondary-legislation/pco-drafted/1973/99-diplomatic-privileges-commonwealth-secretariat-order-1973.md) | first version |  |
+| 9 April 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f29bf8df2af47dad181d645f301a7555d888921/secondary-legislation/pco-drafted/1973/99-diplomatic-privileges-commonwealth-secretariat-order-1973.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/952ed81e03be7b9f9c19f6255ec117f481c56f53/act/private/1945/4-john-duncan-mcgruer-estate-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/952ed81e03be7b9f9c19f6255ec117f481c56f53) |  |
-| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c479630e45aaab2b8627479f6490c2fca7391415/act/private/1945/4-john-duncan-mcgruer-estate-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2921ecca1fac2852e7caf769a1cb2ad467842376..511824ff677bd753b62435d91dc284f50c17f197) |
+| 8 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d81947c0b486bb8feb0718f5905ce89a9982b73e/act/private/1945/4-john-duncan-mcgruer-estate-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d81947c0b486bb8feb0718f5905ce89a9982b73e) |  |
+| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7588d0828ced62734d61ec372b0fc3ee0fd5faca/act/private/1945/4-john-duncan-mcgruer-estate-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fd8547f2054c1938765a85904e8bd74c86bfff6..742471a90b2d3c8dfa9bd9dcafb0ab61bd073fd5) |

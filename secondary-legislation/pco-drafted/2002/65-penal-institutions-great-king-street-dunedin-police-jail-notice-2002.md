@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a31ac2b9307f6f395c154cb0c5e13d718aaec565/secondary-legislation/pco-drafted/2002/65-penal-institutions-great-king-street-dunedin-police-jail-notice-2002.md) | first version |  |
+| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3a946b45d05b09a54524cff9103c39cf2b6a76a/secondary-legislation/pco-drafted/2002/65-penal-institutions-great-king-street-dunedin-police-jail-notice-2002.md) | first version |  |

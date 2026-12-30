@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b2d08f0bd7e3f59b1b52ad786c17f26a22be3e1/act/public/2007/50-corporations-investigation-and-management-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4d83c4ac5e77712ba57453e3d10d5709efea18b/act/public/2007/50-corporations-investigation-and-management-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4c723624e558c8165d5534e7ee7960eedb343fa))
+- 20 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25e5b2dfe9601a629aee78d2d7a207cdb87c0657))

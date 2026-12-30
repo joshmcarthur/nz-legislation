@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f19b9b3934bd70afeefdbc030e726305469dfb4/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f19b9b3934bd70afeefdbc030e726305469dfb4) |  |
-| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77047a598062974503698512b11a0defd02bc1bb/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce56b1189fb7890a571cbe6241b732a92daf9ec9..640080a8a7dddb3a5f2a39b3a7154a180dbb2644) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e72d713f4ad2817b77c9b688eaf9e20cfa2fed1f/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e72d713f4ad2817b77c9b688eaf9e20cfa2fed1f) |  |
+| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84b9489a568ec0ad76babc482370c89880e7a370/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43dbde037de7a0f35e2ae3841019d87e49bad712..7091a53653b2da1bf11cb47c0672640a5d80e7aa) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Transport (Vehicle and Driver Registration and Licensing) Act 1986](../../../act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf6a1c1b30e6d8314b66195d8f671c166539eac5))
+- 3 September 2007: [Transport (Vehicle and Driver Registration and Licensing) Act 1986](../../../act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32b899a2f592a250352c77a1c2e51b37f980193f))

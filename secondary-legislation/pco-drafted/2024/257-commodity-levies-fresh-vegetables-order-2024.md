@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d86d258478e406a886b49553aa8d54f20b7a00e/secondary-legislation/pco-drafted/2024/257-commodity-levies-fresh-vegetables-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d86d258478e406a886b49553aa8d54f20b7a00e) |  |
-| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/633b72d3cf06ae32cd17b660962d26a389101395/secondary-legislation/pco-drafted/2024/257-commodity-levies-fresh-vegetables-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c28504032fca8dc4efecd656992f5a0dbf8cf1da..f0c1b2749f5b05e0af30946498542213f3f3eadd) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/95dbb8e01ecf36e13c05d4290f5ce4b4b6071822/secondary-legislation/pco-drafted/2024/257-commodity-levies-fresh-vegetables-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95dbb8e01ecf36e13c05d4290f5ce4b4b6071822) |  |
+| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93d19eda4552e8a4d3d84d6385c4ece6d061532b/secondary-legislation/pco-drafted/2024/257-commodity-levies-fresh-vegetables-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af38c48c60125e85194ff5a9740d4cd77582e56c..bfec77397ab52377f714b253d2ce3a5c641503d7) |
 
 ## What this law changed (1)
 
-- 1 April 2025: [Commodity Levies (Fresh Vegetables) Order 2019](../../../secondary-legislation/pco-drafted/2019/41-commodity-levies-fresh-vegetables-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67e1e6e838eb6d4dc56370e1efea82b53086466e))
+- 1 April 2025: [Commodity Levies (Fresh Vegetables) Order 2019](../../../secondary-legislation/pco-drafted/2019/41-commodity-levies-fresh-vegetables-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4d051084473b93a0bb48058db28d42361050395))

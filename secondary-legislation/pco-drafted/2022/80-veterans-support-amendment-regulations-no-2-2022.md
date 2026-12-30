@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c0c073a90c81bf7882ea95e66fd5d2af46a777a/secondary-legislation/pco-drafted/2022/80-veterans-support-amendment-regulations-no-2-2022.md) | first version |  |
+| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cfcc721b05e01ddffe1bfdce85c1a9ba7ac70f6/secondary-legislation/pco-drafted/2022/80-veterans-support-amendment-regulations-no-2-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 April 2022: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f62600cf14c84d82308d3eab5b6bee943ae6f473))
+- 22 April 2022: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17c82d565ee60a95aaeb96fb1f12124261149ce3))

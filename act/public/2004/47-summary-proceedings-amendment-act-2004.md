@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f990271dac74a86f0c06be1713a802d307701bf7/act/public/2004/47-summary-proceedings-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f990271dac74a86f0c06be1713a802d307701bf7) |  |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ea41d547fbef61d8c25b766c01a35f5b320c83a/act/public/2004/47-summary-proceedings-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57daa8b4d5bd49cf4d4c44c8f432b52c040082ba..f49e77b9a3259e313234f66f9b9ffab0a908d5bb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a0c9fddff20a1a650cf898ad10a0968f3f6c353/act/public/2004/47-summary-proceedings-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a0c9fddff20a1a650cf898ad10a0968f3f6c353) |  |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17e06d68c0eb71e49a620a5d78108d3c96a7a66a/act/public/2004/47-summary-proceedings-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad7944006fcba8578362646d72d09f443b7f8a8b..c0e6f116734b420b22bbbc90eba9c36a638e15e2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fce5c8996ec9fbf2eb289d4af792f58da9f125))

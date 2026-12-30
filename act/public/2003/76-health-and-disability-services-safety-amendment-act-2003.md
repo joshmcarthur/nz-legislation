@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef30079f887ab51380634f6f8327c44f008ced67/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef30079f887ab51380634f6f8327c44f008ced67) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d057f1bc2b140a0c7cbc160ad99093d61fbf0d51/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69a43afd140a86d555ca8238027f68f127fa2310..c9ce4e25382a901ff340435fa0b7e64382bc300e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/871af537e0b0869a49b3a45ebeb1af6e57205b56/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/871af537e0b0869a49b3a45ebeb1af6e57205b56) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a86f886213912acd246de860c68bdadf1ce971bd/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e14a8bec7131e432a94385cf12fded0a39cd1a1e..5bafbb640fa308e4ecd4263285f2be1999b2f0c2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d18d9ff5f197d77e60c2b73e975998181588d780))
+- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926ecee789e87d45b5d0b13b8a638f6622c590cf))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d379fd5271f1750c06bebd8e358de0c86a25d75/secondary-legislation/pco-drafted/1987/83-state-owned-enterprises-telecom-corporation-of-new-zealand-limited-goods-and.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dc771ce606c3a79b38956f5757a210f0a01915b/secondary-legislation/pco-drafted/1987/83-state-owned-enterprises-telecom-corporation-of-new-zealand-limited-goods-and.md) | first version |  |

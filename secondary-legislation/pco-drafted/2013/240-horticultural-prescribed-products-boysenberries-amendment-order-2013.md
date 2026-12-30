@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fe66bb622ccd0d5ed658c42ec4bef572dae0a1d/secondary-legislation/pco-drafted/2013/240-horticultural-prescribed-products-boysenberries-amendment-order-2013.md) | first version |  |
+| 4 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1edf1a213845f91f69363772980187db9e9667a0/secondary-legislation/pco-drafted/2013/240-horticultural-prescribed-products-boysenberries-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 July 2013: [Horticultural Prescribed Products (Boysenberries) Order 1990](../../../secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6563ee2f72cde710d1fb548ababb9a1f85c2edbb))
+- 4 July 2013: [Horticultural Prescribed Products (Boysenberries) Order 1990](../../../secondary-legislation/pco-drafted/1990/18-horticultural-prescribed-products-boysenberries-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d63dd9d4137b8b46e313bb44061745278a1a0a86))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cdb52314433c2c4bc01937fd47c482ea0f0513a/secondary-legislation/pco-drafted/2026/321-parliament-accommodation-expenses-within-new-zealand-for-ministers-and.md) | first version |  |
+| 29 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52fe946dc49ee66d0c2bed4a1317621985bedad4/secondary-legislation/pco-drafted/2026/321-parliament-accommodation-expenses-within-new-zealand-for-ministers-and.md) | first version |  |

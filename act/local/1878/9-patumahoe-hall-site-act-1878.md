@@ -1,6 +1,6 @@
 # Patumahoe Hall Site Act 1878
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e7b61abdb4044dd0489596bbb13c3473cd34134/9-patumahoe-hall-site-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/9-patumahoe-hall-site-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d202fd23c88ee8c52029383eb8359219d48ffea/9-patumahoe-hall-site-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/9-patumahoe-hall-site-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/9/en/latest/) · [All legislation](../../../README.md)
 
 **1878 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60ce0efe27326080185f3113b79f89564a27881e/act/local/1878/9-patumahoe-hall-site-act-1878.md) | first version |  |
+| 17 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbf4ae958bb54eda7b359a34dd8f6b20460d6d47/act/local/1878/9-patumahoe-hall-site-act-1878.md) | first version |  |

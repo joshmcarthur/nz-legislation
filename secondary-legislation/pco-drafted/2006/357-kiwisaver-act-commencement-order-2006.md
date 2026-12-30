@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/513523f83ccaca195dd585018ebafe4a6c5cdfca/secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b57d3f585cb4902ea3c14d8816137c355caa51d/secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md) | first version |  |

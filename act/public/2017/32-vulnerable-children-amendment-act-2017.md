@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25ff8692a3f9bc35157d709b4991634569c5f3f1/act/public/2017/32-vulnerable-children-amendment-act-2017.md) | first version |  |
+| 13 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9b59d261f0f12f3410cff442714ef1ad4f5c753/act/public/2017/32-vulnerable-children-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 July 2017: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcf40182c36b67e49ad9adf8258d207b3dbe58c7))
+- 14 July 2017: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ebd33f36379d6a0ff9ba33c8fce39c10bedb258))

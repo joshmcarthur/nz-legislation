@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9757fc1e4cd5fec0186cc6d633a247e1dc0905f2/secondary-legislation/pco-drafted/2019/207-fisheries-import-and-export-prohibitionstoothfish-regulations-2019.md) | first version |  |
+| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a50bd2804e51b23f57e5874d75c03532354bcc0/secondary-legislation/pco-drafted/2019/207-fisheries-import-and-export-prohibitionstoothfish-regulations-2019.md) | first version |  |

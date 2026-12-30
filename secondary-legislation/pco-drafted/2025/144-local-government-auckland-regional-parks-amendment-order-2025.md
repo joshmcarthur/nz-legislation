@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/709a3af413df1e3344007d3033c0b441754f7aea/secondary-legislation/pco-drafted/2025/144-local-government-auckland-regional-parks-amendment-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/709a3af413df1e3344007d3033c0b441754f7aea) |  |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a6b1e6aacc454b5e45044d8e999b6b448cfac63/secondary-legislation/pco-drafted/2025/144-local-government-auckland-regional-parks-amendment-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c5799423f32a718ef0fdb072071bbfe914ecbe9..a23afea77b1ef9bdc6d9a288b6933269f8ab201b) |
+| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed18a5e589c67f00b7d62d477f96a5f6c43417d9/secondary-legislation/pco-drafted/2025/144-local-government-auckland-regional-parks-amendment-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed18a5e589c67f00b7d62d477f96a5f6c43417d9) |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4307cb6dd265ff5ee7271f8a3e9ef2e949a02ad6/secondary-legislation/pco-drafted/2025/144-local-government-auckland-regional-parks-amendment-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a1e93e14b55f8c69aa4871af6371dd35c2efb0eb..5de9337ad96fb019f141e9804bd6ae7ae57685a1) |
 
 ## What this law changed (1)
 
-- 31 July 2025: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7f64e50a0a2989e71ed63cb5c82343ad6037dae))
+- 31 July 2025: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b835d92e3e342788a72848f4ccdb9309762442a8))

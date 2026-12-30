@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a7e410db17208743a8b7aea0210a145333e446/act/public/2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md) | first version |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f36ce75c261a973324f34dcb0f0fab91aa9f51ff/act/public/2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ad76f64311bc0b9a20d18113315ed94a7079e3e))
+- 15 May 2017: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2504246a3cf75fcd0e6c2a9380d4cac1bcb7745c))

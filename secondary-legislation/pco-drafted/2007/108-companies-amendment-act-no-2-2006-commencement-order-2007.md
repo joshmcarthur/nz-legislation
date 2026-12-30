@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8da149ebd709b6454e4405c9850e31a404dbf723/secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/266eb626f1cf061920afc3b5d090838c3d2bca8a/secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md) | first version |  |

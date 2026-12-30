@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42a4fdf59f3b354d4b2695df39623e16250133f4/secondary-legislation/pco-drafted/2025/188-crown-minerals-petroleum-amendment-regulations-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e73b3f2655b16d4fe7ffb3d748c8f5d28c5f8189/secondary-legislation/pco-drafted/2025/188-crown-minerals-petroleum-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Crown Minerals (Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad7c4655ba256ada8ae830113392fc83d69fa1e7))
+- 25 September 2025: [Crown Minerals (Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/837054adcf6f0d6670f58530af06e566644fb59c))

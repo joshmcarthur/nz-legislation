@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6716e7a412a99d5484b43528c489fdc57f2d9d6d/secondary-legislation/pco-drafted/2014/387-resource-management-discount-on-administrative-charges-amendment-regulations.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3540e83767a9b18a9abd545f3000adc0acfa9c59/secondary-legislation/pco-drafted/2014/387-resource-management-discount-on-administrative-charges-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 March 2015: [Resource Management (Discount on Administrative Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/171-resource-management-discount-on-administrative-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/377feac80094ee4cc14fef5a9cfa973533096d13))
+- 3 March 2015: [Resource Management (Discount on Administrative Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/171-resource-management-discount-on-administrative-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb255930fb2a03d2e21cce106f330b49e9dd1b15))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81c0c89c4310785866bc787237b71842b582d735/secondary-legislation/pco-drafted/2007/225-customs-and-excise-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d161ec693501c285a8bd4ae998c23ec5a373102/secondary-legislation/pco-drafted/2007/225-customs-and-excise-amendment-regulations-2007.md) | first version |  |

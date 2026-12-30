@@ -1,6 +1,6 @@
 # Civil List Act 1863
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f384992ba5f25fe80955e7ea6c204105be9152b/34-civil-list-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/34-civil-list-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d78bed1b93fc12852afcf84fec61b90b071f742/34-civil-list-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/34-civil-list-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/34/en/latest/) · [All legislation](../../../README.md)
 
 **1863 No 34** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e52894e908c2f01254024882cfe2d44f8f5afc39/act/public/1863/34-civil-list-act-1863.md) | first version |  |
+| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f2d33a43f25424fa91e9986e9ec463f18271c8e/act/public/1863/34-civil-list-act-1863.md) | first version |  |

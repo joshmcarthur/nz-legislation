@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24c3a9c3390d6d0e914d92de04b54ee2f67de71b/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24c3a9c3390d6d0e914d92de04b54ee2f67de71b) |  |
-| 18 October 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c33568065615d73623b97fbb072d9a46ed88ed38/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c6a0a10b05459dc3725a9e1129ae3f0d2253d542..1b7fa28fc6ff12de3f9bf201019cc17f272b0fc5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d71a69c41708adacae85816a97001a63ea9b6866/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d71a69c41708adacae85816a97001a63ea9b6866) |  |
+| 18 October 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac7a5c8e466b7257379ec80bb83321da9efdef90/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db3885657f754289cc3eda591cf67b3d6f115eaf..7bd3c885680fa57abfb0f95d50796c5aa22516ad) |

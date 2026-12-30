@@ -1,6 +1,6 @@
 # Poor Prisoners’ Defence Act 1933
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cf6bc3319838df90a0abce7c0975d9e36d46bc79/40-poor-prisoners-defence-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/40-poor-prisoners-defence-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d47662a116699fb96c5475f35aa9521ec4fd367/40-poor-prisoners-defence-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/40-poor-prisoners-defence-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/40/en/latest/) · [All legislation](../../../README.md)
 
 **1933 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/361fe613a0e8d1409b730d6423bbc37328796528/act/public/1933/40-poor-prisoners-defence-act-1933.md) | first version |  |
+| 22 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38f81b4a32f6f92da69af6f360e5df6ad72212c1/act/public/1933/40-poor-prisoners-defence-act-1933.md) | first version |  |

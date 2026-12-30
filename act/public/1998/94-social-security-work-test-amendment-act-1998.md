@@ -1,6 +1,6 @@
 # Social Security (Work Test) Amendment Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d53830bf442ca472a92cd5e4a8ed3ea4cecde886/94-social-security-work-test-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/94-social-security-work-test-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a4cd3723d6ee275f53c5a4be4e6dca3ed89855f/94-social-security-work-test-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/94-social-security-work-test-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/94/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 94** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d53830bf442ca472a92cd5e4a8ed3ea4cecde886/94-social-security-work-test-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb5e31ca7bd6685408360ac83f7d891b5f3b207e) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/735c0176abd6a35ca757b32e92acd6baaf118e29/act/public/1998/94-social-security-work-test-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/735c0176abd6a35ca757b32e92acd6baaf118e29) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb2457ed30c68cde9bedaeb6031f03892e6d453f..d53830bf442ca472a92cd5e4a8ed3ea4cecde886) |
-| 20 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea8113a89e4f1ae98120cb8642cf4101a6c386c2/act/public/1998/94-social-security-work-test-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87becf9985060c44c3be0cdc449e032db5d96869..d53830bf442ca472a92cd5e4a8ed3ea4cecde886) |
+| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a4cd3723d6ee275f53c5a4be4e6dca3ed89855f/94-social-security-work-test-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f998bbe4b4a2705caf8d2a50bb17735234f5d03d) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/010232f809238acf2ebdc3a2bc843b8a1dc86b40/act/public/1998/94-social-security-work-test-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/010232f809238acf2ebdc3a2bc843b8a1dc86b40) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0bac839102242adde9f2777c9c5075725d98e86c..7a4cd3723d6ee275f53c5a4be4e6dca3ed89855f) |
+| 20 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78146bee3edb71d103410b1febc0e3110f7273a4/act/public/1998/94-social-security-work-test-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a634bfcb4afc4c69ef3ee9d7215ede8d66e2591..7a4cd3723d6ee275f53c5a4be4e6dca3ed89855f) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27183ee8c813778c8e04ef3474eb3302ea11b61))
-- 3 September 2007: [Social Security Amendment Act 1991](../../../act/public/1991/1-social-security-amendment-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c97265441f889dc9f79a7257a64ba2c42f66b10b))
-- 3 September 2007: [Social Security Amendment Act 1998](../../../act/public/1998/19-social-security-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5af23fe5a9a7a0c2da35ac7b24f4eedaf2be5ab))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8ace7e1aefe70e75ae3a671c0a2de35d388ff4))
+- 3 September 2007: [Social Security Amendment Act 1991](../../../act/public/1991/1-social-security-amendment-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f110f5e9f9d827ce05e95bc7968d9102479f0a2))
+- 3 September 2007: [Social Security Amendment Act 1998](../../../act/public/1998/19-social-security-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4437d15e64eb2e328dd18171052ae732c2bfd2f))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881262c528ff9c6297bcc0222530f608cc453dcc/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/881262c528ff9c6297bcc0222530f608cc453dcc) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61917b15a58376697a58fa2907150aead8142ed7/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13fd367bc43addc069cecce44b717d0f30900e95..f787dbbec1abc9a8564fd540a42ea0e724fbea73) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/658eeb2cf9367b8543b8a2d08a75a6dad3920e23/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/658eeb2cf9367b8543b8a2d08a75a6dad3920e23) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba35aef7c3d8ebe450447cef53def501f271f373/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5bbfbd731c60748b54c3b20294ba695d93240842..5792e1bb49cc7dd9fd5216370193896a19ff1561) |

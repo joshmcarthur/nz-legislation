@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19ab8ab6dd8096a6ee5a33389ca4e9e2f023f82e/secondary-legislation/pco-drafted/2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md) | first version |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e174d6842955cc42171bee99b94ccc646a9697ba/secondary-legislation/pco-drafted/2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 August 2016: [Oamaru Licensing Trust Order 1961](../../../secondary-legislation/pco-drafted/1961/145-oamaru-licensing-trust-order-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bd7528b5ea3b82e82b1dfe44d219d79deb49771))
-- 1 August 2016: [Oamaru Licensing Trust Amendment Order 1998](../../../secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36935836b2345d46851d6d5d353872bfe8f8a70e))
+- 1 August 2016: [Oamaru Licensing Trust Order 1961](../../../secondary-legislation/pco-drafted/1961/145-oamaru-licensing-trust-order-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/befefb6991f9f7c5aee573f82194ad0a0bf30e81))
+- 1 August 2016: [Oamaru Licensing Trust Amendment Order 1998](../../../secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eb1af650586ec7b80cff2ccc2884fdb0b09901a))

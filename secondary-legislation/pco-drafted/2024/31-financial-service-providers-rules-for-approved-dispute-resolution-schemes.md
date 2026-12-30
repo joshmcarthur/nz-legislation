@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa16d61dda5784996914fc6534577a174f6f05ac/secondary-legislation/pco-drafted/2024/31-financial-service-providers-rules-for-approved-dispute-resolution-schemes.md) | first version |  |
+| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3903bc5be43b5866ff2f04a7d94aafe953e3efe9/secondary-legislation/pco-drafted/2024/31-financial-service-providers-rules-for-approved-dispute-resolution-schemes.md) | first version |  |

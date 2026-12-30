@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b72af999bce8f96da3213d1db02d5025f350888/secondary-legislation/pco-drafted/2023/136-freedom-camping-penalties-for-infringement-offences-regulations-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc93d2208baeb7006cb2d4c9d98b94e1b50d7909/secondary-legislation/pco-drafted/2023/136-freedom-camping-penalties-for-infringement-offences-regulations-2023.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5605863f18ee205c333b618be37c21b79ebe4c6/secondary-legislation/pco-drafted/1955/106-hunter-gift-regulations-1955.md) | first version |  |
+| 9 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb536a51a9a59bf278c60c9781fd90b6ee76de5f/secondary-legislation/pco-drafted/1955/106-hunter-gift-regulations-1955.md) | first version |  |

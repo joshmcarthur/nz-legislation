@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a38e12946ea75c2fd327d3836e2dc6035598e56e/secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md) | first version |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5271d40fc2974903861c70aea3d6a6edf5d40c29/secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 December 2022: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/941c950f6b06dfb07db03058378b09024c031516))
+- 16 December 2022: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0753cbbe5dbc59aa89806a9a28b09f00617ac317))

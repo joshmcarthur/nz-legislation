@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b19a4ab417349d5687c28278f2a22610e51aec6a/secondary-legislation/pco-drafted/1989/72-corporations-investigation-and-management-order-1989.md) | first version |  |
+| 5 April 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d50df26e00a74c81b3073418e2a63d32766e0db4/secondary-legislation/pco-drafted/1989/72-corporations-investigation-and-management-order-1989.md) | first version |  |

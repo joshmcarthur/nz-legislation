@@ -1,6 +1,6 @@
 # Selectors’ Lands Revaluation Continuance and Amendment Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb50cefe2319242c486462366ed43505b85e7322/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40229f816a5c19fe4883de423e77c089cb3be07e/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/43/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f997e1be9facf6d742abfb248465c62360c3e69e/act/public/1892/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) | first version |  |
+| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/406d1c59b7a2f1ec9ae2a10bb3b759d1ed36afcb/act/public/1892/43-selectors-lands-revaluation-continuance-and-amendment-act-1892.md) | first version |  |

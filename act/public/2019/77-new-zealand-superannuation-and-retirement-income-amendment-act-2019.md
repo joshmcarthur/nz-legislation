@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc688846ef46dc48292ad6eda43db8eeed01cfd8/act/public/2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md) | first version |  |
+| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30fb8aa667e262360c83d3459a4a2d83766f6636/act/public/2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (3)
 
-- 14 December 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/687a01657d3349e82ed352971dd555fa5154d34d))
-- 14 December 2019: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f033eaa442eec5123e3f90f7ec1dcddb95fd7ad1))
-- 14 December 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ccdd4d5762fd2cd2b98d70ea32e4b6fdce45e6c))
+- 14 December 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efd45bf9f945552e8f6fb191c911c6d08bbbb0f7))
+- 14 December 2019: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a51296721d4430016066dd519d3ed8f222df7a00))
+- 14 December 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8322f668e456d2f2104123fbc83624f4d39879d))

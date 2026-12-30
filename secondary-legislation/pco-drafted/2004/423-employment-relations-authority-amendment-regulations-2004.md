@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9be55d835e3e95f180a2d31652d47562045d593e/secondary-legislation/pco-drafted/2004/423-employment-relations-authority-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e5609189d9d4e074b9387eb2097d520e3419fa/secondary-legislation/pco-drafted/2004/423-employment-relations-authority-amendment-regulations-2004.md) | first version |  |

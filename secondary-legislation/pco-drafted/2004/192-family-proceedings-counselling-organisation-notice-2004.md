@@ -1,6 +1,6 @@
 # Family Proceedings (Counselling Organisation) Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/806252eb1a39a5c0e5c5b0fbc8d46419d33bc4c7/192-family-proceedings-counselling-organisation-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/192-family-proceedings-counselling-organisation-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/192/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/767ec77d2b108077314be398d2a0c38219256247/192-family-proceedings-counselling-organisation-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/192-family-proceedings-counselling-organisation-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/192/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/192** · Ended on 31 March 2014. Not on `main` · Ministry of Justice
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | [Family Proceedings Amendment Act (No 2) 2013](../../../act/public/2013/80-family-proceedings-amendment-act-no-2-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/806252eb1a39a5c0e5c5b0fbc8d46419d33bc4c7/192-family-proceedings-counselling-organisation-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/136092561f53cfa153a140a2b75222841d0ba6a3) |  |
-| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3659a6ee122637b1410cee3ee0931aea0902133a/secondary-legislation/pco-drafted/2004/192-family-proceedings-counselling-organisation-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6228e01100ae8c48be57eabb1182f3c486343d3a..806252eb1a39a5c0e5c5b0fbc8d46419d33bc4c7) |
+| 31 March 2014 | [Family Proceedings Amendment Act (No 2) 2013](../../../act/public/2013/80-family-proceedings-amendment-act-no-2-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/767ec77d2b108077314be398d2a0c38219256247/192-family-proceedings-counselling-organisation-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71a9685b1bce1d0f9a133b79522f2bfc0142e7fe) |  |
+| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efa1cdd73c04419db65d933476d0402dbada932b/secondary-legislation/pco-drafted/2004/192-family-proceedings-counselling-organisation-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8f56dbad9f379ad974997e2101b07aadb18163c..767ec77d2b108077314be398d2a0c38219256247) |

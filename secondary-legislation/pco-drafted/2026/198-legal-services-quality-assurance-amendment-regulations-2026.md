@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffa323d1c22309e2289a582a877821c91c3de218/secondary-legislation/pco-drafted/2026/198-legal-services-quality-assurance-amendment-regulations-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/247a1797cc40d482e06a1772b2dc832ed754cd65/secondary-legislation/pco-drafted/2026/198-legal-services-quality-assurance-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2026: [Legal Services (Quality Assurance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbfe9c103b2b3ad5c175e109495d9f183a9578a1))
+- 7 August 2026: [Legal Services (Quality Assurance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81f0d31ccdd02ef6da164c061a66871c027e5078))

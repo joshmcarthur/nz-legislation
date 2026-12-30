@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33ae490f851ebb6b6195be7f221e3361bbfbdd73/act/public/1996/3-reserves-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33ae490f851ebb6b6195be7f221e3361bbfbdd73) |  |
-| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c98207a1f9dc91f3819901e45052fdfe4af95400/act/public/1996/3-reserves-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d952a73e45833e2eb116177c05b7360b98fa4fb5..69eb8fe6a001acd62b87e6027d2dc0b421054164) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a663357c450bf52d14e84e76b6d8e41077718492/act/public/1996/3-reserves-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a663357c450bf52d14e84e76b6d8e41077718492) |  |
+| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb93e7e8b7b8734d4e0fba8d70ead205ce2b9cef/act/public/1996/3-reserves-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a193d9e3489176a975e747f18b4d4075359afdc..6ef44ffedb2f339a38c95f8e7a584870456aed2f) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34f0f41605131fbbc64af93c1a5108cc86e8eefd))
-- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbb571526df61e63aea3795e372b02e80ae727d6))
+- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f36a437cc8c40ad101e1143ed7c8cc5a0b55434d))
+- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9775f8fdf8f2d1388f29f3060d51738e6fc7d429))

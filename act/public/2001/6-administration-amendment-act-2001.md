@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ca8ae39530570829c57b1c8266628c0f13f92ae/act/public/2001/6-administration-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ca8ae39530570829c57b1c8266628c0f13f92ae) |  |
-| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49e5e1a13f5011f244a2916bfb77da898d8adde0/act/public/2001/6-administration-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ad0453f4366cf60ca550c2afa64799945810185..51376e8329b70abe342453d6c982edce9e3dda2c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19d7902ec37016540a5ee2d345d630299368b02a/act/public/2001/6-administration-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/19d7902ec37016540a5ee2d345d630299368b02a) |  |
+| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6227bfb06778477cca5b93d450545bb8805e6e5/act/public/2001/6-administration-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1d09ed1cec5a16ea7eecc4a1384efae58fc183f..fe66fa7d9901dc332344c42417221f83b6590e1b) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Property Law Act 1952](../../../act/public/1952/51-property-law-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2845aa6be9593481cc00630e6e29cb38c3f1906))
-- 3 September 2007: [Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a5ac3d574cb5d8306a82781692aaddb45f72b5))
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))
+- 3 September 2007: [Property Law Act 1952](../../../act/public/1952/51-property-law-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5694a8b64d81b8eb9f6f2cb11453a414fa59c250))
+- 3 September 2007: [Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a779906b36175dda413e3273a3006d5010a5dff))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14db6fc9efdbed623cd323f0252348578e459d79))

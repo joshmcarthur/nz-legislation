@@ -1,6 +1,6 @@
 # Major Events Management (Rugby World Cup 2021) Order Revocation Order 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c53c7e9f62bdb6063ad4f483fc3d926f5d2ad82f/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a2c63337bdc00bf799f1106e5afbbe98feefb41/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/105/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/105** · Ended on 22 May 2021. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c53c7e9f62bdb6063ad4f483fc3d926f5d2ad82f/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea478215d8fc93cfd7d42ee29f6b1d26d2141c19) |  |
-| 10 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa0dcb32f6e52109e0956f08c1ceb202c2008cb8/secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82861e604436b4bbc7cc87c1d4e6b28c74975c2f..c53c7e9f62bdb6063ad4f483fc3d926f5d2ad82f) |
+| 22 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a2c63337bdc00bf799f1106e5afbbe98feefb41/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d7a990baa8e8e9e07165e43a971e8dfce5eb6bf) |  |
+| 10 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adae9e41812396912d6fec03be19e5df7980a3f6/secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d94f520f883a41feb2dd5e3ccf551b73199fff09..8a2c63337bdc00bf799f1106e5afbbe98feefb41) |
 
 ## What this law changed (1)
 
-- 14 May 2021: [Major Events Management (Rugby World Cup 2021) Order 2020](../../../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d3444ab957ed4b77280817c1d185e292d415f7e))
+- 14 May 2021: [Major Events Management (Rugby World Cup 2021) Order 2020](../../../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92c5c1838eda3cf206c5bd4dfc957086c10edb21))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e13a4817b1e72f0077d17fdbb7d4fed554827e/secondary-legislation/pco-drafted/2013/122-continental-shelf-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6ebccbf596a16042eb5cd54e8fc823d1df75169/secondary-legislation/pco-drafted/2013/122-continental-shelf-amendment-act-2013-commencement-order-2013.md) | first version |  |

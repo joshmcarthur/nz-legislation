@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ffa8863491ce50c96da2024f2567c21f9dc8828/secondary-legislation/pco-drafted/2016/195-resource-management-network-utility-operations-regulations-2016.md) | first version |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87a18467e46d5a91850d539349d3b47f1b39d54c/secondary-legislation/pco-drafted/2016/195-resource-management-network-utility-operations-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2016: [Resource Management (Project Aqua Network Utility Operation) Regulations Revocation Order 2006](../../../secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39a2ccd46f1faff10968c000556d7269dbfed099))
+- 29 September 2016: [Resource Management (Project Aqua Network Utility Operation) Regulations Revocation Order 2006](../../../secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bec59303254e86317372adaef4c566d4f34c8642))

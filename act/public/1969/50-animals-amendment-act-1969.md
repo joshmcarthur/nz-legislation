@@ -1,6 +1,6 @@
 # Animals Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0408e175d0452efaaab029fba098723085436c65/50-animals-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/50-animals-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dc41a0c4788c706ecdfab8fcbe2fc5815a9148d3/50-animals-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/50-animals-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/50/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34ab95d6205c553603ebe5987b2714adc4ac98ac/act/public/1969/50-animals-amendment-act-1969.md) | first version |  |
+| 2 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d979b339433ebd6a323eca2f3685e6e0e45a86bb/act/public/1969/50-animals-amendment-act-1969.md) | first version |  |

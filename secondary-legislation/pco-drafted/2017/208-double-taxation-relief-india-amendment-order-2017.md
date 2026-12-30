@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98cd994433c503ceab6acf18016c641ea2b391f0/secondary-legislation/pco-drafted/2017/208-double-taxation-relief-india-amendment-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f358238050b6e3c11265169b7385192dd4bc66b3/secondary-legislation/pco-drafted/2017/208-double-taxation-relief-india-amendment-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 September 2017: [Double Taxation Relief (India) Order 1986](../../../secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/511f7e92fae24d30150959dc6a265fa6ccb361db))
+- 7 September 2017: [Double Taxation Relief (India) Order 1986](../../../secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34fa76cb12bdaf091a387306f7c8c0b6e35f8274))

@@ -1,6 +1,6 @@
 # Oil Pollution Levies Order 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b26696a8576f0be309911fbf0ff21db2f0f61a9b/356-oil-pollution-levies-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/356/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/27d45856d3db0599eb223778f34d81662465a7e6/356-oil-pollution-levies-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/356/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/356** · Ended on 1 July 2013. Not on `main` · Ministry of Transport
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Maritime Transport (Oil Pollution Levies) Order 2013](../../../secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b26696a8576f0be309911fbf0ff21db2f0f61a9b/356-oil-pollution-levies-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18aa60590c2cd39193f393025cac64e287ab2129) |  |
-| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3154b618262757ac33d244f01572910ba8a4cd/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb64a9681f86699aa4024b22eb587067c2916fe0..b26696a8576f0be309911fbf0ff21db2f0f61a9b) |
+| 1 July 2013 | [Maritime Transport (Oil Pollution Levies) Order 2013](../../../secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d45856d3db0599eb223778f34d81662465a7e6/356-oil-pollution-levies-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71a8823ad0c97e395d4792197cbe7b622445c449) |  |
+| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2747f0c60f32dc7fbeddfa6b05a5da07dfe9258/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e4cda82414636b5f84489c1e4fd5b95a0d5f0872..27d45856d3db0599eb223778f34d81662465a7e6) |

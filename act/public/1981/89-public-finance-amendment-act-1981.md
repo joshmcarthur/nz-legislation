@@ -1,6 +1,6 @@
 # Public Finance Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ffcd04c8c9a29642ff1c3995ad0f305222780a88/89-public-finance-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/89-public-finance-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0974b03a7c55ae6426ee62eda3698b812b926fc0/89-public-finance-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/89-public-finance-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/89/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d0560e65551fa02f8e657a70a9a9a5eb4f32c84/act/public/1981/89-public-finance-amendment-act-1981.md) | first version |  |
+| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebce5f2f086d6cbbeada239663092a8cabea9f0b/act/public/1981/89-public-finance-amendment-act-1981.md) | first version |  |

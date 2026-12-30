@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2302b434af0fdfc26d54ed84d93c3b870d7f4102/secondary-legislation/pco-drafted/2012/81-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2012.md) | first version |  |
+| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43353f973cbbfdd4eb1b0be46d12b7a91ae20faf/secondary-legislation/pco-drafted/2012/81-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2012.md) | first version |  |

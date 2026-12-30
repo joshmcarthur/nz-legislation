@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/112a815d01b37836d647cc4bb0d73247ae8f9733/secondary-legislation/pco-drafted/2009/388-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19a44c90a61eea148165929e14f5903f3de4b9b0/secondary-legislation/pco-drafted/2009/388-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2010: [Land Transport (Certificates of Compliance for Evidential Breath-Testing Device (Alcosensor II)) Notice 2001](../../../secondary-legislation/pco-drafted/2001/418-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc653009ddbb12ff326caf9f42f0373927953a76))
+- 3 February 2010: [Land Transport (Certificates of Compliance for Evidential Breath-Testing Device (Alcosensor II)) Notice 2001](../../../secondary-legislation/pco-drafted/2001/418-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2a7abaa115d853debdcfbf6b0df7dd977556d6a))

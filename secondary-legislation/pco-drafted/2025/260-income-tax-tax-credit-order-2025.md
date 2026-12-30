@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78ff711f3e8a07573bf0e66aa7fcc41a9bd2d8eb/secondary-legislation/pco-drafted/2025/260-income-tax-tax-credit-order-2025.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9064ad18f459bd6df5fd70016c02ee8af6aec377/secondary-legislation/pco-drafted/2025/260-income-tax-tax-credit-order-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dffbd0f15c4eb5231cd28b44100afb1a8c5f9bb))
-- 1 April 2026: [Income Tax (Tax Credit) Order 2023](../../../secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dde4d4ad3b6f7ad08c63ecd7579803a4bdc96a1d))
+- 1 April 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33d811d2d18880d57a08856d43559789ca2a5987))
+- 1 April 2026: [Income Tax (Tax Credit) Order 2023](../../../secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ff4136666ed5485cb3f4c04e84869e1a60b6342))

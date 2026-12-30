@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c97766f7faadf671d52a87a12fc5abb28b41148a/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c97766f7faadf671d52a87a12fc5abb28b41148a) |  |
-| 19 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4edb7e4b8b793cb50498627056371c80ce7bc92/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37882a9c9ed5408e16150ebecdbce206573126bb..a55be1c578d04e672b36b8a34f062f86f6d6c98b) |
+| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7f53b309b8411d99580bbcf7d5920766ae8634c/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7f53b309b8411d99580bbcf7d5920766ae8634c) |  |
+| 19 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d30f375ea39957b7ed21bfec7479b91e6ee9f8e/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f0a97399cc405af1d3e4dc718a9ca1558d4df55..eebc5de2319a7fbbd82eef8d7f721cfd73c21c30) |
 
 ## What this law changed (1)
 
-- 19 September 1988: [Reserves and Other Lands Disposal Act 1966](../../../act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2721b9b5d7be93270cf55bf0edba69225aca877b))
+- 19 September 1988: [Reserves and Other Lands Disposal Act 1966](../../../act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7640ad33ee9afc066c23b7e776f43086105c55b4))

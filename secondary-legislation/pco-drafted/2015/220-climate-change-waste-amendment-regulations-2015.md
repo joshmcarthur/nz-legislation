@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f6b66b16014b16f074cce40a1797f1ee70b85d0/secondary-legislation/pco-drafted/2015/220-climate-change-waste-amendment-regulations-2015.md) | first version |  |
+| 21 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eddc82a187a67277dde750582ff53749765e98b/secondary-legislation/pco-drafted/2015/220-climate-change-waste-amendment-regulations-2015.md) | first version |  |

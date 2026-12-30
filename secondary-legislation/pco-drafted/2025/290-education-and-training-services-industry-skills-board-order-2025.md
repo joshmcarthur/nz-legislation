@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d4517879cbf1668ae86fab962b6160f6572ac42/secondary-legislation/pco-drafted/2025/290-education-and-training-services-industry-skills-board-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf71103764129a5895be3af067a097064aa701ea/secondary-legislation/pco-drafted/2025/290-education-and-training-services-industry-skills-board-order-2025.md) | first version |  |

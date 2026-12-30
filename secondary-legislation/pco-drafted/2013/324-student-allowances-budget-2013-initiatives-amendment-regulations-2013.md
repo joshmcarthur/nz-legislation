@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faec95b2d830d285a195d157d005d7083a77c451/secondary-legislation/pco-drafted/2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md) | first version |  |
+| 26 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd103e37756615ce2d73e92db940719cd75fbecb/secondary-legislation/pco-drafted/2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2013: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89abfbaf401a3d29ce0750374b31a58e32847484))
+- 1 September 2013: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab1d1419a696a6298382c302313269f6e71c73cd))

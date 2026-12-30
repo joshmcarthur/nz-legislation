@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a3ef94bb86641c7ab407542e99786d93a9b7dc3/secondary-legislation/pco-drafted/2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md) | first version |  |
+| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ef1266878bce49d044bdfafb9acff9e8af630c4/secondary-legislation/pco-drafted/2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2019: [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79e5a707ca7400ad9479785a26ab8d9510580ca3))
+- 1 November 2019: [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96630647859db07ad3b874631f28af016e2cc22f))

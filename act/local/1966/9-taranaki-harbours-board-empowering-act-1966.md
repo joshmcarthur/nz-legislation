@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebdc667baffc9d70972fde8c45e4efeadb2feeb9/act/local/1966/9-taranaki-harbours-board-empowering-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebdc667baffc9d70972fde8c45e4efeadb2feeb9) |  |
-| 12 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45d669d695810ca0edafa37d2ddbf0a5e0997f42/act/local/1966/9-taranaki-harbours-board-empowering-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ded1af9e02f92b02e8c43cf976152eca1a9ff25..768a42ee3db0930888d855e60b79f5638ebb490a) |
+| 13 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f07e16ffbc8ffe6964ed56b03d38cf889e9c389d/act/local/1966/9-taranaki-harbours-board-empowering-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f07e16ffbc8ffe6964ed56b03d38cf889e9c389d) |  |
+| 12 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac9b77aa4c4825ab677e3252af8e32c911602303/act/local/1966/9-taranaki-harbours-board-empowering-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d22799816d9036927a8227bc171dfc69363be98..75bad6eaae1ab85a3841f686a69588cbbc655418) |

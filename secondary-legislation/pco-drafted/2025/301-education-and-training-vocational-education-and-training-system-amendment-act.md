@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75af927094d3112e28c2174ed024593f02b3a7ea/secondary-legislation/pco-drafted/2025/301-education-and-training-vocational-education-and-training-system-amendment-act.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/997e2031e8d9f8737ede9ccb99be94db527a43d9/secondary-legislation/pco-drafted/2025/301-education-and-training-vocational-education-and-training-system-amendment-act.md) | first version |  |

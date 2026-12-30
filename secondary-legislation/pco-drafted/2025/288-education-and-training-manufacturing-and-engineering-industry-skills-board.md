@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db34e62dae4c1d059d5dc7b4589c92becb38941c/secondary-legislation/pco-drafted/2025/288-education-and-training-manufacturing-and-engineering-industry-skills-board.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51329e8ef6274b15a1094b2ae617d3d9ed9abd39/secondary-legislation/pco-drafted/2025/288-education-and-training-manufacturing-and-engineering-industry-skills-board.md) | first version |  |

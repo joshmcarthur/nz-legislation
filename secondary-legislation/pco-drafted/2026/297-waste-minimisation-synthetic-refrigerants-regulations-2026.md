@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e736e75a88516c65f264d229bac3d704a6e7c75d/secondary-legislation/pco-drafted/2026/297-waste-minimisation-synthetic-refrigerants-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e81df99576af72d77bc6b359385e5d125b65c16/secondary-legislation/pco-drafted/2026/297-waste-minimisation-synthetic-refrigerants-regulations-2026.md) | first version |  |

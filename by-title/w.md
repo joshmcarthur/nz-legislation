@@ -510,7 +510,7 @@
 | [Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011](../act/public/2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md) | 2011 No 50 | 1 | 2011-07-22 | yes |
 | [Weathertight Homes Resolution Services (Lower-value Ceiling) Regulations 2007](../secondary-legislation/pco-drafted/2007/23-weathertight-homes-resolution-services-lower-value-ceiling-regulations-2007.md) | SR 2007/23 | 1 | 2008-03-26 | yes |
 | [Weathertight Homes Resolution Services (Remedies) Amendment Act 2007](../act/public/2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md) | 2007 No 33 | 1 | 2007-11-05 | yes |
-| [Weathertight Homes Resolution Services Act 2002](../act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) | 2002 No 47 | 1 | 2007-04-01 |  |
+| [Weathertight Homes Resolution Services Act 2002](../act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) | 2002 No 47 | 2 | 2007-04-01 |  |
 | [Weathertight Homes Resolution Services Act 2006](../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) | 2006 No 84 | 18 | 2022-04-12 | yes |
 | [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md) | SR 2007/21 | 1 | 2007-09-04 | yes |
 | [Weathertight Homes Resolution Services Amendment Act 2016](../act/public/2016/7-weathertight-homes-resolution-services-amendment-act-2016.md) | 2016 No 7 | 1 | 2016-03-15 | yes |
@@ -894,7 +894,7 @@
 | [Whakatōhea Māori Trust Board Order 2018](../secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) | LI 2018/258 | 2 | 2024-06-05 |  |
 | [Whaling Industry Act 1935](../act/public/1935/12-whaling-industry-act-1935.md) | 1935 No 12 | 1 | 1935-10-24 |  |
 | [Whaling Industry Amendment Act 1974](../act/public/1974/128-whaling-industry-amendment-act-1974.md) | 1974 No 128 | 1 | 1974-11-08 |  |
-| [Whangamata Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/53-whangamata-foreshore-licence-order-1960.md) | SR 1960/53 | 1 | 1999-04-29 |  |
+| [Whangamata Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/53-whangamata-foreshore-licence-order-1960.md) | SR 1960/53 | 2 | 1999-04-29 |  |
 | [Whangamomona County Act 1907](../act/local/1907/13-whangamomona-county-act-1907.md) | 1907 No 13 | 1 | 1907-11-09 |  |
 | [Whanganui College Board of Trustees Empowering Act 1952](../act/public/1952/37-whanganui-college-board-of-trustees-empowering-act-1952.md) | 1952 No 37 | 2 | 1981-10-23 | yes |
 | [Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011](../act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) | 2011 No 51 | 3 | 2022-04-12 | yes |

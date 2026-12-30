@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8becfa588363e537aa06c2efbb152e7cffde433/act/public/2012/70-wine-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ef4823eb8b83ca8758e6ce0dd54a4ec81bc904/act/public/2012/70-wine-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 August 2012: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2429bfe3056b515da7578e78232a87adf777e1ab))
-- 31 August 2012: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45190d33ae80b289f328341b16370aea2392f8c6))
+- 31 August 2012: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3063cd12afd4e59627d96bac73bcdb18d39bd68e))
+- 31 August 2012: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d811135f5a38eeaa4039f3354b9acb6306618e2a))

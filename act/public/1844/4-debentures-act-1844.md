@@ -1,6 +1,6 @@
 # Debentures Act 1844
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/77fd8e590c97e6ee38247bcf5361e899a4962011/4-debentures-act-1844.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1844/4-debentures-act-1844.md) · [Official version](https://www.legislation.govt.nz/act/public/1844/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f8ba8e38187305394f3a68354fe1a3565538481a/4-debentures-act-1844.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1844/4-debentures-act-1844.md) · [Official version](https://www.legislation.govt.nz/act/public/1844/4/en/latest/) · [All legislation](../../../README.md)
 
 **1844 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 1844 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8f2438bc0139f586b78ddc80aec9e314ed6b43a/act/public/1844/4-debentures-act-1844.md) | first version |  |
+| 18 May 1844 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c9faf7adc2253bf64aac0fbd9659559443ff8b9/act/public/1844/4-debentures-act-1844.md) | first version |  |

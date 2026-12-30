@@ -1,6 +1,6 @@
 # Clerks of Works Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/824fa800cf25596b76fb83daa19d351da10cc918/23-clerks-of-works-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/23-clerks-of-works-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73d79d3321a4ffeb3034289db971b3172b6b01cd/23-clerks-of-works-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/23-clerks-of-works-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/23/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48ff226b299acc1147e1ea6b1133c61968d5e1e5/act/public/1987/23-clerks-of-works-amendment.md) | first version |  |
+| 30 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c5922fb60a01fc1eaba8a961622baf98c75f0df/act/public/1987/23-clerks-of-works-amendment.md) | first version |  |

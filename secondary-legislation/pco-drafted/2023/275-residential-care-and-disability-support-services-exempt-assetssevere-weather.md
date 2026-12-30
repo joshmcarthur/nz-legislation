@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7856e75a3dc177f619483986c656b25bcc06615e/secondary-legislation/pco-drafted/2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33369f1ae6f80469fd1e73bc33984c7564dc0aac/secondary-legislation/pco-drafted/2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 November 2023: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5389f96aa137d92cb5c53ea571953697505a74b3))
+- 6 November 2023: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f89541eaaa9abb8233bb50f90b545a6e762fb5d))

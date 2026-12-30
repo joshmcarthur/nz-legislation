@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e23edfdc3953be15a5e43fbd8035d9188e9a8cab/secondary-legislation/pco-drafted/2026/327-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) | first version |  |
+| 15 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7640d9e379e26a3f8ee36e72f1d6cebbb834123/secondary-legislation/pco-drafted/2026/327-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2026: [Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Notice 2024](../../../secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f71e87fe2a904255b6e8bf4cb4e05988e2f5abf6))
+- 1 November 2026: [Financial Markets Conduct (Climate-related Disclosures—Overseas Banks and Insurers) Exemption Notice 2024](../../../secondary-legislation/pco-drafted/2024/138-financial-markets-conduct-climate-related-disclosuresoverseas-banks-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3f8d11dafecc282a41b8461f6d7080f4fc33cbc))

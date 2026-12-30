@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d77c8d3f876cca9bf529dc17e1a9bde001eee7c0/secondary-legislation/pco-drafted/2000/234-horticultural-prescribed-products-tamarillos-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63bcfda2e0c694f56f702bd5efc021cc698da55b/secondary-legislation/pco-drafted/2000/234-horticultural-prescribed-products-tamarillos-amendment-order-2000.md) | first version |  |

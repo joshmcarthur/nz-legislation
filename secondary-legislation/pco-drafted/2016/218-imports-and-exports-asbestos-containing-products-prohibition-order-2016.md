@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a932115e53552e393db1bd214995a2547eb8442f/secondary-legislation/pco-drafted/2016/218-imports-and-exports-asbestos-containing-products-prohibition-order-2016.md) | first version |  |
+| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd87ac9476c127d0e6731dc195a2b0f2bb9bc618/secondary-legislation/pco-drafted/2016/218-imports-and-exports-asbestos-containing-products-prohibition-order-2016.md) | first version |  |

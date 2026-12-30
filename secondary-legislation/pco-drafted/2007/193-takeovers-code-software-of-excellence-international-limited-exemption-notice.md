@@ -1,6 +1,6 @@
 # Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53a921b12a60edf0fa66dc716182830a16152924/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/193/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af68e4257c19ebb2ab52a021e1542f2193bcb92e/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/193/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/193** · Ended on 10 November 2007. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53a921b12a60edf0fa66dc716182830a16152924/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0be181146e07fdefdd7e2809deb4c9f1142ae63) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc1748d6174202788da4b085dd99f6a83ba4ced8/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c81471ff6001dc72215a99c370a0d87d4409040..53a921b12a60edf0fa66dc716182830a16152924) |
+| 10 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af68e4257c19ebb2ab52a021e1542f2193bcb92e/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0bda0ecc794fe85a8e6fc6c64e31323021557a5) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3610d847e4d91ed380294f688991a368d701b496/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/913848a41a09429dd5a5a7c3ff2d9d799eeee587..af68e4257c19ebb2ab52a021e1542f2193bcb92e) |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/042c9bc28e4a5ac175795eab2067d6f89042ce56/act/public/1997/90-airport-authorities-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/042c9bc28e4a5ac175795eab2067d6f89042ce56) |  |
-| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9216a8b6a1daa7a2d08803563cc8329c3d2c350/act/public/1997/90-airport-authorities-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f30c354c82ec0669f09c845cf9456686561c636f..35d215cf980f6135d8d736b0ef0b7ef89e84c707) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d45714fa5bb80d340c038c054f3fc8ed6596c3ab/act/public/1997/90-airport-authorities-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d45714fa5bb80d340c038c054f3fc8ed6596c3ab) |  |
+| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c42c707975e392269387138ee6f4378457a4761f/act/public/1997/90-airport-authorities-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f29e028fa014173e54cf1156bf13457be196066..2c9e73af222de3e78d067c6a4312caa86e16c26c) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5b8117d58b8b094581e992ef79b115467737b2e))
-- 14 September 2007: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7fc0f48ef114e5cadc72b01dbd371d5ec60e195))
+- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1a752bf30eb78a0a6fb9e6e7a40f32426d7ed0))
+- 14 September 2007: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c79e5aacc5ce3cc206317ce7e700e8d717f7759))

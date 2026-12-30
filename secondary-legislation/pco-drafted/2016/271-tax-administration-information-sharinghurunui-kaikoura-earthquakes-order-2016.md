@@ -1,6 +1,6 @@
 # Tax Administration (Information Sharing—Hurunui/Kaikoura Earthquakes) Order 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cf367b92495f469ee01832a58fe56ead2bdceea3/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/271/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/290b727a40520c0a9f17e8e485afec9086df573c/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/271/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/271** · Ended on 1 March 2017. Not on `main` · Inland Revenue Department
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf367b92495f469ee01832a58fe56ead2bdceea3/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/201310b88df2e304331dba8d6582580da23cfd8d) |  |
-| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c9ac77a105f97d52b18fac123fa58f6afad1e99/secondary-legislation/pco-drafted/2016/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea380ee9a8643a4d3ac5e8a21a0458feeca252ac..cf367b92495f469ee01832a58fe56ead2bdceea3) |
+| 1 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/290b727a40520c0a9f17e8e485afec9086df573c/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c033e1d486a4a28263f57ba3ff22bc022135f5e8) |  |
+| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed5de38c187cdd264ef6d9bab68b86efbd8ed198/secondary-legislation/pco-drafted/2016/271-tax-administration-information-sharinghurunui-kaikoura-earthquakes-order-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82a62793553a17b3872d11faf5ea69a385e96bb5..290b727a40520c0a9f17e8e485afec9086df573c) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4f53cbb6c05433216e66c820e1075b90ef0de0/secondary-legislation/pco-drafted/2022/280-international-finance-agreements-order-2022.md) | first version |  |
+| 25 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9444117dcf03c6d3da3598eb735e974ec91c1e53/secondary-legislation/pco-drafted/2022/280-international-finance-agreements-order-2022.md) | first version |  |

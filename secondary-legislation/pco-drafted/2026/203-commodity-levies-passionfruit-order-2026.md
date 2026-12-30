@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8501809eaf6c9957f42c7c4a3173d3ff03c91adc/secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8501809eaf6c9957f42c7c4a3173d3ff03c91adc) |  |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/828e1a66ac734a257c09aa6ed4d65ce9d1d4ac56/secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6d29b5a78410407d223fec226f4968f062bf705..f28a35062a7143e2823cb9d9d5110dfa0ad5f415) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f8c3b71b3acd0d3a73acf2f37e13c770945c362/secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f8c3b71b3acd0d3a73acf2f37e13c770945c362) |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53299543facf86ac576dc4f0734b841ba5984963/secondary-legislation/pco-drafted/2026/203-commodity-levies-passionfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0cb0250ca1402ad5b6d14153d45c3e8afe0ca8b1..87ca6ba478ffaf2d1450093da364c7de0da3f626) |
 
 ## What this law changed (1)
 
-- 11 August 2026: [Commodity Levies (Passionfruit) Order 2020](../../../secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e9615093ccbec3ca320363d31729c3178f1b342))
+- 11 August 2026: [Commodity Levies (Passionfruit) Order 2020](../../../secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3acdc6808766b40059ef7b75d3ca740de137c83))

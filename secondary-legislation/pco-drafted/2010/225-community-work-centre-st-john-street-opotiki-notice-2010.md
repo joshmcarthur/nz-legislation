@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7478cd572366d2075b4bd5ee8e1af9b5d73811c/secondary-legislation/pco-drafted/2010/225-community-work-centre-st-john-street-opotiki-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c5f617bb880518f8f83d765ecd2e2d38a3c937f/secondary-legislation/pco-drafted/2010/225-community-work-centre-st-john-street-opotiki-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2010: [Community Work Centre (Moody Place (Opotiki)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/3-community-work-centre-moody-place-opotiki-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f9285ef01155170e58d2d9741a002d2d50c20bd))
+- 7 August 2010: [Community Work Centre (Moody Place (Opotiki)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/3-community-work-centre-moody-place-opotiki-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49d2b4112d70fea925063535409434ab341271f6))

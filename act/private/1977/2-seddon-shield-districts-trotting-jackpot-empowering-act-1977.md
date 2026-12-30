@@ -1,6 +1,6 @@
 # Seddon Shield Districts Trotting Jackpot Empowering Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd6ed7698b848e5bd8bd4bbf4278b758685d1e7b/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1977/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/private/1977/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0234c5e7d8c10245abba63d86bd42971ecf15ee7/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1977/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/private/1977/2/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/912f164551f235d8b20f209a4858c95d540dffa7/act/private/1977/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) | first version |  |
+| 12 August 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d053c75d545afc261303e44aceb44d66536cbb60/act/private/1977/2-seddon-shield-districts-trotting-jackpot-empowering-act-1977.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/354c0f572b38ae9e385fc9772f959f6ecc0158e7/secondary-legislation/pco-drafted/2009/82-family-protection-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f579ce3ad97477db20ac47b95208265ff9e20a0/secondary-legislation/pco-drafted/2009/82-family-protection-amendment-act-2008-commencement-order-2009.md) | first version |  |

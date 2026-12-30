@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d09fc93fc3f64180a7566f23047b7cf5602b964/secondary-legislation/pco-drafted/1979/234-anz-banking-group-new-zealand-act-commencement-order-1979.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44475e9e8b21ab58bbc7a236434cef89def19b5c/secondary-legislation/pco-drafted/1979/234-anz-banking-group-new-zealand-act-commencement-order-1979.md) | first version |  |

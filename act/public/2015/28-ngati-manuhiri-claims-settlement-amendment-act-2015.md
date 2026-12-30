@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e450f8fa78feb5eb7036876246795df2647ceff/act/public/2015/28-ngati-manuhiri-claims-settlement-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/045921b23ef83ba0105ec48d8f1dd3b35c372165/act/public/2015/28-ngati-manuhiri-claims-settlement-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Ngāti Manuhiri Claims Settlement Act 2012](../../../act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ba97af03a425f2ff958826d0350eb35a49d6b84))
+- 26 March 2015: [Ngāti Manuhiri Claims Settlement Act 2012](../../../act/public/2012/90-ngati-manuhiri-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f95317c1e2f3c1e61495889863f9eff1e7c836ac))

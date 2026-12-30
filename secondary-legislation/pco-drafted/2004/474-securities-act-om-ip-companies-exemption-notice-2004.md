@@ -1,6 +1,6 @@
 # Securities Act (OM-IP Companies) Exemption Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef72afc104a3f91ed0ff03fa05b926b7918936fd/474-securities-act-om-ip-companies-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/474/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a1b0e72c29faeb20e69c71e129f7b5993b1ec9a/474-securities-act-om-ip-companies-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/474/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/474** · Ended on 1 January 2010. Not on `main` · Securities Commission
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef72afc104a3f91ed0ff03fa05b926b7918936fd/474-securities-act-om-ip-companies-exemption-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03f34ed66df1d29ebb9a802e59f8a8a88f08e576) |  |
-| 18 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7f7a891110be1bcb520bae85f568edc05185da1/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b789bac3f56ce08f01e268b7a4767b8647058fbe..ef72afc104a3f91ed0ff03fa05b926b7918936fd) |
+| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a1b0e72c29faeb20e69c71e129f7b5993b1ec9a/474-securities-act-om-ip-companies-exemption-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d8c2bbe21ba53447284baebd30e59cf2051a886) |  |
+| 18 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11d7000e06932780b7629ed9e133f31d1782f6c8/secondary-legislation/pco-drafted/2004/474-securities-act-om-ip-companies-exemption-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60d986ebb1933d2aff63d87a961e4d1d26622e04..3a1b0e72c29faeb20e69c71e129f7b5993b1ec9a) |
 
 ## What this law changed (3)
 
-- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice 2005](../../../secondary-legislation/pco-drafted/2005/94-securities-act-om-ip-companies-exemption-amendment-notice-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dac290bc7d04d0ff8547dc46ae786c9331b9ccf5))
-- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice (No 2) 2005](../../../secondary-legislation/pco-drafted/2005/261-securities-act-om-ip-companies-exemption-amendment-notice-no-2-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/051899e1aec08770d7a9e7b4bce674798cce8d03))
-- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice 2006](../../../secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd287e53d3c43b31431a44e8b77b256075c7b5d))
+- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice 2005](../../../secondary-legislation/pco-drafted/2005/94-securities-act-om-ip-companies-exemption-amendment-notice-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1fdf20670f44314d62b41ccac17c158be37a0d4))
+- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice (No 2) 2005](../../../secondary-legislation/pco-drafted/2005/261-securities-act-om-ip-companies-exemption-amendment-notice-no-2-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4957a6ba3cdc52e4c5a78f05a94105093596b97f))
+- 1 January 2010: [Securities Act (OM-IP Companies) Exemption Amendment Notice 2006](../../../secondary-legislation/pco-drafted/2006/222-securities-act-om-ip-companies-exemption-amendment-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9adeb0c30fbea6ac1ad2b063a390649f99a32608))

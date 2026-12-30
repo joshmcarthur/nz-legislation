@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad1465a44d425646f57f749375056dd38c088379/secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md) | first version |  |
+| 29 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc41c5495a73ea0b92bbe5f13e4af484de7a2cb7/secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 April 2009: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0da8b4f83b95e54745530c39d81128cd956c595))
+- 29 April 2009: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8f05d700b61b4217ab9bc273df94997b6952237))

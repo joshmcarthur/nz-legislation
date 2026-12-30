@@ -1,6 +1,6 @@
 # Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012 Amendment Determination 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/23548e7de0f35f78e08b48e0ffdb754521805693/423-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/423/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/36b4db642dede903b9b5ba58dcd7601dc99fd6d1/423-local-government-elected-members-2012-13-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/423/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/423** · Ended on 13 October 2013. Not on `main` · Remuneration Authority
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23548e7de0f35f78e08b48e0ffdb754521805693/423-local-government-elected-members-2012-13-certain-local-authorities.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3b73ee447555baf545f4c8870f44beceb225c73) |  |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4017467250bda4921bc2bf8ff423cae9a8f55f6c/423-local-government-elected-members-2012-13-certain-local-authorities.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4528b687abb520b6e4ee251366a12869f71c7c22) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4017467250bda4921bc2bf8ff423cae9a8f55f6c..23548e7de0f35f78e08b48e0ffdb754521805693) |
-| 18 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dbeda2610a3662f807c48299f40f779e501d7b1/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5be499e8014dea89206949b14cd5c4b72418a428..23548e7de0f35f78e08b48e0ffdb754521805693) |
+| 13 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36b4db642dede903b9b5ba58dcd7601dc99fd6d1/423-local-government-elected-members-2012-13-certain-local-authorities.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/98e282d36490ca70ed391fb37934740334f0d481) |  |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71955c98248a37ec8a4863c57aac9b0ebda76a3d/423-local-government-elected-members-2012-13-certain-local-authorities.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a456ddc8e0c84c38dbe9b835900eb4621d5824c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71955c98248a37ec8a4863c57aac9b0ebda76a3d..36b4db642dede903b9b5ba58dcd7601dc99fd6d1) |
+| 18 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59ab47eeaefcc5a5f16de15a78350bcc1d332708/secondary-legislation/pco-drafted/2012/423-local-government-elected-members-2012-13-certain-local-authorities.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a4d7356f7d638c6357a0dccd7ee3f98377841cc..36b4db642dede903b9b5ba58dcd7601dc99fd6d1) |
 
 ## What this law changed (1)
 
-- 21 December 2012: [Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012](../../../secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ffae6a784d404a6952f0071a3d08386e75d44ff))
+- 21 December 2012: [Local Government Elected Members (2012/13) (Certain Local Authorities) Determination 2012](../../../secondary-legislation/pco-drafted/2012/270-local-government-elected-members-2012-13-certain-local-authorities.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25b744d70d751090e2d26c46703c5985493ac81e))

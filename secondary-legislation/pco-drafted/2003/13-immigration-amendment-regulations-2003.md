@@ -1,6 +1,6 @@
 # Immigration Amendment Regulations 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18d4e4d59c7b2e6b842ef9f83eeaf3cc6e8c8156/13-immigration-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a89af1c86abe800c5a6157670c46805acbcc9b4/13-immigration-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/13/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/13** · Ended on 29 November 2010. Not on `main` · Department of Labour
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/18d4e4d59c7b2e6b842ef9f83eeaf3cc6e8c8156/13-immigration-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2646efb72fc12e3f738d0ea7ed58d802c0efe130) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/379e33733b194977e86be468e325ecd5ed05239f/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b26bbab804822bcf309ac0237e6c3b1778366cd0..18d4e4d59c7b2e6b842ef9f83eeaf3cc6e8c8156) |
+| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a89af1c86abe800c5a6157670c46805acbcc9b4/13-immigration-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b2ff6aebef8fb151bd334a4ee91001be6e657b0) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c877dd6b0d5dccbcad27a63134604e1bdf70ed0a/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a759497f5c4ecc397bc258ebc7dad1fcf1ef242..9a89af1c86abe800c5a6157670c46805acbcc9b4) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb29c02d7f8b89b002127fbf5135b22959e7ab7d/secondary-legislation/pco-drafted/2024/267-health-practitioners-protected-quality-assurance-activityte-whatu-orasouthern.md) | first version |  |
+| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02b8ac03751acb16febec5a2c4a3722c9b80c445/secondary-legislation/pco-drafted/2024/267-health-practitioners-protected-quality-assurance-activityte-whatu-orasouthern.md) | first version |  |

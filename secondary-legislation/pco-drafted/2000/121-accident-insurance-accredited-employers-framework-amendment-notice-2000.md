@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/747dfa78085fc43690e2dd6d1dff5057280e0251/secondary-legislation/pco-drafted/2000/121-accident-insurance-accredited-employers-framework-amendment-notice-2000.md) | first version |  |
+| 22 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6630701b5d85fab5ae8744c83a3ea69747fc354e/secondary-legislation/pco-drafted/2000/121-accident-insurance-accredited-employers-framework-amendment-notice-2000.md) | first version |  |

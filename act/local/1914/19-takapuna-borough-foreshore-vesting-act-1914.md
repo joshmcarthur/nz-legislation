@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bf2bfec0b2d33f8c95f2c219e213e7cd9225d7d/act/local/1914/19-takapuna-borough-foreshore-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bf2bfec0b2d33f8c95f2c219e213e7cd9225d7d) |  |
-| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d99ed82ef7c5fbbbe8b0e8cf876c0efe7281b87/act/local/1914/19-takapuna-borough-foreshore-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/933e6840141250411837c8010360566f8f4a8b6c..07bd1fdc95541242004b7f5bf54d20861b597ec5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15f25925b1a223f502e2cc66a2e0b2962db3f5ca/act/local/1914/19-takapuna-borough-foreshore-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15f25925b1a223f502e2cc66a2e0b2962db3f5ca) |  |
+| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e7c16d5be93fc712a1ab30a68b925aeba2aa866/act/local/1914/19-takapuna-borough-foreshore-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/898946a63981cb2452972862de5f42aae66eb163..14c617865578bf10c1e3f0196112e859dd705f4d) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56377d71b915e18b169865958313f5a5f5adde92/secondary-legislation/pco-drafted/2022/293-misuse-of-drugs-classification-and-presumption-of-supply-amendment-order-2022.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa50675cc09b933b66a818f3f3faf1a3e6269701/secondary-legislation/pco-drafted/2022/293-misuse-of-drugs-classification-and-presumption-of-supply-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2022: [Misuse of Drugs (Classification and Presumption of Supply) Order 2022](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6caaf7153a64f845b20da9866f9252e6efc5b8e3))
+- 15 December 2022: [Misuse of Drugs (Classification and Presumption of Supply) Order 2022](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e6e6c6b9b2eb66dba6d81f30975e846b350ad2f))

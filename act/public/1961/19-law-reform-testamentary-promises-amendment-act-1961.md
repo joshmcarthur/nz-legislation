@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13a8b80d673bfb9b525b5f2e731451f08ed93f63/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13a8b80d673bfb9b525b5f2e731451f08ed93f63) |  |
-| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2558818fabd422e8101b9b795d25c06ed7d9f11/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbaefab7267334996b864e22c087abb3c2a06ed7..a52ec165371ca0cbb5a469b2ae92e7df6c5ab435) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a987f6d9e8e1d6228478d54b99f64dee9114307/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3a987f6d9e8e1d6228478d54b99f64dee9114307) |  |
+| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e888b9cf8c618e2261f4c0398db0693d9731fc8/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a3df44c47ae86030acc9bfaf9303ff2b734bb5e..1adbb52f183113764092a41e1c9c54cfcf576e57) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57c06ebc5afd9f5a8f5dd9428fac97b0769313ab))
+- 3 September 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e754a345845b0c0e68c8bdf8f8d7360b7098c18))

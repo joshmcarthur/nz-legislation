@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18f406bad75e96295096afe198fc81395c14c4dd/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18f406bad75e96295096afe198fc81395c14c4dd) |  |
-| 3 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ae7ab309d58557309a6f7998c11de74552e54d6/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29d91bbd33b46f8eebaf22af35c0e69aa3fa73f1..a25e4d872c18ee312713168ad42187bbf220f56d) |
+| 4 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da88d2d37909e12690a69a13a1e940ea2ff8bb0e/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da88d2d37909e12690a69a13a1e940ea2ff8bb0e) |  |
+| 3 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008755ceca6885d2e11a68f8fd95860cad7784f9/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96dc7016779d4228651514608dd1fcce4a2f2068..df9e13f5a8c4f28cc29fcf991e832114e61feafd) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdefc0236b3b966b04b7ebec1db64006aece90ec/secondary-legislation/pco-drafted/2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8f90ba15811d3d73761f5dcd4f51cd25b7207f2/secondary-legislation/pco-drafted/2025/213-climate-change-response-infringement-offences-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [Climate Change Response (Infringement Offences) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9972ff0860d31d891f96e56240df2f8c8263b13))
+- 1 January 2026: [Climate Change Response (Infringement Offences) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/289-climate-change-response-infringement-offences-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1b76b51a395acb60b4acf5f3db8a8674d6841c5))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6d484598b33558a181b717f957846aac727353a/act/local/1981/6-taranaki-harbours-board-empowering-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6d484598b33558a181b717f957846aac727353a) |  |
-| 20 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2686dedfaba0853387fe5422de10dac8b85d1b23/act/local/1981/6-taranaki-harbours-board-empowering-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eedb2fb799ca4e2e2b7450c69f6965bdaf31267f..e0b3b2fc61ce1ed37ca87fd06348a18839f0d523) |
+| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbe275c818f372f3d318f9ae54201277702853e1/act/local/1981/6-taranaki-harbours-board-empowering-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbe275c818f372f3d318f9ae54201277702853e1) |  |
+| 20 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec2fbfe5b538e5faa5aeae90e4e61b6858b98c70/act/local/1981/6-taranaki-harbours-board-empowering-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de573bf5ba885b0a0d3f517496acffc266695578..4de7ac5c0f1a2c4c4658c8ede7b0bc0e0bd81553) |

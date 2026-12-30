@@ -1,6 +1,6 @@
 # Minimum Wage Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1a9fd6d404c763821232bad21081a27731c278f/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cadbfc5b38c438c69dce06882f6d8c429460fada/44-minimum-wage-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/44/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/44** · Ended on 1 April 2023. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2023 | [Minimum Wage Order 2023](../../../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1a9fd6d404c763821232bad21081a27731c278f/44-minimum-wage-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5476069fc5f3c0f98995f7b5afc9553bfaf0b90) |  |
-| 1 August 2022 | [Education and Training Amendment Act 2022](../../../act/public/2022/38-education-and-training-amendment-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2621fd55f73f51dedd6d531f8fc1a062ad9060bd/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2621fd55f73f51dedd6d531f8fc1a062ad9060bd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8388ad18831f34f2b15232a46b2f54c3e2cefb69..e1a9fd6d404c763821232bad21081a27731c278f) |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd6c17b91ec81bcb55d66645d1e481766177aa60/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fbce69b27f295132daa1d61b9e0da190d8a40d6c..e1a9fd6d404c763821232bad21081a27731c278f) |
+| 1 April 2023 | [Minimum Wage Order 2023](../../../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cadbfc5b38c438c69dce06882f6d8c429460fada/44-minimum-wage-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eeb0270ef24eb6cf9f830514788d5d3ae0f12b7b) |  |
+| 1 August 2022 | [Education and Training Amendment Act 2022](../../../act/public/2022/38-education-and-training-amendment-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/721b8224d6229504b3a799f6f7a82a7ad335f8f3/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/721b8224d6229504b3a799f6f7a82a7ad335f8f3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/944b20f469b6728bb7b7ccfb9cb662df931f5ee5..cadbfc5b38c438c69dce06882f6d8c429460fada) |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4f4e30d9880c11a37929a8f02cf4912a62f8f5/secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f5fe1915d3a0367e9ade5483e393f5f785364b9..cadbfc5b38c438c69dce06882f6d8c429460fada) |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Minimum Wage Order 2021](../../../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3d2d6bea20bf8dee62d02bd9b615485bd28b6d5))
+- 1 April 2022: [Minimum Wage Order 2021](../../../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc34fcbc9a42080b96fc43a4e87b18cc9984822c))

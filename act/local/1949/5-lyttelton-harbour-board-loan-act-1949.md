@@ -1,6 +1,6 @@
 # Lyttelton Harbour Board Loan Act 1949
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38d6cdc0d7c3475183e839687d825bd77920f075/5-lyttelton-harbour-board-loan-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1949/5-lyttelton-harbour-board-loan-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/local/1949/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ad851f9dd1d08b5fa7f97086054dd01e67ec6a8/5-lyttelton-harbour-board-loan-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1949/5-lyttelton-harbour-board-loan-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/local/1949/5/en/latest/) · [All legislation](../../../README.md)
 
 **1949 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/256fdbec55bbce4faac811cf430cd55b742bffd1/act/local/1949/5-lyttelton-harbour-board-loan-act-1949.md) | first version |  |
+| 11 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe37c2a5c0ab102155762dc56506bb7f0352f1f5/act/local/1949/5-lyttelton-harbour-board-loan-act-1949.md) | first version |  |

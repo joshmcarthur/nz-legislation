@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a41cd28b312c420ef7f482744752da6f543fa09b/secondary-legislation/pco-drafted/2003/129-community-work-centre-railway-avenue-upper-hutt-notice-2003.md) | first version |  |
+| 13 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8051d04e657c818bb83abbef23df805283c71013/secondary-legislation/pco-drafted/2003/129-community-work-centre-railway-avenue-upper-hutt-notice-2003.md) | first version |  |

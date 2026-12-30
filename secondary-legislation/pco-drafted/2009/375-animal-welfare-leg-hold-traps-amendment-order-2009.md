@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55d1d95058559118fc0aced3f2fcd9d672abc4f5/secondary-legislation/pco-drafted/2009/375-animal-welfare-leg-hold-traps-amendment-order-2009.md) | first version |  |
+| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a11e0a5d7c7871265e097f10c0428fd67701cb33/secondary-legislation/pco-drafted/2009/375-animal-welfare-leg-hold-traps-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 December 2009: [Animal Welfare (Leg-hold Traps) Order 2007](../../../secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4e084ea95e21631fd7122ee3d6ca22d1311c6c))
+- 31 December 2009: [Animal Welfare (Leg-hold Traps) Order 2007](../../../secondary-legislation/pco-drafted/2007/353-animal-welfare-leg-hold-traps-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbed49048d2e9eade8d5a8d5a487263cf7954dfa))

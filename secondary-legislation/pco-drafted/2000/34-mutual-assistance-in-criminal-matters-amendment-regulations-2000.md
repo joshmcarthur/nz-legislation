@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2fb6225e77698c01553cef89ecaf483df524c74/secondary-legislation/pco-drafted/2000/34-mutual-assistance-in-criminal-matters-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcb75455a871828ca374d8e87cfac41fa68a9269/secondary-legislation/pco-drafted/2000/34-mutual-assistance-in-criminal-matters-amendment-regulations-2000.md) | first version |  |

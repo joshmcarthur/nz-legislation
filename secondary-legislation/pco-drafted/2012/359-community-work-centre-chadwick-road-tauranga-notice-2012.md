@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e334742e4a5ce1e412ce35cbbe8aa86c554fc3f/secondary-legislation/pco-drafted/2012/359-community-work-centre-chadwick-road-tauranga-notice-2012.md) | first version |  |
+| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a00c6a1bc725f2f079a1fdf996a51ce6c0310d0/secondary-legislation/pco-drafted/2012/359-community-work-centre-chadwick-road-tauranga-notice-2012.md) | first version |  |

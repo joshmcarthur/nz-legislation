@@ -1,6 +1,6 @@
 # Treasury Bills Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b1bc5edbda9d4ad458c298ba2dbb515ed2daca4e/9-treasury-bills-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/9-treasury-bills-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecc1f219aae2391a27493caa724d2e1b100f76ae/9-treasury-bills-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/9-treasury-bills-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/9/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98b3f41eb79c124b45b54032899065adb012fe20/act/public/1870/9-treasury-bills-act-1870.md) | first version |  |
+| 23 July 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a66a730e499906bb0d3f99bc7f3b4a087a18780b/act/public/1870/9-treasury-bills-act-1870.md) | first version |  |

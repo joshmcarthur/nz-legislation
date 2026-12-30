@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7583cbba17e45be588afe2fefbd263b2ad4ff69/act/public/2020/27-greater-christchurch-regeneration-amendment-act-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa948e01b68c70805f4d84d5dccc7faca85bcddf/act/public/2020/27-greater-christchurch-regeneration-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (5)
 
-- 30 June 2020: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/445994539a0e765840b9730eee95569cd66ae53c))
-- 1 July 2020: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec2583cbd1d9b840ffa1998952820ec0d06ce7e9))
-- 1 July 2020: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed0b1ff93d8e711274da27c647f67ce303af79ad))
-- 1 July 2020: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28484c6a9f7e2ba7dd98345d23299a3ac98ea2ca))
-- 1 July 2021: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3eba1dc80a70e5555dbcd5eb40564332e7a8dcf6))
+- 30 June 2020: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4f7ee89afabf7df0dc32025477c341687571a8c))
+- 1 July 2020: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f56428e73258720a01d052fddd05b4c080aa47a9))
+- 1 July 2020: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ce082a2677e174de72a7ea11ca65a497ce927a5))
+- 1 July 2020: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a145f7712e5a67c454d2096b911ac95a4edbc569))
+- 1 July 2021: [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52a84e53b4e6d857fd0d581b79ca505ad9326671))

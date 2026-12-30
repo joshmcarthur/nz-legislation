@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6632c8db47b208c27359e7f726cae2476508402e/secondary-legislation/pco-drafted/2003/99-community-work-centre-glasgow-street-huntly-notice-2003.md) | first version |  |
+| 16 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8f739f2fa37a2d749d4f7700f6b38ac87efa092/secondary-legislation/pco-drafted/2003/99-community-work-centre-glasgow-street-huntly-notice-2003.md) | first version |  |

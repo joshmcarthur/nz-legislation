@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8785c8d60deb0323b329c3ecb8f5e2c11063f17d/secondary-legislation/pco-drafted/2024/239-financial-markets-conduct-climate-reporting-entities-in-liquidation-wind-up-or.md) | first version |  |
+| 21 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdc6f2f618aeac8fe953c0fcf2e0a374929ab81c/secondary-legislation/pco-drafted/2024/239-financial-markets-conduct-climate-reporting-entities-in-liquidation-wind-up-or.md) | first version |  |

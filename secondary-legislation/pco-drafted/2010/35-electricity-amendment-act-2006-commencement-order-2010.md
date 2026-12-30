@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34245a64652dece547f8c8c2f6edcf14058e9322/secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b13ace55c6391acb18e09fae21583a249d1de87d/secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md) | first version |  |

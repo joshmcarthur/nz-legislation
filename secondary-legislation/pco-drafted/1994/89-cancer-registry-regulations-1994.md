@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1418ba1d1dd37a67576651abfbc988eb35535c49/secondary-legislation/pco-drafted/1994/89-cancer-registry-regulations-1994.md) | first version |  |
+| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a17507a0665f055560603c664f8d79044641f0f1/secondary-legislation/pco-drafted/1994/89-cancer-registry-regulations-1994.md) | first version |  |

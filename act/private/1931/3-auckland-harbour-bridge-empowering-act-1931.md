@@ -1,6 +1,6 @@
 # Auckland Harbour Bridge Empowering Act 1931
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/101f058ca11a6aa05521821d39c716fe3e31b7d6/3-auckland-harbour-bridge-empowering-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1931/3-auckland-harbour-bridge-empowering-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/private/1931/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/571ecc9eafe448ebed87390a91b03caebfb0ef51/3-auckland-harbour-bridge-empowering-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1931/3-auckland-harbour-bridge-empowering-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/private/1931/3/en/latest/) · [All legislation](../../../README.md)
 
 **1931 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c545942ee2711344a753609fa216a93cacaf567/act/private/1931/3-auckland-harbour-bridge-empowering-act-1931.md) | first version |  |
+| 9 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb0d702a5dc4eb1346877728229627dd395b37df/act/private/1931/3-auckland-harbour-bridge-empowering-act-1931.md) | first version |  |

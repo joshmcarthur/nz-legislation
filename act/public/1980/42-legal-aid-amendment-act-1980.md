@@ -1,6 +1,6 @@
 # Legal Aid Amendment Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56a728da4fc679d86cef9471ad9fa93e5f2a6a68/42-legal-aid-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/42-legal-aid-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d556530e7bb08231da49e1266d352b4774c48faf/42-legal-aid-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/42-legal-aid-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/42/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a80835d8be8a6027713d0bc532861d5418700742/act/public/1980/42-legal-aid-amendment-act-1980.md) | first version |  |
+| 26 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2452c80ced91fe10131124588f827dde9c2d24f5/act/public/1980/42-legal-aid-amendment-act-1980.md) | first version |  |

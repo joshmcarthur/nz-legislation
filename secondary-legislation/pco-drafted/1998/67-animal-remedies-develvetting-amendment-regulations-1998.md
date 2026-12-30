@@ -1,6 +1,6 @@
 # Animal Remedies (Develvetting) Amendment Regulations 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9e4caaae2660bc3de0f5e75c2efee39c910cebf/67-animal-remedies-develvetting-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/67-animal-remedies-develvetting-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5f05f250b7e77e8c8fd0d13b088e13cff32b87f/67-animal-remedies-develvetting-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/67-animal-remedies-develvetting-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/67/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/67** · Ended on 6 November 2008. Not on `main`
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e4caaae2660bc3de0f5e75c2efee39c910cebf/67-animal-remedies-develvetting-amendment-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a40b73356bf8678e36f67b511ba435a2a726381a) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/829f45ac73e91cae1113ae6bd4243fb755f9da23/secondary-legislation/pco-drafted/1998/67-animal-remedies-develvetting-amendment-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3c20642cc6cc96beb0dcd0bf3f3e2b3d2bb311f..b9e4caaae2660bc3de0f5e75c2efee39c910cebf) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5f05f250b7e77e8c8fd0d13b088e13cff32b87f/67-animal-remedies-develvetting-amendment-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1ac60b073bb6b8df5d574b829153eb8a999a7a9) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a09d7f5bb0efd1bf9f1c67250e125321ebbcb13a/secondary-legislation/pco-drafted/1998/67-animal-remedies-develvetting-amendment-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e6bf9094fcee829fe6972cfb87e75098c5a9336..a5f05f250b7e77e8c8fd0d13b088e13cff32b87f) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77439cf77e1cea5fae548f129fc7466bda23652d/act/public/2024/57-corrections-victim-protection-amendment-act-2024.md) | first version |  |
+| 23 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ff29647dd4a5609bbb2fafe47672fe07afddb6a/act/public/2024/57-corrections-victim-protection-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 June 2025: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c6e66651c7bb7b954690a348a994b939d4e6d8d))
+- 23 June 2025: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b62b1632bbb77368f40a9f6a7e93096c7d6c0267))

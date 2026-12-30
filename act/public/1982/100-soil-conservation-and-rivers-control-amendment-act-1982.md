@@ -1,6 +1,6 @@
 # Soil Conservation and Rivers Control Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7cb0f2c00297eb8910929bc890ef9000a1e36074/100-soil-conservation-and-rivers-control-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/100-soil-conservation-and-rivers-control-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/100/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a71a580856599788a8f2dcffb115ee3f3305a45/100-soil-conservation-and-rivers-control-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/100-soil-conservation-and-rivers-control-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/100/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 100** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b10824b3e052851095d4e561980da3a541a2929d/act/public/1982/100-soil-conservation-and-rivers-control-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/005bb05e6d90f68ca947673343ae641937be956e/act/public/1982/100-soil-conservation-and-rivers-control-amendment-act-1982.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bce6a610955806fc0eabecc8c96ded1157d2bc3f))
+- 3 September 2007: [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fac5546f22a752de4767cb3dea2ae83987833189))

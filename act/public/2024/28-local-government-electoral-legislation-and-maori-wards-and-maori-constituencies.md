@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c127fb7112547e33a3e209dd5a0f0f4b7b22f5e/act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md) | first version |  |
+| 30 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d7068b836e12398ba48ebb7a8d09394509a93e2/act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md) | first version |  |
 
 ## What this law changed (5)
 
-- 31 July 2024: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ca56fc00efbbdc900ee8dc3425e1f88d5fe7812))
-- 31 July 2024: [Local Government Electoral Legislation Act 2023](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f08a0df3dd1636f247823e22b9dc5e86c2119c72))
-- 1 April 2025: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/490060f58af43cf0a226196fc2ab22911693fe3d))
-- 1 April 2025: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63a4cc251cf9db960af0ed1097987a59fe23b468))
-- 12 October 2025: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/896db9e0cde12835341aca5da123cd70bf5d7ed1))
+- 31 July 2024: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a00050837b4f875c8911dd7d20bead3fa1237692))
+- 31 July 2024: [Local Government Electoral Legislation Act 2023](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24b91916a3d3c15b075d521b246287e79f91b505))
+- 1 April 2025: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef1c77630a604b4fbef6128bab9acc2faa27cd47))
+- 1 April 2025: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c604156fa260badf74f5f505124b4c90b5e62e))
+- 12 October 2025: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c580fc19b78de28c55ff5d61eec5073cd87955c0))

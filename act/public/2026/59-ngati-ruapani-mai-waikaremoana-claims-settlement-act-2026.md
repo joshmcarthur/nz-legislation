@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73ee2189c5f7c9a76df23ff239a339604c59f341/act/public/2026/59-ngati-ruapani-mai-waikaremoana-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73ee2189c5f7c9a76df23ff239a339604c59f341) |  |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e624bdf19158e627764528d50a1297703749396/act/public/2026/59-ngati-ruapani-mai-waikaremoana-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a106f3d7adb26aa88a4b6f00d507acedb13a944..ddb14a89fb143b732936a174849b0006fa69881d) |
+| 11 September 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e26c75e3aab238decbf62fb32a7119007761020d/act/public/2026/59-ngati-ruapani-mai-waikaremoana-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e26c75e3aab238decbf62fb32a7119007761020d) |  |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ff8df7171650a97a2d5783263d968dd14e433c7/act/public/2026/59-ngati-ruapani-mai-waikaremoana-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf458792cf32b388b2b55c21797fc9ea1b0a74df..4ed911ec5ad4e3eecb56a8de8fd9d61b66e4e5bf) |
 
 ## What this law changed (1)
 
-- 12 September 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01ec65f0bc657a6c5a25866cbd216065f92c3dfa))
+- 12 September 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d0003284a70d4cf0948c7340382706e6eb17a9d))

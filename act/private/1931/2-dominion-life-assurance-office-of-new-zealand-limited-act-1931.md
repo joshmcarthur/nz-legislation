@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cd39007a3f6245e0669a5a09d47cea1daf64051/act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6cd39007a3f6245e0669a5a09d47cea1daf64051) |  |
-| 16 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af3e6994fee1a1fdb8c1584477efd5b5caa26425/act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f19070b1c9b6c67ff2ecb0e978ea638b248a3b2d..9e0b8d9de8cc2ef1100973ef57eeecc00e7941eb) |
+| 17 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb8ae39bd4a6a90e72f4289aa9dc97d167fdf27a/act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb8ae39bd4a6a90e72f4289aa9dc97d167fdf27a) |  |
+| 16 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f5abd4aa0483cf1bb3920be620fa2182e1cd13c/act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a80f89321f9115b3ce3631c6936994d45804390..1e91c5afdded6d22e1f7e45bd27e331a2b5c7ae4) |

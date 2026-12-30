@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aab3f208db5c21afe882f707a0072e32dac71918/secondary-legislation/pco-drafted/2020/52-epidemic-preparedness-social-security-act-2018temporary-additional-support.md) | first version |  |
+| 26 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/260cdc665209d0398a07a4a6ae1134ff404c8aa6/secondary-legislation/pco-drafted/2020/52-epidemic-preparedness-social-security-act-2018temporary-additional-support.md) | first version |  |

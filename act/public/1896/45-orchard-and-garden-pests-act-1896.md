@@ -1,6 +1,6 @@
 # Orchard and Garden Pests Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb33be3c80e0a38f3afb5ec4393d35a956205ec3/45-orchard-and-garden-pests-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/45-orchard-and-garden-pests-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef18d1bf3fdc0f6898988457d92e1730ecd80cf1/45-orchard-and-garden-pests-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/45-orchard-and-garden-pests-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/45/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/939f3a4860944a5719f7aea9b06853149261601a/act/public/1896/45-orchard-and-garden-pests-act-1896.md) | first version |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77256b7b412da52354e5ef1b8bd6779e27ab7356/act/public/1896/45-orchard-and-garden-pests-act-1896.md) | first version |  |

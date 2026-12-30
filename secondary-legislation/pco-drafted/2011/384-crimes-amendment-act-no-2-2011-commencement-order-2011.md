@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38cd7f6fc5e301140217093145dc131a50f2ee1e/secondary-legislation/pco-drafted/2011/384-crimes-amendment-act-no-2-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4d1df38b76bcb359637bac1b55a4c4bb1a7c815/secondary-legislation/pco-drafted/2011/384-crimes-amendment-act-no-2-2011-commencement-order-2011.md) | first version |  |

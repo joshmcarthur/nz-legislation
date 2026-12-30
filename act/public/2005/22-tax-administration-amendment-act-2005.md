@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/371b217c2442a5a8168256f98517939917642f01/act/public/2005/22-tax-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/371b217c2442a5a8168256f98517939917642f01) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/213120b0d2dea8ac124a0d052f7fbf5461aaa4c9/act/public/2005/22-tax-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fed416c45dcbbe9870f1149408dd03de60a5f49f..1026eabb7d7793e0ab4a93aa094ea00c1d32923d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/349af6031b09a92d4778cf3227d08fae4373e24b/act/public/2005/22-tax-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/349af6031b09a92d4778cf3227d08fae4373e24b) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96d34e1f97dab533e188026b1ec6dc6f34dd327f/act/public/2005/22-tax-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee8f62c324e13764580055dfe007ba1c9ce835e0..f9cadb2159f84863e15c10e434d68f3eca878ebd) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

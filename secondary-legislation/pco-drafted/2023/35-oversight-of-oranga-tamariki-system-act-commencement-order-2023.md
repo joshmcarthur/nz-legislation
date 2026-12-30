@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22f10a8137f73915b426c86f45a50bfd6e33e084/secondary-legislation/pco-drafted/2023/35-oversight-of-oranga-tamariki-system-act-commencement-order-2023.md) | first version |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/957fb2b30fa19ea0f92a036cd2a763947743b738/secondary-legislation/pco-drafted/2023/35-oversight-of-oranga-tamariki-system-act-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2023: [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eba904d9253e740e5dc42f36a4653c99c3eb3ca))
+- 1 May 2023: [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1453b76efd02da6fda243bc66206dba1633abf1a))

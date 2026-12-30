@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/018b048f539418f695c9e2a7ea51d30b880e65d3/act/public/2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8351b4e91823738a54683eede190aa036ec2e9c9/act/public/2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 August 2007: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa17836a889df956706364dfe3084543b81ec44))
+- 29 August 2007: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2afa198a208d1145eead7a7d0e3467e2ff401e88))

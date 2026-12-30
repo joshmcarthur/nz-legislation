@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/995144707dbbbbcf50fc06bfd9ff89f35f47625a/secondary-legislation/pco-drafted/2007/22-weathertight-homes-resolution-services-fee-regulations-2007.md) | first version |  |
+| 23 February 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e4aeb0beedeedb6fb8c6d7f0fd8c7479b0533a2/secondary-legislation/pco-drafted/2007/22-weathertight-homes-resolution-services-fee-regulations-2007.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6f38811fe6009b62fb977476ff442b46a30061/secondary-legislation/pco-drafted/1979/149-telford-farm-training-institute-order-1979.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c3e97273e1aeb7e2aa906e25ddf64f799c010d6/secondary-legislation/pco-drafted/1979/149-telford-farm-training-institute-order-1979.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 1992: [Telford Farm Training Institute Act 1963](../../../act/private/1963/5-telford-farm-training-institute-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93119108c75e4bd7e678fc6f9c29c1a512b07355))
+- 1 November 1992: [Telford Farm Training Institute Act 1963](../../../act/private/1963/5-telford-farm-training-institute-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab465d659189fe19ad68c1c524a7f31d31fd50c8))

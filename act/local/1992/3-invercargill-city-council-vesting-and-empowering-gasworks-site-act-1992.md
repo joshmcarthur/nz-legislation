@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f8eb95004417e1e1a6f51c9cf0201aa23c99c8d/act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f8eb95004417e1e1a6f51c9cf0201aa23c99c8d) |  |
-| 1 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0a5c285fd4c6f129ec5ce09dbf23f794214e79/act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba4d91a17685a5de49c7c7e221b111f6cdd88bf2..8962009650f354ef670725fe32977ce9ba176aab) |
+| 2 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd0d7e34223086e4b4ddd1e5f6ffc846d7d36700/act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd0d7e34223086e4b4ddd1e5f6ffc846d7d36700) |  |
+| 1 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee9618f04540b44cf79d0a19492aa3cff9b3dc7e/act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0de9caee15259eae178a891b418b2a0afbef9b5f..f0f2b62678d3487f947fe263b9699630613a405f) |

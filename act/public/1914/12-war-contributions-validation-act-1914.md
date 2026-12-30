@@ -1,6 +1,6 @@
 # War Contributions Validation Act 1914
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4420dd90df0efbb369410e3dac46077c36cc357/12-war-contributions-validation-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/12-war-contributions-validation-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5aad8abb7b98578ce2f18647af2448dd6fa3b156/12-war-contributions-validation-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/12-war-contributions-validation-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/12/en/latest/) · [All legislation](../../../README.md)
 
 **1914 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61151ade9375c587e82f289c645bd751b9e3b645/act/public/1914/12-war-contributions-validation-act-1914.md) | first version |  |
+| 15 August 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ee823a407993c57728d881b97e513721cb60a2/act/public/1914/12-war-contributions-validation-act-1914.md) | first version |  |

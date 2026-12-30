@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/312b64e2a360136e36d1764bcc1532169c866f45/secondary-legislation/pco-drafted/1999/370-extradition-exempted-country-united-states-of-america-order-1999.md) | first version |  |
+| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d93dc5df167ffbba568084a3db22d92ae6ef526c/secondary-legislation/pco-drafted/1999/370-extradition-exempted-country-united-states-of-america-order-1999.md) | first version |  |

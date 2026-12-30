@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f004b680092074c826bf9af600cac7fd7cf2b3e/secondary-legislation/pco-drafted/2025/113-supreme-court-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0251db9c240d36d9dfa79481b973a5ddf240e0a0/secondary-legislation/pco-drafted/2025/113-supreme-court-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Supreme Court Fees Regulations 2003](../../../secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5eeb0adece9262509945df5006bafb94d3214265))
+- 1 July 2025: [Supreme Court Fees Regulations 2003](../../../secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4f17b58ae491d5a00be6a3f6c7c1e335ee5c8f2))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87ffed623e4872d60e907a329bb63811b9f57f1a/secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md) | first version |  |
+| 6 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f060a707b5d4ec6011aee2034fe957a68ca8d2fa/secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md) | first version |  |

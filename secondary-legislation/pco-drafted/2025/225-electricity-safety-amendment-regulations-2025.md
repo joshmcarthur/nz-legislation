@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1f52f4d60e4763ae3e3341c82ec5a3ed1a30ad7/secondary-legislation/pco-drafted/2025/225-electricity-safety-amendment-regulations-2025.md) | first version |  |
+| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22baab48e5e8eb08c8bf5bf43cd20a68ecb8be98/secondary-legislation/pco-drafted/2025/225-electricity-safety-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 November 2025: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/518d80aa1e02b73c520fdbe9625d93d66458bfac))
+- 13 November 2025: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69968edd68fb70c3006620bdaf72ed562427aa4b))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c378f7c0b53e929e694ca76a9aa8bea4b4fc3fcd/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c378f7c0b53e929e694ca76a9aa8bea4b4fc3fcd) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54c73b05a26a54ea34e4f1d025f163b3ac1c8ee8/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5fdeb64d7f9c1b811b7c761dc4c9dcfe7ad1720..d83f07515df5a67a3e0b2b94638284558655eeb2) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e78b79ee746f97384726018dadea4bd81fa919c/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7e78b79ee746f97384726018dadea4bd81fa919c) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fc262ceade3ca759ee595be6a466705e61ea595/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35869cbfaf7c01eeb80998bb8dbe0a8e28c95e36..31c313f80bf29d49f137839f997518b884d288d6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/928244660e35259a0c277a1bbfd47e2d949074c4))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba87e9ccf8d42ec56aa7b6394b74802a277d83a2))

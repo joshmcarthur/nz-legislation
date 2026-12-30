@@ -1114,7 +1114,7 @@
 | [Evidence Amendment Act 1987](../act/public/1987/138-evidence-amendment-act-1987.md) | 1987 No 138 | 1 | 1987-07-10 |  |
 | [Evidence Amendment Act 1988](../act/public/1988/116-evidence-amendment-act-1988.md) | 1988 No 116 | 1 | 1988-07-28 |  |
 | [Evidence Amendment Act 1989](../act/public/1989/104-evidence-amendment-act-1989.md) | 1989 No 104 | 1 | 1989-11-13 |  |
-| [Evidence Amendment Act 1990](../act/public/1990/46-evidence-amendment-act-1990.md) | 1990 No 46 | 1 | 2007-08-01 |  |
+| [Evidence Amendment Act 1990](../act/public/1990/46-evidence-amendment-act-1990.md) | 1990 No 46 | 2 | 2007-08-01 |  |
 | [Evidence Amendment Act 1994](../act/public/1994/31-evidence-amendment-act-1994.md) | 1994 No 31 | 2 | 2007-09-03 |  |
 | [Evidence Amendment Act 1995](../act/public/1995/6-evidence-amendment-act-1995.md) | 1995 No 6 | 1 | 1995-03-24 |  |
 | [Evidence Amendment Act 1998](../act/public/1998/42-evidence-amendment-act-1998.md) | 1998 No 42 | 2 | 2007-09-03 |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f310fd872bb570d53f3dae0d1de05626ca82cf53/secondary-legislation/pco-drafted/2026/177-financial-markets-authority-fees-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ade6a77e79d98b0a8e6ac2761bc7475df96eb6c/secondary-legislation/pco-drafted/2026/177-financial-markets-authority-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74b3e01a20f4108be81ba311f1eebbc4bbc06078))
+- 1 July 2026: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7f3af5addc1298bc2e5675ade4a8885e2fac3))

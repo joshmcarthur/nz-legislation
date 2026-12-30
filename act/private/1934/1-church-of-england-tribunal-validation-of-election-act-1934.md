@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59c897525eb34298822645661c09240887c5efdb/act/private/1934/1-church-of-england-tribunal-validation-of-election-act-1934.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/59c897525eb34298822645661c09240887c5efdb) |  |
-| 24 August 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d87a906836db24aa94623f7392eb72a8bad61a8/act/private/1934/1-church-of-england-tribunal-validation-of-election-act-1934.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf5b68a7dd68549674ea12dc3f466ebf14e58960..608425b499e103469656a6170303ae9b004a52ac) |
+| 25 August 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/264bd23f6c1220e9afb80e3a1cafa98067518baf/act/private/1934/1-church-of-england-tribunal-validation-of-election-act-1934.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/264bd23f6c1220e9afb80e3a1cafa98067518baf) |  |
+| 24 August 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed74c707c6402c48ae037e7ad7f24c81cdfa70ee/act/private/1934/1-church-of-england-tribunal-validation-of-election-act-1934.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf81a24f96a6fb19da12a1cbbfc78a97d7411e87..ccbaa6c465c3dea63912bbe952ef8a2d79f544bf) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/866aa6deb3a48ad53208d3ad430a845ae6cfbb00/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/866aa6deb3a48ad53208d3ad430a845ae6cfbb00) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2257ec1a52f8caac8e189162a9fa190378106366/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/424ada0c683a30a389aae5456209bcad23588348..c46b04c413eae4c8b6be3ab96e3d7f9001acdf41) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba6155f7a3d75f2a6640020578511a871cdcebd2/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba6155f7a3d75f2a6640020578511a871cdcebd2) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f96b08dfa2700effae080e617dde839c5936a0c8/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2fce08590d56b8a3a90f1e99f140c5229d3f8be6..382266d070099e79276911569f86d803fc7c252b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e40e787fe4720a0c90e5ec29b00b896e353c1d8))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6eefeaa50016c4142c0d6d02cc842e41eb3754cf))

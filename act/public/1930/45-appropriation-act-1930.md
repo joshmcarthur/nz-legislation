@@ -1,6 +1,6 @@
 # Appropriation Act 1930
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/efe4b4d8bc073626b4987eb8205fd96e6441a839/45-appropriation-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/45-appropriation-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e59320e5b652ffa43b94b546cf520739caaa375/45-appropriation-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/45-appropriation-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/45/en/latest/) · [All legislation](../../../README.md)
 
 **1930 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d90c0491cf8ab0ea32cab4bbcf906a1e91d42c8/act/public/1930/45-appropriation-act-1930.md) | first version |  |
+| 25 October 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f44bbf6f18586257763fd6f565a08ad91c12850/act/public/1930/45-appropriation-act-1930.md) | first version |  |

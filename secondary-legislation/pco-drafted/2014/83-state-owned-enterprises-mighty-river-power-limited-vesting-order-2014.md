@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf4fc424e45f18755b3be391125c19bf8867cc5c/secondary-legislation/pco-drafted/2014/83-state-owned-enterprises-mighty-river-power-limited-vesting-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf93a9801cac8d21cf9f3ceba9d03daf4c9bb193/secondary-legislation/pco-drafted/2014/83-state-owned-enterprises-mighty-river-power-limited-vesting-order-2014.md) | first version |  |

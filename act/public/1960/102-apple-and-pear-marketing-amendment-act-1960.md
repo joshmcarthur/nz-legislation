@@ -1,6 +1,6 @@
 # Apple and Pear Marketing Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/089b6b0dbee407a8c768eb0bd1756e9476919f10/102-apple-and-pear-marketing-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/102-apple-and-pear-marketing-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11de78b739654341db7303ae4254611391537b9d/102-apple-and-pear-marketing-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/102-apple-and-pear-marketing-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/102/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf6993390c8948541a3b8f4434893b8528671693/act/public/1960/102-apple-and-pear-marketing-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb4afd64b9a6428c7faf6cf61cf1ef717c26c074/act/public/1960/102-apple-and-pear-marketing-amendment-act-1960.md) | first version |  |

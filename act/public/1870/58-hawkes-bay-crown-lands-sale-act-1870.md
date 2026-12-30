@@ -1,6 +1,6 @@
 # Hawke's Bay Crown Lands Sale Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/08041a28435cc3571e17654d5cfa323306bbab1f/58-hawkes-bay-crown-lands-sale-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/58-hawkes-bay-crown-lands-sale-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e9226552cb01cf7e1e688622736d2fccca78704/58-hawkes-bay-crown-lands-sale-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/58-hawkes-bay-crown-lands-sale-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/58/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19d3180c3b60a4d76455744f5fbe50418d529594/act/public/1870/58-hawkes-bay-crown-lands-sale-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18039fca5b51a2d84fcfd2b2e8a46514c9964f1b/act/public/1870/58-hawkes-bay-crown-lands-sale-act-1870.md) | first version |  |

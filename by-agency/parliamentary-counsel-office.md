@@ -41,7 +41,7 @@
 | [Secondary Legislation Confirmation Act 2025](../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | 2025 No 84 | 3 | 2026-10-01 |  |
 | [Secondary Legislation Confirmation Act 2026](../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | 2026 No 72 | 2 | 2026-09-30 | yes |
 | [Statutes Drafting and Compilation Act 1920](../act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) | 1920 No 46 | 4 | 2012-12-12 |  |
-| [Subordinate Legislation (Confirmation and Validation) Act 2005](../act/public/2005/125-subordinate-legislation-confirmation-and-validation-act-2005.md) | 2005 No 125 | 1 | 2006-12-13 |  |
+| [Subordinate Legislation (Confirmation and Validation) Act 2005](../act/public/2005/125-subordinate-legislation-confirmation-and-validation-act-2005.md) | 2005 No 125 | 2 | 2006-12-13 |  |
 | [Subordinate Legislation (Confirmation and Validation) Act 2006](../act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md) | 2006 No 80 | 3 | 2007-11-27 |  |
 | [Subordinate Legislation (Confirmation and Validation) Act 2007](../act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) | 2007 No 103 | 3 | 2008-09-30 |  |
 | [Subordinate Legislation (Confirmation and Validation) Act 2008](../act/public/2008/102-subordinate-legislation-confirmation-and-validation-act-2008.md) | 2008 No 102 | 2 | 2009-12-18 |  |

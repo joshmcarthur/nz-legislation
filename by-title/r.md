@@ -204,7 +204,7 @@
 | [Rangitatau Block Exchange Act 1907](../act/public/1907/54-rangitatau-block-exchange-act-1907.md) | 1907 No 54 | 2 | 2007-09-03 | yes |
 | [Rangitikei County (Rating Validation) Act 1984](../act/local/1984/1-rangitikei-county-rating-validation-act-1984.md) | 1984 No 1 | 1 | 1984-11-30 |  |
 | [Rangitikei-Manawatu Crown Grants Act 1873](../act/public/1873/26-rangitikei-manawatu-crown-grants-act-1873.md) | 1873 No 26 | 1 | 1873-09-22 |  |
-| [Rangitoto Island Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/52-rangitoto-island-foreshore-licence-order-1960.md) | SR 1960/52 | 1 | 1999-04-29 |  |
+| [Rangitoto Island Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/52-rangitoto-island-foreshore-licence-order-1960.md) | SR 1960/52 | 2 | 1999-04-29 |  |
 | [Rarotonga Harbours Improvement and Maintenance Fund Regulations 1956](../secondary-legislation/pco-drafted/1956/220-rarotonga-harbours-improvement-and-maintenance-fund-regulations-1956.md) | SR 1956/220 | 2 | 2007-09-20 |  |
 | [Raspberry Marketing Authorities (Dissolution) Regulations 1999](../secondary-legislation/pco-drafted/1999/223-raspberry-marketing-authorities-dissolution-regulations-1999.md) | SR 1999/223 | 2 | 2008-11-06 |  |
 | [Rate of Interest Act 1864](../act/public/1864/2-rate-of-interest-act-1864.md) | 1864 No 2 | 1 | 1864-12-13 |  |
@@ -241,7 +241,7 @@
 | [Rates Rebate Amendment Act 2010](../act/public/2010/81-rates-rebate-amendment-act-2010.md) | 2010 No 81 | 1 | 2010-07-06 | yes |
 | [Rates Rebate Amendment Act 2025](../act/public/2025/31-rates-rebate-amendment-act-2025.md) | 2025 No 31 | 1 | 2025-06-27 | yes |
 | [Rates Rebate Order 1982](../secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) | SR 1982/100 | 2 | 2011-05-12 |  |
-| [Rates Rebate Order 1985](../secondary-legislation/pco-drafted/1985/98-rates-rebate-order-1985.md) | SR 1985/98 | 1 | 1989-09-01 |  |
+| [Rates Rebate Order 1985](../secondary-legislation/pco-drafted/1985/98-rates-rebate-order-1985.md) | SR 1985/98 | 2 | 1989-09-01 |  |
 | [Rates Rebate Order 2006](../secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) | SR 2006/60 | 3 | 2009-07-01 |  |
 | [Rating (Fees) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/167-rating-fees-amendment-regulations-2004.md) | SR 2004/167 | 2 | 2013-07-01 |  |
 | [Rating (Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/168-rating-fees-amendment-regulations-2011.md) | SR 2011/168 | 2 | 2013-07-01 |  |
@@ -299,7 +299,7 @@
 | [Rating Valuations Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/242-rating-valuations-amendment-regulations-2026.md) | SL 2026/242 | 1 | 2026-08-24 | yes |
 | [Rating Valuations Regulations 1998](../secondary-legislation/pco-drafted/1998/177-rating-valuations-regulations-1998.md) | SR 1998/177 | 2 | 2026-10-01 | yes |
 | [Ratings Acts Amendment Act 1888](../act/public/1888/31-ratings-acts-amendment-act-1888.md) | 1888 No 31 | 1 | 1888-08-30 |  |
-| [Rationing Emergency Regulations Revocation Order 1950](../secondary-legislation/pco-drafted/1950/180-rationing-emergency-regulations-revocation-order-1950.md) | SR 1950/180 | 1 | 1954-01-01 |  |
+| [Rationing Emergency Regulations Revocation Order 1950](../secondary-legislation/pco-drafted/1950/180-rationing-emergency-regulations-revocation-order-1950.md) | SR 1950/180 | 2 | 1954-01-01 |  |
 | [Raukawa Claims Settlement Act 2014](../act/public/2014/7-raukawa-claims-settlement-act-2014.md) | 2014 No 7 | 8 | 2026-07-10 | yes |
 | [Raupo Houses Act 1842](../act/public/1842/17-raupo-houses-act-1842.md) | 1842 No 17 | 1 | 1842-03-03 |  |
 | [Raw Milk for Sale to Consumers Regulations 2015](../secondary-legislation/pco-drafted/2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md) | LI 2015/309 | 2 | 2021-10-28 | yes |
@@ -1006,7 +1006,7 @@
 | [Revocation of Agricultural Chemicals (Pelleted Insecticide Specification) Notices](../secondary-legislation/pco-drafted/1975/283-revocation-of-agricultural-chemicals-pelleted-insecticide-specification-notices.md) | SR 1975/283 | 1 | 2008-11-06 |  |
 | [Revocation of Agricultural Chemicals Notice 1968](../secondary-legislation/pco-drafted/1970/129-revocation-of-agricultural-chemicals-notice-1968.md) | SR 1970/129 | 1 | 2008-11-06 |  |
 | [Revocation of Agricultural Workers (Tobacco Companies) Order 1967](../secondary-legislation/pco-drafted/1975/183-revocation-of-agricultural-workers-tobacco-companies-order-1967.md) | SR 1975/183 | 1 | 2008-11-06 |  |
-| [Revocation of Board Of Trade (Return of Bread) Regulations](../secondary-legislation/pco-drafted/1971/219-revocation-of-board-of-trade-return-of-bread-regulations.md) | SR 1971/219 | 1 | 1988-12-01 |  |
+| [Revocation of Board Of Trade (Return of Bread) Regulations](../secondary-legislation/pco-drafted/1971/219-revocation-of-board-of-trade-return-of-bread-regulations.md) | SR 1971/219 | 2 | 1988-12-01 |  |
 | [Revocation of Bran and Pollard Levy Regulations](../secondary-legislation/pco-drafted/1968/54-revocation-of-bran-and-pollard-levy-regulations.md) | SR 1968/54 | 1 | 2008-11-06 |  |
 | [Revocation of Certain Regulations Relating to the Manufacture and Sale of Flock](../secondary-legislation/pco-drafted/1977/17-revocation-of-certain-regulations-relating-to-the-manufacture-and-sale-of-flock.md) | SR 1977/17 | 1 | 2008-11-06 |  |
 | [Revocation of Chatham Islands (Waitangi) Foreshore Licence Order](../secondary-legislation/pco-drafted/1968/79-revocation-of-chatham-islands-waitangi-foreshore-licence-order.md) | SR 1968/79 | 1 | 2008-11-06 |  |
@@ -1027,13 +1027,13 @@
 | [Revocation of Customs Import Prohibition Order](../secondary-legislation/pco-drafted/1994/231-revocation-of-customs-import-prohibition-order.md) | SR 1994/231 | 2 | 2011-05-12 |  |
 | [Revocation of Customs Import Prohibition Order (No 2) 1952](../secondary-legislation/pco-drafted/1998/266-revocation-of-customs-import-prohibition-order-no-2-1952.md) | SR 1998/266 | 1 | 2008-11-06 |  |
 | [Revocation of Customs Import Prohibition Orders 1973](../secondary-legislation/pco-drafted/1973/247-revocation-of-customs-import-prohibition-orders-1973.md) | SR 1973/247 | 2 | 2011-05-12 |  |
-| [Revocation of Customs Import Prohibition Orders 1977](../secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) | SR 1977/118 | 1 | 1996-10-01 |  |
+| [Revocation of Customs Import Prohibition Orders 1977](../secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) | SR 1977/118 | 2 | 1996-10-01 |  |
 | [Revocation of Customs Import Prohibition Orders 1979](../secondary-legislation/pco-drafted/1979/133-revocation-of-customs-import-prohibition-orders-1979.md) | SR 1979/133 | 2 | 2011-05-12 |  |
 | [Revocation of Dairy Products Marketing Commission (Travelling-Allowance) Regulations](../secondary-legislation/pco-drafted/1969/96-revocation-of-dairy-products-marketing-commission-travelling-allowance.md) | SR 1969/96 | 1 | 2008-11-06 |  |
 | [Revocation of Economic Stabilisation (Aviation Fuel) Regulations 1973](../secondary-legislation/pco-drafted/1974/244-revocation-of-economic-stabilisation-aviation-fuel-regulations-1973.md) | SR 1974/244 | 1 | 2008-11-06 |  |
-| [Revocation of Economic Stabilisation (Building Construction) Regulations](../secondary-legislation/pco-drafted/1968/42-revocation-of-economic-stabilisation-building-construction-regulations.md) | SR 1968/42 | 1 | 1987-07-01 |  |
-| [Revocation of Economic Stabilisation (Conservation of Petroleum) Regulations 1974](../secondary-legislation/pco-drafted/1974/108-revocation-of-economic-stabilisation-conservation-of-petroleum-regulations-1974.md) | SR 1974/108 | 1 | 1987-07-01 |  |
-| [Revocation of Economic Stabilisation Regulations](../secondary-legislation/pco-drafted/1978/117-revocation-of-economic-stabilisation-regulations.md) | SR 1978/117 | 1 | 1987-07-01 |  |
+| [Revocation of Economic Stabilisation (Building Construction) Regulations](../secondary-legislation/pco-drafted/1968/42-revocation-of-economic-stabilisation-building-construction-regulations.md) | SR 1968/42 | 2 | 1987-07-01 |  |
+| [Revocation of Economic Stabilisation (Conservation of Petroleum) Regulations 1974](../secondary-legislation/pco-drafted/1974/108-revocation-of-economic-stabilisation-conservation-of-petroleum-regulations-1974.md) | SR 1974/108 | 2 | 1987-07-01 |  |
+| [Revocation of Economic Stabilisation Regulations](../secondary-legislation/pco-drafted/1978/117-revocation-of-economic-stabilisation-regulations.md) | SR 1978/117 | 2 | 1987-07-01 |  |
 | [Revocation of Education Regulations](../secondary-legislation/pco-drafted/1978/69-revocation-of-education-regulations.md) | SR 1978/69 | 1 | 2008-11-06 |  |
 | [Revocation of Electrical Wiring (X-Ray) Regulations 1944](../secondary-legislation/pco-drafted/1977/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) | SR 1977/269 | 1 | 2008-11-06 |  |
 | [Revocation of Electricity Price Stabilisation Regulations](../secondary-legislation/pco-drafted/1980/19-revocation-of-electricity-price-stabilisation-regulations.md) | SR 1980/19 | 1 | 2008-11-06 |  |
@@ -1045,7 +1045,7 @@
 | [Revocation of Fisheries (Southern Bluefin Tuna Quota) Regulations 2000 Order 2004](../secondary-legislation/pco-drafted/2004/281-revocation-of-fisheries-southern-bluefin-tuna-quota-regulations-2000-order-2004.md) | SR 2004/281 | 1 | 2007-09-04 | yes |
 | [Revocation of Fisheries (Southern Scallop Fishery Rotational Fishing) Notice 1999](../secondary-legislation/pco-drafted/1999/289-revocation-of-fisheries-southern-scallop-fishery-rotational-fishing-notice-1999.md) | SR 1999/289 | 1 | 2008-11-06 |  |
 | [Revocation of Fisheries Cost Recovery Levies Orders 2003](../secondary-legislation/pco-drafted/2003/285-revocation-of-fisheries-cost-recovery-levies-orders-2003.md) | SR 2003/285 | 1 | 2007-09-03 | yes |
-| [Revocation of Forest Disease Control Regulations](../secondary-legislation/pco-drafted/2003/76-revocation-of-forest-disease-control-regulations.md) | SR 2003/76 | 1 | 2003-07-08 |  |
+| [Revocation of Forest Disease Control Regulations](../secondary-legislation/pco-drafted/2003/76-revocation-of-forest-disease-control-regulations.md) | SR 2003/76 | 2 | 2003-07-08 |  |
 | [Revocation of Fumigation Regulations 1967](../secondary-legislation/pco-drafted/2005/71-revocation-of-fumigation-regulations-1967.md) | SR 2005/71 | 1 | 2005-05-01 |  |
 | [Revocation of Honey Board (Transfer of Powers) Order](../secondary-legislation/pco-drafted/1968/48-revocation-of-honey-board-transfer-of-powers-order.md) | SR 1968/48 | 1 | 2008-11-06 |  |
 | [Revocation of Hospital Boards (Staff Amenities) Regulations 1970](../secondary-legislation/pco-drafted/1977/283-revocation-of-hospital-boards-staff-amenities-regulations-1970.md) | SR 1977/283 | 1 | 2008-11-06 |  |
@@ -1055,8 +1055,8 @@
 | [Revocation of Income Tax Exemption of Traders Resident in or Nationals of Switzerland](../secondary-legislation/pco-drafted/1969/160-revocation-of-income-tax-exemption-of-traders-resident-in-or-nationals-of.md) | SR 1969/160 | 1 | 2008-11-06 |  |
 | [Revocation of Judicature (Interest on Debts and Damages) Order 2002](../secondary-legislation/pco-drafted/2002/172-revocation-of-judicature-interest-on-debts-and-damages-order-2002.md) | SR 2002/172 | 1 | 2008-11-06 |  |
 | [Revocation of Kaipara Harbour Navigation Regulations 1974](../secondary-legislation/pco-drafted/1974/289-revocation-of-kaipara-harbour-navigation-regulations-1974.md) | SR 1974/289 | 1 | 2008-11-06 |  |
-| [Revocation of Kapuni Petroleum Notice](../secondary-legislation/pco-drafted/1973/281-revocation-of-kapuni-petroleum-notice.md) | SR 1973/281 | 1 | 1978-10-13 |  |
-| [Revocation of Marketing Regulations and Orders](../secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) | SR 1968/125 | 1 | 2003-08-01 |  |
+| [Revocation of Kapuni Petroleum Notice](../secondary-legislation/pco-drafted/1973/281-revocation-of-kapuni-petroleum-notice.md) | SR 1973/281 | 2 | 1978-10-13 |  |
+| [Revocation of Marketing Regulations and Orders](../secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) | SR 1968/125 | 2 | 2003-08-01 |  |
 | [Revocation of Meat (Residues) Regulations 1996](../secondary-legislation/pco-drafted/2004/151-revocation-of-meat-residues-regulations-1996.md) | SR 2004/151 | 2 | 2008-11-06 |  |
 | [Revocation of Meat Regulations](../secondary-legislation/pco-drafted/1973/254-revocation-of-meat-regulations.md) | SR 1973/254 | 1 | 2008-11-06 |  |
 | [Revocation of Milk District Orders](../secondary-legislation/pco-drafted/1969/28-revocation-of-milk-district-orders.md) | SR 1969/28 | 1 | 2008-11-06 |  |
@@ -1072,8 +1072,8 @@
 | [Revocation of Parliamentary Service (Additional Parliamentary Precinct) Resolution 2009](../secondary-legislation/pco-drafted/2019/7-revocation-of-parliamentary-service-additional-parliamentary-precinct.md) | LI 2019/7 | 2 | 2025-11-13 |  |
 | [Revocation of Penal Institutions (Napier Prison and Waikune Prison) Notices](../secondary-legislation/pco-drafted/1998/124-revocation-of-penal-institutions-napier-prison-and-waikune-prison-notices.md) | SR 1998/124 | 2 | 2008-11-06 |  |
 | [Revocation of Penal Institutions (Wanganui (City) Prison) Notice](../secondary-legislation/pco-drafted/2000/175-revocation-of-penal-institutions-wanganui-city-prison-notice.md) | SR 2000/175 | 2 | 2008-11-06 |  |
-| [Revocation of Price Freeze Regulations (No 3) 1973](../secondary-legislation/pco-drafted/1973/224-revocation-of-price-freeze-regulations-no-3-1973.md) | SR 1973/224 | 1 | 1987-07-01 |  |
-| [Revocation of Price Freeze Regulations (No 4) 1973](../secondary-legislation/pco-drafted/1974/10-revocation-of-price-freeze-regulations-no-4-1973.md) | SR 1974/10 | 1 | 1987-07-01 |  |
+| [Revocation of Price Freeze Regulations (No 3) 1973](../secondary-legislation/pco-drafted/1973/224-revocation-of-price-freeze-regulations-no-3-1973.md) | SR 1973/224 | 2 | 1987-07-01 |  |
+| [Revocation of Price Freeze Regulations (No 4) 1973](../secondary-legislation/pco-drafted/1974/10-revocation-of-price-freeze-regulations-no-4-1973.md) | SR 1974/10 | 2 | 1987-07-01 |  |
 | [Revocation of Primary Products (Hops) Order](../secondary-legislation/pco-drafted/1968/80-revocation-of-primary-products-hops-order.md) | SR 1968/80 | 2 | 2008-11-06 |  |
 | [Revocation of Primary Products (Potatoes) Order](../secondary-legislation/pco-drafted/1968/49-revocation-of-primary-products-potatoes-order.md) | SR 1968/49 | 2 | 2008-11-06 |  |
 | [Revocation of Property (Relationships) Rules 2001](../secondary-legislation/pco-drafted/2002/264-revocation-of-property-relationships-rules-2001.md) | SR 2002/264 | 2 | 2008-11-06 |  |
@@ -1084,10 +1084,10 @@
 | [Revocation of Remuneration (New Zealand Forest Products) Regulations](../secondary-legislation/pco-drafted/1980/45-revocation-of-remuneration-new-zealand-forest-products-regulations.md) | SR 1980/45 | 2 | 2008-11-06 |  |
 | [Revocation of Reporting and Work Centres Notices](../secondary-legislation/pco-drafted/1998/420-revocation-of-reporting-and-work-centres-notices.md) | SR 1998/420 | 2 | 2008-11-06 |  |
 | [Revocation of Resource Management (Marlborough Sounds Coastal Tendering-Marine Farming) Order](../secondary-legislation/pco-drafted/1999/212-revocation-of-resource-management-marlborough-sounds-coastal-tendering-marine.md) | SR 1999/212 | 2 | 2008-11-06 |  |
-| [Revocation of Standards Regulations](../secondary-legislation/pco-drafted/1972/3-revocation-of-standards-regulations.md) | SR 1972/3 | 1 | 1989-12-19 |  |
+| [Revocation of Standards Regulations](../secondary-legislation/pco-drafted/1972/3-revocation-of-standards-regulations.md) | SR 1972/3 | 2 | 1989-12-19 |  |
 | [Revocation of Stock (Cattle-tick) Regulations 1940](../secondary-legislation/pco-drafted/1977/103-revocation-of-stock-cattle-tick-regulations-1940.md) | SR 1977/103 | 2 | 2008-11-06 |  |
 | [Revocation of Student Allowances Notices](../secondary-legislation/pco-drafted/1998/289-revocation-of-student-allowances-notices.md) | SR 1998/289 | 2 | 2008-11-06 |  |
-| [Revocation of Termites Act (Application) Order](../secondary-legislation/pco-drafted/1968/140-revocation-of-termites-act-application-order.md) | SR 1968/140 | 1 | 1976-11-19 |  |
+| [Revocation of Termites Act (Application) Order](../secondary-legislation/pco-drafted/1968/140-revocation-of-termites-act-application-order.md) | SR 1968/140 | 2 | 1976-11-19 |  |
 | [Revocation of the Customs Duty on Government Goods Order 1954](../secondary-legislation/pco-drafted/1972/21-revocation-of-the-customs-duty-on-government-goods-order-1954.md) | SR 1972/21 | 2 | 2008-11-06 |  |
 | [Revocation of the Customs Export Prohibition (Animal Livers) Order 1957](../secondary-legislation/pco-drafted/1971/264-revocation-of-the-customs-export-prohibition-animal-livers-order-1957.md) | SR 1971/264 | 2 | 2008-11-06 |  |
 | [Revocation of the Customs Import Prohibition (North Vietnam) Order 1966](../secondary-legislation/pco-drafted/1973/177-revocation-of-the-customs-import-prohibition-north-vietnam-order-1966.md) | SR 1973/177 | 2 | 2011-05-12 |  |
@@ -1244,8 +1244,8 @@
 | [Roads and Bridges Construction Act 1882 Amendment](../act/public/1883/41-roads-and-bridges-construction-act-1882-amendment.md) | 1883 No 41 | 1 | 1883-09-08 |  |
 | [Rock Oyster Farming Act 1964](../act/public/1964/61-rock-oyster-farming-act-1964.md) | 1964 No 61 | 1 | 1964-11-17 |  |
 | [Rock Oyster Farming Amendment Act 1965](../act/public/1965/109-rock-oyster-farming-amendment-act-1965.md) | 1965 No 109 | 1 | 1965-10-27 |  |
-| [Rock Oyster Farming Regulations 1964](../secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) | SR 1964/207 | 1 | 2005-01-01 |  |
-| [Rock Oyster Farming Regulations 1964, Amendment No 1](../secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) | SR 1966/142 | 1 | 2005-01-01 |  |
+| [Rock Oyster Farming Regulations 1964](../secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) | SR 1964/207 | 2 | 2005-01-01 |  |
+| [Rock Oyster Farming Regulations 1964, Amendment No 1](../secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) | SR 1966/142 | 2 | 2005-01-01 |  |
 | [Rodney County Council (Gulf Harbour) Vesting and Empowering Act 1977](../act/local/1977/6-rodney-county-council-gulf-harbour-vesting-and-empowering-act-1977.md) | 1977 No 6 | 3 | 2010-11-01 | yes |
 | [Rodney County Council (Mahurangi Harbour) Vesting and Empowering Act 1977](../act/local/1977/16-rodney-county-council-mahurangi-harbour-vesting-and-empowering-act-1977.md) | 1977 No 16 | 3 | 2010-11-01 | yes |
 | [Rohe Potae Investigation of Title Act 1892](../act/local/1892/9-rohe-potae-investigation-of-title-act-1892.md) | 1892 No 9 | 1 | 1892-09-24 |  |
@@ -1385,7 +1385,7 @@
 | [Rural Banking and Finance Corporation Amendment Act 1987](../act/public/1987/54-rural-banking-and-finance-corporation-amendment-act-1987.md) | 1987 No 54 | 1 | 1987-03-30 |  |
 | [Rural Banking and Finance Corporation Amendment Act 1988](../act/public/1988/129-rural-banking-and-finance-corporation-amendment-act-1988.md) | 1988 No 129 | 1 | 1988-07-30 |  |
 | [Rural Banking and Finance Corporation Amendment Act 1989](../act/public/1989/56-rural-banking-and-finance-corporation-amendment-act-1989.md) | 1989 No 56 | 1 | 1989-07-31 |  |
-| [Rural Banking and Finance Corporation of New Zealand Act 1989](../act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) | 1989 No 81 | 1 | 1994-07-01 |  |
+| [Rural Banking and Finance Corporation of New Zealand Act 1989](../act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) | 1989 No 81 | 2 | 1994-07-01 |  |
 | [Rural Credit Associations Act 1922](../act/public/1922/55-rural-credit-associations-act-1922.md) | 1922 No 55 | 1 | 1922-10-31 |  |
 | [Rural Fire Fighting Fund Regulations 1992](../secondary-legislation/pco-drafted/1992/300-rural-fire-fighting-fund-regulations-1992.md) | SR 1992/300 | 2 | 2017-07-01 |  |
 | [Rural Housing Act 1939](../act/public/1939/32-rural-housing-act-1939.md) | 1939 No 32 | 1 | 1939-10-06 |  |

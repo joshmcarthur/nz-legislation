@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f3afad2f11841ab5afefb314ea0313d8c179655/secondary-legislation/pco-drafted/1984/95-parliamentary-superannuation-determination-1984.md) | first version |  |
+| 6 April 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d3874c0dad2fc1ecbb03b364e20ecc4e52973ae/secondary-legislation/pco-drafted/1984/95-parliamentary-superannuation-determination-1984.md) | first version |  |

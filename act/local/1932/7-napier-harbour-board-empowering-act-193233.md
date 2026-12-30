@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1947 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f060f880969e4f5a2be9df4d7f9ae1d3e255a52c/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f060f880969e4f5a2be9df4d7f9ae1d3e255a52c) |  |
-| 4 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ed6ee9c38019d9cb90a02007420e1aa99c6e1fd/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d417644a14890414353d2b7b12899471c1527d9e..b9de935b6acc915ab54da1f77093b708ac22a673) |
+| 27 November 1947 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea4d94e016ccbd6d2fcff0b559845739a9adfca/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ea4d94e016ccbd6d2fcff0b559845739a9adfca) |  |
+| 4 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2cd03546e27824b6e7fabb6f3510a50426ac4a/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94ddcd928b094202cf5f9def74d2bbb4bcbdb26b..aee56226e9c44316f97721e6f2cbdee7d0360a9b) |

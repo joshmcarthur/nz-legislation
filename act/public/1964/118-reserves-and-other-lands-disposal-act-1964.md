@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9148a062595e6e5d50775211b4874e36fcc14a5/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9148a062595e6e5d50775211b4874e36fcc14a5) |  |
-| 27 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7253c52263f1e3fb3ff4cecb8f272af9b6a42b6/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ed2e78a0daa15fe8e6756a0f089284f555cf85a..c650130368191168d8c8c7e9b1e43d2d2e89a8c6) |
+| 28 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bf177361c91e031f54fcadcd037dccbab612ed4/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9bf177361c91e031f54fcadcd037dccbab612ed4) |  |
+| 27 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb3380ba2352db031f5e209bc4197328bac7fa0f/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58f61d9e1d6d095abd808d753d85391d031d7178..6fac8efa0b99eaa48f806a3f3001a64d70961ca2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4827530713cde6b1068f5806d1517396437d108))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a511985c5146aa735bc9b668efd9c435c556ec))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88e16b112ec9aedf325455bfbad7269d58b57105/secondary-legislation/pco-drafted/2026/302-climate-change-liquid-fossil-fuels-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb2b107b5e2bb6cbfabce1806c029c3f58c55264/secondary-legislation/pco-drafted/2026/302-climate-change-liquid-fossil-fuels-amendment-regulations-2026.md) | first version |  |

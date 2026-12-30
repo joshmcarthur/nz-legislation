@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e6a81802786b97fc5689c56d0cfed95470f4559/act/public/1974/147-local-legislation-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4e6a81802786b97fc5689c56d0cfed95470f4559) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3264217a030e2cc5f2c5d8feabe058e7e363d36d/act/public/1974/147-local-legislation-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccddc6e8c5fe3b90f0b32cb148167ca683858cdf..5f91a2900144ddd0878165df946a752a6cde3c91) |
+| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4ab8a52507162c2e850dcdd18de87ce8c485aba/act/public/1974/147-local-legislation-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4ab8a52507162c2e850dcdd18de87ce8c485aba) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a85d9e41a5e6d3a5a15aee885d68449f13c18b0/act/public/1974/147-local-legislation-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b934b222100c90287a2660aa37d7ccbf82673d6..9be160c2220b2f0cf1cd0b055ced5b08c78024db) |
 
 ## What this law changed (2)
 
-- 1 June 2002: [Invercargill City Council (Reclamations) Empowering Act 1973](../../../act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d2881629bb1610165271aa81b2ff1b51d141d31))
-- 1 July 2003: [Local Legislation Act 1959](../../../act/public/1959/92-local-legislation-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76333c01a884632bc713b118d35885f5e54c0406))
+- 1 June 2002: [Invercargill City Council (Reclamations) Empowering Act 1973](../../../act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99d6e99db582336bf4378fdb4097cc56823131cd))
+- 1 July 2003: [Local Legislation Act 1959](../../../act/public/1959/92-local-legislation-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e2044c8668db80d5bdc71534e0cfff410cd9c4b))

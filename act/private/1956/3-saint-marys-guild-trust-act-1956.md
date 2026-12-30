@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e2a65f092da70138c6e8d676bd58a468583a515/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e2a65f092da70138c6e8d676bd58a468583a515) |  |
-| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/710df63827c2f0f57a67063aec02d837767128e8/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3979aa4c3a6a07b931efb714a91426898ba21602..78ac2ab734ca5bacd3cea811665e616589167919) |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf72734951efc0e3bab5828ffac6e6d29fc9cf3/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbf72734951efc0e3bab5828ffac6e6d29fc9cf3) |  |
+| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/065758ae3d9a3092acc7ef357e7365a99cd8524d/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d1056be259b5ca72c5832639056233792a6d95d..7b11d00f78af9053000f28f1b755b4a94707482c) |

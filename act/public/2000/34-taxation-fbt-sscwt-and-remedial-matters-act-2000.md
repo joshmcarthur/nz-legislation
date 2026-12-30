@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a67a470e75d0a1d4b049bf20c62819022011f42/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a67a470e75d0a1d4b049bf20c62819022011f42) |  |
-| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4e016fcb1d0434a1d559bf89343a3ea1bfd9fc7/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dc4b651353a6f76cc6f4e875a84f17066a747c8c..5deb8edc89bbe7980aa0e7283a43164c46b16f37) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/16c5139d7594b70b0dfbab097c5f5023c6a772bb/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16c5139d7594b70b0dfbab097c5f5023c6a772bb) |  |
+| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd98e3ebe6c921fd98a7c333cfd19fd56ec5cbd/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d36d67c5ae01b17d330c9755eb3a078551f82da0..5e10a19f73a7bc479827f905ebb509f255208e1f) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))

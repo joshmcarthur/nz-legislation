@@ -1,6 +1,6 @@
 # Local Elections and Polls Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b45396ff350353c8b1f55b9493c0f344e1f51d8/35-local-elections-and-polls-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/35-local-elections-and-polls-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/365efdf4e02796a78ea217e9ef4f5d5e8f4e377b/35-local-elections-and-polls-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/35-local-elections-and-polls-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/35/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 35** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc4467f41688f4273e36dd287fcb30921437898/act/public/1925/35-local-elections-and-polls-act-1925.md) | first version |  |
+| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4f4dee0efd8a3313e6cabf1b9f31b75a293d38/act/public/1925/35-local-elections-and-polls-act-1925.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [River Boards Act 1908](../../../act/public/1908/165-river-boards-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30c6f17d2fdbbe9906981e8a210e904c36fec0ef))
-- 3 September 2007: [Gisborne Harbour Board Enabling Act 1919](../../../act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/313d0d7d07d25100d2c47962196d3099b9a4123d))
+- 3 September 2007: [River Boards Act 1908](../../../act/public/1908/165-river-boards-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce4ea413f1a4dc509f0fb1ed9c75e73aec8c77aa))
+- 3 September 2007: [Gisborne Harbour Board Enabling Act 1919](../../../act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c684c8cf4f3e98849e68a6409535dd2de06a6e9))

@@ -1,6 +1,6 @@
 # Government Railways Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c8ff964c7a0813d2e8c6de87ca385e36e3cfd5d/52-government-railways-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/52-government-railways-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bba3cc3d7e2fdffe19b2ad429886c30fc8e9c3f/52-government-railways-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/52-government-railways-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/52/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbc531fdbc90cad47eba3482e0d0d02eeeff265a/act/public/1957/52-government-railways-amendment-act-1957.md) | first version |  |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b8d32a0999b44eb790fa11fdb139d4e334d66b5/act/public/1957/52-government-railways-amendment-act-1957.md) | first version |  |

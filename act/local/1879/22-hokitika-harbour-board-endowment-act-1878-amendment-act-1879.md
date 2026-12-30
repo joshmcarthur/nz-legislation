@@ -1,6 +1,6 @@
 # Hokitika Harbour Board Endowment Act 1878 Amendment Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dba96786bab15683a61d7ab58e0b8e5b9cd36c20/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4a91d3dd267e098b1805e433249dae663e7f0e1e/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/22/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4339bac65861d9d038d2b9d20495f86ea21fd049/act/local/1879/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f17bc420097b6b8bc957dbca0c1048bc490b800/act/local/1879/22-hokitika-harbour-board-endowment-act-1878-amendment-act-1879.md) | first version |  |

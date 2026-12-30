@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fbe39ce61c307f5e34cc8439af6cb146287a53c/secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md) | first version |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0e61fcc07383e103d7af452a24f3d57e158a474/secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 November 2021: [Overseas Investment Amendment Act 2021](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b0cba991cafc60e1c314da9a985cb7579f9e5e3))
+- 24 November 2021: [Overseas Investment Amendment Act 2021](../../../act/public/2021/17-overseas-investment-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67649b21bde8fa8ac49497e4ed878aa106c5223c))

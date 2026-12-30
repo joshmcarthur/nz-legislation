@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df5c70bb96c7d89e42f6617db7d8514df5ed92d1/secondary-legislation/pco-drafted/2007/291-major-events-management-rugby-world-cup-2011-order-2007.md) | first version |  |
+| 28 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee15321325dd648dacf3d1bf1161a2cdba8c7b09/secondary-legislation/pco-drafted/2007/291-major-events-management-rugby-world-cup-2011-order-2007.md) | first version |  |

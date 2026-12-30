@@ -28,10 +28,10 @@
 | [Building Societies Amendment Act 1980](../act/public/1980/92-building-societies-amendment-act-1980.md) | 1980 No 92 | 2 | 2007-09-03 | yes |
 | [Christ Church Cathedral Reinstatement Act 2017](../act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | 2017 No 52 | 5 | 2025-11-13 | yes |
 | [Cityline (NZ) Limited Vesting Order 1992](../secondary-legislation/pco-drafted/1992/243-cityline-nz-limited-vesting-order-1992.md) | SR 1992/243 | 1 | 1992-09-02 | yes |
-| [Coinage (Kakapo Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/208-coinage-kakapo-dollar-regulations-1986.md) | SR 1986/208 | 1 | 1990-02-01 |  |
-| [Coinage (National Parks Centennial Dollar) Regulations 1987](../secondary-legislation/pco-drafted/1987/256-coinage-national-parks-centennial-dollar-regulations-1987.md) | SR 1987/256 | 1 | 1990-02-01 |  |
-| [Coinage (Royal Visit Commemorative Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/22-coinage-royal-visit-commemorative-dollar-regulations-1986.md) | SR 1986/22 | 1 | 1990-02-01 |  |
-| [Coinage (Yellow-eyed Penguin Dollar) Regulations 1988](../secondary-legislation/pco-drafted/1988/219-coinage-yellow-eyed-penguin-dollar-regulations-1988.md) | SR 1988/219 | 1 | 1990-02-01 |  |
+| [Coinage (Kakapo Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/208-coinage-kakapo-dollar-regulations-1986.md) | SR 1986/208 | 2 | 1990-02-01 |  |
+| [Coinage (National Parks Centennial Dollar) Regulations 1987](../secondary-legislation/pco-drafted/1987/256-coinage-national-parks-centennial-dollar-regulations-1987.md) | SR 1987/256 | 2 | 1990-02-01 |  |
+| [Coinage (Royal Visit Commemorative Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/22-coinage-royal-visit-commemorative-dollar-regulations-1986.md) | SR 1986/22 | 2 | 1990-02-01 |  |
+| [Coinage (Yellow-eyed Penguin Dollar) Regulations 1988](../secondary-legislation/pco-drafted/1988/219-coinage-yellow-eyed-penguin-dollar-regulations-1988.md) | SR 1988/219 | 2 | 1990-02-01 |  |
 | [Coinage Proclamation 1968](../secondary-legislation/pco-drafted/1968/85-coinage-proclamation-1968.md) | SR 1968/85 | 2 | 2011-05-12 |  |
 | [Cook Islands Sterling Area Currency and Securities Exemption Notice 1957](../secondary-legislation/pco-drafted/1957/236-cook-islands-sterling-area-currency-and-securities-exemption-notice-1957.md) | SR 1957/236 | 1 | 1957-11-01 | yes |
 | [Crown Entities (Auckland Light Rail Limited) Order 2022](../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md) | SL 2022/271 | 1 | 2022-10-03 | yes |

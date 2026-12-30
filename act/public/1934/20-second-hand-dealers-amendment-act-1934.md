@@ -1,6 +1,6 @@
 # Second-hand Dealers Amendment Act 1934
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d222921f6e9fdb1b272a1ab7a4c3580fb06b65c/20-second-hand-dealers-amendment-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/20-second-hand-dealers-amendment-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5fd7ee241094afa0ea41a50fe0f66ca9879dbff/20-second-hand-dealers-amendment-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/20-second-hand-dealers-amendment-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/20/en/latest/) · [All legislation](../../../README.md)
 
 **1934 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46466bb2c76c1870083cf6c5c5670c57130cd97e/act/public/1934/20-second-hand-dealers-amendment-act-1934.md) | first version |  |
+| 31 October 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32c712bad86068f7bf78913bd8da4cff8cc42055/act/public/1934/20-second-hand-dealers-amendment-act-1934.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee2f010f87585e901c2c41d217842feff92c20ef/secondary-legislation/pco-drafted/2020/272-marine-mammals-protection-catlins-coast-sanctuary-amendment-notice-2020.md) | first version |  |
+| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a70ca5a227e93668cdc38359bfbbf530c196f5e7/secondary-legislation/pco-drafted/2020/272-marine-mammals-protection-catlins-coast-sanctuary-amendment-notice-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Marine Mammals Protection (Catlins Coast Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/330-marine-mammals-protection-catlins-coast-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09757dfae34577ce248d3a53228452fe7e6f09d1))
+- 5 November 2020: [Marine Mammals Protection (Catlins Coast Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/330-marine-mammals-protection-catlins-coast-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf8e237caf3bbfce6e7fe008037ff5a7a1221914))

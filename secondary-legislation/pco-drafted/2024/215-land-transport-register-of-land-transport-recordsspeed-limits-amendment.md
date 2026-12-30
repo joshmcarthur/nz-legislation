@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b958bb1a234b75444ef334948aa5c7ac20593d69/secondary-legislation/pco-drafted/2024/215-land-transport-register-of-land-transport-recordsspeed-limits-amendment.md) | first version |  |
+| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f99099cb6ce10f89cb4b9746693927ce691ab09/secondary-legislation/pco-drafted/2024/215-land-transport-register-of-land-transport-recordsspeed-limits-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 October 2024: [Land Transport (Register of Land Transport Records—Speed Limits) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/120-land-transport-register-of-land-transport-recordsspeed-limits-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83710f4e887159e724513b3dcb205417889950dd))
+- 30 October 2024: [Land Transport (Register of Land Transport Records—Speed Limits) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/120-land-transport-register-of-land-transport-recordsspeed-limits-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec9acff94962e5150aa845003666f26180b0b79a))

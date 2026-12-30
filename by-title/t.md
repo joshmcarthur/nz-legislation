@@ -869,7 +869,7 @@
 | [Tenancy Amendment Act 1968](../act/public/1968/122-tenancy-amendment-act-1968.md) | 1968 No 122 | 1 | 1968-12-17 |  |
 | [Tenancy Amendment Act 1977](../act/public/1977/56-tenancy-amendment-act-1977.md) | 1977 No 56 | 1 | 1977-11-25 |  |
 | [Term Poll Act 1990](../act/public/1990/3-term-poll-act-1990.md) | 1990 No 3 | 1 | 1990-03-09 |  |
-| [Term Poll Order 1990](../secondary-legislation/pco-drafted/1990/286-term-poll-order-1990.md) | SR 1990/286 | 1 | 1991-04-01 |  |
+| [Term Poll Order 1990](../secondary-legislation/pco-drafted/1990/286-term-poll-order-1990.md) | SR 1990/286 | 2 | 1991-04-01 |  |
 | [Termites Act 1940](../act/public/1940/23-termites-act-1940.md) | 1940 No 23 | 1 | 1940-10-11 |  |
 | [Termites Amendment Act 1963](../act/public/1963/118-termites-amendment-act-1963.md) | 1963 No 118 | 1 | 1963-10-23 |  |
 | [Termites Amendment Act 1964](../act/public/1964/114-termites-amendment-act-1964.md) | 1964 No 114 | 1 | 1964-11-18 |  |
@@ -1032,7 +1032,7 @@
 | [Thorndon Reclamation Act 1921–22](../act/public/1921/70-thorndon-reclamation-act-192122.md) | 1921 No 70 | 1 | 1922-02-11 |  |
 | [Three Strikes Legislation Repeal Act 2022](../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md) | 2022 No 40 | 2 | 2022-08-15 | yes |
 | [Threshing-machine Owners’ Lien Act 1895](../act/public/1895/15-threshing-machine-owners-lien-act-1895.md) | 1895 No 15 | 1 | 1895-08-30 |  |
-| [Ticketing (Public Bar) Notice 1982](../secondary-legislation/pco-drafted/1982/180-ticketing-public-bar-notice-1982.md) | SR 1982/180 | 1 | 1986-05-01 |  |
+| [Ticketing (Public Bar) Notice 1982](../secondary-legislation/pco-drafted/1982/180-ticketing-public-bar-notice-1982.md) | SR 1982/180 | 2 | 1986-05-01 |  |
 | [Tikokino Reserve Act 1863](../act/public/1863/27-tikokino-reserve-act-1863.md) | 1863 No 27 | 1 | 1863-12-14 |  |
 | [Timaru and Gladstone Board of Works Act 1867](../act/public/1867/26-timaru-and-gladstone-board-of-works-act-1867.md) | 1867 No 26 | 1 | 1867-10-10 |  |
 | [Timaru and Gladstone Board of Works Act Amendment Act 1869](../act/public/1869/40-timaru-and-gladstone-board-of-works-act-amendment-act-1869.md) | 1869 No 40 | 1 | 1869-09-03 |  |
@@ -1217,7 +1217,7 @@
 | [Tourist and Publicity Department Act 1963](../act/public/1963/30-tourist-and-publicity-department-act-1963.md) | 1963 No 30 | 1 | 1963-10-18 |  |
 | [Tourist and Publicity Department Amendment Act 1967](../act/public/1967/24-tourist-and-publicity-department-amendment-act-1967.md) | 1967 No 24 | 1 | 1967-10-26 |  |
 | [Tourist and Publicity Department Amendment Act 1989](../act/public/1989/129-tourist-and-publicity-department-amendment-act-1989.md) | 1989 No 129 | 1 | 1989-12-12 |  |
-| [Tourist Hotel Corporation (Increase in Capital) Order 1983](../secondary-legislation/pco-drafted/1983/206-tourist-hotel-corporation-increase-in-capital-order-1983.md) | SR 1983/206 | 1 | 1990-03-23 |  |
+| [Tourist Hotel Corporation (Increase in Capital) Order 1983](../secondary-legislation/pco-drafted/1983/206-tourist-hotel-corporation-increase-in-capital-order-1983.md) | SR 1983/206 | 2 | 1990-03-23 |  |
 | [Tourist Hotel Corporation Act 1955](../act/public/1955/89-tourist-hotel-corporation-act-1955.md) | 1955 No 89 | 1 | 1955-10-26 |  |
 | [Tourist Hotel Corporation Act 1974](../act/public/1974/59-tourist-hotel-corporation-act-1974.md) | 1974 No 59 | 1 | 1974-11-08 |  |
 | [Tourist Hotel Corporation Amendment Act 1961](../act/public/1961/104-tourist-hotel-corporation-amendment-act-1961.md) | 1961 No 104 | 1 | 1961-12-01 |  |
@@ -1602,8 +1602,8 @@
 | [Transport Services Licensing Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/283-transport-services-licensing-amendment-regulations-2010.md) | SR 2010/283 | 2 | 2023-10-01 |  |
 | [Transport Services Licensing Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/91-transport-services-licensing-amendment-regulations-2017.md) | LI 2017/91 | 2 | 2023-10-01 |  |
 | [Transport Services Licensing Regulations 1989](../secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) | SR 1989/313 | 9 | 2023-10-01 |  |
-| [Travelling Allowance Regulations 1949](../secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md) | SR 1949/94 | 1 | 1989-12-19 |  |
-| [Travelling-allowance Regulations 1941](../secondary-legislation/pco-drafted/1941/149-travelling-allowance-regulations-1941.md) | SR 1941/149 | 1 | 1989-12-19 |  |
+| [Travelling Allowance Regulations 1949](../secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md) | SR 1949/94 | 2 | 1989-12-19 |  |
+| [Travelling-allowance Regulations 1941](../secondary-legislation/pco-drafted/1941/149-travelling-allowance-regulations-1941.md) | SR 1941/149 | 2 | 1989-12-19 |  |
 | [Treason-Felony Act 1868](../act/public/1868/5-treason-felony-act-1868.md) | 1868 No 5 | 1 | 1868-08-17 |  |
 | [Treasurer (Statutory References) Act 1997](../act/public/1997/20-treasurer-statutory-references-act-1997.md) | 1997 No 20 | 3 | 2012-08-31 |  |
 | [Treasury Bills Act 1866](../act/public/1866/37-treasury-bills-act-1866.md) | 1866 No 37 | 1 | 1866-10-08 |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1966 | Church of England Empowering Amendment Act 1966 | [text](https://github.com/joshmcarthur/nz-legislation/blob/13bc889c829c70ab4b8f95a4a5326e78ef69ae4d/act/private/1928/3-church-of-england-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13bc889c829c70ab4b8f95a4a5326e78ef69ae4d) |  |
-| 6 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72c107bfa3719aecf4a0a04b6c328c1e9f908e4f/act/private/1928/3-church-of-england-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/531ed910444ad00fb3ddc68d191f49c6874d10d0..e5eea6726ec8877cfea0019ba1a6954ff5abda5e) |
+| 28 September 1966 | Church of England Empowering Amendment Act 1966 | [text](https://github.com/joshmcarthur/nz-legislation/blob/54792b931f640353cfd15d8c094fdbb33a0cf6a0/act/private/1928/3-church-of-england-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54792b931f640353cfd15d8c094fdbb33a0cf6a0) |  |
+| 6 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34c1bdc93533d47bd85a60c7cb263c6ddd943001/act/private/1928/3-church-of-england-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/553d55bda9c017ed85e7c597df91e01db6571783..926ae3217dec1dfcf99f166762e3920dc76bdc04) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5eef15fd8cafacbf0487933e3f8a49a696dc1d8/act/public/2006/6-crimes-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5eef15fd8cafacbf0487933e3f8a49a696dc1d8) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73c56cb103d2ac8077fbbb414403bc0bde442c66/act/public/2006/6-crimes-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2424cb215bd4f0e3dbb043460502e46629a7654..d722a89f90a770e1fc6c4b619adadc842e3edb4f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/551a53ec4e1c03b49afa9fc3f0a1f285abfa5503/act/public/2006/6-crimes-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/551a53ec4e1c03b49afa9fc3f0a1f285abfa5503) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2014d1d0147c66afd28bd147bbf2d9dcafb15a6d/act/public/2006/6-crimes-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c001f0f2322edbcd03437649b83b0bb8ac283aa7..41dcba02fbdf0019b4877d42de82d11d4f5807cf) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33cea70361c11ffb961e75d63db47e8cf02caf90))

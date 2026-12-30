@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/579297081ce1bd958a9030610361790f59c3e412/act/private/2010/1-christs-college-canterbury-amendment-act-2010.md) | first version |  |
+| 23 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a9700193e39f8aded206ca3846558604b10cdeb/act/private/2010/1-christs-college-canterbury-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2010: [Christ's College (Canterbury) Act 1910](../../../act/local/1910/7-christs-college-canterbury-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a466c6cf4c00037433e93cf937fc2bf910fc230e))
+- 24 October 2010: [Christ's College (Canterbury) Act 1910](../../../act/local/1910/7-christs-college-canterbury-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eca8b278b12b8157f8a6d5c692fb02e4313fb36))

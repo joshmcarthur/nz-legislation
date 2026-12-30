@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddb9cfded3d3e7ac7a5e8cb056032285fa9fd39a/secondary-legislation/pco-drafted/2026/353-health-practitioners-protected-quality-assurance-activityaustralasian-vascular.md) | first version |  |
+| 9 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3fbcf1cdfa4b0d77f78768b96a734a8fe4f65ec/secondary-legislation/pco-drafted/2026/353-health-practitioners-protected-quality-assurance-activityaustralasian-vascular.md) | first version |  |

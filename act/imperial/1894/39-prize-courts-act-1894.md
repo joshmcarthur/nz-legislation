@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b84cc2375b95043d65416cd75b47538ebacf5188/act/imperial/1894/39-prize-courts-act-1894.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/849a056000ef7e1e3c1ef800dd744751d4b0d67f/act/imperial/1894/39-prize-courts-act-1894.md) | first version |  |

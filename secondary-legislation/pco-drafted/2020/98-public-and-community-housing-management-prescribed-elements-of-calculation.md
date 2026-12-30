@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f34dd486967f2387776ebc6317f8ff11b45b049/secondary-legislation/pco-drafted/2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md) | first version |  |
+| 25 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24f4e43e18a41c28c2dd10403133d5d340cbe5c6/secondary-legislation/pco-drafted/2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2020: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd823f0223d4ff928ea1d307eb2fbd620ae3800b))
+- 8 June 2020: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/867bc5f0620370293f051a006dcdc49a1aebfae0))

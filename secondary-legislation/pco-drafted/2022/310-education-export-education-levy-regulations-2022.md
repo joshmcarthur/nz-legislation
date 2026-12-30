@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab8d13d38b9812f268d4d7d1212d9e21feb5297c/secondary-legislation/pco-drafted/2022/310-education-export-education-levy-regulations-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b750af576bcac51dda2631ea2542c4764ab252c/secondary-legislation/pco-drafted/2022/310-education-export-education-levy-regulations-2022.md) | first version |  |

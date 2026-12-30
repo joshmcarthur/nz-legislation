@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30cfb02b9ff7af41d7533d392412e6e1e8b0a562/act/public/2008/33-maori-trust-boards-amendment-act-2008.md) | first version |  |
+| 22 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab90a61a1e85c27334d6da8981264a0e0c8498ab/act/public/2008/33-maori-trust-boards-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 23 May 2008: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d51e567921afcba8cae2190813e3df28d934f775))
-- 23 May 2008: [Maori Trust Boards Regulations 1985](../../../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0d0769a5b474e4d73fe9d6692f2b4520b847c17))
+- 23 May 2008: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0adc94d723397c877fdc4448d592fa76263d0477))
+- 23 May 2008: [Maori Trust Boards Regulations 1985](../../../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6ccf96f2ee70ac9d501300f20bb7a0961737e50))

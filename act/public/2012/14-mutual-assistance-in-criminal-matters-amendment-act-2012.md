@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e54ac751acab8e16d11f367ce98d9ba0e609f9d/act/public/2012/14-mutual-assistance-in-criminal-matters-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a4ecb4e368bf7734cbb48465be3ac9d4abaf2c5/act/public/2012/14-mutual-assistance-in-criminal-matters-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21443ee0672663c49212e4571cb17028bcc3aabe))
+- 25 February 2012: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/697208a99a1c32b1c54c13afa28a68c340466f64))

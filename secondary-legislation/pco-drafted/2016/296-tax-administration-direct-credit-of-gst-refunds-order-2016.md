@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1203b47361cf498f66e2e69ae51c129b5b56d945/secondary-legislation/pco-drafted/2016/296-tax-administration-direct-credit-of-gst-refunds-order-2016.md) | first version |  |
+| 5 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75ef58e79b32cf71562a5e5b362acce50b609952/secondary-legislation/pco-drafted/2016/296-tax-administration-direct-credit-of-gst-refunds-order-2016.md) | first version |  |

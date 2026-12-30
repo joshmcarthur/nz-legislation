@@ -1,6 +1,6 @@
 # Energy Services (Gas) Order 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f8d4dbc299b0b8a89546937a78505e717834387a/57-energy-services-gas-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7b569b9c9ab1c2d8ff280fd422b5a6b093b7d098/57-energy-services-gas-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/57/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/57** · Ended on 1 November 2010. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 | [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8d4dbc299b0b8a89546937a78505e717834387a/57-energy-services-gas-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/625ba1c9bb2aa55d21d3b7f254773351b75fbdf2) |  |
-| 28 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a11331e3a3cdb5170d704fdb632bd820af9517a/secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c735f4d28bd7e3c1a1fd16a22c2151e0ae8469cc..f8d4dbc299b0b8a89546937a78505e717834387a) |
+| 1 November 2010 | [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b569b9c9ab1c2d8ff280fd422b5a6b093b7d098/57-energy-services-gas-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ded354dd9af6e19f0f773733899760d369a9ce8c) |  |
+| 28 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a53f5c46d4967e0a1f150604d34f7b62ef1ffdc/secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42d40764150bcf1e63659c06c63dbf5d44a6a125..7b569b9c9ab1c2d8ff280fd422b5a6b093b7d098) |

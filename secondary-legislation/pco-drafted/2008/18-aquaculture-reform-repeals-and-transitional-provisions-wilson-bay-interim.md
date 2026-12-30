@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/888418bf328961e6f39c26bdc135743703b69231/secondary-legislation/pco-drafted/2008/18-aquaculture-reform-repeals-and-transitional-provisions-wilson-bay-interim.md) | first version |  |
+| 18 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6404e9f00ba4400f375702bad18f6ed42840d42/secondary-legislation/pco-drafted/2008/18-aquaculture-reform-repeals-and-transitional-provisions-wilson-bay-interim.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0207c29fd94141e802527dcffed7325f78b824e/secondary-legislation/pco-drafted/2005/169-animal-welfare-continuation-of-bylaws-order-2005.md) | first version |  |
+| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97694fc76c66a4bb94e5bb9fcd3b806ee1437283/secondary-legislation/pco-drafted/2005/169-animal-welfare-continuation-of-bylaws-order-2005.md) | first version |  |

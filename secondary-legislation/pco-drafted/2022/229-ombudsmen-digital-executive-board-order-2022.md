@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c299a6f13837c0502884944ea7f50388a03b838/secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md) | first version |  |
+| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f94208e5993c31a2fb10c93f516e79019ccde60/secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f2bb5be88fe904b0bba6bb4436b84eff73ec7fb))
+- 8 September 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a56fda3ecea8990f86539e8ce6f4f4d410c2d397))

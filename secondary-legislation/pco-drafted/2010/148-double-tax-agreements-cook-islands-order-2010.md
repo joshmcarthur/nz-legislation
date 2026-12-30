@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fd53c519d0ecf77d0c2bbd6d75d7002f8f3e10c/secondary-legislation/pco-drafted/2010/148-double-tax-agreements-cook-islands-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/743856bee846c3e210773facdc30a0f386c20d91/secondary-legislation/pco-drafted/2010/148-double-tax-agreements-cook-islands-order-2010.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5a7bcbc21926a526b5b8bf9ad75ed5f8169debe/secondary-legislation/pco-drafted/1948/200-cook-islands-exchange-control-regulations-1948.md) | first version |  |
+| 16 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43dad034b19d3cf117ae987b45d981c03a40d044/secondary-legislation/pco-drafted/1948/200-cook-islands-exchange-control-regulations-1948.md) | first version |  |

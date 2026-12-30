@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/757faf684e82a6bc8ad7a9a0cc20624bf49f0395/secondary-legislation/pco-drafted/1998/428-adoption-intercountry-regulations-1998.md) | first version |  |
+| 4 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88205201df00f57ec7a8b03096d03c8e86805813/secondary-legislation/pco-drafted/1998/428-adoption-intercountry-regulations-1998.md) | first version |  |

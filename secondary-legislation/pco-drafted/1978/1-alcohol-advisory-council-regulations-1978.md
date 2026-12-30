@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca168c5ed625c1888d1b8aa79b8c00b2ca63cc18/secondary-legislation/pco-drafted/1978/1-alcohol-advisory-council-regulations-1978.md) | first version |  |
+| 20 August 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52989952fd0b4aefe1f1f63c9de5a67fd4329cb0/secondary-legislation/pco-drafted/1978/1-alcohol-advisory-council-regulations-1978.md) | first version |  |

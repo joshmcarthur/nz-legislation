@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bf717ffd68ffd58f530baf6ec43e5db0d82998b/secondary-legislation/pco-drafted/2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6a1fba644e6ddb78209401a702ff08ec680d6e7/secondary-legislation/pco-drafted/2026/187-land-transport-regulatory-fees-fuel-response-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 August 2026: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7481f9306ce87dc75f322c71dc9d6729ce8acd53))
+- 6 August 2026: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c425fc186331779ba16d41e39b6526cca05403c3))

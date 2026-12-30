@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6deadce8cd235210d4d376bf65201141fda4b843/secondary-legislation/pco-drafted/2008/103-hazardous-substances-fireworks-amendment-regulations-2008.md) | first version |  |
+| 14 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb5e8807e6c8940812227bb70a0a552908438b0/secondary-legislation/pco-drafted/2008/103-hazardous-substances-fireworks-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2008: [Hazardous Substances (Fireworks) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/121-hazardous-substances-fireworks-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72192433f00976f4cb657f1b04b5c007cf0a5dca))
+- 15 May 2008: [Hazardous Substances (Fireworks) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/121-hazardous-substances-fireworks-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bf1746818a19baedc11f43293033be4c51f49d4))

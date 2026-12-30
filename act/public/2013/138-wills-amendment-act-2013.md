@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04239100ea4fadc8339ea200d452bb9f35841df1/act/public/2013/138-wills-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9db1d34e12f73b189020b5d3f82ce6a839a42988/act/public/2013/138-wills-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe4a9543d28f84ebaa5b6ea28a744c5e0f37e7e1))
+- 5 December 2013: [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57d29b9747f17c1fb7ec9b2974e15a78cbd81343))

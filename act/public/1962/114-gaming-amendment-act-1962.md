@@ -1,6 +1,6 @@
 # Gaming Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8fa3daedaf1eba56a477d7d17b6f7a6c5ea7582f/114-gaming-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/114-gaming-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/114/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e29e9368016c5c881ad7b9952aa21fc0860360a4/114-gaming-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/114-gaming-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/114/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 114** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fdf40683b18d65e356d02ea13ed375c75c52623/act/public/1962/114-gaming-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/504327abc3570860c26af2606a55983402d9bea0/act/public/1962/114-gaming-amendment-act-1962.md) | first version |  |

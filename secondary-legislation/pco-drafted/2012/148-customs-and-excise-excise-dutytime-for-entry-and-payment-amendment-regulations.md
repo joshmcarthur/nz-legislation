@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bed920bd111073d332faddeb6011c5b447f2735b/secondary-legislation/pco-drafted/2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) | first version |  |
+| 18 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56650c0746956aa43fa945fc0e0ecf870f1fc3ec/secondary-legislation/pco-drafted/2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2012: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3363106558dee6540c05631a8e275c132838f4f2))
-- 1 July 2012: [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](../../../secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc260cd59170910815404b75c38b1e163721247b))
+- 1 July 2012: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25f358f8d2f75168322c849c266e8ca951b5c8ef))
+- 1 July 2012: [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](../../../secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5015d3157391ea7a959677f78dded8b0c2070ea8))

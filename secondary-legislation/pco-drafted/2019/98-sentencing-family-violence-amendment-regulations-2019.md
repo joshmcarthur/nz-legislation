@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4672ef57f98f464df29f482bf9686ee19e736c63/secondary-legislation/pco-drafted/2019/98-sentencing-family-violence-amendment-regulations-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35741f6661dcc067b77a9184dc70c50cc8b09f5e/secondary-legislation/pco-drafted/2019/98-sentencing-family-violence-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85b17373a4885f67d5e09c9c8a892cd511f131ba))
+- 1 July 2019: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0928fb5d423112fb48405c0f6d55794a669f808))

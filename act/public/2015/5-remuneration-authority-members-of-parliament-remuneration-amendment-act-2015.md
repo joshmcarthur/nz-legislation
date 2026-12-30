@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1afeddda39685f36596d2df4ae0cb66fe71ca54a/act/public/2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md) | first version |  |
+| 19 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d271486b7a0d8d0d6a7bbef51ed84e5e3388c738/act/public/2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 March 2015: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe73c73a7dce1454fe6529c4358c20062b1741b8))
-- 20 March 2015: [Members of Parliament (Remuneration and Services) Act 2013](../../../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df013f92d792788e328ae866eb9fb9aeef4724dc))
+- 20 March 2015: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06db29a4f3569dfcdbca5e5b8888b77fff1a895d))
+- 20 March 2015: [Members of Parliament (Remuneration and Services) Act 2013](../../../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/323078c421f03b72601750d190eb006c268a4f65))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceed859265e7cd7f29e88c8bca823ecb1941c921/secondary-legislation/pco-drafted/1993/110-housing-corporation-amendment-act-commencement-order-1993.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb3bd5352a436dce0fb4b0cde490d536c0e41cc/secondary-legislation/pco-drafted/1993/110-housing-corporation-amendment-act-commencement-order-1993.md) | first version |  |

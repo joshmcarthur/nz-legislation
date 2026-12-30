@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa48ce87419fbf6b0077d196435ceba865fc3c23/secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md) | first version |  |
+| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3601643aebef5d1a55438068ff90916d9c6bff21/secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6aa4de4ed7fd28017dd0b0553988b4e72dfd380f))
+- 1 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8093e45abd6d72ee88e4442031c8af1d7fc1a23))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c74519f36f5523662199bee0832e158f0852f263/secondary-legislation/pco-drafted/1992/243-cityline-nz-limited-vesting-order-1992.md) | first version |  |
+| 2 September 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e63e9a51bac2181222eb7c0403ea2f41a7bf11e2/secondary-legislation/pco-drafted/1992/243-cityline-nz-limited-vesting-order-1992.md) | first version |  |

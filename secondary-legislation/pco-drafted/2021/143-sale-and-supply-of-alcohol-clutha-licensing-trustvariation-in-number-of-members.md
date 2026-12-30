@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c5820c2886311ff1d9628db8c2e227f387e189b/secondary-legislation/pco-drafted/2021/143-sale-and-supply-of-alcohol-clutha-licensing-trustvariation-in-number-of-members.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f7f91e7ea09ad85ebee640fb0148a00a4632b59/secondary-legislation/pco-drafted/2021/143-sale-and-supply-of-alcohol-clutha-licensing-trustvariation-in-number-of-members.md) | first version |  |

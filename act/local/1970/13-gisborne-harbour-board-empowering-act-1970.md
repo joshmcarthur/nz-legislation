@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d178a08e80b2f00dd265f8927496ce6c68c5bda/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d178a08e80b2f00dd265f8927496ce6c68c5bda) |  |
-| 17 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/140d154bfa14be7e8f13aa1aa754dc38497f7c24/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ac5be7cc0c7f908b4380c33d76dde8701cb3b1b..34eff46e5ea1402599c1603ec50f88fdffc190a0) |
+| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ec491ce5bed19a97bd319e3d797f820edea0733/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ec491ce5bed19a97bd319e3d797f820edea0733) |  |
+| 17 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c75c03e55408b8072c15c9189bafd29a23e61d0b/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b967d4fb0fdfad5d30fefae9e4a8e241bc6681c..1bd4b85013d6b5b68906c4c4906f2dd661da7560) |

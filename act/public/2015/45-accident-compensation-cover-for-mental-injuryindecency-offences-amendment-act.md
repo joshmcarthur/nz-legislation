@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56eddc8e8f4ab19b7dab21fac3c5274823f0a741/act/public/2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md) | first version |  |
+| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adc24f357615023946fa9aadefcdae5dde92ce32/act/public/2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2ec54e94b94627a1990c056d37c4dd448cfc47e))
+- 7 May 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e337a6e1e71cb6be4b09e757d4179080fb1c476b))

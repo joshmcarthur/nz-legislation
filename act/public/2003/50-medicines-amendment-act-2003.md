@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a297da402723a87f6a805fdf0e8b153c455d9c65/act/public/2003/50-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a297da402723a87f6a805fdf0e8b153c455d9c65) |  |
-| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ceccbab59e19702e6e67907271e36cf9e1a0f6f/act/public/2003/50-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4d49728032433f38881697b0a44d7db6ec9a9a2..f03733f404b6c317bc6a11cf3cf92301e898e07f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88b5677fa0f5ed5216c0593c3821729370308d4c/act/public/2003/50-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88b5677fa0f5ed5216c0593c3821729370308d4c) |  |
+| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/591d6cd039e2abf494886adf2b01da5d7b7f77ce/act/public/2003/50-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95626443da595091b6ecd51dddda95d7c6fdddae..a5f96dc2792f7a35ffb967ebb430b1276fa228bf) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7aca110aa4126035a6a601515ee67953747d788))

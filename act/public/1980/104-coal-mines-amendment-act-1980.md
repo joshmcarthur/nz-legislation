@@ -1,6 +1,6 @@
 # Coal Mines Amendment Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4cae4d2c86f562fed954ea40789c4583efb91f6/104-coal-mines-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/104-coal-mines-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/104/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85cdeb7c81a3266f1f40c8bdd9aef9c275f298fb/104-coal-mines-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/104-coal-mines-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/104/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 104** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0af6c24dd69229a8f54c106b9f5d896f01053166/act/public/1980/104-coal-mines-amendment-act-1980.md) | first version |  |
+| 23 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/604b3526ab230bb9d8fdd699675e16d8719348c6/act/public/1980/104-coal-mines-amendment-act-1980.md) | first version |  |

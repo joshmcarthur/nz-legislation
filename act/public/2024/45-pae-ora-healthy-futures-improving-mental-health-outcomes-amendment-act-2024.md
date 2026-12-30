@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02d9552547781ae9d0cb8f5b1367da9e6dc1ff6a/act/public/2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md) | first version |  |
+| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d98e76cbe3f9ce5768adda8b4f8831fb4c8ca8d/act/public/2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 October 2024: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f07e6ac3b4aace4ecd17bba7069381c410a02c0a))
+- 25 October 2024: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac587faae4c1f9601a24d9325780d1c5488ebcea))

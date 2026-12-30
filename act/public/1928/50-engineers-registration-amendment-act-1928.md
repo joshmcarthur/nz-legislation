@@ -1,6 +1,6 @@
 # Engineers Registration Amendment Act 1928
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb9ff1794a5ef2f01238e16ba7c647bcf7181781/50-engineers-registration-amendment-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/50-engineers-registration-amendment-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53dd94d81aec249c2c20ed717277a2b6ed47574f/50-engineers-registration-amendment-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/50-engineers-registration-amendment-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/50/en/latest/) · [All legislation](../../../README.md)
 
 **1928 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c105587cc67a597b93c68f066d62b4f6c9ad2dc/act/public/1928/50-engineers-registration-amendment-act-1928.md) | first version |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a17fa40559e19e18e906651a809b0620fafb151/act/public/1928/50-engineers-registration-amendment-act-1928.md) | first version |  |

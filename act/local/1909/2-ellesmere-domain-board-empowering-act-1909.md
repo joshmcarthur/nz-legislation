@@ -1,6 +1,6 @@
 # Ellesmere Domain Board Empowering Act 1909
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f089274d37a3f463a0265edf7937dbe8400beb9b/2-ellesmere-domain-board-empowering-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/2-ellesmere-domain-board-empowering-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5c106299040b92d508f364f309bb94ee2fe8d53/2-ellesmere-domain-board-empowering-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/2-ellesmere-domain-board-empowering-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/2/en/latest/) · [All legislation](../../../README.md)
 
 **1909 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57b8bb70775c0d786b50d739b99ed69c2816d8dd/act/local/1909/2-ellesmere-domain-board-empowering-act-1909.md) | first version |  |
+| 3 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab5685fdcc2419478924efed55240812be33791/act/local/1909/2-ellesmere-domain-board-empowering-act-1909.md) | first version |  |

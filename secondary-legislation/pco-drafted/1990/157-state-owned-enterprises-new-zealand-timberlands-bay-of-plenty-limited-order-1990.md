@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7621cde247588d30647a6c21cfe8ed8412f0c9c9/secondary-legislation/pco-drafted/1990/157-state-owned-enterprises-new-zealand-timberlands-bay-of-plenty-limited-order-1990.md) | first version |  |
+| 6 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80465cc178cfc20d4c8770da231b673bc0c0fd30/secondary-legislation/pco-drafted/1990/157-state-owned-enterprises-new-zealand-timberlands-bay-of-plenty-limited-order-1990.md) | first version |  |

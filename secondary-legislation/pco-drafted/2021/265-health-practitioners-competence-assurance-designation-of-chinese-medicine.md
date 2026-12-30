@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a827456241c73138c535f97c99e8b381960c1624/secondary-legislation/pco-drafted/2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md) | first version |  |
+| 20 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b8b06f15e69d87198c5df8c68b94e19f67093cd/secondary-legislation/pco-drafted/2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md) | first version |  |

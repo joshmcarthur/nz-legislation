@@ -1,6 +1,6 @@
 # Transport Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0da0231323c479f7f928a2b2f93e8b414e2b030/105-transport-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/105-transport-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0679bdb86317c6e5636238bd6275d59377537749/105-transport-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/105-transport-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/105/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/635da2329c8857b39d08a5e6e9b31134ec36b545/act/public/1961/105-transport-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33796c0304c3c0077a187f7890674672790fe32b/act/public/1961/105-transport-amendment-act-1961.md) | first version |  |

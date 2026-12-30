@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e612008531347e4c5fbedc1be1e902a60d5c21f1/secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bdb1186b5542b05cdfd225f146f543847fc52d6/secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md) | first version |  |
 
 ## What this law changed (7)
 
-- 8 July 2010: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/632704846d0446e6f1a1cb0a6de024fd444d2d82))
-- 8 July 2010: [Wildlife (Partridge) Order 1960](../../../secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa59dfb0b9b68719983f1ca57f2df2e20b33def4))
-- 8 July 2010: [Wildlife (Peafowl) Order 1960](../../../secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed39458e040627571195c56990ad7b9794d538d2))
-- 8 July 2010: [Wildlife (Peafowl) Notice 1961](../../../secondary-legislation/pco-drafted/1961/31-wildlife-peafowl-notice-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fcd3789c9d4b894ddd46e8e0287ceb2ab886daa))
-- 8 July 2010: [Wildlife (Canada Goose) Order 1973](../../../secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a44a7bf9482ec240a7f81193e05b277565acb5ad))
-- 8 July 2010: [Wildlife Order 1986](../../../secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/167d40fb3cffe293d166d9b7350306838e9fc38f))
-- 8 July 2010: [Wildlife (Rainbow Lorikeet) Order 2001](../../../secondary-legislation/pco-drafted/2001/213-wildlife-rainbow-lorikeet-order-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e2de2da42c7c47a5a10424961840acd0b2848e2))
+- 8 July 2010: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf1989d363628963d0311c80b87f444761b720d2))
+- 8 July 2010: [Wildlife (Partridge) Order 1960](../../../secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13969b15298d5f2a92712183fab292f49e074e8d))
+- 8 July 2010: [Wildlife (Peafowl) Order 1960](../../../secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0628ae4ed22e32a2ef6d969b4367088a0a558c1c))
+- 8 July 2010: [Wildlife (Peafowl) Notice 1961](../../../secondary-legislation/pco-drafted/1961/31-wildlife-peafowl-notice-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6846620a895146915e5f201c2133b03ef5b3d6a))
+- 8 July 2010: [Wildlife (Canada Goose) Order 1973](../../../secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db4459f0c8fdafe093f1b42833d623133e63d9b))
+- 8 July 2010: [Wildlife Order 1986](../../../secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42d39d807734f3885c8b5d5cd4cd596fd7e3fd46))
+- 8 July 2010: [Wildlife (Rainbow Lorikeet) Order 2001](../../../secondary-legislation/pco-drafted/2001/213-wildlife-rainbow-lorikeet-order-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e795ced65f5c66cbe865d021fa416ff5a8a36993))

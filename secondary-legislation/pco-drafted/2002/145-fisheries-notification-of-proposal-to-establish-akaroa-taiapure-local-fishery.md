@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8fd6aeef2fedb74cb5cfe9effabb6d9a4e11e98/secondary-legislation/pco-drafted/2002/145-fisheries-notification-of-proposal-to-establish-akaroa-taiapure-local-fishery.md) | first version |  |
+| 7 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f25953c23482663c7e8989ede1a8682452cc7602/secondary-legislation/pco-drafted/2002/145-fisheries-notification-of-proposal-to-establish-akaroa-taiapure-local-fishery.md) | first version |  |

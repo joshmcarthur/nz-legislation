@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9903386b242ead9d9d05d3725401a8513f7f02c/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9903386b242ead9d9d05d3725401a8513f7f02c) |  |
-| 21 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c9f2c92fe09bde8d3eca214234d9006658177d5/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/601dead9a9196e0304c93dbe5a75f440ad2acfd4..207eb8764de765afd8852d2af81420f44b4d4621) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64f21cddbf4d2a86308e2ceb9fcf2e73755d5c62/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64f21cddbf4d2a86308e2ceb9fcf2e73755d5c62) |  |
+| 21 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1f9c2d4cdbedb527b942f5a363c6a9e9421a5b8/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67123f24eb0066e0f13e721cd959658d113f184b..af0d44b995d50efafe71b35e82f5385ffc7f9fe5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fcb30c55aa80c1e7d57d48da7692ea98ad3a85))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcce52dd9621451e01979b39acf3287394296ad7))

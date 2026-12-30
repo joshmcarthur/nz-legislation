@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57f7fa917efdd281a64e65d920b1a1ea4ee39562/secondary-legislation/pco-drafted/1887/1-annexation-of-the-kermadec-group-1887.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15c64936da30fb37c5419f66fdcd0f4fbf3f2f59/secondary-legislation/pco-drafted/1887/1-annexation-of-the-kermadec-group-1887.md) | first version |  |

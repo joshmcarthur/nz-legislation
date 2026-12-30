@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dbe07713d85288eee3c356a9b9f7a9eb6a7efab/secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27015cadbae47e53e28c06cfb95fc652086c9332/secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b0b97aba98da1568f98fb3e0d382b8ab6dcda54))
+- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/239b4197fa108b85d55a8a5a1464fad1c40f0993))

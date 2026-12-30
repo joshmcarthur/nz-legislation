@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17e793c28ded8db3d5c49eabdfdf6f6a2c86e0f8/secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md) | first version |  |
+| 5 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fce07f8101a5de2c162dcff330caec5aaff2777/secondary-legislation/pco-drafted/2011/310-crown-minerals-act-schedule-4-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 October 2011: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a8b292196d9f869aedc0eec8c229e345581325b))
+- 6 October 2011: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa348b7270b40861be54627c1ff29ee4b8dedc25))

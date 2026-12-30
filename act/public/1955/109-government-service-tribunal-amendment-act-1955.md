@@ -1,6 +1,6 @@
 # Government Service Tribunal Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0e1026b3182d5b65d2bd2a15fa20b7c6e6ca38a/109-government-service-tribunal-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/109-government-service-tribunal-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/109/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24ba4f4ae0f8be236c6dda962998da2dda0246ef/109-government-service-tribunal-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/109-government-service-tribunal-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/109/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 109** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8101d4123a0db3b0f5bde350e764e30e96d59c1/act/public/1955/109-government-service-tribunal-amendment-act-1955.md) | first version |  |
+| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10b51ffc084dff8ec949f13664d5bdfb9254f34f/act/public/1955/109-government-service-tribunal-amendment-act-1955.md) | first version |  |

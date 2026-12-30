@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e8065b8a742146ec87d9b13885d7a9257326b0a/act/public/2005/88-electricity-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e8065b8a742146ec87d9b13885d7a9257326b0a) |  |
-| 9 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b65afafc33ab0975872efa1e8e17ade9a16a4ed6/act/public/2005/88-electricity-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb05e811b2f779a8f99b96cb01700759bb88bd27..b0f991d03e334580263a000af19891320029652c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/312b4858fa7b6de7d5ff210b1a3dcfa13b9f24d7/act/public/2005/88-electricity-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/312b4858fa7b6de7d5ff210b1a3dcfa13b9f24d7) |  |
+| 9 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/690225d4019668bf040fd373f6617015935829d2/act/public/2005/88-electricity-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d8c6e7089811bfa911b591eeb3fc2c793909105..7fd5a6b69e9b2fe2855a49c630033bfbb18fabec) |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2e240bc8b25bc57510f5b4ccb0b1e55625d0db))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c9ee3f6e52a54364bd0a089e4821e6d08b98df))

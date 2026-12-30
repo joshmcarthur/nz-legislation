@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d9f273add362e7c678dd7df2cc367504590eb7c/secondary-legislation/pco-drafted/2007/226-building-amendment-regulations-no-2-2007.md) | first version |  |
+| 13 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28b5e6b923c0aa7935cad90695aca3cd2900bfd6/secondary-legislation/pco-drafted/2007/226-building-amendment-regulations-no-2-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 October 2007: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7523bfa82f2211c59eaa7083aefe67d0717c054))
-- 30 September 2008: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad7d0203183bbbb6f01596ed34445beaf55bfbfc))
+- 31 October 2007: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3ea9e3e405f9866330ed3d9c3b7690ca5e96d01))
+- 30 September 2008: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1407bb74a545674b683f6ef29e7dbbe3f8af2350))

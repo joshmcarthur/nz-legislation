@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27a850fb8be64a00250fc1a22f571c445c8749fd/secondary-legislation/pco-drafted/1997/364-wellington-airport-amendment-act-commencement-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39d032916900865a179b29eeea5bfdf04834b81d/secondary-legislation/pco-drafted/1997/364-wellington-airport-amendment-act-commencement-order-1997.md) | first version |  |

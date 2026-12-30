@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec0a996f13ddd0ec154bc6fc7d8a861865374c9f/act/public/2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md) | first version |  |
+| 30 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e07475013775d052c0c97b6d6eab340ab065a198/act/public/2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 March 2022: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d1c0771ffb91f30de88511531ba10c11a72261b))
-- 31 March 2022: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df537629ad3d4a29f3d6f1b231ffc41713c8f941))
+- 31 March 2022: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80c72f95c9e43edafcea3f91ecaf62124de04d8b))
+- 31 March 2022: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd1a165982f38eb7bfdd53e663d34c753f14d4b))

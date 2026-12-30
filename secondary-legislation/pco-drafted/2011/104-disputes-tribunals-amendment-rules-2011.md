@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5b06447b65b146089090d220c99e55a7f95f3b6/secondary-legislation/pco-drafted/2011/104-disputes-tribunals-amendment-rules-2011.md) | first version |  |
+| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57dac70ac5e0915d493010f95aa414b70e1323ff/secondary-legislation/pco-drafted/2011/104-disputes-tribunals-amendment-rules-2011.md) | first version |  |
 
 ## What this law changed (3)
 
-- 19 May 2011: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebe68f14115853590bc2fc173698644d532db93e))
-- 19 May 2011: [Disputes Tribunals Amendment Rules 1998](../../../secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8990ca580ed7e285dbbe3084b1f7d92c85f019e))
-- 19 May 2011: [Disputes Tribunals Amendment Rules 1999](../../../secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63c442f951eb83da270abea68cb442f31b0ac547))
+- 19 May 2011: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/476f6e349e2a62e438ce569e51c59c25d6810f53))
+- 19 May 2011: [Disputes Tribunals Amendment Rules 1998](../../../secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b9087c194d28746d81af970ba2659048205d719))
+- 19 May 2011: [Disputes Tribunals Amendment Rules 1999](../../../secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ebbcb450bed095c9877ac06e9810af61eee25c1))

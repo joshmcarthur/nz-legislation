@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e3fad01dc403a8fd6ab1d77476186741649e789/secondary-legislation/pco-drafted/2026/164-medicines-fees-amendment-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6070285675060ed6ce60b6f303a1181ed772e232/secondary-legislation/pco-drafted/2026/164-medicines-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 July 2026: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3107a064262b9126b09fe9d934a75675af50b65))
+- 3 July 2026: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3402ec30489b54e12807748fb0bba57a77f670a6))

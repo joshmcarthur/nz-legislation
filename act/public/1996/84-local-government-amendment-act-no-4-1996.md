@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba73b5c9ba1dec9bd990adeb5ad5f912c5633cc1/act/public/1996/84-local-government-amendment-act-no-4-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba73b5c9ba1dec9bd990adeb5ad5f912c5633cc1) |  |
-| 7 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e56864ae1259c0cc87a583770bdf4c004c925a12/act/public/1996/84-local-government-amendment-act-no-4-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/055b4ae5276632f7450c82fac06b75e1ffab9ac8..bbd599daca704989984d14f781c01df36d0ad166) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/133ca9b8ff4e6f3268f7ca30fd67d04e9a9e535f/act/public/1996/84-local-government-amendment-act-no-4-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/133ca9b8ff4e6f3268f7ca30fd67d04e9a9e535f) |  |
+| 7 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b289ff48b6f78caaff3569e243512a89d892f2e7/act/public/1996/84-local-government-amendment-act-no-4-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f986cce5e75680fa46a5f214331a4a355ded7a9..fd633fb835d19b81ca65c886ae55d99335ad64ff) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fff6f2e3a508a35c78ac4eee936b6a9c59934041))
-- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/386a3492808381737376654ebdd9e6b5fbd16c2e))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf10fb528be12e06dd9a8b727add2280b906c802))
+- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da038856be80ffb65e8e42b921b1c6e3eb271b48))

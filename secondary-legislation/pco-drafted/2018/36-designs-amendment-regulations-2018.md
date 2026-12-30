@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fca0e01c021f2229735c839206c8aec30b9e572b/secondary-legislation/pco-drafted/2018/36-designs-amendment-regulations-2018.md) | first version |  |
+| 5 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d081bff3a0bda108cd91aceff122afe339c8642c/secondary-legislation/pco-drafted/2018/36-designs-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 April 2018: [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/734fbc55eef0781f991aa38bfbab87a4f50ba33a))
+- 5 April 2018: [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b3c00ad719ef12f006f04dd8ea9a2c6d7a714a2))

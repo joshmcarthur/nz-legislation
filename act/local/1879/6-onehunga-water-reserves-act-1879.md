@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c5422244f297746638c79ab8f9d9ebc3c3b2826/act/local/1879/6-onehunga-water-reserves-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c5422244f297746638c79ab8f9d9ebc3c3b2826) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428854d6b9b0618101152c585840002890238fc1/act/local/1879/6-onehunga-water-reserves-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aba84ecb62fbdf348c9ebc9aa87284da9d4a26e6..c788450349c73caceede8b7f659b13858debf605) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3848167c602936685d881cde17f307c34b3798c9/act/local/1879/6-onehunga-water-reserves-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3848167c602936685d881cde17f307c34b3798c9) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b3be954eae4d7fe5710fab25e38ae25af3d1176/act/local/1879/6-onehunga-water-reserves-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afb52d868d2d601ec2b88bfa6e3519bcb2540472..0519250b0f7938488f4c9a202b054f551f414097) |

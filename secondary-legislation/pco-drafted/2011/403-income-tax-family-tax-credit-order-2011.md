@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409adb2d428060dd0a28ab8ecb72238f82c7e2fc/secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/662ce7845cd11c06f2cf40227d8afea2970074b1/secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44c2c9609a1b41655eaee16ac8250c18dd029994))
+- 1 April 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0f1eea30085701a4af04e329431027e16520ce))

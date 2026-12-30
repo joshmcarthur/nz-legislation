@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62a82718460597f86d08da9c8ad7eda64fe08248/act/public/1997/4-land-transport-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62a82718460597f86d08da9c8ad7eda64fe08248) |  |
-| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/970f393c84a7d398dd611ffa4b721b6cb338f71d/act/public/1997/4-land-transport-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/723e99467f1beadba693331988f6398e059c87fd..2c0c468cacc8175d665edff3f78407403a9f5351) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6fc28105ff39d49ec349aafa1f6b257ea01bdfe/act/public/1997/4-land-transport-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6fc28105ff39d49ec349aafa1f6b257ea01bdfe) |  |
+| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bd68d77defddeb8b3b122a996c7c13f42af4c68/act/public/1997/4-land-transport-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c25e79a0f9ba10ee25aaad9df70c3af0149357e..1df505c55a8f241f225e807e227828e77b0e40fa) |

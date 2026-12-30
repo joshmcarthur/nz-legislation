@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca3e05c815f7464252b7a6b60f2242ed11d11ef8/act/private/2006/2-trustees-executors-limited-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca3e05c815f7464252b7a6b60f2242ed11d11ef8) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98c5e1519e2c06557e7c4c7f83de9da13147826b/act/private/2006/2-trustees-executors-limited-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80aaef7f5e0f855c3c40cec7f2d6a4f5072001b9..ad46c7a17313773a8c28ba5b57375c4b55bdff97) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10f984dcb1c95765406f362301966317231b4865/act/private/2006/2-trustees-executors-limited-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10f984dcb1c95765406f362301966317231b4865) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1beef7faaa2d3df961ab2d5d64267b24ceb3d225/act/private/2006/2-trustees-executors-limited-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7eef40fcdf5d58181bf7bea2371ef35a82c3c3b..7783d41fc140494518e07c861905266f4bbcac76) |
 
 ## What this law changed (2)
 
-- 1 July 2006: [Trustees Executors Limited Act 2002](../../../act/private/2002/2-tower-trust-limited-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe2cd325408824b7bb1f60e904296d895cd7f5d9))
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb920490493832bf4fb7d7f6f2f49ff61adc03b4))
+- 1 July 2006: [Trustees Executors Limited Act 2002](../../../act/private/2002/2-tower-trust-limited-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb967aec40a1d4a2eec633a161f1757d72138b98))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2069296a9eb13dc158d80695e5f9f75340b70802))

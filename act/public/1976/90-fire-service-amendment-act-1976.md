@@ -1,6 +1,6 @@
 # Fire Service Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee2ca675efd4bd766fcd78fecd8d5708932aff89/90-fire-service-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/90-fire-service-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a465e5e23fcb820c0abd5bd71cedfaf76c3b115e/90-fire-service-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/90-fire-service-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/90/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 90** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b926572184a690420e21d2104b32ff6c30c43714/act/public/1976/90-fire-service-amendment-act-1976.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b69d7c39f4642c6d15a4c7d9271087064dd339b8/act/public/1976/90-fire-service-amendment-act-1976.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93b5eec046b0e76d1cf64fa9a8cda9b249147641))
+- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fce3771c7f47eedc6600519a6965c05635d7b50))

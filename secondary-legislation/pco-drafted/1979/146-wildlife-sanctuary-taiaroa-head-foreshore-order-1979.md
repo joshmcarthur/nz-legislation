@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5303ac3c9c603ebc9806bd95557ad081deb4404a/secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b823b21a56b6b6b5ed9603dda27fddcd104a55a/secondary-legislation/pco-drafted/1979/146-wildlife-sanctuary-taiaroa-head-foreshore-order-1979.md) | first version |  |

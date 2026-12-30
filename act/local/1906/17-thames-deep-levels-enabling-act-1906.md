@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86c147bd1194fabdbdb0e0059fcf38ced5a0ddd9/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86c147bd1194fabdbdb0e0059fcf38ced5a0ddd9) |  |
-| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e953ab0c8a78be81c1211bca9644783fcb8dace5/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c8878f242df775dd33986e2250d640d57c1a1f3..22f8422294bca5a620a22dc66002faf67e11b403) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a918bea723daeda9f760b86a1fae6eca3864007/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a918bea723daeda9f760b86a1fae6eca3864007) |  |
+| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de3e6a0d3363f69bd9bb915c3471aa820429fda/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/479857105bb818f3f060d72c38b8ff200d825c1d..bf3ea3f5b2138fd4342e002fdb50c21d5f7132b2) |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b678c71951e9abe91e3eaa9601b895e4e7c38683/act/public/1985/77-local-legislation-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b678c71951e9abe91e3eaa9601b895e4e7c38683) |  |
-| 4 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b1af9df7e6f5c13f63852d8b8ef3674b49d4327/act/public/1985/77-local-legislation-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e12167864c06335246e3ea23e47db0c6fb15e7ba..ea4d54a9132b7cd712bb905bfa06a055f1d90462) |
+| 1 March 2002 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d7792d0e63a883bc8f38e3d074e8752f0338105/act/public/1985/77-local-legislation-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d7792d0e63a883bc8f38e3d074e8752f0338105) |  |
+| 4 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/291606f533f9283e2cd99fe40bcba2055692dd8c/act/public/1985/77-local-legislation-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de0674344c9ae337ec7a63a579d35e489ffd2d2f..336074f4842b9077df279cc8f9c2718dde089c8c) |

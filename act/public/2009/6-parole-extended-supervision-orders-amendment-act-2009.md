@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67c96fbec470f9f9fd1e0de62a32b0d88f8dec04/act/public/2009/6-parole-extended-supervision-orders-amendment-act-2009.md) | first version |  |
+| 3 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e469a160927823755c7998dcf3d18b42dce8e175/act/public/2009/6-parole-extended-supervision-orders-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 April 2009: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6429d6f56a51bc62d073440a0bda378afc61149))
+- 4 April 2009: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeeb4e2fc6fed809b5b92c090bb2aaff71883315))

@@ -1,6 +1,6 @@
 # Fire Service Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c9f54f1621adfa0cd02c4d505bfa893880ea3d06/106-fire-service-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/106-fire-service-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f7f2a73476cd0ccab88b40caf8767698b76de37/106-fire-service-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/106-fire-service-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/106/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 106** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e953e52203f8f211fedf0ced5bbee43e3a9d82ff/act/public/1985/106-fire-service-amendment-act-1985.md) | first version |  |
+| 18 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5598794c8b3da1aabf035a4ff92c3abd0bef2e4b/act/public/1985/106-fire-service-amendment-act-1985.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93b5eec046b0e76d1cf64fa9a8cda9b249147641))
+- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fce3771c7f47eedc6600519a6965c05635d7b50))

@@ -1,6 +1,6 @@
 # Electric-power Works Loan Act 1919
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a0cc81683375d3ca2c25ef5885b406ffbd88739f/33-electric-power-works-loan-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/33-electric-power-works-loan-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee1ada5fe3ad44babc41444f104ed6fe9ef58581/33-electric-power-works-loan-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/33-electric-power-works-loan-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/33/en/latest/) · [All legislation](../../../README.md)
 
 **1919 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98b3a6b07a93b6a8233fdce5018e1968c4dee5ae/act/public/1919/33-electric-power-works-loan-act-1919.md) | first version |  |
+| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2390ae8c4c828216de2ce6850d7ca8760e294e6/act/public/1919/33-electric-power-works-loan-act-1919.md) | first version |  |

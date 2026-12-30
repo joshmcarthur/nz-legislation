@@ -1,6 +1,6 @@
 # Penal Institutions (Waikeria Prison) Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e305c7d80f339e76f5129266f93a7d4d19556eb8/298-penal-institutions-waikeria-prison-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/298/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c55076d93e4d026f5e1acd9e717d60f203fe4ab1/298-penal-institutions-waikeria-prison-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/298/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/298** · Ended on 2 August 2014. Not on `main`
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2014 | [Corrections (Waikeria Prison) Notice 2014](../../../secondary-legislation/pco-drafted/2014/212-corrections-waikeria-prison-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e305c7d80f339e76f5129266f93a7d4d19556eb8/298-penal-institutions-waikeria-prison-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d752484f32b347d30505c1151c441bd830b4b527) |  |
-| 8 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238fc208578e1d156ea04341fbc9e76d8d5b7255/secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3e158dcb92daed3d5e08612615559b700f4f183..e305c7d80f339e76f5129266f93a7d4d19556eb8) |
+| 2 August 2014 | [Corrections (Waikeria Prison) Notice 2014](../../../secondary-legislation/pco-drafted/2014/212-corrections-waikeria-prison-notice-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c55076d93e4d026f5e1acd9e717d60f203fe4ab1/298-penal-institutions-waikeria-prison-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1fbfb67d3bd1ed834610748b0a388cdf2c240e65) |  |
+| 8 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d58902342f10501c4584d22495d314d39cbccdf/secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48f0c0237f9c25ab20c35ccb2698be05d5d18147..c55076d93e4d026f5e1acd9e717d60f203fe4ab1) |

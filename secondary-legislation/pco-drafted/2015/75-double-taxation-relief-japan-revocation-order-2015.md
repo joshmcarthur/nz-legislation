@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c231333413f58099eabc4f4751ccea5fd7a104bd/secondary-legislation/pco-drafted/2015/75-double-taxation-relief-japan-revocation-order-2015.md) | first version |  |
+| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/674ccd9fc220ee10d1fe3f99b1c59592238bccf3/secondary-legislation/pco-drafted/2015/75-double-taxation-relief-japan-revocation-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 May 2015: [Double Taxation Relief (Japan) Order 1963](../../../secondary-legislation/pco-drafted/1963/49-double-taxation-relief-japan-order-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68395f89533c8c9b866b435b8c79fa7ad4a6a10e))
+- 14 May 2015: [Double Taxation Relief (Japan) Order 1963](../../../secondary-legislation/pco-drafted/1963/49-double-taxation-relief-japan-order-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36ddda4977994f91054a059a78798a93788a6150))

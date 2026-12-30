@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/353cedbfd1aca1558e83b2f7cc1862d4c9f3fcd4/secondary-legislation/pco-drafted/2009/333-diplomatic-privileges-wto-amendment-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f24bf478f7e3e363f98f39fb22e37b1bdb45e97/secondary-legislation/pco-drafted/2009/333-diplomatic-privileges-wto-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2009: [Diplomatic Privileges (WTO) Order 2000](../../../secondary-legislation/pco-drafted/2000/196-diplomatic-privileges-wto-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dd8c5950a2ab3c30465aaf32a69d738eff51ee6))
+- 26 November 2009: [Diplomatic Privileges (WTO) Order 2000](../../../secondary-legislation/pco-drafted/2000/196-diplomatic-privileges-wto-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8356120ae28f2587cfa302a7fff78a4e0c1c546b))

@@ -1,6 +1,6 @@
 # Crown Grants Act 1845
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f90b051a74c973928275395f7e7a4ef134ef7e06/3-crown-grants-act-1845.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1845/3-crown-grants-act-1845.md) · [Official version](https://www.legislation.govt.nz/act/public/1845/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/091bb431780b0fecb7c40af5c0f461d0bcfd966c/3-crown-grants-act-1845.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1845/3-crown-grants-act-1845.md) · [Official version](https://www.legislation.govt.nz/act/public/1845/3/en/latest/) · [All legislation](../../../README.md)
 
 **1845 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 1845 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/135da55c0c1b4a1310ef3d2e93e411323e045d5f/act/public/1845/3-crown-grants-act-1845.md) | first version |  |
+| 3 April 1845 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f085f23b8e286d06335f31629020094b6e59a9fd/act/public/1845/3-crown-grants-act-1845.md) | first version |  |

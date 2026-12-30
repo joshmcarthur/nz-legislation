@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbd4bf579b80d187fc425df13d0f33566cc4b892/secondary-legislation/pco-drafted/2016/152-fisheries-notification-of-tuhawaiki-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef9adf068e23ad1d8f9be26e30f43f475ff6c68f/secondary-legislation/pco-drafted/2016/152-fisheries-notification-of-tuhawaiki-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |

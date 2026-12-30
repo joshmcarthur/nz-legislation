@@ -1,6 +1,6 @@
 # Waerenga-a-hika Trust Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c559731e580aee23a31aa68b769204a1bae3a393/2-waerenga-a-hika-trust-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1947/2-waerenga-a-hika-trust-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/private/1947/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a3f0ac86d13cb3c68422989c8c4783deda7942f8/2-waerenga-a-hika-trust-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1947/2-waerenga-a-hika-trust-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/private/1947/2/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e42e5405c64c8886974727c7a7077dddf3ab65f2/act/private/1947/2-waerenga-a-hika-trust-act-1947.md) | first version |  |
+| 24 October 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7411ecfc060dbaf6ada2da6dfb7365b553756ad/act/private/1947/2-waerenga-a-hika-trust-act-1947.md) | first version |  |

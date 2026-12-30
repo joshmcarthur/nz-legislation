@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06a407c0f335a7a30bf3f6b6587050958b04b688/secondary-legislation/pco-drafted/1955/186-clutha-licensing-trust-order-1955.md) | first version |  |
+| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e5f3880d4e01e04c0d7c229c944d97891856817/secondary-legislation/pco-drafted/1955/186-clutha-licensing-trust-order-1955.md) | first version |  |

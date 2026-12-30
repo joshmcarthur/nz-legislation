@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8adf08ee24b980fa25ab9fca0471e4f75d45ed1f/act/public/1875/59-oamaru-town-hall-and-gasworks-sites-and-recreation-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8adf08ee24b980fa25ab9fca0471e4f75d45ed1f) |  |
-| 18 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3e42537fec6410226bf51d39ba82fe0cdb885dc/act/public/1875/59-oamaru-town-hall-and-gasworks-sites-and-recreation-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ced0019a2b2b72157459cb4a0a93fba08e2a1fa..5bb7b637f5074087a1f89555e8e7ad54565c43e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82efde274bf66878d2b892665faa78bf2b52aacf/act/public/1875/59-oamaru-town-hall-and-gasworks-sites-and-recreation-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82efde274bf66878d2b892665faa78bf2b52aacf) |  |
+| 18 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60ba76f60ee15ad2a141bb0335a98ad6b82fcf54/act/public/1875/59-oamaru-town-hall-and-gasworks-sites-and-recreation-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8279cd3e3ac9c5367da046695bcbdff2c68431e2..a07c083876165993180f834de19fe0e42f02cbc8) |

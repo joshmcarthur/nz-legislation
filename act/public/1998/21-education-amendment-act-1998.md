@@ -1,6 +1,6 @@
 # Education Amendment Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4a5516a05de9017204e4d7acbd9867f1afb464a0/21-education-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/21-education-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1fd39f054ef65f9fe0710a226b7eb13a9534ca9b/21-education-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/21-education-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/21/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 21** · Ended on 1 August 2020. Not on `main` · Ministry of Education
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a5516a05de9017204e4d7acbd9867f1afb464a0/21-education-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e340192d91f375d7258bf479e87b4dea1167be21) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb8fdd3974b77dbae03f18875380037c20585f8/act/public/1998/21-education-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcb8fdd3974b77dbae03f18875380037c20585f8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9adcb7b82e2e1fc9d7f12e3f72b19edc6d31fdf8..4a5516a05de9017204e4d7acbd9867f1afb464a0) |
-| 22 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd08c60189b01bbb4ca16df64ff3cf6197148f5d/act/public/1998/21-education-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19a92c4ff0f4e597cb578548b426323efc6e52ee..4a5516a05de9017204e4d7acbd9867f1afb464a0) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fd39f054ef65f9fe0710a226b7eb13a9534ca9b/21-education-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/244f860258a42a02e2a99056236407cc17494c69) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2149255ed186d0773849d8f8e85746ac8ca733/act/public/1998/21-education-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f2149255ed186d0773849d8f8e85746ac8ca733) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/baf89825f74d1ff7502af1e036eaffaf8d26ff0c..1fd39f054ef65f9fe0710a226b7eb13a9534ca9b) |
+| 22 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e426fb8febecc7d98269767b2974a3733f25f9/act/public/1998/21-education-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83366df7c5d73bf336e569e5f04d23c2f3195709..1fd39f054ef65f9fe0710a226b7eb13a9534ca9b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2b0865ec6598d4061eaa3fc880de0ed45bee5e))
+- 3 September 2007: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/521ba61780f0efdc6994a44dd7bbc0e2cbbed0ed))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f44714fbbdd9e9032cd7c53f97c02e4ab15db99/secondary-legislation/pco-drafted/2008/413-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63cc18d2d984a19f8703371c5f53d02c99cdf780/secondary-legislation/pco-drafted/2008/413-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 January 2009: [Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77c8210b0ecdb36564eea072f367d5c868aa5853))
+- 25 January 2009: [Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bcbb59eed11f5fa4214fac17339848eedec76ac))

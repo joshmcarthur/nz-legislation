@@ -1,6 +1,6 @@
 # Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0beee285ccd2cfa0dbbe3269c7f15d25f2b93f5a/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/66845a4e0227a679883075d4df4391a6097570ad/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/12/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/12** · Ended on 26 March 2021. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0beee285ccd2cfa0dbbe3269c7f15d25f2b93f5a/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2868111d1cdb40e0577f05fdcbf2c31eff28c21) |  |
-| 11 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4d572bf9e3baf4cb6045818cabe4a4e7f450b7/secondary-legislation/pco-drafted/2014/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13dde85374111ba93662957e66cca929821f76c2..0beee285ccd2cfa0dbbe3269c7f15d25f2b93f5a) |
+| 26 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66845a4e0227a679883075d4df4391a6097570ad/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1aebd4edf068e7ba6313869dff283d4164bb73c5) |  |
+| 11 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a3b0159e36eaa31e5f891ce45ece1eb4261164b/secondary-legislation/pco-drafted/2014/12-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c5e3088c74d78cc25b7d86a8cdbfd197ab2eaa1..66845a4e0227a679883075d4df4391a6097570ad) |
 
 ## What this law changed (1)
 
-- 14 February 2014: [Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Notice 2009](../../../secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80aa1f6e4e828b0ffa86d5599d8f2b2e8260e3d4))
+- 14 February 2014: [Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Notice 2009](../../../secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e3539bd91d3fb9809f379337664aa2a4fba18b5))

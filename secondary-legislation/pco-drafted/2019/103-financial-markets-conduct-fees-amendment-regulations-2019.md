@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76b898e586e8f7de4b44ad0a0949600b999fe47b/secondary-legislation/pco-drafted/2019/103-financial-markets-conduct-fees-amendment-regulations-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22322c68f152e56d1262b30fd455bb811e1d4eba/secondary-legislation/pco-drafted/2019/103-financial-markets-conduct-fees-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 June 2019: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44cd2e4fdcd3739703457ff189132858d23d3f7a))
+- 14 June 2019: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bad581cacdd028d064913350925d9e12e97a843))

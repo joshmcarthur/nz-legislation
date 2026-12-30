@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f06bc23df844213ed263eab54085414d31ba1e63/secondary-legislation/pco-drafted/2025/302-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03c6db27214403695fece40b21b13d504d5b8e6e/secondary-legislation/pco-drafted/2025/302-medicines-restriction-on-prescribing-gonadotropin-releasing-hormone-analogues.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 December 2025: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d6309f0d9476dd32c3b0f2edf8421526e0568aa))
+- 19 December 2025: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9878b09643a536774a3b54f5ccc7cbc031439faa))

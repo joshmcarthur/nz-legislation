@@ -1,6 +1,6 @@
 # Dairy Industry (Fonterra Levy) Regulations 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/240b5c9c713a038c7b573a55e1306a495969480a/121-dairy-industry-fonterra-levy-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/121/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/749f05331d5dba5075454617c7fe9e422b8a9a8c/121-dairy-industry-fonterra-levy-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/121/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/121** · Ended on 21 June 2018. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2018 | [Dairy Industry (Fonterra Levy) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/80-dairy-industry-fonterra-levy-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/240b5c9c713a038c7b573a55e1306a495969480a/121-dairy-industry-fonterra-levy-regulations-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb68f56b2e309435468cc9abbb9f449c41d10a47) |  |
-| 6 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e94c477b669c87a0e0e933b09083401d1cc83504/secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31559f4fff1f1ec8b30b78833104a75cc828a4f0..240b5c9c713a038c7b573a55e1306a495969480a) |
+| 21 June 2018 | [Dairy Industry (Fonterra Levy) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/80-dairy-industry-fonterra-levy-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/749f05331d5dba5075454617c7fe9e422b8a9a8c/121-dairy-industry-fonterra-levy-regulations-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6daeb7ba3526d86202e1de16001a1a50d0bb338c) |  |
+| 6 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62ab6fc5689f0c7d48961b91319ae640e9e4b041/secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e683eb451ddcce7e5e6a82666deeb496696cbbbf..749f05331d5dba5075454617c7fe9e422b8a9a8c) |
 
 ## What this law changed (1)
 
-- 6 July 2017: [Dairy Industry (Fonterra Levy) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/87-dairy-industry-fonterra-levy-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13776c66694651f53a6f509d79f0d3628dd2c313))
+- 6 July 2017: [Dairy Industry (Fonterra Levy) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/87-dairy-industry-fonterra-levy-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1fd8bac1b862f394f732cc24d2003eee1156266))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2467737a8140891e222d32f46c51919c88b1988a/secondary-legislation/pco-drafted/2026/232-excise-and-excise-equivalent-duties-flavour-bases-modification-order-revocation.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/893fba1f0caf607dd866f74ee41840a1cdf8d962/secondary-legislation/pco-drafted/2026/232-excise-and-excise-equivalent-duties-flavour-bases-modification-order-revocation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2026: [Excise and Excise-Equivalent Duties (Flavour Bases) Modification Order 2000](../../../secondary-legislation/pco-drafted/2000/198-excise-and-excise-equivalent-duties-flavour-bases-modification-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b4073549a61ab0600c587b4d230f1277df99c5a))
+- 10 September 2026: [Excise and Excise-Equivalent Duties (Flavour Bases) Modification Order 2000](../../../secondary-legislation/pco-drafted/2000/198-excise-and-excise-equivalent-duties-flavour-bases-modification-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/510be10168b011e88af2232e1c85b221d514e1c7))

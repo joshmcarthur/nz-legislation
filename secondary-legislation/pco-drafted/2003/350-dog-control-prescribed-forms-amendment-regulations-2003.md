@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1055a2a17fccce4895d538af272e7d35330777f5/secondary-legislation/pco-drafted/2003/350-dog-control-prescribed-forms-amendment-regulations-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52130bb17957081a3beeba9a0139057b101523e3/secondary-legislation/pco-drafted/2003/350-dog-control-prescribed-forms-amendment-regulations-2003.md) | first version |  |

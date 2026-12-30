@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8992b7259801a357994513f14ac95e7a5971268/secondary-legislation/pco-drafted/2021/309-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2021.md) | first version |  |
+| 29 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2000a6f777e7156298ca583159acb96d6b68998f/secondary-legislation/pco-drafted/2021/309-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 October 2021: [Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b499b1471efef2c34ff25dc117127f3830fc724))
+- 11 October 2021: [Land Transport (Approved Laboratory and Analyst in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/163-land-transport-approved-laboratory-and-analyst-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c37d33be70a02659762bec2d71a46ffd5b842d4f))

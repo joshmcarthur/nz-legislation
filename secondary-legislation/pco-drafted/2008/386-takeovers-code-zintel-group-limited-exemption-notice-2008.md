@@ -1,6 +1,6 @@
 # Takeovers Code (Zintel Group Limited) Exemption Notice 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/062e9bc4a5675c363fdaf6f39da562406e3f9e12/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/386/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d3c3ef64f67edb32bd5e796d1b580614b6a94b01/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/386/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/386** · Ended on 1 January 2009. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/062e9bc4a5675c363fdaf6f39da562406e3f9e12/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef57fbe723744c55725561bd28b344d58f91b39e) |  |
-| 12 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa5bee90d6665a68d02c4936dde6889b6c27ffaa/secondary-legislation/pco-drafted/2008/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c450f7f34497a3eee11b88269ea1b5fdb739433e..062e9bc4a5675c363fdaf6f39da562406e3f9e12) |
+| 1 January 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3c3ef64f67edb32bd5e796d1b580614b6a94b01/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7a50d3e89d0be4882e8a5c65fef79e0b25de987) |  |
+| 12 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68af7a031f08cd99b261336f4b845b53ac4376d0/secondary-legislation/pco-drafted/2008/386-takeovers-code-zintel-group-limited-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/207821648b73bb2beac76d32e44c6c0174cf16f7..d3c3ef64f67edb32bd5e796d1b580614b6a94b01) |

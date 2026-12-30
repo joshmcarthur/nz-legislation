@@ -1,6 +1,6 @@
 # National Provident Fund Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2494f2ad52f48c90ee17352d6460192e0fa2427a/28-national-provident-fund-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/28-national-provident-fund-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/57deacd1103c26ee94f85b50e7d189eaa06bc67d/28-national-provident-fund-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/28-national-provident-fund-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/28/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 28** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04e8622873e6797df5fd04d734e3689a84562435/act/public/1976/28-national-provident-fund-amendment-act-1976.md) | first version |  |
+| 1 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64ba2d6728f89ea75864825cc7962710c83c76a5/act/public/1976/28-national-provident-fund-amendment-act-1976.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a5ac3d574cb5d8306a82781692aaddb45f72b5))
+- 3 September 2007: [Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a779906b36175dda413e3273a3006d5010a5dff))

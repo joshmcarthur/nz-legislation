@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0f2df0ed712e88f3f07530f4a5c6d315dc1466b/secondary-legislation/pco-drafted/2001/232-medicines-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a5b8560205a253c9b6469bc1830fc86bee413b6/secondary-legislation/pco-drafted/2001/232-medicines-amendment-regulations-2001.md) | first version |  |

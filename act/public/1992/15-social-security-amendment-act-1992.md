@@ -1,6 +1,6 @@
 # Social Security Amendment Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef74e39ff1535f8b920b339c71343bdde2770b37/15-social-security-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/49aa9d5e5f4ea23d055a2997dd7744bc3315fafb/15-social-security-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/15/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 15** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef74e39ff1535f8b920b339c71343bdde2770b37/15-social-security-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0fa4881eabdb990797141a8d8352b64b4695868f) |  |
-| 3 September 2007 | [Social Security Amendment Act 1996](../../../act/public/1996/20-social-security-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/99ecb70809a21b8286761fa0f2fa8c8d854e11b1/act/public/1992/15-social-security-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99ecb70809a21b8286761fa0f2fa8c8d854e11b1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5961fd9f0262b41d1585686c93146ce568641dca..ef74e39ff1535f8b920b339c71343bdde2770b37) |
-| 1 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dce536e88f866a0140f2cd7503ff4fadedc2772e/act/public/1992/15-social-security-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7800d8ef24a101e234c5ee32dbe0795ac386af70..ef74e39ff1535f8b920b339c71343bdde2770b37) |
+| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/49aa9d5e5f4ea23d055a2997dd7744bc3315fafb/15-social-security-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5986df0aab117a6fe2a2da630200442a1a3133c) |  |
+| 3 September 2007 | [Social Security Amendment Act 1996](../../../act/public/1996/20-social-security-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae8849ffc24ee0dc9984d006d110b40e85673241/act/public/1992/15-social-security-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae8849ffc24ee0dc9984d006d110b40e85673241) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fe19852c4e39f311d6a58bb400fc0702c8a948f..49aa9d5e5f4ea23d055a2997dd7744bc3315fafb) |
+| 1 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bf7a824f0e61edcc92c955cbcc2e79d497f0f12/act/public/1992/15-social-security-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07ee2fa87049d8e7020d2b0053351f9567f22ac3..49aa9d5e5f4ea23d055a2997dd7744bc3315fafb) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27183ee8c813778c8e04ef3474eb3302ea11b61))
-- 3 September 2007: [Finance Act 1987](../../../act/public/1987/200-finance-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5959deec5c69eb82e07760f9f217724e3a1dbb6a))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8ace7e1aefe70e75ae3a671c0a2de35d388ff4))
+- 3 September 2007: [Finance Act 1987](../../../act/public/1987/200-finance-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cb1504df7f3695a720a9c24d3dbafa814bdfc40))

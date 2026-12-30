@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27b010d646b9ea086adb6dffc55fcfaf62081bc7/secondary-legislation/pco-drafted/2007/317-diplomatic-privileges-pacific-islands-forum-secretariat-order-2007.md) | first version |  |
+| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/869e361e7a6dade834dd9e05e68a21d5094ad82d/secondary-legislation/pco-drafted/2007/317-diplomatic-privileges-pacific-islands-forum-secretariat-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 November 2007: [Diplomatic Privileges (South Pacific Forum Secretariat) Order 1996](../../../secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4636709d3fb116c555c0dc4ea275984b519a149b))
+- 15 November 2007: [Diplomatic Privileges (South Pacific Forum Secretariat) Order 1996](../../../secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab1798f8de2a53e6a208f8eb5bc46397f76ff08b))

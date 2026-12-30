@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/458fe385dfb6045f2d1c0e1de835821907b170be/act/public/2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md) | first version |  |
+| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a033d2f68269c13ad543671cd19e409b61c0178/act/public/2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 October 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb3d551c0f5f6e850ed28d83a84f314617954d93))
+- 23 October 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80e16a537676de82b9406ef42cee05cf54deaa11))

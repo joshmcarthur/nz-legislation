@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9def0c1405efa71e54ca6ee9b8fafcf6b08453ec/act/public/2020/3-ombudsmen-protection-of-name-amendment-act-2020.md) | first version |  |
+| 10 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/662e6631d24c05bb474944c35a3cfa78523b1e4c/act/public/2020/3-ombudsmen-protection-of-name-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 March 2020: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cc50907ee58b57c27530a0f205c038642c982e7))
+- 11 March 2020: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4f457276d75e0bebb8b6b4622bafac7bc6c5e19))

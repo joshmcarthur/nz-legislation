@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43f23081c5fe5ac06b33c39120ed1f7068d618b8/secondary-legislation/pco-drafted/2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md) | first version |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14ac9771f450956908a074201e917bcecb4c5f28/secondary-legislation/pco-drafted/2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d775d7793f8c99406df5c6a1264b71ac7ca0d6d))
+- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/554399407a2279bd6634e18930fa89e57a334820))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3acdaee203becec2ea86d691fb30ad04afbd8e3f/act/local/1981/1-hamilton-domain-endowment-amendment-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3acdaee203becec2ea86d691fb30ad04afbd8e3f) |  |
-| 26 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d2b6678aec2ac0df3c0fa77fc8926554738cde3/act/local/1981/1-hamilton-domain-endowment-amendment-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35e9e88c419f44f1fbca933de3a4263c066edb06..54a7c7ba2f83a46c97bc801792a7325bb0516369) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dfc7ac501a23d7d19cc051f152c0e73d26ca801/act/local/1981/1-hamilton-domain-endowment-amendment-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1dfc7ac501a23d7d19cc051f152c0e73d26ca801) |  |
+| 26 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/330dee8609c1528a63b7d42a4be9c7870e645e62/act/local/1981/1-hamilton-domain-endowment-amendment-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23bcd14ec9b029e03b723a99c995b48bb9c603d3..f930722b74a63ea894423deb4b875d804a09b1e9) |
 
 ## What this law changed (1)
 
-- 26 August 1981: [Hamilton Domain Endowment Act 1979](../../../act/local/1979/5-hamilton-domain-endowment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7877b2f9316c3e0254295b0fcd79a1c32880f38a))
+- 26 August 1981: [Hamilton Domain Endowment Act 1979](../../../act/local/1979/5-hamilton-domain-endowment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afb5cc517f26bb790d0167633ece7e839edd2b60))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0a1012c886a9044266e9ea3fb26310aaf9487f1/act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0a1012c886a9044266e9ea3fb26310aaf9487f1) |  |
-| 9 June 1994 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/649cf1a48e3d34c50e1cf4885cc80475a2971485/act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b637a7ce5dbdae84de2f82438f81db5fc046bf30..efe24188827e183f5f124375e42b34fd78c08478) |
+| 9 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/049f1ec10a5a23324bd0f054ffc6f9d60ab81398/act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/049f1ec10a5a23324bd0f054ffc6f9d60ab81398) |  |
+| 9 June 1994 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a1154cbc315aae6afc03c5a5266fefa2698d2b3/act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57a417845355ff06caf496c1e8d32f10a508e6ef..76001d74f839629dbf1bce4cdd7d9f2d12ec743d) |
 
 ## What this law changed (1)
 
-- 1 February 2002: [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/586230550fe329197dc567bc74686fefabc33836))
+- 1 February 2002: [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e59f2bb389a5c293b6469114c9251b1a78400042))

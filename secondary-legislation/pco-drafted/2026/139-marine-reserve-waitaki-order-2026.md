@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16c2849c5a27911404db35fbc9b1718784d7258c/secondary-legislation/pco-drafted/2026/139-marine-reserve-waitaki-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efd35fef5b9e9f62e042f6de3720b88c1adf4fb4/secondary-legislation/pco-drafted/2026/139-marine-reserve-waitaki-order-2026.md) | first version |  |

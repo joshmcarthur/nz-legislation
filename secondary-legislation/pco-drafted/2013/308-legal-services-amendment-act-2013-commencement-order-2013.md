@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/612d85bbfefa880654d3cc7573ba607a42cbbd39/secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 29 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8925651d0cba0001016008de25dfc288c84e6e46/secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 September 2013: [Legal Services Amendment Act 2013](../../../act/public/2013/43-legal-services-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/712034a6be0a1b72da45b11cbd3b50ad95c5593d))
+- 2 September 2013: [Legal Services Amendment Act 2013](../../../act/public/2013/43-legal-services-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a258c8e1399e4d6031df4cfa1c1deddfd4aa078b))

@@ -1,6 +1,6 @@
 # Kauri-gum Control Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/23ed1094bbb5a8479900aa3d675b9ee6fde2924f/34-kauri-gum-control-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/34-kauri-gum-control-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/661f2b357a83e5f791a7512da2edfa69e96f949b/34-kauri-gum-control-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/34-kauri-gum-control-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/34/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 34** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b55c2773ac949472aa17bfe5cb3dc7e55fb9e279/act/public/1925/34-kauri-gum-control-act-1925.md) | first version |  |
+| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a494be1fed31511fb6a8b626ec7ba15ff081c0f0/act/public/1925/34-kauri-gum-control-act-1925.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea1131d63f9bb9c85895b1d21256d6b25f5a960b/act/public/2013/65-local-government-official-information-and-meetings-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8568304f99cd6d36e21153a3a86e64d75dfe217/act/public/2013/65-local-government-official-information-and-meetings-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2013: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b353faba7f283f29bed99bd61a37394033a1a4f2))
+- 4 September 2013: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea0f01c89c81dd4ddc05eab598ed9f9ce860b31d))

@@ -1,6 +1,6 @@
 # Infants Act Repeal Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c4d3db9614e139b8ca0a1f95b74394e00623fc9/145-infants-act-repeal-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/145-infants-act-repeal-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/145/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65244d81f5038fe5eaa101d84456b2e59eb650e2/145-infants-act-repeal-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/145-infants-act-repeal-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/145/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 145** · Ended on 3 June 2017. Not on `main` · Ministry of Social Development
 
@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c4d3db9614e139b8ca0a1f95b74394e00623fc9/145-infants-act-repeal-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07814b45d68c405f002335b560543ff97da23a7e) |  |
-| 19 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a7aacdc15d08b24ee931a48599eada1504ae728/act/public/1989/145-infants-act-repeal-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a7aacdc15d08b24ee931a48599eada1504ae728) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9b7536a9cf1fd917de553bcecfd0e96d83d49fd..9c4d3db9614e139b8ca0a1f95b74394e00623fc9) |
-| 19 December 1989 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad816223938f96b48060bcbe980a620b9a6195dd/act/public/1989/145-infants-act-repeal-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0e541f78fe5755fa4ba2d7a96eb2bfc5079f7bc..9c4d3db9614e139b8ca0a1f95b74394e00623fc9) |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/65244d81f5038fe5eaa101d84456b2e59eb650e2/145-infants-act-repeal-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/589008e593d14993f95650897da7cd4ea8aa0cf2) |  |
+| 19 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f260d6443f1ef2a391ee18935dbfe96b0bee2912/act/public/1989/145-infants-act-repeal-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f260d6443f1ef2a391ee18935dbfe96b0bee2912) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f95d1b38bc36ce7e449aa3509bf1c2b0326fb990..65244d81f5038fe5eaa101d84456b2e59eb650e2) |
+| 19 December 1989 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d841326aba1ccc97a9a17d8141cc765d5ee767/act/public/1989/145-infants-act-repeal-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0acb62bd26be4733e17238206ffbe81b5fc1b3f..65244d81f5038fe5eaa101d84456b2e59eb650e2) |
 
 ## What this law changed (5)
 
-- 1 October 1999: [Department of Social Welfare Act 1971](../../../act/public/1971/60-department-of-social-welfare-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e8b2f1f4e7f40ce5d0097349f65ff5a39e0152e))
-- 3 September 2007: [Statutes Amendment Act 1949](../../../act/public/1949/51-statutes-amendment-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f5f942be890a3b02e49ad735ca60ef13d7fb361))
-- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d870268c8a302dfba859500cffdad0fedadc426f))
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))
-- 3 September 2007: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8dbb9d2226494f81a4a6ef4ce1564838beedbd))
+- 1 October 1999: [Department of Social Welfare Act 1971](../../../act/public/1971/60-department-of-social-welfare-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d1f83d51dbf141c37166600b14bc86a6fcd2965))
+- 3 September 2007: [Statutes Amendment Act 1949](../../../act/public/1949/51-statutes-amendment-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37bf55410ac91cf9f872355df4f557c38398db7d))
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41096d8c0126d2e76dd28648b62baf593861be58))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33cea70361c11ffb961e75d63db47e8cf02caf90))
+- 3 September 2007: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6786eabd82f0e5bf0dd56d8b76b4d26daf080e65))

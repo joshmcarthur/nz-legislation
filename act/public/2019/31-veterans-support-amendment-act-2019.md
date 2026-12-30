@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dee53a38070110a5c31ab7c3d139514a9a44bfb/act/public/2019/31-veterans-support-amendment-act-2019.md) | first version |  |
+| 24 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f99477f20a055ef7ad456545da13b4a8c2cf6ed8/act/public/2019/31-veterans-support-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 June 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1e121169be8ad21c52e6abee2214ebb873011ba))
+- 25 June 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6e7189c801f0b57ef99943801dc4496a3b2bf1b))

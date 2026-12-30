@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e223fec20bc8c95425e2a9154fdf1736ef928a73/secondary-legislation/pco-drafted/2007/73-civil-aviation-charges-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acce0d3c649a416498aca0cdc46482507586c132/secondary-legislation/pco-drafted/2007/73-civil-aviation-charges-amendment-regulations-2007.md) | first version |  |

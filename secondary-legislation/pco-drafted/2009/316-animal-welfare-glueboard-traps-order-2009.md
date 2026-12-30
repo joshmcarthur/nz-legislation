@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f51ec3a05b403f855e5bf213540355a1f1b14435/secondary-legislation/pco-drafted/2009/316-animal-welfare-glueboard-traps-order-2009.md) | first version |  |
+| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97ecbb7487790329d236c787a9aeae903dadd169/secondary-legislation/pco-drafted/2009/316-animal-welfare-glueboard-traps-order-2009.md) | first version |  |

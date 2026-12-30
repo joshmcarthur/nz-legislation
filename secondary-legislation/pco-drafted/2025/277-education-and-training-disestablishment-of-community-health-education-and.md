@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99ca07abe607b767047d089ddb6ca7b22d79b4eb/secondary-legislation/pco-drafted/2025/277-education-and-training-disestablishment-of-community-health-education-and.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1edc308eaa76edc8ed91ecfde3b5b09fff5dcfb/secondary-legislation/pco-drafted/2025/277-education-and-training-disestablishment-of-community-health-education-and.md) | first version |  |

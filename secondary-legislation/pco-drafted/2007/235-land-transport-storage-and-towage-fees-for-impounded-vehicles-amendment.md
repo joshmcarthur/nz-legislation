@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74401e58c7381377003d760b81c25ec22d55dd65/secondary-legislation/pco-drafted/2007/235-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bdcceec59a1f8c0199ca28c7086c9aa3ec92805/secondary-legislation/pco-drafted/2007/235-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49e3cb2d8e6f3e00aedc9efbdca4889de1158474))
+- 1 October 2007: [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/262f8c06ac41d152e9e812a1d89645b5cf4984c4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e429ce5687655a308e75707b0e14b1e04b2552/secondary-legislation/pco-drafted/2026/140-marine-reserve-papanui-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23c7370480723c30bb6834d0d3628f4360d0ca00/secondary-legislation/pco-drafted/2026/140-marine-reserve-papanui-order-2026.md) | first version |  |

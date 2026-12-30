@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71db8e29ebfb739368e140bbfff6d5f86f350b90/secondary-legislation/pco-drafted/2026/290-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-commencement-order.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bef2c4f27a7491cbf8b4960a403adcae24ef092/secondary-legislation/pco-drafted/2026/290-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-commencement-order.md) | first version |  |

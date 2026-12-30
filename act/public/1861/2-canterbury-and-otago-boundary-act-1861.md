@@ -1,6 +1,6 @@
 # Canterbury and Otago Boundary Act 1861
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a3b6721f843d84677e3c4de060dc832db7e62edd/2-canterbury-and-otago-boundary-act-1861.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1861/2-canterbury-and-otago-boundary-act-1861.md) · [Official version](https://www.legislation.govt.nz/act/public/1861/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2797cc4350cc01b14e311b5798734f9694a4d23e/2-canterbury-and-otago-boundary-act-1861.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1861/2-canterbury-and-otago-boundary-act-1861.md) · [Official version](https://www.legislation.govt.nz/act/public/1861/2/en/latest/) · [All legislation](../../../README.md)
 
 **1861 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 1861 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b590ae7bc6f0cde9a7f6f58a169fa2d1dfc61e65/act/public/1861/2-canterbury-and-otago-boundary-act-1861.md) | first version |  |
+| 15 July 1861 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bda61a05869c6388679a78f8b56c98945722f701/act/public/1861/2-canterbury-and-otago-boundary-act-1861.md) | first version |  |

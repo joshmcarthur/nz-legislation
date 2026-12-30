@@ -1,6 +1,6 @@
 # Supreme Court Procedure Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16e28e606df7f674b981fd0675998a29ab53c176/15-supreme-court-procedure-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/15-supreme-court-procedure-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/db2c2c75deafafd9af0003bce687af8f1a9f1feb/15-supreme-court-procedure-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/15-supreme-court-procedure-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/15/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3de7e3c4b860afbb394bf4ec28c49233301c70dc/act/public/1856/15-supreme-court-procedure-act-1856.md) | first version |  |
+| 7 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a417c95c0c2f01c0d13e3f61d901672a6dd92acc/act/public/1856/15-supreme-court-procedure-act-1856.md) | first version |  |

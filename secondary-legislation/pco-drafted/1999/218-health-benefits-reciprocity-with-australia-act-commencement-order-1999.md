@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8b20f0813de917642ac8afb7113be14dc637a97/secondary-legislation/pco-drafted/1999/218-health-benefits-reciprocity-with-australia-act-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c1239bb62a6e1095630837c5ddecff778f0ad1b/secondary-legislation/pco-drafted/1999/218-health-benefits-reciprocity-with-australia-act-commencement-order-1999.md) | first version |  |

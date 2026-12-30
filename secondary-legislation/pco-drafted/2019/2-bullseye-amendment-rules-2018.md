@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5225d35e726b03934633357c5d1f747ee69fda99/secondary-legislation/pco-drafted/2019/2-bullseye-amendment-rules-2018.md) | first version |  |
+| 21 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3e61ee67a3f65368990ddca1c8da5e7242ea0f0/secondary-legislation/pco-drafted/2019/2-bullseye-amendment-rules-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 February 2019: [Bullseye Rules 2009](../../../secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c1facdb4ded1c1db74ad3bb270f60341bfb0073))
+- 11 February 2019: [Bullseye Rules 2009](../../../secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b95ded4038ddc17ec97586f6c8f4d6f0ed94449))

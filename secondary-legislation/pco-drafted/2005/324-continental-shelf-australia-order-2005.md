@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25d575ff6cfa320f142016cf0dc6a3dd24e3c552/secondary-legislation/pco-drafted/2005/324-continental-shelf-australia-order-2005.md) | first version |  |
+| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5efef5fa536f468a5042f9046f7e90e306cf84b/secondary-legislation/pco-drafted/2005/324-continental-shelf-australia-order-2005.md) | first version |  |

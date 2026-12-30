@@ -374,7 +374,7 @@
 | [Local Government (Kaipara District Council—Cancellation of By-elections) Order 2012](../secondary-legislation/pco-drafted/2012/342-local-government-kaipara-district-councilcancellation-of-by-elections-order-2012.md) | SR 2012/342 | 1 | 2012-11-12 | yes |
 | [Local Government (Local Authority Reporting) Regulations 2014](../secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) | LI 2014/76 | 7 | 2026-11-01 | yes |
 | [Local Government (Manawatū–Whanganui Regional Council) Order 2019](../secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md) | LI 2019/221 | 1 | 2019-09-16 | yes |
-| [Local Government (Millennium Events) Amendment Act 1999](../act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) | 1999 No 109 | 1 | 2000-04-01 |  |
+| [Local Government (Millennium Events) Amendment Act 1999](../act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) | 1999 No 109 | 2 | 2000-04-01 |  |
 | [Local Government (Museum of Transport and Technology Board) Exemption Order 2005](../secondary-legislation/pco-drafted/2005/121-local-government-museum-of-transport-and-technology-board-exemption-order-2005.md) | SR 2005/121 | 2 | 2011-05-12 |  |
 | [Local Government (Ōpōtiki District Council) Order 2019](../secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md) | LI 2019/331 | 1 | 2019-12-16 | yes |
 | [Local Government (Otago Museum Trust Board) Exemption Order 2005](../secondary-legislation/pco-drafted/2005/80-local-government-otago-museum-trust-board-exemption-order-2005.md) | SR 2005/80 | 1 | 2005-04-08 | yes |
@@ -482,8 +482,8 @@
 | [National Library Requirement (Phonographic Documents) Notice 2017](../secondary-legislation/pco-drafted/2017/180-national-library-requirement-phonographic-documents-notice-2017.md) | LI 2017/180 | 1 | 2017-07-24 | yes |
 | [New Zealand Daylight Time Order 2007](../secondary-legislation/pco-drafted/2007/185-new-zealand-daylight-time-order-2007.md) | SR 2007/185 | 1 | 2007-07-06 | yes |
 | [New Zealand Film Commission Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/292-new-zealand-film-commission-act-commencement-order-1978.md) | SR 1978/292 | 1 | 2007-09-03 | yes |
-| [New Zealand Sports Drug Agency Act 1994](../act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) | 1994 No 75 | 1 | 2007-07-01 |  |
-| [New Zealand Sports Drug Agency Amendment Act 2000](../act/public/2000/73-new-zealand-sports-drug-agency-amendment-act-2000.md) | 2000 No 73 | 1 | 2007-07-01 |  |
+| [New Zealand Sports Drug Agency Act 1994](../act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) | 1994 No 75 | 2 | 2007-07-01 |  |
+| [New Zealand Sports Drug Agency Amendment Act 2000](../act/public/2000/73-new-zealand-sports-drug-agency-amendment-act-2000.md) | 2000 No 73 | 2 | 2007-07-01 |  |
 | [New Zealand Sports Drug Agency Amendment Act Commencement Order 2001](../secondary-legislation/pco-drafted/2001/27-new-zealand-sports-drug-agency-amendment-act-commencement-order-2001.md) | SR 2001/27 | 1 | 2007-07-01 |  |
 | [North Shore Boroughs (Auckland) Water Conservation Act 1944](../act/local/1944/3-north-shore-boroughs-auckland-water-conservation-act-1944.md) | 1944 No 3 | 3 | 2021-10-28 | yes |
 | [North Shore Drainage District Order 1974](../secondary-legislation/pco-drafted/1974/242-north-shore-drainage-district-order-1974.md) | SR 1974/242 | 2 | 2011-05-12 |  |
@@ -573,7 +573,7 @@
 | [Rates Rebate Amendment Act 2010](../act/public/2010/81-rates-rebate-amendment-act-2010.md) | 2010 No 81 | 1 | 2010-07-06 | yes |
 | [Rates Rebate Amendment Act 2025](../act/public/2025/31-rates-rebate-amendment-act-2025.md) | 2025 No 31 | 1 | 2025-06-27 | yes |
 | [Rates Rebate Order 1982](../secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) | SR 1982/100 | 2 | 2011-05-12 |  |
-| [Rates Rebate Order 1985](../secondary-legislation/pco-drafted/1985/98-rates-rebate-order-1985.md) | SR 1985/98 | 1 | 1989-09-01 |  |
+| [Rates Rebate Order 1985](../secondary-legislation/pco-drafted/1985/98-rates-rebate-order-1985.md) | SR 1985/98 | 2 | 1989-09-01 |  |
 | [Rates Rebate Order 2006](../secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) | SR 2006/60 | 3 | 2009-07-01 |  |
 | [Regulatory Systems (Internal Affairs) Amendment Act 2026](../act/public/2026/26-regulatory-systems-internal-affairs-amendment-act-2026.md) | 2026 No 26 | 2 | 2026-06-05 | yes |
 | [Revocation of Commercial Use of Royal Photographs Rules Order 2024](../secondary-legislation/pco-drafted/2024/188-revocation-of-commercial-use-of-royal-photographs-rules-order-2024.md) | SL 2024/188 | 2 | 2025-04-03 |  |
@@ -628,7 +628,7 @@
 | [Water Services Entities Act 2022](../act/public/2022/77-water-services-entities-act-2022.md) | 2022 No 77 | 7 | 2024-02-17 |  |
 | [Water Services Entities Amendment Act 2023](../act/public/2023/44-water-services-entities-amendment-act-2023.md) | 2023 No 44 | 1 | 2023-08-22 | yes |
 | [Water Services Legislation Act 2023](../act/public/2023/52-water-services-legislation-act-2023.md) | 2023 No 52 | 2 | 2024-02-17 |  |
-| [Weathertight Homes Resolution Services Act 2002](../act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) | 2002 No 47 | 1 | 2007-04-01 |  |
+| [Weathertight Homes Resolution Services Act 2002](../act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) | 2002 No 47 | 2 | 2007-04-01 |  |
 | [Wildlife (Cape Barren Goose) Order 1973](../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md) | SR 1973/210 | 1 | 2007-09-03 | yes |
 | [Wildlife (Peafowl) Notice 1961](../secondary-legislation/pco-drafted/1961/31-wildlife-peafowl-notice-1961.md) | SR 1961/31 | 2 | 2010-07-08 |  |
 | [Wildlife Order (No 2) 1970](../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md) | SR 1970/208 | 1 | 1970-10-29 | yes |

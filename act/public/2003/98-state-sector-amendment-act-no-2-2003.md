@@ -1,6 +1,6 @@
 # State Sector Amendment Act (No 2) 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3c66827046dbf9a00304ca8fef1d6c12f0336c0/98-state-sector-amendment-act-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/98/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11ddb983b8e5488471dc2b189be5dbb4972a3bf9/98-state-sector-amendment-act-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/98/en/latest/) · [All legislation](../../../README.md)
 
 **2003 No 98** · Ended on 7 August 2020. Not on `main` · State Services Commission
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3c66827046dbf9a00304ca8fef1d6c12f0336c0/98-state-sector-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16ef11125814ae9c16b70bef5dfc318d0dd24325) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d049d04e4b325f5d1761d17d1dcb69d654e5cc/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d049d04e4b325f5d1761d17d1dcb69d654e5cc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a6b8d8122301e939f4b114c72b4b0304a8bcedb..f3c66827046dbf9a00304ca8fef1d6c12f0336c0) |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b724dbb5f3e50cbf9bdaf1211245b605019aa6dc/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46e81834170c1ad4028c5a1a9fb4732491ea59e6..f3c66827046dbf9a00304ca8fef1d6c12f0336c0) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/11ddb983b8e5488471dc2b189be5dbb4972a3bf9/98-state-sector-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f11e5d6b24c29d6afc359a42691677498ad9e63f) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26651c92f261ab8b529c5e47bc278cdce7e44dfd/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26651c92f261ab8b529c5e47bc278cdce7e44dfd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f7f7eb64c29d69078ab15d0eb5f91430c0cdecb..11ddb983b8e5488471dc2b189be5dbb4972a3bf9) |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e94e34d4f85d9b5ad046e2c108ae7a8ad9d8fba8/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f67447b32cb620fdc6355b36ddcf8beaf8e171cb..11ddb983b8e5488471dc2b189be5dbb4972a3bf9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/015c9d6308790bc90d52679f349564a176cc0019))
+- 3 September 2007: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29fd34596f0463e518215c23207310d2db9e752c))

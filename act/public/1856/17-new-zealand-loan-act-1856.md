@@ -1,6 +1,6 @@
 # New Zealand Loan Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79ad61863c417397c61df5978deea813a58dc800/17-new-zealand-loan-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/17-new-zealand-loan-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8029c85a026d593687cbbcbbaf7ca67faa1f94e/17-new-zealand-loan-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/17-new-zealand-loan-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/17/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61b423e9af7a6650f62b6dc5afb36941e3cb8318/act/public/1856/17-new-zealand-loan-act-1856.md) | first version |  |
+| 7 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7ff1259f6ca45de579e809b5de3478a82855a0a/act/public/1856/17-new-zealand-loan-act-1856.md) | first version |  |

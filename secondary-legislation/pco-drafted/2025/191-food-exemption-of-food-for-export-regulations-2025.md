@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc636dbf5afc021279d6625974af3686802a8fed/secondary-legislation/pco-drafted/2025/191-food-exemption-of-food-for-export-regulations-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be6d952ad5b675b3d3b26ac74be21ef124af511c/secondary-legislation/pco-drafted/2025/191-food-exemption-of-food-for-export-regulations-2025.md) | first version |  |

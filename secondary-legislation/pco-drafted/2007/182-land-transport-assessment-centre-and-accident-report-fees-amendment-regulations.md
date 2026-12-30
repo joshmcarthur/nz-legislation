@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7613288e2b54e88476b1743455ebdd37f2b7d489/secondary-legislation/pco-drafted/2007/182-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88241ed42895a9a1ec73abf0930e1d1b6b90b1ee/secondary-legislation/pco-drafted/2007/182-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md) | first version |  |

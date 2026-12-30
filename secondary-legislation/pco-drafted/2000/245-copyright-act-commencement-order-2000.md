@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a3e1f84c34d94be03a89b412bb6d9279dbafbb/secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5b1c3817da40a089ecfb2d8f4d4b95cb4325ba5/secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md) | first version |  |

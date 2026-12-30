@@ -1,6 +1,6 @@
 # Appropriation Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3739111ed825ecf2f78f8eb3c154d6559c302bb/61-appropriation-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/61-appropriation-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/828214fc5d7b5dedb102b5a16916c5153126abae/61-appropriation-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/61-appropriation-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/61/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6aea7bf9c98cf5cc44c30af9a428f2b2dfa8d333/act/public/1885/61-appropriation-act-1885.md) | first version |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e5a15755811483978fdafd5773fb8878eded744/act/public/1885/61-appropriation-act-1885.md) | first version |  |

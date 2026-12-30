@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f3d9f5a80c57524e5142402e323a70df1496ae5/act/public/2008/49-tariff-amendment-act-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93289ddcfe2e09a57cf53dcde51c6cccf0a0f51b/act/public/2008/49-tariff-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/156a8510fb8511e26752080f908a6289b404132f))
+- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/677fdcb39528c06a2ad7f942a8b03e512dbd8bd9))

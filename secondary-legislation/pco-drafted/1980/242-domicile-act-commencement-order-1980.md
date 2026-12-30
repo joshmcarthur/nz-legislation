@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/380477bb6190a6f613946d611bd0178d9548be26/secondary-legislation/pco-drafted/1980/242-domicile-act-commencement-order-1980.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0061a99629676129b0ecebaff3d5ae1adb806cd3/secondary-legislation/pco-drafted/1980/242-domicile-act-commencement-order-1980.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2571a7db4e5e8f30b40e2d585dda089bb8c4f9a8/secondary-legislation/pco-drafted/2013/162-criminal-procedure-act-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04786abda74428eed48a4f3e2bda820324549169/secondary-legislation/pco-drafted/2013/162-criminal-procedure-act-commencement-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c92949e5fb7aa49b898bb8caa7265cb4e79d6ca5))
+- 1 July 2013: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47ee31ffa777c7b316c1eca77aa9ef641e4cc3d2))

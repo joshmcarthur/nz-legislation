@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4045d3ff1e1094d467d8ce369945089352a6aa28/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4045d3ff1e1094d467d8ce369945089352a6aa28) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2377af7d089e23c5b70bfe82d368af99de053aff/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f3b5166d74794d562e8d5aa32214c3d428d6dd6e..11b772134a42c760c1a098a9d966a54532654adb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71e81d8d2649d08efad479161dc67bfc962b33c6/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71e81d8d2649d08efad479161dc67bfc962b33c6) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8517de551e57c995ee3ae807ad2b4cf248739dd3/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35ca372ad6bfcb154664ef6df29974ac162345ba..cb433611ec3923708e8e22ffdd4af24c1791dbc6) |

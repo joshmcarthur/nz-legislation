@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6aa807824bdbf7e052d364913eea3edb35a712d/secondary-legislation/pco-drafted/2023/215-road-user-charges-administration-fees-regulations-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fc7fa4ca9b41f80e94ece225ed6b37203765d10/secondary-legislation/pco-drafted/2023/215-road-user-charges-administration-fees-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2023: [Road User Charges (Administration Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/292-road-user-charges-administration-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13f1e81eeabf2da0b6a323d9997fb98553de6574))
+- 1 October 2023: [Road User Charges (Administration Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/292-road-user-charges-administration-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7368a2ea9f0dd9e8fcbf2ad9c90cb318d8d199ca))

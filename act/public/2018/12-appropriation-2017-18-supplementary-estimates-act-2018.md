@@ -1,6 +1,6 @@
 # Appropriation (2017/18 Supplementary Estimates) Act 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73c8170725624dfee495417800885e0959f04211/12-appropriation-2017-18-supplementary-estimates-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/12-appropriation-2017-18-supplementary-estimates-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c2953507b3382c611752aa9c3d4beb5a078295c6/12-appropriation-2017-18-supplementary-estimates-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/12-appropriation-2017-18-supplementary-estimates-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/12/en/latest/) · [All legislation](../../../README.md)
 
 **2018 No 12** · Ended on 21 August 2018. Not on `main` · Treasury
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2018 | [Appropriation (2018/19 Estimates) Act 2018](../../../act/public/2018/23-appropriation-2018-19-estimates-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/73c8170725624dfee495417800885e0959f04211/12-appropriation-2017-18-supplementary-estimates-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52ebb0de13b2469e31088173d3e3a03b2edf4a73) |  |
-| 26 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/111f2390cec4410d8c037465ee778c1fef4f001c/act/public/2018/12-appropriation-2017-18-supplementary-estimates-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ac9ce8ee1e255cfe86c7f5058f07ba4d44ced81..73c8170725624dfee495417800885e0959f04211) |
+| 21 August 2018 | [Appropriation (2018/19 Estimates) Act 2018](../../../act/public/2018/23-appropriation-2018-19-estimates-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2953507b3382c611752aa9c3d4beb5a078295c6/12-appropriation-2017-18-supplementary-estimates-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7543fdcd8e552db6a999620773856ca52cc63638) |  |
+| 26 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e81623539db524f5a89bbf479bce4084c34979a8/act/public/2018/12-appropriation-2017-18-supplementary-estimates-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ecce159f0d7c1d138ee6f500bf695e4db3f42189..c2953507b3382c611752aa9c3d4beb5a078295c6) |

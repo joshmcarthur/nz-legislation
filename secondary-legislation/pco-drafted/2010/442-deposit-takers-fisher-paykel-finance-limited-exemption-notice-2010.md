@@ -1,6 +1,6 @@
 # Deposit Takers (Fisher & Paykel Finance Limited) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33c71d4a8d545cc3926df0b564261a55eb8f7b4e/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/442/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dab0ea53d1c4f7a450f8a7c8af9ad11b0525f596/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/442/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/442** · Ended on 18 March 2016. Not on `main` · Reserve Bank of New Zealand
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2016 | Non-bank Deposit Takers (Fisher & Paykel Finance Limited) Exemption Notice 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/33c71d4a8d545cc3926df0b564261a55eb8f7b4e/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9bcb68c46f712b5d88547fb305e964ee63cd5e80) |  |
-| 23 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40550f96b0cdb4032867370542915e2578cdf0d/secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ff32367fbe9cff219be1facb8ccdc7f24e46046..33c71d4a8d545cc3926df0b564261a55eb8f7b4e) |
+| 18 March 2016 | Non-bank Deposit Takers (Fisher & Paykel Finance Limited) Exemption Notice 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/dab0ea53d1c4f7a450f8a7c8af9ad11b0525f596/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ba7f96d57810e7cd2b193805bda060b1ca651d5) |  |
+| 23 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/682750c04e199f2a97237741bfb6c229d9c3756e/secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ccaef2665f7a93834fa2d29f1ccf668dba30e08..dab0ea53d1c4f7a450f8a7c8af9ad11b0525f596) |

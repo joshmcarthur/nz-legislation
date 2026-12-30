@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9709af21cfe30bc3703c180ecb34ad628a866ca5/secondary-legislation/pco-drafted/2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md) | first version |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f4740bb7ff55e7b1c61d826008c440d4d3b2980/secondary-legislation/pco-drafted/2022/328-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2023: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f9022e21d4fd1a246ded4ccfdaf5da0a3447cf))
+- 1 March 2023: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ec0e3cd01c074fefb006355a540cca9b3dcb092))

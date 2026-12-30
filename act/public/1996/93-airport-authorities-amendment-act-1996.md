@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9e3c49ce814ed7df9663a2e88ae5cc37f0fbfd/act/public/1996/93-airport-authorities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a9e3c49ce814ed7df9663a2e88ae5cc37f0fbfd) |  |
-| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8717da303a4f2c8ee704e7bfb3b9b323e5f226ea/act/public/1996/93-airport-authorities-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83c55940c6bac0e48469dc3f2ae214d651e0a866..abb9538fc5cf60c2795c0ff1ccae95836f23d941) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1858919bd7f077782b6981dab17fbe04e8b5eda6/act/public/1996/93-airport-authorities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1858919bd7f077782b6981dab17fbe04e8b5eda6) |  |
+| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c3794725c117466d30c1a70d2bdb27c82a5f423/act/public/1996/93-airport-authorities-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d820c631ab8ed6debc8174e00194c3b0a85290f4..0dfa85be1beb97c24a787c48d0d725a60b6b53f2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5b8117d58b8b094581e992ef79b115467737b2e))
+- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1a752bf30eb78a0a6fb9e6e7a40f32426d7ed0))

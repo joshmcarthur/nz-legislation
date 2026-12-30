@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51eb4d0992ee81bc2f952f48079c73a592fa20c0/secondary-legislation/pco-drafted/2009/331-diplomatic-privileges-oecd-amendment-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/394743759b8a8b47aa0f18d0cea85fa6ad16b34c/secondary-legislation/pco-drafted/2009/331-diplomatic-privileges-oecd-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2009: [Diplomatic Privileges (OECD) Order 2000](../../../secondary-legislation/pco-drafted/2000/197-diplomatic-privileges-oecd-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7464ed03d870ce419b9c29cd3fb26e670d93b073))
+- 26 November 2009: [Diplomatic Privileges (OECD) Order 2000](../../../secondary-legislation/pco-drafted/2000/197-diplomatic-privileges-oecd-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6437962b02fd2abb26211420f7fd19bb672a47c2))

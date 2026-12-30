@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22799369d682283144d576cc56fa3f3b89d03525/secondary-legislation/pco-drafted/2011/313-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74babab5794c75172c665e5ca1c09f8818a4afaf/secondary-legislation/pco-drafted/2011/313-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff242c5f9cda0748debe61892f6073997a4ea3d7/secondary-legislation/pco-drafted/1993/119-energy-companies-eastland-energy-limited-vesting-order-1993.md) | first version |  |
+| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1ae2b5447b1a88d352c0d1aba9714d7ae730cc1/secondary-legislation/pco-drafted/1993/119-energy-companies-eastland-energy-limited-vesting-order-1993.md) | first version |  |

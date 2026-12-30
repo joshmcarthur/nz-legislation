@@ -453,7 +453,7 @@
 | [Periodic Detention Order 1966](../secondary-legislation/pco-drafted/1966/182-periodic-detention-order-1966.md) | SR 1966/182 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1967](../secondary-legislation/pco-drafted/1967/31-periodic-detention-order-1967.md) | SR 1967/31 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1968](../secondary-legislation/pco-drafted/1968/112-periodic-detention-order-1968.md) | SR 1968/112 | 2 | 2008-11-06 |  |
-| [Periodic Detention Order 1970](../secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) | SR 1970/122 | 1 | 1985-10-01 |  |
+| [Periodic Detention Order 1970](../secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) | SR 1970/122 | 2 | 1985-10-01 |  |
 | [Periodic Detention Order 1971](../secondary-legislation/pco-drafted/1971/253-periodic-detention-order-1971.md) | SR 1971/253 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1972](../secondary-legislation/pco-drafted/1972/41-periodic-detention-order-1972.md) | SR 1972/41 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1973](../secondary-legislation/pco-drafted/1973/60-periodic-detention-order-1973.md) | SR 1973/60 | 2 | 2008-11-06 |  |
@@ -519,7 +519,7 @@
 | [Petone Corporation Waterworks Act 1905](../act/local/1905/13-petone-corporation-waterworks-act-1905.md) | 1905 No 13 | 1 | 1905-09-23 |  |
 | [Petone Water-Supply Conservation Act 1907](../act/local/1907/9-petone-water-supply-conservation-act-1907.md) | 1907 No 9 | 2 | 2007-09-03 | yes |
 | [Petrol Dispensing Regulations Revocation Order 1996](../secondary-legislation/pco-drafted/1996/136-petrol-dispensing-regulations-revocation-order-1996.md) | SR 1996/136 | 1 | 2008-11-06 |  |
-| [Petroleum (Ministerial Consent) Order 1988](../secondary-legislation/pco-drafted/1988/63-petroleum-ministerial-consent-order-1988.md) | SR 1988/63 | 1 | 1991-10-01 |  |
+| [Petroleum (Ministerial Consent) Order 1988](../secondary-legislation/pco-drafted/1988/63-petroleum-ministerial-consent-order-1988.md) | SR 1988/63 | 2 | 1991-10-01 |  |
 | [Petroleum Act 1937](../act/public/1937/27-petroleum-act-1937.md) | 1937 No 27 | 1 | 1937-12-11 |  |
 | [Petroleum Amendment Act (No. 2) 1980](../act/public/1980/72-petroleum-amendment-act-no-2-1980.md) | 1980 No 72 | 1 | 1980-12-22 |  |
 | [Petroleum Amendment Act 1953](../act/public/1953/21-petroleum-amendment-act-1953.md) | 1953 No 21 | 1 | 1953-09-17 |  |
@@ -1793,4 +1793,4 @@
 | [Purchas and Ninnis Flax Patent Act 1860](../act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) | 1860 No 2 | 1 | 1860-09-28 |  |
 | [Putaruru Borough Empowering Act 1958](../act/local/1958/5-putaruru-borough-empowering-act-1958.md) | 1958 No 5 | 1 | 1958-08-25 |  |
 | [Pyne, Gould, Guinness (Limited) Trust Act 1934](../act/private/1934/3-pyne-gould-guinness-limited-trust-act-1934.md) | 1934 No 3 | 1 | 1934-10-23 |  |
-| [Pyramid Selling Exemption Notice 1978](../secondary-legislation/pco-drafted/1978/146-pyramid-selling-exemption-notice-1978.md) | SR 1978/146 | 1 | 1986-05-01 |  |
+| [Pyramid Selling Exemption Notice 1978](../secondary-legislation/pco-drafted/1978/146-pyramid-selling-exemption-notice-1978.md) | SR 1978/146 | 2 | 1986-05-01 |  |

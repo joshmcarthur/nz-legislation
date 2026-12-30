@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e983cf30b4e37e834b5c97caa473cf3b85dc54d/secondary-legislation/pco-drafted/1999/162-marine-reserve-pohatu-order-1999.md) | first version |  |
+| 4 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96f2905d6f5d264f5f8e733e98d82e8eec07f476/secondary-legislation/pco-drafted/1999/162-marine-reserve-pohatu-order-1999.md) | first version |  |

@@ -1,6 +1,6 @@
 # Emergency Regulations Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5fed8926bf505a2f4055101a9f6c7be006e61a7a/75-emergency-regulations-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/75-emergency-regulations-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d90b383fbbb97b767c8a45ecde24c1728d213a18/75-emergency-regulations-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/75-emergency-regulations-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/75/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01930777c31cbf937f6ffdd9433618aff42d1d27/act/public/1950/75-emergency-regulations-amendment-act-1950.md) | first version |  |
+| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bee92853b23b8370a5473a5b0481dab588e20495/act/public/1950/75-emergency-regulations-amendment-act-1950.md) | first version |  |

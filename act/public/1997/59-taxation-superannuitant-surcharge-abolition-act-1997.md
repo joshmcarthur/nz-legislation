@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa2d2d61c46d0b7b9086b526d7450e4821f26518/act/public/1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa2d2d61c46d0b7b9086b526d7450e4821f26518) |  |
-| 20 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4a27c20b38829ca313a1b2a116eef5a3de7da7f/act/public/1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92c0d6a2b501e16c56bf5a9a0d8ef00ef2e17c12..1ab3e59c6a175ee02f8070ca4f0d8b68db9bf555) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaeaaf583170acc3b2a6639a1f1c011b70d399fe/act/public/1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aaeaaf583170acc3b2a6639a1f1c011b70d399fe) |  |
+| 20 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e71adbf43414c27e68a2d05eb93a8aa6e8e88ca/act/public/1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5beab7f8b46f0faecb63916f2ac6b443c16fba8b..814a8765b2e9745d3f102c4df9faef1a78964f35) |
 
 ## What this law changed (3)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63e82bf55eb4e85b01d74ef7c6f2b82e856d6cce))
-- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716bc25162ee433d4d840059829036c4c1c302b7))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2649105f3e57fb0e8e24c637c54fe46ddfe742b4))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c858685a1ed27c303d23c06ad5a3f934a4256655))
+- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8039d3de2ce35c72062326de3e60bb6ffabd7557))

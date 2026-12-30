@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77a915169e7a0e87b64d49624369a518c24d7eda/act/public/2003/83-local-government-rating-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/77a915169e7a0e87b64d49624369a518c24d7eda) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8739680b3be83e19b5f5ef59f4871a3c5b827bea/act/public/2003/83-local-government-rating-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c57e26de874aa371e44034a6d9ef9552ceb4ea34..165c5e48c437110fce130b9f2b71a0d68840c00c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9fbc82c539f7201b6260716b8a77ea1b08cfc02/act/public/2003/83-local-government-rating-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9fbc82c539f7201b6260716b8a77ea1b08cfc02) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2112a96aa388ef18a33edb6b071d60d5f777b67b/act/public/2003/83-local-government-rating-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f31a4ab6a0cb2cda523c929bbc108e0d9aa8b96..3ff9c847c78f2c3645dd1fa07c97698b1dd0334b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af646df7b85b92fc8b8a9f7d3faa1b73612dad3))
+- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13697cf60b7ce07205a03bf3f422cfa41d2453c7))

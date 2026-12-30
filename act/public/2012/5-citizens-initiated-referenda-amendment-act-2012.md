@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9925457f7e75fa060bfa64e80c45058e1ad1655e/act/public/2012/5-citizens-initiated-referenda-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f625a3fbc4b2ec0431cbf6894e8f2e46a2e6408/act/public/2012/5-citizens-initiated-referenda-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6f54435b40a81e01535568eb5a15b2e3bf90896))
+- 25 February 2012: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc91926a605ebdab4da6c4c88c000d52b3f0740d))

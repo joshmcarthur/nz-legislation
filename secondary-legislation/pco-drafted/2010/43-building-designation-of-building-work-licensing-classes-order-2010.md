@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/614c07b3a73c83d1a726493b906b091788919d7a/secondary-legislation/pco-drafted/2010/43-building-designation-of-building-work-licensing-classes-order-2010.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/376d546d0efd2895d28abb324d0a797642eae769/secondary-legislation/pco-drafted/2010/43-building-designation-of-building-work-licensing-classes-order-2010.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f2704b9fdf3115b37d8f0e9f43e431a6eccd56a/secondary-legislation/pco-drafted/1997/322-summary-proceedings-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28d1a09c2d7c54ce1a4c8fe09464c42ce2436cda/secondary-legislation/pco-drafted/1997/322-summary-proceedings-amendment-regulations-1997.md) | first version |  |

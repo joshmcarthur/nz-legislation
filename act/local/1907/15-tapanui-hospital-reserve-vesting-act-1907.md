@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f08f5f83c65f0b1d3886230f959b478e1d12c746/act/local/1907/15-tapanui-hospital-reserve-vesting-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f08f5f83c65f0b1d3886230f959b478e1d12c746) |  |
-| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/def7114b2cc011c5a4fab6e3c37477fd890d6b9e/act/local/1907/15-tapanui-hospital-reserve-vesting-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/763cff67913ae6dc15bc21b16fef8c071254bdd4..10f58f2b2bad5639da229848a3f26465c3c7f4e3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9af24a1d6b3c0c801c7fdad49581fd83053e0b93/act/local/1907/15-tapanui-hospital-reserve-vesting-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9af24a1d6b3c0c801c7fdad49581fd83053e0b93) |  |
+| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a78c48fc956c856faef880b7245e271daa7e37a3/act/local/1907/15-tapanui-hospital-reserve-vesting-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/72a1e35c719a34b88b7de24cbeca79961b018da4..4b883a6c20a54550c2cd418af1f34762ec2bc280) |

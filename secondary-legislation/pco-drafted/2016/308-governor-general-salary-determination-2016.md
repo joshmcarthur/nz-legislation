@@ -1,6 +1,6 @@
 # Governor-General (Salary) Determination 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/265bcc13dddcf7415346c8df4d8f4fa97ce855c5/308-governor-general-salary-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/308/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11c19847ad339305301746e2fffa9894661cae14/308-governor-general-salary-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/308/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/308** · Ended on 14 December 2017. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/265bcc13dddcf7415346c8df4d8f4fa97ce855c5/308-governor-general-salary-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48d2425b98b6e29097eb67d2bd3cc513f97d0b61) |  |
-| 1 November 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bef3b1704621f6de904d1967ef2e406ba7c9495/308-governor-general-salary-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dbe66d93d625d46a7630859ecd93260482f04d89) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2bef3b1704621f6de904d1967ef2e406ba7c9495..265bcc13dddcf7415346c8df4d8f4fa97ce855c5) |
-| 13 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b88043b0f936f98618e3f47787634f5ec587ef4b/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e8838e91a6e42602b647260e4d8bfd30071dc3e..265bcc13dddcf7415346c8df4d8f4fa97ce855c5) |
+| 14 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11c19847ad339305301746e2fffa9894661cae14/308-governor-general-salary-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03d5a770ce36b3f8784054edd930c7e8f39ea42f) |  |
+| 1 November 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a1141376aec6bfc4351a61ea9a65c6088454c02/308-governor-general-salary-determination-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c6d98925effa91bb1b5abe8d4607e9fa407be16) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a1141376aec6bfc4351a61ea9a65c6088454c02..11c19847ad339305301746e2fffa9894661cae14) |
+| 13 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d78e266b94fcaf8813648b6fb39647faced193a/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6434eef3887a28a7a172516bff268f9ba332037e..11c19847ad339305301746e2fffa9894661cae14) |

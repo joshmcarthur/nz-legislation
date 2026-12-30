@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e12bc669a4c6111bc01a7b6b6efb96fd6bc3b16/act/public/2004/44-family-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e12bc669a4c6111bc01a7b6b6efb96fd6bc3b16) |  |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/639b34b0ec92544bc40dc75d09ed1879ba89ebe2/act/public/2004/44-family-courts-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07ebad89eb4fe73b5141c22362e659a0fefed4d8..1eeea4fae6d294a3194ae4f1447173f464258045) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2127b6ea14f851a87833c3127e5180cce52aa25/act/public/2004/44-family-courts-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e2127b6ea14f851a87833c3127e5180cce52aa25) |  |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea904d1049a16fca6110ea0012dad0f50303b9e/act/public/2004/44-family-courts-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b165291977e5fc737b4d3cd621d12b76c572e894..2aec7cf07d291b1a9cf67b8706af1de94c30dd12) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/400f819cec51bf44f93497ebc0a5013b16f2b869))
+- 3 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6bcf7f5924efc4d42a933948330fafa0715808c))

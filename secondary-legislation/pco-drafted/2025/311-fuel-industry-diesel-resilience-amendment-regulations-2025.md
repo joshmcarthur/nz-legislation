@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/385821d352844873f6fe475483cf69efce228f1d/secondary-legislation/pco-drafted/2025/311-fuel-industry-diesel-resilience-amendment-regulations-2025.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c6ae8a234c8b8379e9cdb8da824610ce2746352/secondary-legislation/pco-drafted/2025/311-fuel-industry-diesel-resilience-amendment-regulations-2025.md) | first version |  |

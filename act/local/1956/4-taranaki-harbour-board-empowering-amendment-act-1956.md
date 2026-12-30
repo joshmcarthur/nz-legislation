@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/755fb468527f30215f866779d5cd9d56997fe946/act/local/1956/4-taranaki-harbour-board-empowering-amendment-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/755fb468527f30215f866779d5cd9d56997fe946) |  |
-| 19 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d5c6c7ff75efd46e9c334106cca1d9b84fc5e72/act/local/1956/4-taranaki-harbour-board-empowering-amendment-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01aefbb4c73639af4591038b815df0baa8b5f79e..22cc76e2bfa6fbd81a6fa2a46efa0a870665a8b1) |
+| 3 September 2007 | [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f306f21e6493679635a97e89f3995f12e9af3c9/act/local/1956/4-taranaki-harbour-board-empowering-amendment-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f306f21e6493679635a97e89f3995f12e9af3c9) |  |
+| 19 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc5c85fbb7611aaf6b32ea4e099666f8245b8ef3/act/local/1956/4-taranaki-harbour-board-empowering-amendment-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ae0d38397645c26027c2d4b625c33d7b90858fa..cab199cefd19e49cc0ecaf3bee4bae59c5a92c5b) |
 
 ## What this law changed (1)
 
-- 1 September 1965: [Taranaki Harbours Board Empowering Act 1955](../../../act/local/1955/7-taranaki-harbour-board-empowering-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d526ffa0cd8f141fd404494326ac7c87aad0b87))
+- 1 September 1965: [Taranaki Harbours Board Empowering Act 1955](../../../act/local/1955/7-taranaki-harbour-board-empowering-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ad9dc25237eb4b4eeee86393c0550107ae76d3e))

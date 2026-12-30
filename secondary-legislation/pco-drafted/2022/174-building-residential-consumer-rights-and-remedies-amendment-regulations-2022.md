@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfe62cdfd24aa56eaf4c71ed3fd5d9bd5f590de2/secondary-legislation/pco-drafted/2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md) | first version |  |
+| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a65a50f15d6ca7c2cdce11ed0befeab46651e0a/secondary-legislation/pco-drafted/2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 September 2022: [Building (Residential Consumer Rights and Remedies) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a58fa5ee016c47868504ba6ffb781aff18da697))
+- 7 September 2022: [Building (Residential Consumer Rights and Remedies) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44e1b9364f35a3557a1c1bec3ef6f6a37c9b4b5f))

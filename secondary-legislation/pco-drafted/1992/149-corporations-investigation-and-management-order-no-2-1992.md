@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/419106acb685452bab1232be526dbc6a9a611d89/secondary-legislation/pco-drafted/1992/149-corporations-investigation-and-management-order-no-2-1992.md) | first version |  |
+| 12 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ace0bd1570c4b4b7da43ee8c19370aa418d20cb1/secondary-legislation/pco-drafted/1992/149-corporations-investigation-and-management-order-no-2-1992.md) | first version |  |

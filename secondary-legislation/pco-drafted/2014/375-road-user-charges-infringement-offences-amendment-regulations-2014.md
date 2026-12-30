@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e7459acd30c8d68c633233aac5b3621e16bd85/secondary-legislation/pco-drafted/2014/375-road-user-charges-infringement-offences-amendment-regulations-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0aefc4a4b0fb1161776fc985987ef90a7c9c247f/secondary-legislation/pco-drafted/2014/375-road-user-charges-infringement-offences-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 January 2015: [Road User Charges (Infringement Offences) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/141-road-user-charges-infringement-offences-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d261fb7884dab915c3e1d8c62d378a4d3b428b7e))
+- 19 January 2015: [Road User Charges (Infringement Offences) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/141-road-user-charges-infringement-offences-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0df7e8f49f4fef4fa2445404aee810ca8cd3acfc))

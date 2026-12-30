@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79f1abaf74052a62f52a68f1fcf147b2a5b5a434/secondary-legislation/pco-drafted/2008/193-law-practitioners-fees-regulations-revocation-order-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdd6d3e044e7f01136eb331df9b855f488e745d3/secondary-legislation/pco-drafted/2008/193-law-practitioners-fees-regulations-revocation-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 July 2008: [Law Practitioners Fees Regulations 1978](../../../secondary-legislation/pco-drafted/1978/313-law-practitioners-fees-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d70b99ddb81d9cc2b4c557a593ad5d25f45f202))
+- 31 July 2008: [Law Practitioners Fees Regulations 1978](../../../secondary-legislation/pco-drafted/1978/313-law-practitioners-fees-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b7742e0d37de4cfef85d906158860b9116e351f))

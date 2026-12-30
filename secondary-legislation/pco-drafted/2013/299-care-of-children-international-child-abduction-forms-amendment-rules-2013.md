@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/575b719368c8f3f60ca1b257960d416dcefe752b/secondary-legislation/pco-drafted/2013/299-care-of-children-international-child-abduction-forms-amendment-rules-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d1324f392f65dc8da93a5e9c70a1d4a9c86895/secondary-legislation/pco-drafted/2013/299-care-of-children-international-child-abduction-forms-amendment-rules-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 August 2013: [Care of Children (International Child Abduction) (Forms) Rules 2005](../../../secondary-legislation/pco-drafted/2005/98-care-of-children-international-child-abduction-forms-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49abb47e595d0ae40ac05c6b3fb4ee410661f415))
+- 19 August 2013: [Care of Children (International Child Abduction) (Forms) Rules 2005](../../../secondary-legislation/pco-drafted/2005/98-care-of-children-international-child-abduction-forms-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9295e4150cc4125036b98c5ea9d7bca3e8087db2))

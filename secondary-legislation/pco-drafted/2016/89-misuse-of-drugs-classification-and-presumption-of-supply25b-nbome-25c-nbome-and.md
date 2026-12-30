@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33698cd0f2b0652faaef19913a421788f472a467/secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33698cd0f2b0652faaef19913a421788f472a467) |  |
-| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/890867e4f6de210add593a5bdcfcc26892967178/secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12947078161616f5d8f47bfb1a63ccf3ffb82c03..c4e7c69996c329f298ab1ba9b9b797fc4d7ff9a6) |
+| 22 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2edb3c3d0da8786b71fc3651777dbde41245f19e/secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2edb3c3d0da8786b71fc3651777dbde41245f19e) |  |
+| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a1714322178e7370d060e3de4ee6559e61d10e2/secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8033554467aa2c44f9e1e309ebd315fce0af6c3c..948d66c89356b0daafcfca02c39e99a59b37ae61) |
 
 ## What this law changed (1)
 
-- 22 December 2016: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d36f443be37952bd9dae6b477973d2046ae9e020))
+- 22 December 2016: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70c4370caa4b636eaa6dc3ac01ef8088b87f170a))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97a1dc9d6ddcd8766ce3664144a8a14e571dd8ad/act/public/2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97a1dc9d6ddcd8766ce3664144a8a14e571dd8ad) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/408dc2707476d03598f8f4eb1fdbe3fde79b8b2f/act/public/2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c6581fda04d2d71a93c4ae366129420eed4faf9..ef0d0ad7e4310d063da017354f3606033e10196e) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ac8f570786fcf468564dc76e5eb06442e17b57/act/public/2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86ac8f570786fcf468564dc76e5eb06442e17b57) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7c2efcd7b857df73d363cfa6c1e95ff3c5b73e9/act/public/2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12cfc75321de93823ea7b2bd089a38383e72c966..e8c788e34a06d0eec682d62337def1ce2470c582) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a475a41d9997c0232abfed253235faaa3efc78))
+- 18 May 2009: [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40fe01e10b38f0ac08ba927186870e10c206b09d))

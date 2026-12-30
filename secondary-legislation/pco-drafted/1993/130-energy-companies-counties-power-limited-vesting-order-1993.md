@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da94e231ebe83efa759acf286c75887870503866/secondary-legislation/pco-drafted/1993/130-energy-companies-counties-power-limited-vesting-order-1993.md) | first version |  |
+| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e095accf75f2a37a1ad3b3d88778c405113867e0/secondary-legislation/pco-drafted/1993/130-energy-companies-counties-power-limited-vesting-order-1993.md) | first version |  |

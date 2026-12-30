@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/740e568660fca8ff9c53799fa2556957112950fd/secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa8f8b658c72c8e417ebb96be8b5415cf2a3381/secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e40e787fe4720a0c90e5ec29b00b896e353c1d8))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6eefeaa50016c4142c0d6d02cc842e41eb3754cf))

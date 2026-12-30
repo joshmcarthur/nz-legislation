@@ -1,6 +1,6 @@
 # Securities Amendment Regulations (No 2) 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8c15e7b99dc9eb4459579d14317307a0b9ea50f/339-securities-amendment-regulations-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/339/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c4f77ed0eac57003ad3600e938184a0aead62e9/339-securities-amendment-regulations-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/339/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/339** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8c15e7b99dc9eb4459579d14317307a0b9ea50f/339-securities-amendment-regulations-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a5f457f13e29b36c6636c118480d84dda4eb3f7) |  |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05ff272aa2580c98c288771f17dbb5dfe0320231/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52ccbd3e49474683853e197785d1b9c2e58e3858..d8c15e7b99dc9eb4459579d14317307a0b9ea50f) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c4f77ed0eac57003ad3600e938184a0aead62e9/339-securities-amendment-regulations-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/559f921802ec4e4a2653200c7359123fce0a67b8) |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c817a9b94346045e7961122b91ee5c022078422/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb0303e35dbf5a6af4165f8fb2534ce478cd9f1f..0c4f77ed0eac57003ad3600e938184a0aead62e9) |
 
 ## What this law changed (1)
 
-- 30 November 2014: [Securities Regulations 2009](../../../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3cffc2b745626712a848a71b8b036d390495154))
+- 30 November 2014: [Securities Regulations 2009](../../../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ceb385abe1967581568b6ddecc5dfb36da5259e))

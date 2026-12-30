@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47ddf4245f2ab4990e3675fef21f0b9b85fdffa0/secondary-legislation/pco-drafted/2021/49-tax-administration-direct-credit-of-totalisator-duty-lottery-duty-casino-duty.md) | first version |  |
+| 22 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e871c755738fbe282d30da48648a4228a166fb/secondary-legislation/pco-drafted/2021/49-tax-administration-direct-credit-of-totalisator-duty-lottery-duty-casino-duty.md) | first version |  |

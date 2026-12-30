@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0845e313f3bd4c7ffbf755cbd33257271d398c8/secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0845e313f3bd4c7ffbf755cbd33257271d398c8) |  |
-| 11 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d2d7bc0f23ba14d7777b05e71b99947a0356c8d/secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ff13e69a872d7629a320d92a2e8baed4b08bd0a..30f1b8f798cb3ed1a05ba74b539478944d4dee36) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c8e0d47a1e8b7016888f4f43747955cec892a85/secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c8e0d47a1e8b7016888f4f43747955cec892a85) |  |
+| 11 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cf71eda421ff02b546326674443956c6d42f2c8/secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2935ef43bf5743ef0e35a153958f74d035b90356..7362fc9c803b0a252e45ac59a8ec02eaf99744bb) |
 
 ## What this law changed (1)
 
-- 16 April 2009: [Abel Tasman National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d884941ea39a3d1d61ac18fdf1c9b2cf6569970a))
+- 16 April 2009: [Abel Tasman National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1a6fb25e49dbda5ef72c4f13a2d8c5ec239b7e7))

@@ -1,6 +1,6 @@
 # Oamaru Hospital Reserves Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5cf48d4d305255cd54a03ab9a1aa6a078de38712/57-oamaru-hospital-reserves-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/57-oamaru-hospital-reserves-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0208f3c1a0c76c4fb71202ef98277c3455ef3378/57-oamaru-hospital-reserves-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/57-oamaru-hospital-reserves-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/57/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33f6403988146accdd90706d606de591cf2f1cc4/act/public/1874/57-oamaru-hospital-reserves-act-1874.md) | first version |  |
+| 22 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7676fba2be437e10e42a7e323d3ae4b290966d5/act/public/1874/57-oamaru-hospital-reserves-act-1874.md) | first version |  |

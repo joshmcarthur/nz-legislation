@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc59fb891e2358c0b65c2d401d7d8ba0cb88086b/secondary-legislation/pco-drafted/2010/470-double-tax-agreements-samoa-order-2010.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c1f7d85b86b6c7a2f20bcf1a450add373a823c0/secondary-legislation/pco-drafted/2010/470-double-tax-agreements-samoa-order-2010.md) | first version |  |

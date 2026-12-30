@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d7242a222a9355067ec5f9835f533263fccfb72/act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d7242a222a9355067ec5f9835f533263fccfb72) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd401b15d46c03f1b4ec2794992b9237be5b512d/act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7215b04459c3384dc735169e350cef5cdd6aa68..dd28986bb2f4c090f5a48f443d501254fd130138) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b7dc57bf22650b9c4bab5e7794faaa884738fba/act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b7dc57bf22650b9c4bab5e7794faaa884738fba) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e0ff64af2ab29b1a5dd4f840a6d708e276439a0/act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4326e9f80734c15beb292505f98b98feab0c09a3..6f272ddd26c98798fbd93faaadc3369fe3809e4a) |
 
 ## What this law changed (1)
 
-- 1 February 2002: [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/586230550fe329197dc567bc74686fefabc33836))
+- 1 February 2002: [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e59f2bb389a5c293b6469114c9251b1a78400042))

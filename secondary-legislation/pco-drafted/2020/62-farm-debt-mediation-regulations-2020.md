@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7e272901d506d7beb1a85f08e2a8dba81727199/secondary-legislation/pco-drafted/2020/62-farm-debt-mediation-regulations-2020.md) | first version |  |
+| 14 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4f3eb5bcbe7542b30b8315b0a64f239cb79181b/secondary-legislation/pco-drafted/2020/62-farm-debt-mediation-regulations-2020.md) | first version |  |

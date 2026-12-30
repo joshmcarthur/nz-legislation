@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e57ab1a357a90effcfaa268c3778e8a1ed54b616/secondary-legislation/pco-drafted/2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md) | first version |  |
+| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d4585b395b2946977a9d6fb8afed58137356c5d/secondary-legislation/pco-drafted/2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 March 2024: [Gas Governance (Critical Contingency Management) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d527555f1dee85c76dd8373c9d40a7f50f2d2c2))
+- 8 March 2024: [Gas Governance (Critical Contingency Management) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbde9195522575c92389884c1318213e25f164a8))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d28789630cc0f4e7e0737822545bd3eb633b00aa/secondary-legislation/pco-drafted/2023/254-severe-weather-emergency-recovery-waste-management-order-2023.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d8c5d8ae2f8a202570839f04df2d566c226adf0/secondary-legislation/pco-drafted/2023/254-severe-weather-emergency-recovery-waste-management-order-2023.md) | first version |  |

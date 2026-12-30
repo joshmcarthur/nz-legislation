@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef64f8a33d10e304222a669a4e4d139bc20641ea/secondary-legislation/pco-drafted/2004/178-mutual-assistance-in-tax-recovery-netherlands-order-2004.md) | first version |  |
+| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a04dd3fede5dc8cc4659ce31bfcac6d2bda6a1d5/secondary-legislation/pco-drafted/2004/178-mutual-assistance-in-tax-recovery-netherlands-order-2004.md) | first version |  |

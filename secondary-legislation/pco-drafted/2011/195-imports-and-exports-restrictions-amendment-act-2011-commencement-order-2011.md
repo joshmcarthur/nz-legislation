@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fc572b538e839d13cc2f8d02115cdbffa06c357/secondary-legislation/pco-drafted/2011/195-imports-and-exports-restrictions-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9846935a543f623c58bb2b8de59181563acb2e04/secondary-legislation/pco-drafted/2011/195-imports-and-exports-restrictions-amendment-act-2011-commencement-order-2011.md) | first version |  |

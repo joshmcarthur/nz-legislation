@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [New Zealand Superannuation and Retirement Income Amendment Act 2005](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/69aa74e53530ed1c8dd2bbbcd83d54bffb8a6013/act/public/2005/17-new-zealand-superannuation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69aa74e53530ed1c8dd2bbbcd83d54bffb8a6013) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a390c6adc9a0bee963cdd7267077c76da3f727a7/act/public/2005/17-new-zealand-superannuation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/acfe9590cd70319aa6c2173c5b8eab36a6981313..5402ea4567df165c6e0f3b841c3fba5ba6217cd9) |
+| 3 September 2007 | [New Zealand Superannuation and Retirement Income Amendment Act 2005](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/da68d5345aa241b5c708c875dd4833f863ba92a3/act/public/2005/17-new-zealand-superannuation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da68d5345aa241b5c708c875dd4833f863ba92a3) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f6800008e4d3e81df1f6dc95ae3230cab6a907a/act/public/2005/17-new-zealand-superannuation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5716669a6fb951c0f76cc657254d37c7fc40ef06..1887991476f03e4a7cbd27af72b45ab496f88563) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e40e787fe4720a0c90e5ec29b00b896e353c1d8))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6eefeaa50016c4142c0d6d02cc842e41eb3754cf))

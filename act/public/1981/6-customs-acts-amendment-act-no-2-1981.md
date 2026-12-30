@@ -1,6 +1,6 @@
 # Customs Acts Amendment Act (No 2) 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3cd8fb71d6b5772095e7f7f221558d9f770db56/6-customs-acts-amendment-act-no-2-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/6-customs-acts-amendment-act-no-2-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ac5005085d10e9453bad7a64cc4d66df54cd7101/6-customs-acts-amendment-act-no-2-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/6-customs-acts-amendment-act-no-2-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/6/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a187e149894fd09a49d352ecddbf9162023d50aa/act/public/1981/6-customs-acts-amendment-act-no-2-1981.md) | first version |  |
+| 10 July 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e7519e4d48348a741d4759b9a0de1dab5bbbc24/act/public/1981/6-customs-acts-amendment-act-no-2-1981.md) | first version |  |

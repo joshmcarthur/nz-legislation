@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07815ab43060594f0aa3d4b7537a26e2a0e37adf/secondary-legislation/pco-drafted/2016/109-kiwisaver-amendment-regulations-2016.md) | first version |  |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e4ea55ac67133b1fade829ee27c052838a53497/secondary-legislation/pco-drafted/2016/109-kiwisaver-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2016: [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/339273d549da7c21fe6749a74b624b28a910ad34))
+- 1 July 2016: [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/becf74599da25625ff3994bdb19a5e257ad48576))

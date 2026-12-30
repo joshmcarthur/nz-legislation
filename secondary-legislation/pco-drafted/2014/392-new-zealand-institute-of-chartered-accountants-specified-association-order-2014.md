@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef69b483b1c449787ac692652e25388c815f9e00/secondary-legislation/pco-drafted/2014/392-new-zealand-institute-of-chartered-accountants-specified-association-order-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ddb88dd25933ea1b9dee80c7e4d5deb3407c21e/secondary-legislation/pco-drafted/2014/392-new-zealand-institute-of-chartered-accountants-specified-association-order-2014.md) | first version |  |

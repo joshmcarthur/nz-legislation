@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Antarctic Marine Living Resources Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/37-antarctic-marine-living-resources-amendment-act-commencement-order-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ec9138e2ae8e954c7bd1fd095c99a046f73cfcc/act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4ec9138e2ae8e954c7bd1fd095c99a046f73cfcc) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72facf63624aa7a0e0b3db08a188a491f9ad68a9/act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/514e3036cae3d983e6f5acfb234696a0fc396bcd..6511e7e8e17b97d80aaf877bedc69f3931c72afa) |
+| 3 September 2007 | [Antarctic Marine Living Resources Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/37-antarctic-marine-living-resources-amendment-act-commencement-order-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/15890556a9d59281b48b8d82e19972c7bb3eb1c2/act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15890556a9d59281b48b8d82e19972c7bb3eb1c2) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66052a301457a3a9653a275c52b2a0fab8bb769e/act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d8f43871f410f7047e25bf395514d8d446761b4..2713d8ec543af215de78c34bea4b77d67533c11a) |
 
 ## What this law changed (1)
 
-- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6a6df229fc7c9e3b4f3fe5e85919cc9f8349905))
+- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9529be90546e34adc8f624976807cdfacb4bd03))

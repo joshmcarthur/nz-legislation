@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/161a0faf96d8470bbcffda260cf27b024da2b30c/secondary-legislation/pco-drafted/1997/126-water-conservation-mataura-river-order-1997.md) | first version |  |
+| 11 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92030f675b8316dfbf7c1be737a9a13ea66b381b/secondary-legislation/pco-drafted/1997/126-water-conservation-mataura-river-order-1997.md) | first version |  |

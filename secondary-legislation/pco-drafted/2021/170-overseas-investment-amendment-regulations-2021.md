@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66a8ab6acd56cca477f59265c8a5c4f28e2c7b7b/secondary-legislation/pco-drafted/2021/170-overseas-investment-amendment-regulations-2021.md) | first version |  |
+| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c0449cbc22b7b2ebc1b6b3500d8f826cf1270d0/secondary-legislation/pco-drafted/2021/170-overseas-investment-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 July 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7074d20daf5f1955f8268f6042b08c459ddac9c9))
-- 29 July 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e0c5a1256cbf8db044bf250c82d103f879f1a94))
-- 24 November 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a4dc9664691a2774b4260fbaf1c449b7d45d4d3))
+- 5 July 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40b94e5bb8dbcb0e70dbd5d9758ca4e5218c6af8))
+- 29 July 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad03bd61aa742d7c7dc007ca8cf5cf0992312eb3))
+- 24 November 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a47181219b0371543b99be9ec76ee7753034783))

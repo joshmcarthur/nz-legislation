@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08ad5c50be7d991f1917172641706a63aa2d1567/act/public/2005/34-health-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/08ad5c50be7d991f1917172641706a63aa2d1567) |  |
-| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a3fcd418e4e0dd79cc88037ee7f4d633b633d80/act/public/2005/34-health-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98ffd5699e9eccb47b472cccf56523da367c0f71..190baba0bd07c2f111dd73b5a02f8bc8ff9f406c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d63986c10601d4349355e2069dd00d8b303bca40/act/public/2005/34-health-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d63986c10601d4349355e2069dd00d8b303bca40) |  |
+| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a58437d606d773fe71cb36088bea2d7474e6d421/act/public/2005/34-health-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d394cec1679363840f518b5a02f13ffbfee43a2d..b90cbc3a69121099f087ca3e20c09750f7b2954b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce4fbc345a0153b04caa6ae78eb6e106ffb62c))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ad2ee0ccd09a924eb5b4f1e396ffb570c21980e))

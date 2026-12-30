@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99851a2aca5ebc7d22f88701a0b03460f37e3cb9/secondary-legislation/pco-drafted/2026/239-fisheries-cost-recovery-levies-for-fisheries-services-order-2026.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43844223b8f18be1ea5666e2a765c1b1ade0b4cd/secondary-legislation/pco-drafted/2026/239-fisheries-cost-recovery-levies-for-fisheries-services-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2025](../../../secondary-legislation/pco-drafted/2025/182-fisheries-cost-recovery-levies-for-fisheries-services-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ab3a27e3150b8408db10fc5696cf10c6695a26b))
+- 1 October 2026: [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2025](../../../secondary-legislation/pco-drafted/2025/182-fisheries-cost-recovery-levies-for-fisheries-services-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/165ce407b679e025edbd16e12e239280073e29d1))

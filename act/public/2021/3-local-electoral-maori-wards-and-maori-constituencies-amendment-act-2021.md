@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/542043932f94d082f2a6b0a603d2d5a48cf9996b/act/public/2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md) | first version |  |
+| 1 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8059ffcbd9a4a08823204818f08bff4414540c66/act/public/2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 March 2021: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb98b684506c28c6455f6d12afec4b2ff73eef6d))
+- 2 March 2021: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fa8a5766545bf3bd37c0f0bb02c3cce0183cdab))

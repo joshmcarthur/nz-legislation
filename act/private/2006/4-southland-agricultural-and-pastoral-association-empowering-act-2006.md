@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e51315589c22d1ffafadc4bc5c1be231fc533bab/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e51315589c22d1ffafadc4bc5c1be231fc533bab) |  |
-| 24 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fb57f66c0eb2aff10796d82c55c6f973db85b2d/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d451a2173471bba32a523d4e2da3927c14cd36b..3e713b396bc3ba3209b13d9940bb8b6735d433c4) |
+| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44519cb85854bb54bb78e3e5630844212857bcf3/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44519cb85854bb54bb78e3e5630844212857bcf3) |  |
+| 24 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da2a269f39894975afce96fad7e74f95f77be4a4/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e89d1373295b64be4018831cd711307cac34d328..5d0edc1ae41c723e0ffd9c7f4fa79d0ab43b05a7) |

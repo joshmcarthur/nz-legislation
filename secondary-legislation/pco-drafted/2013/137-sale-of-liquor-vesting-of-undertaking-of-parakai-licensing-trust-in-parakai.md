@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47104e82098f7ef97f8b93eca5377e5c99ea2019/secondary-legislation/pco-drafted/2013/137-sale-of-liquor-vesting-of-undertaking-of-parakai-licensing-trust-in-parakai.md) | first version |  |
+| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59ff0e6e11aca427a4bbead23cc9a2d445a32f5b/secondary-legislation/pco-drafted/2013/137-sale-of-liquor-vesting-of-undertaking-of-parakai-licensing-trust-in-parakai.md) | first version |  |

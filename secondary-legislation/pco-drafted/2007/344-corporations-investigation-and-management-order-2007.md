@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fd7d1df939132e699257441a3bf84aff3b5ee92/secondary-legislation/pco-drafted/2007/344-corporations-investigation-and-management-order-2007.md) | first version |  |
+| 15 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41749dde31cdaedb98cb2742f5eaa7b1a082b9fa/secondary-legislation/pco-drafted/2007/344-corporations-investigation-and-management-order-2007.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d046bcf4e98555f801c12bab68cbf51169ef09d/secondary-legislation/pco-drafted/1992/381-resource-management-approval-of-broadcast-communications-limited-as-requiring.md) | first version |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c5faddcd64a3ccd0da3a44dc82f4b1d80a0a581/secondary-legislation/pco-drafted/1992/381-resource-management-approval-of-broadcast-communications-limited-as-requiring.md) | first version |  |

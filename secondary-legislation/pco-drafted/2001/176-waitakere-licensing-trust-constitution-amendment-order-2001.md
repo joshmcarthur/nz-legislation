@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e387baed52965cda97e1600aebf877cdc48a574/secondary-legislation/pco-drafted/2001/176-waitakere-licensing-trust-constitution-amendment-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b7d8fad4b3484094482ff4ab8db6763edaf8b3a/secondary-legislation/pco-drafted/2001/176-waitakere-licensing-trust-constitution-amendment-order-2001.md) | first version |  |

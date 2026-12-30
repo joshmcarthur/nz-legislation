@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/351c822ff8bcd2014362f29c919945805293f9d0/act/public/2024/46-contracts-of-insurance-act-2024.md) | first version |  |
+| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccd50093547fc7ff44accf81503a31c5daba9b26/act/public/2024/46-contracts-of-insurance-act-2024.md) | first version |  |

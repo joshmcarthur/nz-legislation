@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Rating Powers Act 1988](../../../act/public/1988/97-rating-powers-act-1988.md)<br>[Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9c44aeb854dcc7f09356a54a839f3bdef7782f1/act/public/1913/31-land-drainage-amendment-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9c44aeb854dcc7f09356a54a839f3bdef7782f1) |  |
-| 4 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a7dc4fcf8c7f80deb3346f9b7f1c8e7c926bf38/act/public/1913/31-land-drainage-amendment-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fb24d8d6f385b54bccb82a115eaadebae584638..62d67b7512832ca456bca2e302264327ff6eaccc) |
+| 3 September 2007 | [Rating Powers Act 1988](../../../act/public/1988/97-rating-powers-act-1988.md)<br>[Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5206dd7b6546d51928e28986d7a02fda667d2c0b/act/public/1913/31-land-drainage-amendment-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5206dd7b6546d51928e28986d7a02fda667d2c0b) |  |
+| 4 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad05613f01fba06f5ccb7817a795872f944bf208/act/public/1913/31-land-drainage-amendment-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4181f5d7887e3a733987c512e13f14c5144a513d..3db540deb4afdb4f4d5c4a47c63d68435e67a349) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Drainage Act 1908](../../../act/public/1908/96-land-drainage-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d052c3ee23b51b7816f80d263eb5e1196572dcc7))
+- 3 September 2007: [Land Drainage Act 1908](../../../act/public/1908/96-land-drainage-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89ad3c0aab2fd613ef9d37744aa7e32ad9e1c09c))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dc55078c0b8ec49dd52d52626a92b1692ccf116/secondary-legislation/pco-drafted/2002/20-fisheries-whakapuaka-delaware-bay-taiapure-order-2002.md) | first version |  |
+| 22 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c73588a3b208e79ef05993c5976e1a38ca7b0877/secondary-legislation/pco-drafted/2002/20-fisheries-whakapuaka-delaware-bay-taiapure-order-2002.md) | first version |  |

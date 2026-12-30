@@ -1,6 +1,6 @@
 # Pouakani Claims Settlement (Resource Management Consent Notification) Regulations 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c5a73df74aa149cb4637bbbd2fec956239e8aee5/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/241/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9ed39e5f0229dac225977937f9e90e7e57f12b09/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/241/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/241** · Ended on 30 September 2021. Not on `main` · Ministry of Justice
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a73df74aa149cb4637bbbd2fec956239e8aee5/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f1e8319847d95e010edb5de36e826e39022156e) |  |
-| 14 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68cb535fcd94f60fe1b1202561a10a154a36ff5e/secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40fc249127629d9da84384bf19dca2b27429f247..c5a73df74aa149cb4637bbbd2fec956239e8aee5) |
+| 30 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ed39e5f0229dac225977937f9e90e7e57f12b09/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fff0df5798d981702616cd522846f18276aa78d9) |  |
+| 14 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2c5878749bf15a2feeeeb1fa89640cb07e77f4/secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d21b9b656bee24060885a197a65cf22e436c656..9ed39e5f0229dac225977937f9e90e7e57f12b09) |

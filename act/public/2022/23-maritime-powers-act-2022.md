@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/556fd222c63c15a488004c08d38b213417d74761/act/public/2022/23-maritime-powers-act-2022.md) | first version |  |
+| 20 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f312c77418a51e35d5def044101c608188d0ca05/act/public/2022/23-maritime-powers-act-2022.md) | first version |  |
 
 ## What this law changed (5)
 
-- 21 May 2022: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55eeeabaa3cb68f2f1eb19c28073744936dd9fe4))
-- 21 May 2022: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ea515f23f78343478e6316f065762ecbeb1d86b))
-- 21 May 2022: [Maritime Crimes Act 1999](../../../act/public/1999/56-maritime-crimes-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b46ceba32654198fa8ca8405124293caf4c27d84))
-- 21 May 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15fe01b6b458b0505274dd0a736eb4510952a15e))
-- 21 May 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccd36829d7a025a3470a0477d0bee9e230a03c56))
+- 21 May 2022: [Arms Act 1983](../../../act/public/1983/44-arms-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e72e55748e48cc63a316cf1e1954501aea4b229))
+- 21 May 2022: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c381f5493efa264a6587306f02db7545f7dbfbc))
+- 21 May 2022: [Maritime Crimes Act 1999](../../../act/public/1999/56-maritime-crimes-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dfd03d4a49143b241a2f40311ac6d136f6dec29))
+- 21 May 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3db90d0324d2a2f9ace0e5b7cfaffd52b887f3a))
+- 21 May 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7265051807008d3afe5f640e6e25b03a15b13272))

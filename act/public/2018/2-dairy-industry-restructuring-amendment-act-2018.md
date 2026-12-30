@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81eafe818f305713018717d05f70c655bfdf49fa/act/public/2018/2-dairy-industry-restructuring-amendment-act-2018.md) | first version |  |
+| 19 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1281d59d0ddab031dea823312b47f802884d55f8/act/public/2018/2-dairy-industry-restructuring-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 February 2018: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2c1ce3037015a0769e1c79e3bfd344331d22cdd))
-- 20 February 2018: [Dairy Industry Restructuring (Subparts 5 and 5A of Part 2 of Act Disapplied to South Island) Order 2016](../../../secondary-legislation/pco-drafted/2016/129-dairy-industry-restructuring-subparts-5-and-5a-of-part-2-of-act-disapplied-to.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/511fea20d7063aa2df217fc14e1473d00aa2bf45))
+- 20 February 2018: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2e53e918ce57491589009ac9ae1652925c414b3))
+- 20 February 2018: [Dairy Industry Restructuring (Subparts 5 and 5A of Part 2 of Act Disapplied to South Island) Order 2016](../../../secondary-legislation/pco-drafted/2016/129-dairy-industry-restructuring-subparts-5-and-5a-of-part-2-of-act-disapplied-to.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2960d1b17cbf7f7be4d0a8823d1ad8ce96f20acc))

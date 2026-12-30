@@ -1,6 +1,6 @@
 # Mutual Fire Insurance Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d7fa96a26298293b80a484b891a58bc1a480e75f/86-mutual-fire-insurance-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/86-mutual-fire-insurance-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/86/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a701d715c603eba882e2489cf6a72280764a50cb/86-mutual-fire-insurance-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/86-mutual-fire-insurance-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/86/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 86** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7759b0dd4319d8e9431fbc25cdfd880906f7ad9f/act/public/1903/86-mutual-fire-insurance-act-1903.md) | first version |  |
+| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9508e7bd75f39dcd3306e1773480d484080ba8f0/act/public/1903/86-mutual-fire-insurance-act-1903.md) | first version |  |

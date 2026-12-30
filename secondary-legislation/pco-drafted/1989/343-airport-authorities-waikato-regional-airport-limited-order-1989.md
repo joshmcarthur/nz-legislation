@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/285aaa327fd503956ea88cfd2148a8f8a983f4cd/secondary-legislation/pco-drafted/1989/343-airport-authorities-waikato-regional-airport-limited-order-1989.md) | first version |  |
+| 10 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d5e0a52df2c7b1e79e70bea4129d16e2eabd934/secondary-legislation/pco-drafted/1989/343-airport-authorities-waikato-regional-airport-limited-order-1989.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f8f5b125bf4eb256407228e8f7123646dc21bee/secondary-legislation/pco-drafted/2013/49-trade-marks-amendment-regulations-2013.md) | first version |  |
+| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa1750f8c5125549c7fe12e2383eea0bd841935d/secondary-legislation/pco-drafted/2013/49-trade-marks-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 April 2013: [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd129265d1af197bce1efe0d1b0a71388fb69761))
+- 29 April 2013: [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e6a60e4a4d63a638adc2c1fab61c61cea3fb277))

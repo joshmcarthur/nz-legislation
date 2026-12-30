@@ -1,6 +1,6 @@
 # Public Works Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35d2c6a243f509ee6739ff6c4b4a8af09ee0e74e/124-public-works-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/124-public-works-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/124/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92d950686f36c1d69349e12ed435a8c048d4c3f2/124-public-works-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/124-public-works-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/124/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 124** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aead63ed123bec20ae5e084a724fc6a3793e58f5/act/public/1971/124-public-works-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2679773508d69e080158b61720e0c7ab97c02cf/act/public/1971/124-public-works-amendment-act-1971.md) | first version |  |

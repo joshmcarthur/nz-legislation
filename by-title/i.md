@@ -39,7 +39,7 @@
 | [Immigration (Refugee and Protection Status Processing) Regulations 2010](../secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) | SR 2010/240 | 2 | 2015-11-06 | yes |
 | [Immigration (Refugee Processing) Regulations 1999](../secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) | SR 1999/285 | 2 | 2010-11-29 |  |
 | [Immigration (Special Regularisation) Regulations 2000](../secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) | SR 2000/187 | 2 | 2010-11-29 |  |
-| [Immigration (Transit Visas) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/349-immigration-transit-visas-amendment-regulations-2003.md) | SR 2003/349 | 1 | 2005-03-31 |  |
+| [Immigration (Transit Visas) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/349-immigration-transit-visas-amendment-regulations-2003.md) | SR 2003/349 | 2 | 2005-03-31 |  |
 | [Immigration (Transit Visas) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/260-immigration-transit-visas-amendment-regulations-2005.md) | SR 2005/260 | 2 | 2008-03-28 |  |
 | [Immigration (Transit Visas) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) | SR 2008/94 | 2 | 2010-11-29 |  |
 | [Immigration (Transit Visas) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) | SR 2009/319 | 2 | 2010-11-29 |  |

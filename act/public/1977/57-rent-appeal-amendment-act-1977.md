@@ -1,6 +1,6 @@
 # Rent Appeal Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81798dfe0668d82cc661adee55e23a6321c486b0/57-rent-appeal-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/57-rent-appeal-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c2690c4fc977193621c271df6be251eb92b16a7d/57-rent-appeal-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/57-rent-appeal-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/57/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13792ea0ad502d3353daf1baa2c5ef313195e120/act/public/1977/57-rent-appeal-amendment-act-1977.md) | first version |  |
+| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3abf81d7d554d48b0df6b6844fd386475c16ca9d/act/public/1977/57-rent-appeal-amendment-act-1977.md) | first version |  |

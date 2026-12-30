@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70e02e6aab02c63255136e170448f98e7793f738/secondary-legislation/pco-drafted/2026/39-residential-care-and-disability-support-services-amendment-regulations-2026.md) | first version |  |
+| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7d579122cda12dd0763a18f6d4d91f594d7ebce/secondary-legislation/pco-drafted/2026/39-residential-care-and-disability-support-services-amendment-regulations-2026.md) | first version |  |

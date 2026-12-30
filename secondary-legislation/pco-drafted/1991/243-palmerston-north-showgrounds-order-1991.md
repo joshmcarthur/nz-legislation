@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de0b87ab641c0f19b1ff2b869d78ad0246d448a/secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c32c6d31a1e4604cb3445d4f9b7e347eba3e6a6/secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Palmerston North Showgrounds Act 1974](../../../act/private/1974/3-palmerston-north-showgrounds-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5bfcd454eb9a3fa2dbcfa6c21d535059f18715a))
+- 3 September 2007: [Palmerston North Showgrounds Act 1974](../../../act/private/1974/3-palmerston-north-showgrounds-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c23374fb49dd70cb4cf1310733627f0a164046ed))

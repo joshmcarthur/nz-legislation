@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1c332eb625c6a390b0f36742c508d83b708a1ef/secondary-legislation/pco-drafted/2013/467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
+| 25 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d78300b0533075fffddf34d6e7e4c83e8575c35/secondary-legislation/pco-drafted/2013/467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2013: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b66e4866f5c9aa704518e0fa99baa81e9f8fb71))
+- 29 November 2013: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfc50c54475f696965e7554357b6ea5b012aea54))

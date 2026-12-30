@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef1f0dc941ae4564ed994581e750493c81643515/secondary-legislation/pco-drafted/2013/392-gambling-non-gambling-activities-regulations-2013.md) | first version |  |
+| 23 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/146825921bcf88989f4f6155400c0e288b0219da/secondary-legislation/pco-drafted/2013/392-gambling-non-gambling-activities-regulations-2013.md) | first version |  |

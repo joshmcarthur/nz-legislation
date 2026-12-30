@@ -1,6 +1,6 @@
 # Trustee (Prescribed Rate of Interest) Order 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f9b43a30c4850a83f872dce77f4662e9c61430b/146-trustee-prescribed-rate-of-interest-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/146-trustee-prescribed-rate-of-interest-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/146/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/783c7a4cab2d4552348ee51c9b6903ba2556d4df/146-trustee-prescribed-rate-of-interest-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/146-trustee-prescribed-rate-of-interest-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/146/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/146** · Ended on 1 July 2011. Not on `main` · Ministry of Justice
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Trustee (Prescribed Rate of Interest) Order 2011](../../../secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f9b43a30c4850a83f872dce77f4662e9c61430b/146-trustee-prescribed-rate-of-interest-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c398b932a1cd0f73c36eb0140b38fc116afcbedd) |  |
-| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d255e3e5d881365b1e7e91d5cd3e6c2ba2b7523/secondary-legislation/pco-drafted/2008/146-trustee-prescribed-rate-of-interest-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0de337df4ba95d0b6e23154ab3a83f454669eb0..9f9b43a30c4850a83f872dce77f4662e9c61430b) |
+| 1 July 2011 | [Trustee (Prescribed Rate of Interest) Order 2011](../../../secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/783c7a4cab2d4552348ee51c9b6903ba2556d4df/146-trustee-prescribed-rate-of-interest-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86bc4065fcdb4d585829b401a4ac6d4dc0d26f01) |  |
+| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/900b67a0f1c142c59c5bfff3d823c18fa0f42ec1/secondary-legislation/pco-drafted/2008/146-trustee-prescribed-rate-of-interest-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77b97c7e2991f84bfe2560058a552efd30bee27b..783c7a4cab2d4552348ee51c9b6903ba2556d4df) |
 
 ## What this law changed (1)
 
-- 1 July 2008: [Trustee (Prescribed Rate of Interest) Order 2002](../../../secondary-legislation/pco-drafted/2002/175-trustee-prescribed-rate-of-interest-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58795f7ef8907edf108c9c11c7a0863790196af2))
+- 1 July 2008: [Trustee (Prescribed Rate of Interest) Order 2002](../../../secondary-legislation/pco-drafted/2002/175-trustee-prescribed-rate-of-interest-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b30a6d7546c813b058eef312980c90270b28b7d))

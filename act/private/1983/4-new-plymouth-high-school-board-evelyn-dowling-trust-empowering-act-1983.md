@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0eead4520816992194c833148126b9028f5ea79/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0eead4520816992194c833148126b9028f5ea79) |  |
-| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00b88950aeaf21f2e75fbdc0e2482054a27d9cf7/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1fdfab0887dc786f37e9d65b9c9e58ea285a87a2..d35b0dd301c881ad46a2becacc88789a42410765) |
+| 17 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/254ce3d8d76a5cf2b85edd95a53e9ccf2cd8b0ec/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/254ce3d8d76a5cf2b85edd95a53e9ccf2cd8b0ec) |  |
+| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbe8e0a3c18891c362dea8637b67c9a2a493990b/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78d3c8da0bf9ef7a9dfaf1a5753bc92b096f763e..caddb175bbe068e58854ac7bf9146b67b6b22466) |

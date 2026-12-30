@@ -1,6 +1,6 @@
 # Lyttelton Harbour Board Act 1882
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/860419c90878f4758361017ca41f01460a0eed25/17-lyttelton-harbour-board-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1882/17-lyttelton-harbour-board-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/local/1882/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f30581b7814d0828c8d2a64585088076b3dd60aa/17-lyttelton-harbour-board-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1882/17-lyttelton-harbour-board-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/local/1882/17/en/latest/) · [All legislation](../../../README.md)
 
 **1882 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e7a973ce54d19dd04ac70e6faf8c7fe0191ecac/act/local/1882/17-lyttelton-harbour-board-act-1882.md) | first version |  |
+| 13 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f708fa13d8663777686be8c78ff426e18a7235cc/act/local/1882/17-lyttelton-harbour-board-act-1882.md) | first version |  |

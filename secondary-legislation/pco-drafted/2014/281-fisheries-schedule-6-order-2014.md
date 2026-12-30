@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2deabdcc0199d1bcff50c8885e78a1abe5dd4f6/secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md) | first version |  |
+| 18 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16fb2211232f22024a255679e8b7ea21cbeda72/secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2014: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e734e599e6088a23c2e67a32e3f30ab355dc563))
+- 1 October 2014: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/719fa08cbe80d4b02122a5b3bad15c34ca166616))

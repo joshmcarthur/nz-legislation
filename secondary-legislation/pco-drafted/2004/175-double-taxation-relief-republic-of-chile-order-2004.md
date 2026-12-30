@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f98e8fd600b260fa468dc960024afeba3cabed8c/secondary-legislation/pco-drafted/2004/175-double-taxation-relief-republic-of-chile-order-2004.md) | first version |  |
+| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d402b002e132033208feb6ae313b477003a2057c/secondary-legislation/pco-drafted/2004/175-double-taxation-relief-republic-of-chile-order-2004.md) | first version |  |

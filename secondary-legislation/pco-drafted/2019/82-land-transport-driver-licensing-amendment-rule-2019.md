@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d6c5b008d204eb1fb2b3a5b97472423e6cb396f/secondary-legislation/pco-drafted/2019/82-land-transport-driver-licensing-amendment-rule-2019.md) | first version |  |
+| 10 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4383a3156de052b9d97fc0114228649a487150a2/secondary-legislation/pco-drafted/2019/82-land-transport-driver-licensing-amendment-rule-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2019: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cf0f6dbac19fc3943baaa2788d02e7734f3b9f8))
+- 1 June 2019: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b9b2ffd63c397676ed8d7b155b7b7978858076c))

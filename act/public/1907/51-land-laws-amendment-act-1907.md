@@ -1,6 +1,6 @@
 # Land Laws Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/51a11e205c3d2aef0cc86250bf86b1bfa28e3d76/51-land-laws-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/51-land-laws-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b672c7afa40f0b3e09cfe722c7fc39cfbe2c771f/51-land-laws-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/51-land-laws-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/51/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65a5f4bcdc524e3ca5d357742d4a155b2390a800/act/public/1907/51-land-laws-amendment-act-1907.md) | first version |  |
+| 20 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a7a10aacc256ef5be81c561dbd16d242a85a04d/act/public/1907/51-land-laws-amendment-act-1907.md) | first version |  |

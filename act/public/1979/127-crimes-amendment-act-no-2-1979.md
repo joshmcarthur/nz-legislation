@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Crimes Amendment Act (No. 2) 1980](../../../act/public/1980/85-crimes-amendment-act-no-2-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be64494dc412cea593ec342bd94620af7e8b57ff/act/public/1979/127-crimes-amendment-act-no-2-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be64494dc412cea593ec342bd94620af7e8b57ff) |  |
-| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f50afe84a3eb7e8547741adc32c7191a1ec90a7/act/public/1979/127-crimes-amendment-act-no-2-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5dcabd3127dcf279061025f3731f0588b74ff0a1..11352f1b8360352d5b31f9629318da6fefb6889c) |
+| 3 September 2007 | [Crimes Amendment Act (No. 2) 1980](../../../act/public/1980/85-crimes-amendment-act-no-2-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eb2950f1995ba23fa7b57343e8004f857106e72/act/public/1979/127-crimes-amendment-act-no-2-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6eb2950f1995ba23fa7b57343e8004f857106e72) |  |
+| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ba780a0bf299acb92bfdac003edc11e4638ca90/act/public/1979/127-crimes-amendment-act-no-2-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc6825d8a86b9a6a098d1c3ddad9b7ea68480d35..1bb4903519b19f6490cedc607dc198aa6dcc138d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33cea70361c11ffb961e75d63db47e8cf02caf90))

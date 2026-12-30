@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3a0568128c9b5d0dcad0546c3d9ee7f1691c987/secondary-legislation/pco-drafted/2010/144-double-tax-agreements-anguilla-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/691cd2feefe562cd3f290691eb58b1df7da7d431/secondary-legislation/pco-drafted/2010/144-double-tax-agreements-anguilla-order-2010.md) | first version |  |

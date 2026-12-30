@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6153120a9aeab682982bf58b45e2c790bdaaae7/secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a20f2ebcc94d340e814a604e7ee1e8f9b2e895f7/secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 January 2013: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/243425b43141f0562bea25737d63fe080a814086))
-- 1 October 2013: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c926600514ecc8e8b5e99c178d3cfa774daa314))
+- 3 January 2013: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76463695079a216c8948a81b1394102a42aed52e))
+- 1 October 2013: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b1592f3407fd24090c3716810fa05fe214c67ca))

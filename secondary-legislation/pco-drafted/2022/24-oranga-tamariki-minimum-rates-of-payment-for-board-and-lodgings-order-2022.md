@@ -1,6 +1,6 @@
 # Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a99b490a4313fc75dce06ceba4b7bc752d9e33a6/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3efffdf2e8ffa9c9e8e57f0ec3b72ff2f2e2b34e/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/24/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/24** · Ended on 1 April 2023. Not on `main` · Oranga Tamariki—Ministry for Children
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2023 | [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2023](../../../secondary-legislation/pco-drafted/2023/39-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a99b490a4313fc75dce06ceba4b7bc752d9e33a6/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/140f8d5b438e664ec357411f43c99aad22797b23) |  |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f31e9ebf3269ec6ea6f6c8a7d5f447128947d822/secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b57c4e75d16015d91156a7ddeb3003206eee67b4..a99b490a4313fc75dce06ceba4b7bc752d9e33a6) |
+| 1 April 2023 | [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2023](../../../secondary-legislation/pco-drafted/2023/39-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3efffdf2e8ffa9c9e8e57f0ec3b72ff2f2e2b34e/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e856d155d9dcdf45122ac3bee27f8ce74be05f2d) |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf0748c84d54f39e93ec502ad04268a54250335d/secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48a26b980b79696a37cf3b6b67c6e6d86a807734..3efffdf2e8ffa9c9e8e57f0ec3b72ff2f2e2b34e) |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2021](../../../secondary-legislation/pco-drafted/2021/21-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dafacfbaecc24d2f5d9cca6eab64ae9f6adef238))
+- 1 April 2022: [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2021](../../../secondary-legislation/pco-drafted/2021/21-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/495862c0fdb0303e4740a71cda6bd774d567efae))

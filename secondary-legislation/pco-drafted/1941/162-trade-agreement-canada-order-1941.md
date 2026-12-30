@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43f77d7621e302d8d82f915e61616d59c6c4d70d/secondary-legislation/pco-drafted/1941/162-trade-agreement-canada-order-1941.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0573be7d359726981791e66b0a6f05fae3ca103f/secondary-legislation/pco-drafted/1941/162-trade-agreement-canada-order-1941.md) | first version |  |

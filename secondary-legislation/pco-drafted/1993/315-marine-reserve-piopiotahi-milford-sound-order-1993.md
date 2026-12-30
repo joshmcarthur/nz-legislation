@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fbee77a15c36317f3c3d8b1d54c20c0f0563590/secondary-legislation/pco-drafted/1993/315-marine-reserve-piopiotahi-milford-sound-order-1993.md) | first version |  |
+| 1 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8644985aafd09c37434b9b10808731b53b83faa6/secondary-legislation/pco-drafted/1993/315-marine-reserve-piopiotahi-milford-sound-order-1993.md) | first version |  |

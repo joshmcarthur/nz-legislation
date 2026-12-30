@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2026 | [Regulatory Systems (Primary Industries) Amendment Act 2026](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eec960f5478844481a033e6d6f2331194f77c5d/secondary-legislation/pco-drafted/2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5eec960f5478844481a033e6d6f2331194f77c5d) |  |
-| 8 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0de6a4185867ff1f29f46e28ca22380b03adc91/secondary-legislation/pco-drafted/2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40e549ec0cf69b170f0ba31b2bc5fab4a5d3ff18..90a5f48b8a7d34ba4baf4b91e003d9a3f0f3fe40) |
+| 10 July 2026 | [Regulatory Systems (Primary Industries) Amendment Act 2026](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ffc91fca334a6ffe5dc08b8ae7e3a62d8df9995/secondary-legislation/pco-drafted/2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ffc91fca334a6ffe5dc08b8ae7e3a62d8df9995) |  |
+| 8 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b6adc5bef921e13b7b271c8b87c9a9dcdfc8d6b/secondary-legislation/pco-drafted/2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe66bd1f3863388cf083432e3a3ed8f675bd0832..cd97b9d1d42f6b95664fd40253f72cbdc09575fb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2848d14a03cf9003d6998e9624261afa4055ab96))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ba519cc5ba532ea62271facccfe4b4e68b488d3))

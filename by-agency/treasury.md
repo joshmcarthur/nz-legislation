@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | [Aid to Water-Power Works Act 1910](../act/public/1910/25-aid-to-water-power-works-act-1910.md) | 1910 No 25 | 3 | 2012-08-31 |  |
 | [Appropriation (1994/95 Supplementary Estimates) Act 1995](../act/public/1995/29-appropriation-1994-95-supplementary-estimates-act-1995.md) | 1995 No 29 | 3 | 2011-08-13 |  |
-| [Appropriation (2004/05 Estimates) Act 2004](../act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) | 2004 No 73 | 1 | 2007-08-17 |  |
+| [Appropriation (2004/05 Estimates) Act 2004](../act/public/2004/73-appropriation-2004-05-estimates-act-2004.md) | 2004 No 73 | 2 | 2007-08-17 |  |
 | [Appropriation (2004/05 Supplementary Estimates) Act 2005](../act/public/2005/75-appropriation-2004-05-supplementary-estimates-act-2005.md) | 2005 No 75 | 3 | 2008-08-13 |  |
 | [Appropriation (2005/06 Financial Review) Act 2007](../act/public/2007/10-appropriation-2005-06-financial-review-act-2007.md) | 2007 No 10 | 1 | 2008-06-05 |  |
 | [Appropriation (2006/07 Estimates) Act 2006](../act/public/2006/35-appropriation-2006-07-estimates-act-2006.md) | 2006 No 35 | 2 | 2008-06-05 |  |
@@ -188,7 +188,7 @@
 | [Regulatory Reform (Repeals) Act 2012](../act/public/2012/71-regulatory-reform-repeals-act-2012.md) | 2012 No 71 | 2 | 2012-09-28 |  |
 | [Rent Restriction Act 1924](../act/public/1924/3-rent-restriction-act-1924.md) | 1924 No 3 | 3 | 2017-06-03 |  |
 | [Rent Restriction Extension Act 1931](../act/public/1931/11-rent-restriction-extension-act-1931.md) | 1931 No 11 | 3 | 2017-06-03 |  |
-| [Rural Banking and Finance Corporation of New Zealand Act 1989](../act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) | 1989 No 81 | 1 | 1994-07-01 |  |
+| [Rural Banking and Finance Corporation of New Zealand Act 1989](../act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) | 1989 No 81 | 2 | 1994-07-01 |  |
 | [Southland Electricity Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/111-southland-electricity-act-commencement-order-1994.md) | SR 1994/111 | 2 | 2017-06-03 |  |
 | [State Insurance Act 1990](../act/public/1990/36-state-insurance-act-1990.md) | 1990 No 36 | 4 | 2017-06-03 |  |
 | [State-Owned Enterprises (AgriQuality Limited) Order 2004](../secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) | SR 2004/87 | 2 | 2011-05-12 |  |

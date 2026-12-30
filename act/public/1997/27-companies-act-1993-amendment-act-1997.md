@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac107af45fad96eb44904d8550cd0a67168856a2/act/public/1997/27-companies-act-1993-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac107af45fad96eb44904d8550cd0a67168856a2) |  |
-| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/405f20ae0beda9deee5dac77238519c9c549bb0b/act/public/1997/27-companies-act-1993-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/955588d310e8f564d73fda75cf40dacddc759929..b2e42acd93e014a953b980e2f0f8f5f9e46585ac) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ead3236fd5ca7c11fbffa4afcc713a42b3c19b10/act/public/1997/27-companies-act-1993-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ead3236fd5ca7c11fbffa4afcc713a42b3c19b10) |  |
+| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23aca96bf2dd3ec86155401d60d13f567049fb5d/act/public/1997/27-companies-act-1993-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/473919227c1db1a51456b63ef44a98b2c79c9ebb..5c2f5f300925dde1ebe4b93a83bbe044013fcfd6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caf4209af41b4c0a20a8dd18a6dbd67c1eed5318))

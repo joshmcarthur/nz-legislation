@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8fceb3afe670629c89a0069c04116141aee564d/secondary-legislation/pco-drafted/2007/124-building-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fe93f907305c076859b9bf80fedc87069beecb9/secondary-legislation/pco-drafted/2007/124-building-amendment-regulations-2007.md) | first version |  |

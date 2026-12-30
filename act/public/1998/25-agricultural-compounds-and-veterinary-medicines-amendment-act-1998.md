@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44312a5b3cd8e13f967890f90308da5bd888b8e6/act/public/1998/25-agricultural-compounds-and-veterinary-medicines-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44312a5b3cd8e13f967890f90308da5bd888b8e6) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/654059c7a7601dc78ab3c082f3250c8b375f5e04/act/public/1998/25-agricultural-compounds-and-veterinary-medicines-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eea7f19356c17358231dd9cc93fc99aae81093a7..c3f0bc356cbea08bbd8eaf0ba0c200606aae7687) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4f64a8e5b4d4ffda825380aa5d2ecfa5bf0ba0a/act/public/1998/25-agricultural-compounds-and-veterinary-medicines-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4f64a8e5b4d4ffda825380aa5d2ecfa5bf0ba0a) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38703deb1da6165fc697b8e9c326ec6e7784d321/act/public/1998/25-agricultural-compounds-and-veterinary-medicines-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9025e6c158fb816d05a1f64537256615b154ceeb..ab2ccfdbcde3692484899eaa6e1eeddf91749e8c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca25da61faab161eacda75f2b97919138e3053ed))
+- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/504f84ec3579774987cf210bb332e956e734dcfe))

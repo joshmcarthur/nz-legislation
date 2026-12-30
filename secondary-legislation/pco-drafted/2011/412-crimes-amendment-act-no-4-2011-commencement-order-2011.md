@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05148ad164b3930f99e9336df61d6eb2c65a8e96/secondary-legislation/pco-drafted/2011/412-crimes-amendment-act-no-4-2011-commencement-order-2011.md) | first version |  |
+| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6c2a6e9fa2a0bf49bdc28725d90366cc44a6d35/secondary-legislation/pco-drafted/2011/412-crimes-amendment-act-no-4-2011-commencement-order-2011.md) | first version |  |

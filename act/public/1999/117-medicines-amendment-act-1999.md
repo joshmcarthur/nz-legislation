@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8afe5d3ec95353cfebb88cbceb198ca7ff5fad23/act/public/1999/117-medicines-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8afe5d3ec95353cfebb88cbceb198ca7ff5fad23) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d635c0df4b1bb7c98ea7ab47acf4e6e53c763ed3/act/public/1999/117-medicines-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be71e147353f508bf72d6f75f910e41ecb8e018a..0a84057e293ad6b9cb7a601d23ce161bd2d30cc8) |
+| 3 September 2007 | [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/065c489367a682167505eb028b321a1a91d79a44/act/public/1999/117-medicines-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/065c489367a682167505eb028b321a1a91d79a44) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e47d3b5fd675985579127eb80e70b1d5e03d6b7d/act/public/1999/117-medicines-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b9965c5dc0b56f00d92acd3129e56fa0f7c34ed..943d1fb715c60cf3a736173219a9f561d33f79d0) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b24461b26ce24be729ab5a48507dada27580547))
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c791285572520a59d29841bd0a107814b89b47ac))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7aca110aa4126035a6a601515ee67953747d788))

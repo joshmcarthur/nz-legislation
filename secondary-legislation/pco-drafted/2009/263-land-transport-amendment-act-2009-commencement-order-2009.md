@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c72b0666dd00ff0ae0393440eeee2ee4923627f5/secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md) | first version |  |
+| 21 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1898aa6af2f680a8e5c5cd82f07c26559e725a9/secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md) | first version |  |

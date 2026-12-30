@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1c16ecf118b3c10f8b24924c99ba640c259ac5a/secondary-legislation/pco-drafted/2010/223-community-work-centre-eye-street-invercargill-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8180c89e8bc02677a2602834137c8be5e4f68b3c/secondary-legislation/pco-drafted/2010/223-community-work-centre-eye-street-invercargill-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2010: [Community Work Centre (Leet Street (Invercargill)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9bcbcb19a276a9e861b1b5fb979754af63e8b43a))
+- 7 August 2010: [Community Work Centre (Leet Street (Invercargill)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/379-community-work-centre-leet-street-invercargill-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f659d9d3ae450073d0535b79ea86770869cc191))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c99b4f2f144cda88ddaf524bdb97b69db30b92f7/secondary-legislation/pco-drafted/2026/165-psychoactive-substances-nitrous-oxide-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b6b1519c05a816bb527cb5ceeac8d5d33f3b9e9/secondary-legislation/pco-drafted/2026/165-psychoactive-substances-nitrous-oxide-regulations-2026.md) | first version |  |

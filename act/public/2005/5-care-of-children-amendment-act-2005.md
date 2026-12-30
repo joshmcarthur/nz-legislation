@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41f921bb04ddd4b124c45deb5fff165c98384947/act/public/2005/5-care-of-children-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41f921bb04ddd4b124c45deb5fff165c98384947) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94fff315121e239d9d4caaf881c57059bd726b89/act/public/2005/5-care-of-children-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/758ea8077cfe16c46524f565deb47537535a811d..fd8517958e912bb5d9d4c3c3d3c6c66f10514548) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b23e4ad3e52ea672db54ce5e4f0e46db3759d03e/act/public/2005/5-care-of-children-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b23e4ad3e52ea672db54ce5e4f0e46db3759d03e) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59a7f50aa12aad24aac4fe684ae49176797e0396/act/public/2005/5-care-of-children-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc4324a3c39d944ae197f5750611c5fd0aa33afa..2c32594cd58decaf4fb288c4ed6dc067cb6004ab) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8915b3b24f70994da3519d9bfb44af38d56015))
+- 3 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a277e29aa5a2a6e0507d60fe9e5cfbf888ee95a5))

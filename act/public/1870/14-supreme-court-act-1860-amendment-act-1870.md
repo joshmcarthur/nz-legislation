@@ -1,6 +1,6 @@
 # Supreme Court Act 1860 Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8b95aaaa0b9e0a5d05899610672b8fe36057d5e/14-supreme-court-act-1860-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/14-supreme-court-act-1860-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d054e01342ab2dceef610c656c98f1b291d4f1f/14-supreme-court-act-1860-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/14-supreme-court-act-1860-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/14/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/401c8451cee3bce65bf15f4c0518c0b6870ca807/act/public/1870/14-supreme-court-act-1860-amendment-act-1870.md) | first version |  |
+| 6 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ef37afd54c9155eeb6605308ebcb2de87ba1e00/act/public/1870/14-supreme-court-act-1860-amendment-act-1870.md) | first version |  |

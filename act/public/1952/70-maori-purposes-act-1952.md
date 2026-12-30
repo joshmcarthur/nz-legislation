@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1956 | [Maori Purposes Act 1956](../../../act/public/1956/43-maori-purposes-act-1956.md)<br>[Maori Affairs Act 1953](../../../act/public/1953/94-maori-affairs-act-1953.md)<br>[Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md)<br>[Maori Vested Lands Administration Act 1954](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/146493a956e6775cb1491c7ad508aa5fccc3279f/act/public/1952/70-maori-purposes-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/146493a956e6775cb1491c7ad508aa5fccc3279f) |  |
-| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e1e2393b49a1bd4450072c1b632b55ef22d4d9/act/public/1952/70-maori-purposes-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/144d7e2959946d1995106ec8658a9a96cc8f5896..8bf6f7711d0f8c71e1f59ff8bd5098b1928805ee) |
+| 25 October 1956 | [Maori Purposes Act 1956](../../../act/public/1956/43-maori-purposes-act-1956.md)<br>[Maori Affairs Act 1953](../../../act/public/1953/94-maori-affairs-act-1953.md)<br>[Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md)<br>[Maori Vested Lands Administration Act 1954](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0511f1b6d5aa2c238d3675bb67df5290b4e71dcb/act/public/1952/70-maori-purposes-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0511f1b6d5aa2c238d3675bb67df5290b4e71dcb) |  |
+| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51c1354fab0da9bed84137bf7e4aaddddbac62f7/act/public/1952/70-maori-purposes-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01b92bfe1476f7cb8aec3be758a6aca701819526..f76e8b00137efe9aaa5bba0c8662158807d1660b) |
 
 ## What this law changed (1)
 
-- 1 August 1991: [Maori Purposes Act 1949](../../../act/public/1949/46-maori-purposes-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63ebbb06987ffd0df3a713372976f747ccc0fc2d))
+- 1 August 1991: [Maori Purposes Act 1949](../../../act/public/1949/46-maori-purposes-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a67d99a2491c5ceca5d3c6aca52e973368021dd3))

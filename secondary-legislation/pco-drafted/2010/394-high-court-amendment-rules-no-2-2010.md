@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31da93311941c7237c8a8adc9d0b00cbcee6cfc5/secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fd415cd524a6d40f61270d4a63a5c1716724e11/secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 2 December 2010: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/980dd444420b957e2c66451dfaedd982a80638d0))
-- 1 January 2011: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63a423c2aa9b0d03f84c8504bfd9a05290b1098e))
-- 20 June 2011: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27ad1269294a7a83cbd05c5c35431121caf70582))
+- 2 December 2010: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ddcb5774110a100bdabe649bbd00fc2d19f88e8))
+- 1 January 2011: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/378ffad565c5507864738f868e5be4cb508f2c76))
+- 20 June 2011: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08362786d21c8a25d8d45d7c349ea3c3ca8507ca))

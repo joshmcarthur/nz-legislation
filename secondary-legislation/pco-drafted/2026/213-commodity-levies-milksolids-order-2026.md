@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/029c446a622c57ff4d35973d4bb5d73c1e94f0f9/secondary-legislation/pco-drafted/2026/213-commodity-levies-milksolids-order-2026.md) | first version |  |
+| 27 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe0f7cf7661baa46d692fb47d03b531f403245ff/secondary-legislation/pco-drafted/2026/213-commodity-levies-milksolids-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2026: [Commodity Levies (Milksolids) Order 2020](../../../secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af931d375695b6a93ec6bac8da1926cc25a86225))
+- 1 December 2026: [Commodity Levies (Milksolids) Order 2020](../../../secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e407b99fa2bf262fffb395a18d4ef199e2d9dac))

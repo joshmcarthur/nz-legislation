@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e80979d9b57a43fd4fbcd5db1f613a2f6ac4ec7/act/public/2008/106-employment-relations-amendment-act-2008.md) | first version |  |
+| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7f89587c67cc93a0d1b2a89c7e72d50211bb542/act/public/2008/106-employment-relations-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (3)
 
-- 16 December 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09b075aa63c6e91866cba2fcc81da2d82dac9e7c))
-- 16 December 2008: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c6e0913b71e5b188fe4fcda0d5f3177626e41cb))
-- 1 March 2009: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f71d079521d305f883a035304d6057490d7d971))
+- 16 December 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58220f6b8cef13844221e11e9895b3e8f06480ee))
+- 16 December 2008: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66801c82fe381ac8fc6d1bc2acf4fb04b07124b9))
+- 1 March 2009: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a89491c9492ebbd601de6ca42d214493ba477c38))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2015 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dea3792ad58903e4ceea79c8012196356011285/act/public/2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md) | first version |  |
+| 22 July 2015 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cabdcf1a65dbca3f9599a98ce719b0e99e5f493/act/public/2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 July 2015: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08e5451327166c1adc2218e511ee145ef730188e))
+- 22 July 2015: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137bfacd5766a7a8d0bd15c0f57413642adb7caa))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2fe775faebd183953524cf3919eb9c78ddd81ad/act/public/2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65e2ff1daf80fd1ec4122f661d650697e54ad5dd/act/public/2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2020: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7509db76cefbdf3ca67ee9026763f39b943be83d))
+- 7 August 2020: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7392a46c5aa9c1fda20181ff7b5851e52b0940c))

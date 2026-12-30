@@ -1,6 +1,6 @@
 # Military Decorations and Distinctive Badges Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58576b62007fce5fc4a60531f345a8e46391082d/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/21e4b90b156e735c34d4c65d38a44de3fe80c0e5/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/97/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 97** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18a2d04b52faa7331c82f5efc9d5dd9921af177e/act/public/1969/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) | first version |  |
+| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2cd236141171242a9410a41091d2b7bd392fae7/act/public/1969/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) | first version |  |

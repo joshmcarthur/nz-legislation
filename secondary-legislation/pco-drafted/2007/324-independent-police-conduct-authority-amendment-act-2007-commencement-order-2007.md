@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56649ff165a3506a9ba36b389e4bf934da662378/secondary-legislation/pco-drafted/2007/324-independent-police-conduct-authority-amendment-act-2007-commencement-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a36003af4877514e665e74f1bfe9767a221996e/secondary-legislation/pco-drafted/2007/324-independent-police-conduct-authority-amendment-act-2007-commencement-order-2007.md) | first version |  |

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20087137b9bfebe7e1699659f7148bb22f4039b9/act/public/2002/45-takeovers-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20087137b9bfebe7e1699659f7148bb22f4039b9) |  |
-| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4f96ea4d4957e686492e04237557cd974e6f4e8/act/public/2002/45-takeovers-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92d2a85990ad045c7766844e9bba99c6ba539757..c2ebb98a46c26facdb2cbb674014d2a97b701f5b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99ad758686022131496e631996bc02a4927b5461/act/public/2002/45-takeovers-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99ad758686022131496e631996bc02a4927b5461) |  |
+| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7dec0ffc76b88879248486cb44da5a3d3818bd/act/public/2002/45-takeovers-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/09a4b79a1a4bd2664d33161c3ca4226aa3b456d1..976ffecb4edf06b0a3f7ff911b8fe7526061d707) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Securities Markets Act 1988](../../../act/public/1988/234-securities-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7723f890368b3a78eba8ff941afb617956dc815))
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))
-- 3 September 2007: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8f902d48fca0ae174ab6ea0e70da756ddf6e75f))
+- 3 September 2007: [Securities Markets Act 1988](../../../act/public/1988/234-securities-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c54cb532dc5d11a43eb736b0ad1c425ffbd23c01))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caf4209af41b4c0a20a8dd18a6dbd67c1eed5318))
+- 3 September 2007: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6589740a3f16e588f0e6293e18d78483072b8b0f))

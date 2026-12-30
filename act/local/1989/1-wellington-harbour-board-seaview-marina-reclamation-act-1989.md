@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ffe1b0ccfdbf69903a33ca189e33bcf23c49da3/act/local/1989/1-wellington-harbour-board-seaview-marina-reclamation-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ffe1b0ccfdbf69903a33ca189e33bcf23c49da3) |  |
-| 8 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a46471054e77753c6a7790dfa8c900634305355f/act/local/1989/1-wellington-harbour-board-seaview-marina-reclamation-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de1c5d2ba71cf52985ad46a4d99a2bfb3818d137..1e92e56ceb994ff336ef03f05040453a0c59b025) |
+| 9 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/510298fcbf48073b972ee3f64e2586baad8e8ae4/act/local/1989/1-wellington-harbour-board-seaview-marina-reclamation-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/510298fcbf48073b972ee3f64e2586baad8e8ae4) |  |
+| 8 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bc7437e4d8ba635321e2fd556b7f995eb56e512/act/local/1989/1-wellington-harbour-board-seaview-marina-reclamation-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02829197d022b8e7558dd513c21c86da10365c29..a3e2ed23524430643928eb2fb9e66318d8a93b11) |

@@ -1,6 +1,6 @@
 # Hazardous Substances (Packaging) Amendment Regulations 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/41fb27e25cacf9045ec7d47a8fa52564fd58850d/181-hazardous-substances-packaging-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/181-hazardous-substances-packaging-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/181/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9aa8b4d8f6a1acdac0b0136a2bd140c1e62a9234/181-hazardous-substances-packaging-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/181-hazardous-substances-packaging-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/181/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/181** · Ended on 1 December 2017. Not on `main` · Ministry for the Environment
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2017 | [Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/41fb27e25cacf9045ec7d47a8fa52564fd58850d/181-hazardous-substances-packaging-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a0e6b5486a9e3b41b66c1210311bc8835f99287) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53b8619d532a8568ec641a4a76f229ebc455395a/secondary-legislation/pco-drafted/2003/181-hazardous-substances-packaging-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7000836e3c99ecb3edf9f626811e49df029f5220..41fb27e25cacf9045ec7d47a8fa52564fd58850d) |
+| 1 December 2017 | [Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aa8b4d8f6a1acdac0b0136a2bd140c1e62a9234/181-hazardous-substances-packaging-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e41786f95d677b836200eaa2b0bd4b3c17016e6) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa12ce3de8dd26aa434bedf8b464ce25a7790083/secondary-legislation/pco-drafted/2003/181-hazardous-substances-packaging-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c72b0a7ef2fd85f6a7f77087cfe113e4768e30a..9aa8b4d8f6a1acdac0b0136a2bd140c1e62a9234) |

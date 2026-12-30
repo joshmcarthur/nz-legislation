@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/414a0ac1ab7c1bb4a26fa132b00c2bf0cd61e2f4/secondary-legislation/pco-drafted/2026/322-parliament-travel-expenses-within-new-zealand-for-family-members-of-members-and.md) | first version |  |
+| 29 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0240c71a6387773c9cbcd8d9e9dfbc5cc38db3f3/secondary-legislation/pco-drafted/2026/322-parliament-travel-expenses-within-new-zealand-for-family-members-of-members-and.md) | first version |  |

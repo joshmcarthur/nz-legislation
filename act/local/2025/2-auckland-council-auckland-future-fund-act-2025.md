@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a7ee76fb520316bbd369328a93b023a0b0cc21/act/local/2025/2-auckland-council-auckland-future-fund-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2a7ee76fb520316bbd369328a93b023a0b0cc21) |  |
-| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f19e58486f19d945166ff05892a526d3c1358501/act/local/2025/2-auckland-council-auckland-future-fund-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c022efbc03ca3e42c666e7f73f5f1e844ca9a40..0e6fdc6a147f4fa4b5eea3c0acb5f3e5aae722e1) |
+| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b8946dccbd79e0b9d1f46012fddeace77dca2a9/act/local/2025/2-auckland-council-auckland-future-fund-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b8946dccbd79e0b9d1f46012fddeace77dca2a9) |  |
+| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc26296e4cb2f2e5d5253e52aee2209a40116bfb/act/local/2025/2-auckland-council-auckland-future-fund-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6499b2ed7d43713ccee69837cfe75d8e857c2fb6..6837ed0f9505bfa8920f7ca8e7234002e3c58a8d) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a66640009fd5704207be3810647a691e72eea1f/secondary-legislation/pco-drafted/2014/267-marine-reserve-kahurangi-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93b1064d3521d9135554a9503b74a170810334b5/secondary-legislation/pco-drafted/2014/267-marine-reserve-kahurangi-order-2014.md) | first version |  |

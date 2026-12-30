@@ -1,6 +1,6 @@
 # Grand Lodge of Freemasons of New Zealand Trustees Amendment Act 1964
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c259acd5ab7c21fb8926929b82c9689e34ce1e1b/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1964/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/private/1964/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91d7b074ea80d71c29d1f0774db9504e14b1e4ab/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1964/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/private/1964/1/en/latest/) · [All legislation](../../../README.md)
 
 **1964 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db94c5a3acdc8a6c879e7ac64406746b89adafff/act/private/1964/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) | first version |  |
+| 10 September 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49ec22e8e74a95cf7bccde4bf78dd42cd82e5f82/act/private/1964/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) | first version |  |

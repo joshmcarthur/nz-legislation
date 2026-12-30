@@ -1,6 +1,6 @@
 # Life Insurance Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0333784b643ab74c583a86c66c1e369cd5e54def/146-life-insurance-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/146-life-insurance-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/146/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1917a3e8377cb61f78b5ec0ae51e5b88e4e5a6fb/146-life-insurance-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/146-life-insurance-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/146/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 146** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f54c87cfe61a3555f105948d376ac36ba34e4ed4/act/public/1974/146-life-insurance-amendment-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4632b8c903124166b46feb23961d6c01a3eceebe/act/public/1974/146-life-insurance-amendment-act-1974.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/081bf2cb1f19008f85af6cb104597680a29a8c76))
-- 3 September 2007: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b4c440460f42804abb2a57e77eb545b10569e3c))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6b7259a6d55f023d239c8eee0028ed23578b38e))
+- 3 September 2007: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/425f27ac16a4e8dd5e52f718cc199e38f46e3970))

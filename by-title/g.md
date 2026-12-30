@@ -346,7 +346,7 @@
 | [Gold Mining Districts Act Amendment Act 1875](../act/public/1875/70-gold-mining-districts-act-amendment-act-1875.md) | 1875 No 70 | 1 | 1875-10-21 |  |
 | [Gold-Mining Districts Act 1873 Amendment Act 1878](../act/public/1878/24-gold-mining-districts-act-1873-amendment-act-1878.md) | 1878 No 24 | 1 | 1878-10-29 |  |
 | [Gold-Mining Districts Act 1873 Amendment Act 1885](../act/public/1885/36-gold-mining-districts-act-1873-amendment-act-1885.md) | 1885 No 36 | 1 | 1885-09-17 |  |
-| [Golden Bay County Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) | SR 1960/69 | 1 | 1999-04-29 |  |
+| [Golden Bay County Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) | SR 1960/69 | 2 | 1999-04-29 |  |
 | [Goldfields Act Amendment Act 1863](../act/public/1863/30-goldfields-act-amendment-act-1863.md) | 1863 No 30 | 1 | 1863-12-14 |  |
 | [Gonville and Castlecliff Tramway District Act 1908](../act/local/1908/29-gonville-and-castlecliff-tramway-district-act-1908.md) | 1908 No 29 | 1 | 1908-10-10 |  |
 | [Goods and Services Tax (Grants and Subsidies) Amendment Order 2003](../secondary-legislation/pco-drafted/2003/113-goods-and-services-tax-grants-and-subsidies-amendment-order-2003.md) | SR 2003/113 | 2 | 2025-03-30 |  |

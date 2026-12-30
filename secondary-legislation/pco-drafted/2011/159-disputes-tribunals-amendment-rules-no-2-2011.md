@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a624335e75729d3d47203aad0700b44b1b9b824/secondary-legislation/pco-drafted/2011/159-disputes-tribunals-amendment-rules-no-2-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/430a1a21e18f77df49f60cafdfe65905fb23db02/secondary-legislation/pco-drafted/2011/159-disputes-tribunals-amendment-rules-no-2-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/121649de8ba72d0f3cbbac7e347e57c2a1bcd79e))
+- 1 July 2011: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e0918718590f571f2e973c5b921b51835ec23da))

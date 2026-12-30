@@ -1,6 +1,6 @@
 # Representation Act Amendment Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ab5d260c960f089693a2b0f931a66f3821205ade/2-representation-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/2-representation-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5765c54c2f829a712a4cb34db49374c9f76802a/2-representation-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/2-representation-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/2/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 July 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a5d8bb6eafffae06dfcf16ca4e830fca6a2c85/act/public/1896/2-representation-act-amendment-act-1896.md) | first version |  |
+| 13 July 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60443590551dbabfb185768fdd75be138074498b/act/public/1896/2-representation-act-amendment-act-1896.md) | first version |  |

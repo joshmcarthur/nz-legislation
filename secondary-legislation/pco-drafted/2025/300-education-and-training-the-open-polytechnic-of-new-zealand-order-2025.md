@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/703c918f0ff447a20bdb2652a60695ceeb9b0c45/secondary-legislation/pco-drafted/2025/300-education-and-training-the-open-polytechnic-of-new-zealand-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/737506dcde89b6660594c4146e79c691b64d041f/secondary-legislation/pco-drafted/2025/300-education-and-training-the-open-polytechnic-of-new-zealand-order-2025.md) | first version |  |

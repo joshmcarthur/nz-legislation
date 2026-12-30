@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e4d059ef739c1396af2556740bd65a8a51cb22c/act/local/1928/13-whangarei-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e4d059ef739c1396af2556740bd65a8a51cb22c) |  |
-| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a56f0dc100f840b8d34abb452ad9b6c21cf3303b/act/local/1928/13-whangarei-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5fadd40abff2b14f8373d44c2871e387a0f76a8..b5273cd624bc68a95ef7ba1c70970ed6e62271d8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c68ad64c9b9fd63368bc75887459bb020807956b/act/local/1928/13-whangarei-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c68ad64c9b9fd63368bc75887459bb020807956b) |  |
+| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0471f6a1fd21663265156e806b4d4cd89802809/act/local/1928/13-whangarei-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5fb2334427803dc06cb0a0219e58466e05ee37cc..a08de69e5feb4d3020e9cad05e0c64f18bc77517) |

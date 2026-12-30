@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43cdcda59ccf6e639ff28dbc02aeeae7a419aa41/secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8f10c9ad05b15056b632630db884513e44e0f0a/secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md) | first version |  |

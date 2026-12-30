@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3986c1394a14bacdff0d640141a8793e3a5189f3/secondary-legislation/pco-drafted/2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9954c5461d640d114b47df7436f9635564601ab9/secondary-legislation/pco-drafted/2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e73639454404f4820a358e738af216114ddc2fa8))
+- 1 October 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71dfde51b0e3dd902e05f9644d0aa3f978122009))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7db492f3af43b6696fb926c07c6f1f78301fe331/secondary-legislation/pco-drafted/2010/480-tariff-specified-aanzfta-partieslao-peoples-democratic-republic-and-cambodia.md) | first version |  |
+| 15 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b14d79ccceab05ab00c5a29132a32aee558dc04/secondary-legislation/pco-drafted/2010/480-tariff-specified-aanzfta-partieslao-peoples-democratic-republic-and-cambodia.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2011: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abbfb828150999ee322ad278d1a0dc242a489d0a))
-- 4 January 2011: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66ff105247adf1bf314be1492777077c4559b683))
+- 1 January 2011: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85cc698345535703c24a7e586a861a29448c7ca0))
+- 4 January 2011: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c4e80caa34705d458eb88ff85545a88d03c1dc6))

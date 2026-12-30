@@ -1,6 +1,6 @@
 # Incorporated Societies Amendment Act 1951
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85ee8e8ee690bff1c7aa5fecaf2d883cb9ebd6a6/38-incorporated-societies-amendment-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/38-incorporated-societies-amendment-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cc6500af55fd021bb823620a8c074bab39f70a88/38-incorporated-societies-amendment-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/38-incorporated-societies-amendment-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/38/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 38** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ee3a66d6a002d6c2ac4e01238d966148f753781/act/public/1951/38-incorporated-societies-amendment-act-1951.md) | first version |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b029d522c18dc8433eec96de7c52df44066f7d00/act/public/1951/38-incorporated-societies-amendment-act-1951.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Incorporated Societies Act 1908](../../../act/public/1908/212-incorporated-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32f9425436fcd20c4ecc16c8742c65cbbdc9602d))
+- 3 September 2007: [Incorporated Societies Act 1908](../../../act/public/1908/212-incorporated-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18b2d2d8ecc8c547335a0976153862f1043ee9aa))

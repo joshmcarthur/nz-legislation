@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87b749ef47a875f525d40a652ffae29003380b89/secondary-legislation/pco-drafted/2010/405-fisheries-registers-amendment-regulations-2010.md) | first version |  |
+| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/804fc8491aaa1b017a129e505e96ed33cf1e6fdf/secondary-legislation/pco-drafted/2010/405-fisheries-registers-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 December 2010: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1073b5aebd9737414f4a36beb47aa2bd7b9fbece))
+- 16 December 2010: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5506b88209b1ba1cbf8211ae8fb8847a77f49ba5))

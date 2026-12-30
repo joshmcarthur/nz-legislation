@@ -1,6 +1,6 @@
 # Land Tax Amendment Act (No 2) 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ecfc886e2816eff4782387955af91b8aebd27df/124-land-tax-amendment-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/124-land-tax-amendment-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/124/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3259088519659ae09eb028b431531866434443b5/124-land-tax-amendment-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/124-land-tax-amendment-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/124/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 124** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4adfa0d118f6e474c83d48c7e71584c848dec472/act/public/1988/124-land-tax-amendment-act-no-2-1988.md) | first version |  |
+| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb2f189054191fe2b778974a5040a86e3702afad/act/public/1988/124-land-tax-amendment-act-no-2-1988.md) | first version |  |

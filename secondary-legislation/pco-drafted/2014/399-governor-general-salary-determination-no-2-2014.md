@@ -1,6 +1,6 @@
 # Governor-General (Salary) Determination (No 2) 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aff29d1d72bf28b5f2440440f40761ef488460ad/399-governor-general-salary-determination-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/399/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70decaeca8aa39aa24ad6cdb9c3cda45d63a48bc/399-governor-general-salary-determination-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/399/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/399** · Ended on 11 December 2015. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aff29d1d72bf28b5f2440440f40761ef488460ad/399-governor-general-salary-determination-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d2c364b7aeb0fa7345351acb2ef3bff460e19073) |  |
-| 1 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a81cb15b532d11bf1ad3999378c86b57ee0d2ed/399-governor-general-salary-determination-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63ab1540280515cf103fff216e60f9a5048f604b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a81cb15b532d11bf1ad3999378c86b57ee0d2ed..aff29d1d72bf28b5f2440440f40761ef488460ad) |
-| 10 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4f9d6df49a7c5adff9b894b63d929430848ab8b/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3a24558e3304f34f3e459c492a2d61ef6cb4bd5..aff29d1d72bf28b5f2440440f40761ef488460ad) |
+| 11 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70decaeca8aa39aa24ad6cdb9c3cda45d63a48bc/399-governor-general-salary-determination-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ecbcf4c05915d62efb4d9ffc6ab380f3755da0b0) |  |
+| 1 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71131fc74c10f3dbe495a5a637a04d6ce00f33b4/399-governor-general-salary-determination-no-2-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c14bc34a281da4b026d1c08e742f33edab47064e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71131fc74c10f3dbe495a5a637a04d6ce00f33b4..70decaeca8aa39aa24ad6cdb9c3cda45d63a48bc) |
+| 10 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f98ac385a9dd5dfd1fde027f19a2b3e1d6b8d96f/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0e7746f8f748cc662c44a65fd50897126799944..70decaeca8aa39aa24ad6cdb9c3cda45d63a48bc) |

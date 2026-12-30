@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfdbf671212a155d2ca064b9945ef70da3ae6919/secondary-legislation/pco-drafted/2025/24-local-government-water-services-preliminary-arrangements-watercare-charter.md) | first version |  |
+| 3 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80486e0b31d2ed69377e53e637db5526b8ba420b/secondary-legislation/pco-drafted/2025/24-local-government-water-services-preliminary-arrangements-watercare-charter.md) | first version |  |

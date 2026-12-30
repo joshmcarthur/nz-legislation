@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab508d4ba257c410ff4be5186ae61430791e479b/secondary-legislation/pco-drafted/2010/255-residential-tenancies-specified-databases-regulations-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd616d3cc81e282b1613593b56cf0ffb36749b07/secondary-legislation/pco-drafted/2010/255-residential-tenancies-specified-databases-regulations-2010.md) | first version |  |

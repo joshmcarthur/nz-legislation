@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abd9b8ca6c56ed6cd8993e9eeb00cc1a9435b56e/secondary-legislation/pco-drafted/2002/229-new-zealand-general-service-medal-malaya-196064-regulations-2002.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3aeac722d5f4450f3437ed9a4384245a63fa2bd/secondary-legislation/pco-drafted/2002/229-new-zealand-general-service-medal-malaya-196064-regulations-2002.md) | first version |  |

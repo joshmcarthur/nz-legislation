@@ -1,6 +1,6 @@
 # Futures Contracts (Macquarie Bank Limited Options) Notice 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5b489c2240345c1f66a27a38c43ad76e3110cea/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/155/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/077eab8fb7d91a23227306503d3d0fdc8e1c698d/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/155/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/155** · Ended on 1 December 2014. Not on `main` · Financial Markets Authority
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5b489c2240345c1f66a27a38c43ad76e3110cea/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7419aae17a212ffe46fe2f3fcf003bbb80f024b) |  |
-| 4 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9303f1466e9df7dbe3010bdde9cbdac4b2ecf1c9/secondary-legislation/pco-drafted/2003/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c5bf441615b5f2d3b2279e203a64cd10a7bea88..b5b489c2240345c1f66a27a38c43ad76e3110cea) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/077eab8fb7d91a23227306503d3d0fdc8e1c698d/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4ce4dbc4fa9e641a4df7a4e5bd2c46a824a8883a) |  |
+| 4 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19438d9f7e81875c6aba7615e0924a6a622d3802/secondary-legislation/pco-drafted/2003/155-futures-contracts-macquarie-bank-limited-options-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff7a84bd93ab87c1dbd232d876c874a68dab30d4..077eab8fb7d91a23227306503d3d0fdc8e1c698d) |

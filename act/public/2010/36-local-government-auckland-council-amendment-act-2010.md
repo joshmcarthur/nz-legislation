@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05a43a07a9049809993be5d5aadc13a8c1887b3a/act/public/2010/36-local-government-auckland-council-amendment-act-2010.md) | first version |  |
+| 14 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbcf102d1de2f4287f42c393c8aed11c053be92e/act/public/2010/36-local-government-auckland-council-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 15 June 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0abc78e50feb6dfa830d39ecd96e128de19927e))
-- 1 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c175547018995843483699a9b6406a4ee9f32a8))
-- 27 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cf47f62a688c535700c8073791b6c978aabe1a5))
+- 15 June 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f19cd0e18476fd96dc01308d23b15a9d0f57901a))
+- 1 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edd2db157a5086243e3944ab9e9ebbafb798e669))
+- 27 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f25eebecbb4fe0442a2e490fa0dfa3b795021bcc))

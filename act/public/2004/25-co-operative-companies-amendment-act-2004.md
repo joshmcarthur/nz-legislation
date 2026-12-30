@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14840240eb654cf6dffd2e2971340bd855b5fa3c/act/public/2004/25-co-operative-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14840240eb654cf6dffd2e2971340bd855b5fa3c) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e064b7d4c879e7ae392027f5625271d204acd0b1/act/public/2004/25-co-operative-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b05bf0f0f6feb1d9a4ac4ed10396557171579015..497d42bdb60f650acaedb2487cd9cc0d2d230cea) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f58a70c1086a3806ae0df535e67d8fb22a1d119b/act/public/2004/25-co-operative-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f58a70c1086a3806ae0df535e67d8fb22a1d119b) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea1e0e3ed6031f3c5a1bef32c51b0eea15b49e32/act/public/2004/25-co-operative-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2343ebe5dfbd4849c47c2f78d33137b15d092062..770486e754859d5d320a7791d15da1556ccbb517) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3edecbabc0c6fe7b9c4b161ec85317c8bd66d2bf))
+- 3 September 2007: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6997526c4fbc4a1212a7e3029df0009030b4fa03))

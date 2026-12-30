@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1034b4dfb5c040fac0495e02dd0169f0c73ae6ea/secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/028cd822a29537a9df71eea58e6d0cbdfae08ccb/secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md) | first version |  |

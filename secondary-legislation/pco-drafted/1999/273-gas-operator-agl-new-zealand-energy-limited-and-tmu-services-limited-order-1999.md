@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f06d1d6eea37a0f990a57bfe47c27b81613952b/secondary-legislation/pco-drafted/1999/273-gas-operator-agl-new-zealand-energy-limited-and-tmu-services-limited-order-1999.md) | first version |  |
+| 27 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4045f770896f3ac0dece3774bc7ca63453a55619/secondary-legislation/pco-drafted/1999/273-gas-operator-agl-new-zealand-energy-limited-and-tmu-services-limited-order-1999.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18d7ca19766037cecf0623e382404711e403609c/act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18d7ca19766037cecf0623e382404711e403609c) |  |
-| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c33b0d249c750e1f2fbacfa2b1a91b2479d8cd9e/act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3bdd4adc75525cb4ad257835b256ad005a4d6f14..e5c079b68710071ee7f131c3ee8b588c3023e90a) |
+| 28 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73616eda7e1ab2ba36e7b7a29e3f8861b59cd88e/act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73616eda7e1ab2ba36e7b7a29e3f8861b59cd88e) |  |
+| 27 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a826054983607c8e51fd1c22594f9fc170d9ce83/act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c6709c2e8be0afb5c2d667f3c69ee7cb8289779..fc53ab7f1031a3173dd474059d6d5cf79914cd8e) |

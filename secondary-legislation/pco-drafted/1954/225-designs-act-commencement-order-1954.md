@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b9b7302c66d81d8a4770a5850428aaa97f7d1eb/secondary-legislation/pco-drafted/1954/225-designs-act-commencement-order-1954.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54813c337dd9f8a40f9478060367f48960fce9cc/secondary-legislation/pco-drafted/1954/225-designs-act-commencement-order-1954.md) | first version |  |

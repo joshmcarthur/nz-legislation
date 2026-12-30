@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4685718861d8d6fb5b51ddcecec31fd58e85d2/act/public/2010/104-taxation-definitions-of-dependent-child-act-2010.md) | first version |  |
+| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2742b7b71ea34c8f46b1008331b4817c61cc939/act/public/2010/104-taxation-definitions-of-dependent-child-act-2010.md) | first version |  |
 
 ## What this law changed (4)
 
-- 24 August 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66e22a09c57f73726e3ce054725fdc28a550caa4))
-- 24 August 2010: [Income Tax Act 1976](../../../act/public/1976/65-income-tax-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8a7f8733f302fbc9f0aca00c6264ec9b6032a12))
-- 24 August 2010: [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58e7747aaa5cc3261e029484f51f22ef27d506c5))
-- 24 August 2010: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf283abf34f5c08d97853d1689b20389ba7597e0))
+- 24 August 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d760bc043e7f8c8d4646b79921a2632e826998b))
+- 24 August 2010: [Income Tax Act 1976](../../../act/public/1976/65-income-tax-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b4a3f61bfc4f515481fa2c9d19ca590facb227c))
+- 24 August 2010: [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30c823a59b63a7d3e5abbc6ea24b53f326042d08))
+- 24 August 2010: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31c2dd649416a160140e2921e4a29cc54fc313ad))

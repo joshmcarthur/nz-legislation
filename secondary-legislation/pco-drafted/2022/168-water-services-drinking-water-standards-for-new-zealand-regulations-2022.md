@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d45366d67315186de3c68eec560aa65b674d0f9/secondary-legislation/pco-drafted/2022/168-water-services-drinking-water-standards-for-new-zealand-regulations-2022.md) | first version |  |
+| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91ef42c3b5f792807a09096edcb5dce9e0aaaebf/secondary-legislation/pco-drafted/2022/168-water-services-drinking-water-standards-for-new-zealand-regulations-2022.md) | first version |  |

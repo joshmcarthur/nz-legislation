@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a52471aea857da9442a034398cf88c086b49701/secondary-legislation/pco-drafted/2010/468-local-government-auckland-transitional-provisions-substitution-of-single.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42152f45faf57cccb3524205566fdec729c244e3/secondary-legislation/pco-drafted/2010/468-local-government-auckland-transitional-provisions-substitution-of-single.md) | first version |  |

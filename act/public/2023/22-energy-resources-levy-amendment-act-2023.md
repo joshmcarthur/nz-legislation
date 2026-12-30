@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff96a14e96b3d81b0c67f0737d90fa62546d8ce7/act/public/2023/22-energy-resources-levy-amendment-act-2023.md) | first version |  |
+| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9670284cf43d0c53a0d229ead1d390897b10bd7f/act/public/2023/22-energy-resources-levy-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2023: [Energy Resources Levy Act 1976](../../../act/public/1976/71-energy-resources-levy-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da4b7eca1d324341738168a9f8d0c25ec5997c78))
+- 20 May 2023: [Energy Resources Levy Act 1976](../../../act/public/1976/71-energy-resources-levy-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd9e62752af69e6b9ca47dada3c24accf7fec10))
