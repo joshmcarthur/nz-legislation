@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<regulation id="DLM101139" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1989" date.as.at="1989-09-01" date.first.valid="1985-05-30" gazette-only="no" imperial="no" date.gazetted="1985-05-16" date.signed="1985-05-13" sr.no="98" stage="reprint" terminated="revoked" year="1985" date.terminated="1989-09-01" sr.type="order">
+<regulation id="DLM101139" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1985" date.as.at="1985-05-16" date.first.valid="1985-05-30" gazette-only="no" imperial="no" date.gazetted="1985-05-16" date.signed="1985-05-13" sr.no="98" stage="in-force" year="1985" sr.type="order">
 <cover id="DLM101140">
-<reprint-date>1989-09-01</reprint-date>
 <title xml:lang="en-NZ">Rates Rebate Order 1985</title>
 <gg>David Beattie, Governor-General</gg>
 <made>
@@ -10,21 +9,7 @@
 1985</made.at>
 <made.present>Present:<brk/>His Excellency the Governor-General in
 Council</made.present>
-</made>
-<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
-by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have been made
-in this eprint.</text></para><para><text>A general outline of these
-changes is set out in the notes at the end of this eprint, together
-with other explanatory material about this eprint.</text></para>
-<admin-office>This order is administered by the <ministry>Department
-of Internal Affairs</ministry>.</admin-office>
-</cover.reprint-note>
-<notes><history>
-<history-note id="DLM2309300"><amended-provision>Rates Rebate Order
-1985</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>1 September 1989</amendment-date>, by clause
-4 of the <amending-leg>Rates Rebate Order 1989</amending-leg> (SR 1989/248).</history-note>
-</history></notes>
-</cover>
+</made></cover>
 <front id="DLM101141" xml:lang="en-NZ">
 <pursuant>
 <para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM409673">section 3(2)</extref> of the Rates Rebate Act 1973</citation>, His Excellency the Governor-General, acting by and with the advice
@@ -81,51 +66,21 @@ and <citation jurisdiction="nz"><extref href="DLM81545">clause 4</extref> of the
 <end id="DLM101151" xml:lang="en-NZ"><signature-block>
 <sig.officer align="right">P G Millen,<brk/>Clerk of the Executive
 Council.</sig.officer>
-</signature-block>
+</signature-block><explnote id="DLM101152" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1985-05-16" date.first.valid="1985-05-30" gazette-only="no" imperial="no" date.gazetted="1985-05-16" date.signed="1985-05-13" sr.no="98" stage="in-force" year="1985" sr.type="order">
+<heading xml:lang="en-NZ">Explanatory Note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the order, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This order, which applies
+in respect of the current rating year and future rating years, increases
+the income of the applicant that is disregarded in calculating the
+amount of any rebate from $5,700 to $6,527 a year.</text></para><para xml:lang="en-NZ"><text>The amount of rates to be met by an applicant
+before the applicant is entitled to a rebate remains unchanged at
+$160. That amount is prescribed in the <citation jurisdiction="nz"><leg-title href="DLM81537">Rates Rebate Order 1982</leg-title></citation>.</text></para>
+</explnote>
 <promulgation>
 <issue-authority>Issued under the authority of the <citation jurisdiction="nz">Regulations Act 1936</citation>.</issue-authority>
 <gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 16 May 1985.</gazette-date>
+<admin-office>This order is administered by the <ministry>Department
+of Internal Affairs</ministry>.</admin-office>
 </promulgation>
-<end.reprint-note id="DLM2309301">
-<reprint.index>
-<heading>Contents</heading>
-<para>
-<list>
-<item>
-<label auto.number="no" denominator="no">1</label><para><text>General</text>
-</para></item>
-<item>
-<label auto.number="no" denominator="no">2</label><para><text>About
-this eprint</text></para></item>
-<item>
-<label auto.number="no" denominator="no">3</label><para><text>List
-of amendments incorporated in this eprint (most recent first) </text>
-</para></item>
-</list>
-</para></reprint.index>
-<reprint.notes>
-<heading>Notes</heading>
-<reprint.note><label denominator="yes" auto.number="yes">1</label><heading>General</heading>
-<para><text>This is an eprint of the Rates Rebate Order 1985. It incorporates
-all the amendments to the order as at 1 September 1989. The list
-of amendments at the end of these notes specifies all the amendments
-incorporated into this eprint since 31 August 1989. Relevant
-provisions of any amending enactments that contain transitional, savings,
-or application provisions are also included, after the Principal enactment,
-in chronological order. For more information, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/reprints/.</text>
-</para>
-</reprint.note>
-<reprint.note><label denominator="yes" auto.number="yes">2</label><heading>About this eprint</heading>
-<para><text>This eprint has not been officialised. For more information
-about officialisation, please see <quote.in>Making online legislation
-official</quote.in> under <quote.in>Status of legislation on this
-site</quote.in> in the About section of this website.</text></para>
-</reprint.note>
-<reprint.note><label denominator="yes" auto.number="yes">3</label><heading>List of amendments incorporated
-in this eprint<brk/>(most recent first)</heading>
-<reprint.amend><citation jurisdiction="nz">Rates Rebate Order 1989 (SR 1989/248):
-clause 4</citation></reprint.amend>
-</reprint.note>
-</reprint.notes></end.reprint-note>
 </end>
 </regulation>
