@@ -10,7 +10,7 @@ from collections import defaultdict
 from urllib.parse import quote
 
 from .fetch import BASELINE, BOT, SITE, read_works
-from .history import MAIN, long_date, paths_on_main, slug
+from .history import MAIN, long_date, paths_on_main, slug, version_order
 from .repo import Importer
 
 GUIDE = "refs/heads/guide"
@@ -65,7 +65,7 @@ class Guide:
         self.short = {i["Version-Id"]: i["commit"] for i in read_log(repo, "--glob=refs/works/*")}
         self.titles = {}
         for work, versions in self.versions.items():
-            versions.sort(key=lambda item: item["Version-Id"])
+            versions.sort(key=lambda item: version_order(item["Version-Id"]))
             self.titles[work] = versions[-1]["Title"]
         self.pages = {}
 

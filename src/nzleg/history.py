@@ -45,6 +45,12 @@ def split_version(version):
     return work, day[:10], day[10:]
 
 
+def version_order(version):
+    """Oldest first. On one date, A is the text as enacted, so it goes before no letter."""
+    work, day, letter = split_version(version)
+    return work, day, letter != "A", letter
+
+
 def work_path(work):
     return work.replace("_", "/")
 
@@ -358,7 +364,7 @@ def build(repo, url, rebuild=False):
     xml, works = repo.xml_versions(), read_works(repo)
     done = set() if rebuild else versions_on_main(repo)
     by_work = defaultdict(list)
-    for version in sorted(xml, key=lambda v: split_version(v)):
+    for version in sorted(xml, key=version_order):
         by_work[split_version(version)[0]].append(version)
     todo = [
         (work, [version], versions[i - 1] if i else None)
@@ -419,11 +425,11 @@ class Writer:
 
     def order(self, item):
         """On one date: new law, then the law it changes, then law that ends."""
-        work, day, letter = split_version(item["version"])
+        work, day, not_a, letter = version_order(item["version"])
         kind, subtype, year, number = work.split("_")[:4]
         first = self.by_work[work][0] == item["version"]
         digits = int(re.match(r"\d+", number)[0]) if number[0].isdigit() else 0
-        return day, bool(item["ended"]), not first, kind, int(year), digits, work, letter
+        return day, bool(item["ended"]), not first, kind, int(year), digits, work, not_a, letter
 
     def commit(self, ref, when, text, parent):
         # The committer date never goes back, so that `git log --before` works.

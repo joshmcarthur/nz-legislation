@@ -113,6 +113,18 @@ def test_a_version_with_the_same_xml_as_the_one_before_is_kept(repo, monkeypatch
     assert "2020-11-01 Crimes Act 1961: as at 1 November 2020 (version B)" in log(repo)
 
 
+def test_version_a_is_the_text_as_enacted_so_it_comes_first(repo, monkeypatch):
+    monkeypatch.setitem(VERSIONS, f"{CRIMES}_en_1961-11-01A", ("Crimes Bill 1961", "enacted"))
+    for version in (f"{CRIMES}_en_2007-09-03", f"{CRIMES}_en_2020-11-01"):
+        monkeypatch.delitem(VERSIONS, version)
+    add(repo, sorted(VERSIONS))
+    history.build(repo, URL)
+    path = "act/public/1961/43-crimes-bill-1961.md"  # named after its first title
+    assert b"old" in repo.read("main", path)
+    assert b"enacted" in repo.read("refs/tags/enacted/act/public/1961/43", path)
+    assert Guide(repo, URL).titles["act/public/1961/43"] == "Crimes Act 1961"
+
+
 def test_new_and_late_versions_are_added_on_top(repo):
     late = f"{CRIMES}_en_2007-09-03"
     newest = f"{AMENDS}_en_2021-03-01"
