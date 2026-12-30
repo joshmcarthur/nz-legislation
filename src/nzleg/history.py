@@ -91,6 +91,8 @@ def linker(work):
             return f"#{target}"
         if other is None:
             return None
+        if other in shared["ended"]:  # not on main, but the guide has a page for it
+            return f"{shared['url']}/blob/guide/{shared['paths'][other]}"
         return f"{posixpath.relpath(shared['paths'][other], here)}#{target}"
 
     return link
@@ -386,6 +388,11 @@ def build(repo, url, rebuild=False):
 
     shared.update(repo=repo, xml=xml, url=url, pictures=repo.pictures())
     shared["paths"] = choose_paths(repo, {w: v[0] for w, v in by_work.items()}, xml)
+    shared["ended"] = {
+        name
+        for name, work in works.items()
+        if not work["in_force"] and work["status"] != "not_yet_in_force"
+    }
     scan = [(w, v if rebuild else v[-1:], None) for w, v in by_work.items()] if todo else []
     ids = {}
     for found in in_parallel(ids_in, batches(repo, xml, scan)):

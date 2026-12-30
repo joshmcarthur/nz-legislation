@@ -56,7 +56,7 @@ A small table at the top of each file gives the facts that don't change, such as
 
 Headings mark the Parts, schedules and sections. The outline button at the top right of the file lists them all.
 
-Links in the text go to the section the law refers to. If the other law isn't in this repository there's no link, and if it has ended the link won't open.
+Links in the text go to the section the law refers to. If that law has ended, the link opens its page in the guide, which has the last text. A law that isn't in this repository gets no link, and a link can stop working if the law it goes to ends later.
 
 Maps, forms, formulas and other images are in a folder beside the file, named after it. When a law adds or drops an image, the commit shows that too.
 

@@ -125,6 +125,17 @@ def test_version_a_is_the_text_as_enacted_so_it_comes_first(repo, monkeypatch):
     assert Guide(repo, URL).titles["act/public/1961/43"] == "Crimes Act 1961"
 
 
+def test_a_link_to_law_that_has_ended_goes_to_its_guide_page(repo, monkeypatch):
+    text = "<extref href='P1950'>dead</extref> and <extref href='P1961'>live</extref>"
+    monkeypatch.setitem(VERSIONS, f"{AMENDS}_en_2020-11-01", ("Change Act 2020", text))
+    monkeypatch.delitem(VERSIONS, f"{AMENDS}_en_2021-03-01")
+    add(repo, VERSIONS)
+    history.build(repo, URL)
+    page = repo.read("main", "act/public/2020/5-change-act-2020.md").decode()
+    assert f"[dead]({URL}/blob/guide/act/public/1950/9-dead-act-1950.md)" in page
+    assert "[live](../1961/43-crimes-act-1961.md#P1961)" in page
+
+
 def test_new_and_late_versions_are_added_on_top(repo):
     late = f"{CRIMES}_en_2007-09-03"
     newest = f"{AMENDS}_en_2021-03-01"
