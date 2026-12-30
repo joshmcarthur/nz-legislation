@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5edf2d843de7e1a9521a2d563c00543e12b0b91/act/local/1901/19-templeton-domain-board-empowering-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5edf2d843de7e1a9521a2d563c00543e12b0b91) |  |
-| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/036fecf217007db134fab258bc4fa959ebf4263d/act/local/1901/19-templeton-domain-board-empowering-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5bbad784c1b904392e149a255c742331ba194c45..0cd1314f2352c82c4057fd6151deae5af745462d) |
+| 3 September 2007 | [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c76265a41507469fd347827d8d1ab4bdaa5ac029/act/local/1901/19-templeton-domain-board-empowering-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c76265a41507469fd347827d8d1ab4bdaa5ac029) |  |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cd674152fb2f84c98ef9280666c745f3b53c743/act/local/1901/19-templeton-domain-board-empowering-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4009fcd5591aae3b07a12898c360a815a60357af..82b51a410c136d325ae274cceffa91270a9a57ac) |

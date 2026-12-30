@@ -1,6 +1,6 @@
 # Wairarapa Community Polytechnic Disestablishment and Incorporation into Universal College of Learning Order 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5df0e19e0d0e3f742106212d39e6d08ec7d5004c/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/194/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a7e1c2963df32749a92accba0b58ecc6b234644/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/194/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2000/194** · Ended on 1 August 2020. Not on `main` · Ministry of Education
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5df0e19e0d0e3f742106212d39e6d08ec7d5004c/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86d3ad52f11786a9a9851abfab79ee9d54b5f135) |  |
-| 6 October 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4256c18f49c271b4a1afbcb652885acc54104c8/secondary-legislation/pco-drafted/2000/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e8ca261c12f84beee0f81d273ebb6df8a997a47..5df0e19e0d0e3f742106212d39e6d08ec7d5004c) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a7e1c2963df32749a92accba0b58ecc6b234644/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/004f1e79f2be3e05edbf52afe73c8b8cdb04b4b1) |  |
+| 6 October 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb781b53d1bd720164eb7827de2aeb0b1ebae955/secondary-legislation/pco-drafted/2000/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d58b1940336ca2e47e9f4af982b10feba411d5d7..7a7e1c2963df32749a92accba0b58ecc6b234644) |

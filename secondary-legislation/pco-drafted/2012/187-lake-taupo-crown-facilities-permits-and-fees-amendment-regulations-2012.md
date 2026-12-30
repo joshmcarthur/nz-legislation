@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dfdbb4952f48c28f0220df993be6825addd82ca/secondary-legislation/pco-drafted/2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md) | first version |  |
+| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ad3fc4acee46b0e3d831a9711bfedda71c1358b/secondary-legislation/pco-drafted/2012/187-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2012: [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be97ff84d2852e21b3f3693c846f3e2b6076240b))
+- 27 July 2012: [Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fda7d773e3b0d4c08096aeff3c798b56c08f52db))

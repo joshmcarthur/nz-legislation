@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc23fb3be0d8567de0f99fe2a2dcf2c1b5889d0a/act/private/2012/2-maraeroa-a-and-b-blocks-incorporation-act-2012.md) | first version |  |
+| 31 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20c223b55a5153e05da8078451af286ad8eb2ebd/act/private/2012/2-maraeroa-a-and-b-blocks-incorporation-act-2012.md) | first version |  |

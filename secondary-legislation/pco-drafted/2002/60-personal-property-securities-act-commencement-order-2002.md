@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0db9636c94cbb5b04f5a8644ef27f8456b6fc448/secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/310733ad7f4cf3c7efec81330aeabe090db0aefc/secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md) | first version |  |

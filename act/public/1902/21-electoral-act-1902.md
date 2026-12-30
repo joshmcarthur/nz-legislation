@@ -1,6 +1,6 @@
 # Electoral Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a65569a7ebdb1f050b9f4bd3098d5313d203dc3/21-electoral-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/21-electoral-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a42063a39e762ff4aa543ece4bedbb4242b3ebb8/21-electoral-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/21-electoral-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/21/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 21** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/640efa744a710ec53a0c55d9be40efadd426d5e8/act/public/1902/21-electoral-act-1902.md) | first version |  |
+| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f57f97896b612cab68c6493fa7569aef4772f268/act/public/1902/21-electoral-act-1902.md) | first version |  |

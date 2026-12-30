@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21862d9374a65a79fac9bfe5d3bd4b160d8fbb62/secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md) | first version |  |
+| 5 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190bd1245821782bd23896810ca6e5a53e552233/secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 August 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1815331a06b16f803e49a1de766684073c8526))
+- 5 August 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddbbec67e5868831f4881f3fb801d59b5689b6e4))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75c1939b7587d8497f6bd0f7e0173ff724359ecf/act/public/2026/10-resource-management-auckland-housing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/75c1939b7587d8497f6bd0f7e0173ff724359ecf) |  |
-| 2 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0e5eaf10df39f39125edb9f7db9edbb3b949239/act/public/2026/10-resource-management-auckland-housing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/769674c63c0a4516c80832a121b634553a32d994..e3640d9e8baddbab61d5bbce55d2f5a58e882e4b) |
+| 2 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0950d5b6add9b6cb109be23edc214803aae85fa/act/public/2026/10-resource-management-auckland-housing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0950d5b6add9b6cb109be23edc214803aae85fa) |  |
+| 2 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a33f3153d6c4171d73962932b409fc9d14e114b4/act/public/2026/10-resource-management-auckland-housing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8de5fee0e85aad43a2b7354956227ac3a3afdf75..3ca8f121d4b7d712cb4d9da8c428bf14a75f725a) |
 
 ## What this law changed (2)
 
-- 2 April 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3be3f13834f21c803bbcc474a0d927e2ece3d325))
-- 3 April 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/800629b6c046a024b397ab32bb9abf5be950ec1c))
+- 2 April 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6dd768b07cd816544be4db9710cdf5d2bdff2c))
+- 3 April 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddcd4baecade230f154dce149111ffc9ca177a8d))

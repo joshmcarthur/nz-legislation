@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cf0bef4dcd9592e53fad8e872bd15c7a874447c/secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8792461923ee2bf116be51380a9d591c8378f771/secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 July 2023: [Financial Markets (Conduct of Institutions) Amendment Act 2022](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e7f116c7951c28012b17df84d885bdc8715ee04))
-- 31 March 2025: [Financial Markets (Conduct of Institutions) Amendment Act 2022](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c790e2df2bc9182db143c1b0c8d6fb2f367def4d))
+- 25 July 2023: [Financial Markets (Conduct of Institutions) Amendment Act 2022](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7cecd2a3f506bf9f9aa40ed2e9072b4547c53c4))
+- 31 March 2025: [Financial Markets (Conduct of Institutions) Amendment Act 2022](../../../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/852d57938e8c765593ac88ba49b2496a65b1a612))

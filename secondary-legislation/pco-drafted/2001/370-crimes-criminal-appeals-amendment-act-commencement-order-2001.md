@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f66e619c4996c50cee203bdd2333b70aee7a2168/secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb47e81181a18ac6ffb34559f5554588824c3a09/secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md) | first version |  |

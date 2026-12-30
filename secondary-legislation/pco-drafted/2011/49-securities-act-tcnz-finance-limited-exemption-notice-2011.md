@@ -1,6 +1,6 @@
 # Securities Act (TCNZ Finance Limited) Exemption Notice 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e0c5c2f6b5e0f49c5abac6d52be7c1183d7dfc1/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/77f42306108f8dcd5ca11294e9a6b8793e3a103d/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/49/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/49** · Ended on 25 March 2016. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e0c5c2f6b5e0f49c5abac6d52be7c1183d7dfc1/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82bc8c77409785eddb3ada885afe055381f28c72) |  |
-| 15 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdc0617011f19007be4d139b9701f2b1139da9e5/secondary-legislation/pco-drafted/2011/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0a813d6c0af113077b83466a2ea0751998ca94f..7e0c5c2f6b5e0f49c5abac6d52be7c1183d7dfc1) |
+| 25 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77f42306108f8dcd5ca11294e9a6b8793e3a103d/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/897ca5149690396029f069fcd6d5c9a181640505) |  |
+| 15 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78c253fd6bb408ed4527d2f823cf579cc4789378/secondary-legislation/pco-drafted/2011/49-securities-act-tcnz-finance-limited-exemption-notice-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76d2cc0d310f63bed283ddf9014e3bb310ab7f43..77f42306108f8dcd5ca11294e9a6b8793e3a103d) |

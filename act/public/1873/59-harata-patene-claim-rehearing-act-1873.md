@@ -1,6 +1,6 @@
 # Harata Patene Claim Rehearing Act 1873
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb4311900af47390f11aaafbb7a3138ebba7cc4f/59-harata-patene-claim-rehearing-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/59-harata-patene-claim-rehearing-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f7ef4fc7e13f707ea44bac7b33e785bd205f255/59-harata-patene-claim-rehearing-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/59-harata-patene-claim-rehearing-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/59/en/latest/) · [All legislation](../../../README.md)
 
 **1873 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24c9a169d0378b235ddf974a41bc5b7a4af44721/act/public/1873/59-harata-patene-claim-rehearing-act-1873.md) | first version |  |
+| 2 October 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08a2d972f511d3870af5e04c0713dbfe489c8df4/act/public/1873/59-harata-patene-claim-rehearing-act-1873.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e957651b043abcfe134c3498798249661f0d180/secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4843edc2857b6d903b11a9667dc8ca4c03f0539/secondary-legislation/pco-drafted/2015/118-limited-partnerships-amendment-act-2014-commencement-order-2015.md) | first version |  |

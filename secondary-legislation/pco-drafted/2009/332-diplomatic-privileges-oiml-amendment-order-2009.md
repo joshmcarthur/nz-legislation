@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5a43e8570af3aba7a2c8f50e3e20cc4ea408d34/secondary-legislation/pco-drafted/2009/332-diplomatic-privileges-oiml-amendment-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b27e00c9d2b81e61dcd6d6a76d6d547f9a0daa9/secondary-legislation/pco-drafted/2009/332-diplomatic-privileges-oiml-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2009: [Diplomatic Privileges (OIML) Order 2003](../../../secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d572a8df9e7cfbf08627fceb04832da711978a51))
+- 26 November 2009: [Diplomatic Privileges (OIML) Order 2003](../../../secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e599ab280ab42fc606c5607878f810aba894fb9d))

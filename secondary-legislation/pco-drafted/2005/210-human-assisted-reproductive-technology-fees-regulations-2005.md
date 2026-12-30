@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28e19c600f446bba45fa454af21839aa8fe6ace1/secondary-legislation/pco-drafted/2005/210-human-assisted-reproductive-technology-fees-regulations-2005.md) | first version |  |
+| 22 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dcb3579ab037f4ee1cda3c1963e80a348eb4d2e/secondary-legislation/pco-drafted/2005/210-human-assisted-reproductive-technology-fees-regulations-2005.md) | first version |  |

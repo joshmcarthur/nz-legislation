@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71c763893c6274dde3e5deb92609a98b8b00ab5b/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71c763893c6274dde3e5deb92609a98b8b00ab5b) |  |
-| 12 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda880ddb2c0eb2e1359711de067fbcffe516a0c/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35f5531ffa458effa90f40943231fd1599d9140b..bf5a39404ab6cca5326f333151bb2c47d0bb18f3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9959bb34c5caeee70222d49a484cb406e52d7c38/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9959bb34c5caeee70222d49a484cb406e52d7c38) |  |
+| 12 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e03c737400967a9f86c25da3e605099d13fe19e/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15006d12d0e9f6d45af77366596f3721fa38c4d1..c6c923d7c442469703148ac49941dc65f6e201e0) |
 
 ## What this law changed (1)
 
-- 13 August 2004: [Wellington City Council (Te Aro Reclamation) Act 1879](../../../act/private/1879/6-te-aro-reclamation-act-1879.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4d63f748f3c4a065d676c68f1b9e7b01359de2b))
+- 13 August 2004: [Wellington City Council (Te Aro Reclamation) Act 1879](../../../act/private/1879/6-te-aro-reclamation-act-1879.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bcd2637cddb151a82b5ceccd2e7366d7265f6bf))

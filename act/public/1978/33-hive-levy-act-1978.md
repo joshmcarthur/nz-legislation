@@ -1,6 +1,6 @@
 # Hive Levy Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecea07e0041dd0b35e8e2fcc8bb48a238c979254/33-hive-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/33-hive-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd4e09416b5a1e01c8c9acbe3ca49a3d86a6622c/33-hive-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/33-hive-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/33/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2dd3f22898bbd3eec33f35d1dd38f059a16eb93/act/public/1978/33-hive-levy-act-1978.md) | first version |  |
+| 16 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21659972719ad8e42c770f51fed8dd58838e3f25/act/public/1978/33-hive-levy-act-1978.md) | first version |  |

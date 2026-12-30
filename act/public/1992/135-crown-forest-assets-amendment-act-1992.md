@@ -1,6 +1,6 @@
 # Crown Forest Assets Amendment Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/78899d95e46be6392b4a520f1e9d6667ec09470e/135-crown-forest-assets-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/135-crown-forest-assets-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/135/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/17ad7abe6afb8931f25ca595da37796e3970ed6e/135-crown-forest-assets-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/135-crown-forest-assets-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/135/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 135** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dd4057c4dc2e4778b9f76105a09cb83cab82a39/act/public/1992/135-crown-forest-assets-amendment-act-1992.md) | first version |  |
+| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8552ac7945073c7cfe0245bc1ef28f328562d9bb/act/public/1992/135-crown-forest-assets-amendment-act-1992.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 1998: [Crown Forest Assets Act 1989](../../../act/public/1989/99-crown-forest-assets-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/947004eb009fe8464082ab459265a5a9e1a6df0c))
+- 1 October 1998: [Crown Forest Assets Act 1989](../../../act/public/1989/99-crown-forest-assets-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ded233d87b4e725aa6a03abbc6c5372a590af03))

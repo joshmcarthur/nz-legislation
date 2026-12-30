@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/614fad5549595b861d9fee7f8079a4335e07117f/secondary-legislation/pco-drafted/2020/271-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2020.md) | first version |  |
+| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f2bf77eb098751271777971755d18972b68d1c3/secondary-legislation/pco-drafted/2020/271-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988](../../../secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5a4f6be868380a2c449607cf2ff0aca614e461c))
+- 5 November 2020: [Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988](../../../secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35781b0d39e036697b3d5e468cc840708452dfad))

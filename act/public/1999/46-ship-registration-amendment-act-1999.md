@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ac6ea96749785dd984ea882c4c0f0ce53127c27/act/public/1999/46-ship-registration-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ac6ea96749785dd984ea882c4c0f0ce53127c27) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/197d697afb1f1a7f8e09982edbaa656386300cf1/act/public/1999/46-ship-registration-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88580ab16031334ac3c0ce008b9890cb3ae2a299..72c53fa29f6bfddd2be62869d60d27ed5c68f90c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcad92ae07437cb3d3f87fb2b9f137e08f15299d/act/public/1999/46-ship-registration-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dcad92ae07437cb3d3f87fb2b9f137e08f15299d) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01b32372294eb850b228eb4b40ef51becb3f8dd5/act/public/1999/46-ship-registration-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1919eb03ae4d1283561f6f06e6099d3b26a5e140..0d7ae128009f71d172bb3765081cb70f3124a29e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4e2d95ac3d15b870e4dc0f8504f44f3c9b977c7))
+- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e43b14628073a329bb44f8758606f61c934d977f))

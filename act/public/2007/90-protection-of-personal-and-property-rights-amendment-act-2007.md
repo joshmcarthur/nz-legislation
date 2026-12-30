@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2008 | [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/19020ba00ee140fcf8f08da18bf70ede17c045af/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/19020ba00ee140fcf8f08da18bf70ede17c045af) |  |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/551c9cc6a9cd794b90d0b79a6b35b2b9dde6550e/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2fab2d9767effee2e3d5711f1785e209f925ed24..d25572e634089a5a4255b2e6f12fe575da5e06a5) |
+| 1 January 2008 | [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fff5c1344d424c5cba3934ce2dc854626be56eb/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1fff5c1344d424c5cba3934ce2dc854626be56eb) |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/129ce0b211ff557d822104f6229f1e9aa8bd8717/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7108e40550e45028d0ca7abb66c20fb87f1e801a..7327bc6291590de7812d1332afc5b219c12b1e1f) |
 
 ## What this law changed (3)
 
-- 26 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/035c2c1c71daf850d92052271a0868a28488d760))
-- 25 September 2008: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62462225bac0c35f5437ea20f479098c8bed35d3))
-- 25 September 2008: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ea7cb3750d162c227c7bcc6bc9b924ed97d28c5))
+- 26 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec23a1dd17a5a18e2d087f0ffc49c81dbcdcc3b4))
+- 25 September 2008: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8744868000a1a3ad43d5732b2db50482d8781ea))
+- 25 September 2008: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18086f50df564e0e06bb16485d76a242e52b891c))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b0fdbf2777e3350beb9a4274062574339fcf2db/secondary-legislation/pco-drafted/1998/170-judicature-amendment-act-1998-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39fc44af34e5d438c3f74ee9b69b2e91261d6a9e/secondary-legislation/pco-drafted/1998/170-judicature-amendment-act-1998-commencement-order-1998.md) | first version |  |

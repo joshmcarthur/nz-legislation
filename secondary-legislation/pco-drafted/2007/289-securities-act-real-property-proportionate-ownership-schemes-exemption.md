@@ -1,6 +1,6 @@
 # Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/21f136f3aea4d99b1953aba9f13aa0477035188c/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/289/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dcc6de54e7693b28b8fae964db8fbf91943d0804/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/289/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/289** · Ended on 1 October 2012. Not on `main` · Financial Markets Authority
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2012 | [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](../../../secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/21f136f3aea4d99b1953aba9f13aa0477035188c/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93906f9203a4519b0da0dcd7426c559a151395d6) |  |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61b7843e64f53bc12c3fb9128aabaf9b282344a2/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd8e4fb57c726b48bd7deba4e28cedef6b6695de..21f136f3aea4d99b1953aba9f13aa0477035188c) |
+| 1 October 2012 | [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](../../../secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcc6de54e7693b28b8fae964db8fbf91943d0804/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5c7b25e96caa60d011f7fdfe71b2513cda7c298) |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e311e230fe13ab19b3afc0fe0ecb215dbae974f0/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4821712aab44847760ace0355530eca9fabe56f2..dcc6de54e7693b28b8fae964db8fbf91943d0804) |
 
 ## What this law changed (1)
 
-- 28 September 2007: [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](../../../secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e2665d3a511a015938f0dd3be8e462333b7afb4))
+- 28 September 2007: [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](../../../secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de93e5fff1a929b154d638f45d1fa87bfec752e6))

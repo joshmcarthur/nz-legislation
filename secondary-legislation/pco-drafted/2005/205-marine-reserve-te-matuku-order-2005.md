@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44eb7a25ee664698806dddbb680666934c434dbf/secondary-legislation/pco-drafted/2005/205-marine-reserve-te-matuku-order-2005.md) | first version |  |
+| 8 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/390413553f0852632c5dcff2f043199b08310137/secondary-legislation/pco-drafted/2005/205-marine-reserve-te-matuku-order-2005.md) | first version |  |

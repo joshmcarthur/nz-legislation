@@ -1,6 +1,6 @@
 # Land Tax (Annual) Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3bde8b31203ff19af44c37583dc17bedaf82274b/23-land-tax-annual-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/23-land-tax-annual-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6b59b594b024553bf579476bc33eb861cfaf85a/23-land-tax-annual-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/23-land-tax-annual-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/23/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/345d5dd8c20ecfd3d06231baeee750e1a6df58cc/act/public/1980/23-land-tax-annual-act-1980.md) | first version |  |
+| 30 September 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7964b9ae0f640677d25c8d4b4f35af2f3cef9741/act/public/1980/23-land-tax-annual-act-1980.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Bluff Borough Council and [Southland Harbour Board] Empowering Act 1952 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43ed533a6ce509d451772b4980d146b745a336a/act/local/1878/15-bluff-harbour-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b43ed533a6ce509d451772b4980d146b745a336a) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afe5057ae826aed47c54962e117bf4807b34ec05/act/local/1878/15-bluff-harbour-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6f9f8e1d3c6d28421428b96c6582651fdf4e33c..32e6285bb9c82e1dbd2e77c77284673abff15057) |
+| 3 September 2007 | Bluff Borough Council and [Southland Harbour Board] Empowering Act 1952 | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5d93c18a5fd4ef55e7f2807c42580b08342b0c2/act/local/1878/15-bluff-harbour-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5d93c18a5fd4ef55e7f2807c42580b08342b0c2) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/803a70863b41274d783565bee6983a72dbe1696c/act/local/1878/15-bluff-harbour-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17c291b4e041ea054853b80d4ae4e9421a8cd506..92f14879cb1a691ee3a4763db3a60aa810efefa9) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a46710117a48c84418e403736bf25e00b0ee90f6/secondary-legislation/pco-drafted/2012/166-commerce-act-fees-amendment-regulations-2012.md) | first version |  |
+| 2 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb0db532a8b23c99888feefd0303eac98758c207/secondary-legislation/pco-drafted/2012/166-commerce-act-fees-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 August 2012: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dab41083405656d98c486eb14283393131f5051))
+- 2 August 2012: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf70ed62df099b058ce18c1a40d6754c468ef8cc))

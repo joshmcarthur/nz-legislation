@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff5573194bdb6a96dd46cdc382173db5d0b02ab/secondary-legislation/pco-drafted/2020/220-the-royal-new-zealand-navy-long-service-and-good-conduct-medal.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d19941dffe293e82a05f26cc7a83df8f028adbb/secondary-legislation/pco-drafted/2020/220-the-royal-new-zealand-navy-long-service-and-good-conduct-medal.md) | first version |  |

@@ -1,6 +1,6 @@
 # Imprest Supply Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c7c20912a2d004b060db3b4583aef95bb917383f/1-imprest-supply-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/1-imprest-supply-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/296a18472d2db00e703cc928b2e1078005a131b4/1-imprest-supply-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/1-imprest-supply-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/1/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/981552f6870e3bf3c5e1d87578e91fe6ee9aa227/act/public/1905/1-imprest-supply-act-1905.md) | first version |  |
+| 1 July 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a517c345077ea4700bbac38f862329bba7676da0/act/public/1905/1-imprest-supply-act-1905.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c23ea0ec955e1027408cbfd85138d052d02e971/secondary-legislation/pco-drafted/1970/240-extradition-united-states-of-america-order-1970.md) | first version |  |
+| 1 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1caeac7091c73f2200ac60188e72b3dcc4bff70/secondary-legislation/pco-drafted/1970/240-extradition-united-states-of-america-order-1970.md) | first version |  |

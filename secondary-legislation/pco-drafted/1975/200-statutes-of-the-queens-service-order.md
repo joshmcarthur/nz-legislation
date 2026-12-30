@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/784ce9c98dc870d341165b5bdff01065b28fd783/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/784ce9c98dc870d341165b5bdff01065b28fd783) |  |
-| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218eb7d0c59f95fb305abd489e9acb1412203fb4/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f03ceb3b7b04e5e6938a32e05acc863bb623b4f1..8201e3eabcbfdc6b2b09a481c49b9e197888bfed) |
+| 3 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d67a54953017182db390b8711a578179822c1fb/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d67a54953017182db390b8711a578179822c1fb) |  |
+| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4caff67ad7e9f99a7c6107ab49c987b8a6234d9a/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e423627172775f9113dc30b316ede5580d8c87f..ceba903dd635952068e87dc8d73d58b5e318a5be) |

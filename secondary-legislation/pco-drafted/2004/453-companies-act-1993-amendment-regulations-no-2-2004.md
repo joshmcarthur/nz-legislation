@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9ceab8debda759af7b443c6f8919a9cdc251a7b/secondary-legislation/pco-drafted/2004/453-companies-act-1993-amendment-regulations-no-2-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a40b5dd833b752871a33639b078914a37e3a9b89/secondary-legislation/pco-drafted/2004/453-companies-act-1993-amendment-regulations-no-2-2004.md) | first version |  |

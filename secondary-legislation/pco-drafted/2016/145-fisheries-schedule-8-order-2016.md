@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2016 | [Subordinate Legislation Confirmation Act 2016](../../../act/public/2016/103-subordinate-legislation-confirmation-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4df38376141f854b6524fd856312ce612c672cc0/secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4df38376141f854b6524fd856312ce612c672cc0) |  |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b88d71fe8122192dc60527940cf3a41013011bf8/secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9509b5c0f4f5c1a55cd5ed52cee078cd01d779fc..14f0e4585b30dc57c62107b353df0aa969c80e40) |
+| 17 December 2016 | [Subordinate Legislation Confirmation Act 2016](../../../act/public/2016/103-subordinate-legislation-confirmation-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/67add9d3690cafd4a65def682a50dd1f26b9757c/secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67add9d3690cafd4a65def682a50dd1f26b9757c) |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d71e9f219bf4d7b9ce8599d8b583c6d0a4bbdc0d/secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0402643ba81ce8b5667f6c5fbc2c40a943de1b00..376b5fe8aeb01caa7f35b1ebb6624752e360a0ec) |
 
 ## What this law changed (2)
 
-- 1 October 2016: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61106706a2f10837c9c23923fb541d9c956f1d3e))
-- 1 February 2017: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/662d7b8cf92f5fa3f72c2c3f0e53153b9bc62dc5))
+- 1 October 2016: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6fc519c59d1247a3efa257af9fc02a11c500aa7))
+- 1 February 2017: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae753f94b66d1b49ba726abe0c2069d51b1ca601))

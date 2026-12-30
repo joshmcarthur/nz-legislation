@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996ccbf92d485a8ad49c4e19418168c651f30fd3/secondary-legislation/pco-drafted/2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md) | first version |  |
+| 24 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adaafb19a374084786f4690086c06d504658fdb2/secondary-legislation/pco-drafted/2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 August 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dc91408fc1e684788db00cb8fed139ccdf1fea6))
+- 25 August 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9686fef982896db2d1f66e619bc05a29cf1da151))

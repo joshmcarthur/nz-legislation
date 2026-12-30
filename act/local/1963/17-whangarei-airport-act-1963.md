@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d8020c6ce65d43c4795076e1f3a03ee40332a5/act/local/1963/17-whangarei-airport-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00d8020c6ce65d43c4795076e1f3a03ee40332a5) |  |
-| 25 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39cb4cf08d5a12b3997ce4beb14cf2257e5f53c1/act/local/1963/17-whangarei-airport-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/36659f7c1be3729828ea738d2b7dc24932266ffa..390e77ce052c3aec89eb8418e885d00e029e999b) |
+| 26 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d9442a5a0a340feb002184a37e417bc79f2cf95/act/local/1963/17-whangarei-airport-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d9442a5a0a340feb002184a37e417bc79f2cf95) |  |
+| 25 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d145296d7f0ed30495d126105e958e2df0c3a6cd/act/local/1963/17-whangarei-airport-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f121914dd0660002101134cb28dd2875d3a5005e..461e9d23d107e2bf55e56bcb7efaec311b5a98e7) |

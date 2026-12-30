@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c260ad9fb7b9de6aabf0cd9a3c499e9806e43944/act/local/1911/25-otago-harbour-board-empowering-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c260ad9fb7b9de6aabf0cd9a3c499e9806e43944) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55756a69c439800ba9a85b16173613e7fcfb1661/act/local/1911/25-otago-harbour-board-empowering-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7498fdf379631f0c1a46c3c630bf900607157e61..2cf4b13fea6134689b0fa790da8a84b9a236a6bf) |
+| 3 September 2007 | [Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46803ff1311b3b2bbb759a74893c0be0bc166482/act/local/1911/25-otago-harbour-board-empowering-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/46803ff1311b3b2bbb759a74893c0be0bc166482) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c58f021786e790c219ac6e32405d2a6cbb1ae0ea/act/local/1911/25-otago-harbour-board-empowering-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3bd57c5923f31dea6a2ea433872abc353b157fbf..653716c84b1224733448f34cda47acae49a1f5a0) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Maori Affairs Amendment Act 1974<br>Maori Affairs Amendment Act 1967 | [text](https://github.com/joshmcarthur/nz-legislation/blob/72779ce6f203d0a0492ca9b1ce6b5c27830e3b68/act/public/1958/41-maori-purposes-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72779ce6f203d0a0492ca9b1ce6b5c27830e3b68) |  |
-| 25 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39ec1c8c7ed5b57f890917eac18c66063e390cf0/act/public/1958/41-maori-purposes-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5300b9ecbf6c3d1bc74b72a95fa04aaa404b0e4..4ed51344643748cf8031c4ec71515fefee68a0c7) |
+| 3 September 2007 | Maori Affairs Amendment Act 1974<br>Maori Affairs Amendment Act 1967 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8e7315606fcb5ce430b4e8010cc6f83f2d7f2eb/act/public/1958/41-maori-purposes-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8e7315606fcb5ce430b4e8010cc6f83f2d7f2eb) |  |
+| 25 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04f17e4df2a7870d1ba8db1bef1c73509258831d/act/public/1958/41-maori-purposes-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a933d319f73be23fb959f76375aaba7a8cf808ce..670f1b007b7e2adea2b516826d7f0d41efc27693) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f071ac2eb7dc727a7493d796c3e911e738011c2f))
+- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af05af3fd05150a64e28cadd0925ec2d9d7509d8))

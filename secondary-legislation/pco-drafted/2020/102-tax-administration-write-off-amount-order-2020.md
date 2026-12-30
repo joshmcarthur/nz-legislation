@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e652f49fb234ebddd5b64a080015a1b2d57b251/secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a4f0209acd8ec5b3eb81b6fefdb80ba7526dfe5/secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 June 2020: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dad77086464ded963bbe992f624ceac8044b128b))
+- 3 June 2020: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/966aeb4527c46d8187e134934b2e1ea6fb59f5cd))

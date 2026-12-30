@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565ae7461ed23db71d1dec060cf229370a76f8d7/secondary-legislation/pco-drafted/2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md) | first version |  |
+| 27 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/474068cdce8450d95f5f92591a0ec477771bd7bb/secondary-legislation/pco-drafted/2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 December 2013: [Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36e809d1e83bde385a2005e91fdae481eeae3d86))
+- 26 December 2013: [Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64117cd693b07d2b89d77eae6e028575378258ab))

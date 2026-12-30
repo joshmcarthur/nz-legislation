@@ -1,6 +1,6 @@
 # Queen's Counsel Regulations 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c590bc9f41dc04345d3f4f70355630b45eecf0e8/332-queens-counsel-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/332/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43984e169889020bf67e92c99fe268a1198af145/332-queens-counsel-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/332/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1987/332** · Ended on 1 August 2008. Not on `main` · Department of Justice
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2008 | [Lawyers and Conveyancers Act (Lawyers: Senior Counsel and Queen's Counsel) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/194-lawyers-and-conveyancers-act-lawyers-senior-counsel-and-queens-counsel.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c590bc9f41dc04345d3f4f70355630b45eecf0e8/332-queens-counsel-regulations-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95e762eb2dfb87ddfcd9d7965349b120321b34ff) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2250be404c9ad31fffc0dd9f03cd1b69fb5261ae/secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f31a23c42521555d90141b2c5492fd5707e890e..c590bc9f41dc04345d3f4f70355630b45eecf0e8) |
+| 1 August 2008 | [Lawyers and Conveyancers Act (Lawyers: Senior Counsel and Queen's Counsel) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/194-lawyers-and-conveyancers-act-lawyers-senior-counsel-and-queens-counsel.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/43984e169889020bf67e92c99fe268a1198af145/332-queens-counsel-regulations-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71f05654f066b559fb91ccc2fb247508e25b9cbf) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cecba7d1a4f6081634f724a21b86d675b1de0d79/secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa37e95526f9739d9c992a6cbf75ce8934db2882..43984e169889020bf67e92c99fe268a1198af145) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8798a69ff9d47c6322733331a5bba9b0052f4c3d/secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md) | first version |  |
+| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92dccb086391e14bb764522cb4ffcffb95477704/secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec8f4c18f54e08b2059d2337d4c97e5e5335919d))
+- 1 July 2011: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44dc0a60cc3564ec6f3aa0c16e20d1920d9da70f))

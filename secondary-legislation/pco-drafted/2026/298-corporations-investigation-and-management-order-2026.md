@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03bd84477cde4feca76b0fee6b5c01ae2caa6635/secondary-legislation/pco-drafted/2026/298-corporations-investigation-and-management-order-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89be7b46980f08ea12ab63ff6f3558a4614d7e7b/secondary-legislation/pco-drafted/2026/298-corporations-investigation-and-management-order-2026.md) | first version |  |

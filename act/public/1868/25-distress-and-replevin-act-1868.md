@@ -1,6 +1,6 @@
 # Distress and Replevin Act 1868
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd365f02670ea3c3f615f169765b8a046ac12806/25-distress-and-replevin-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/25-distress-and-replevin-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f3b530b54c60694bc0737dd1c1d2a1c1940e61a/25-distress-and-replevin-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/25-distress-and-replevin-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/25/en/latest/) · [All legislation](../../../README.md)
 
 **1868 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53bd302c7d73828a4f53a9033e02ac8044e39cb1/act/public/1868/25-distress-and-replevin-act-1868.md) | first version |  |
+| 15 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a80d949dfd104a65381abc7172336e4b56dcd61/act/public/1868/25-distress-and-replevin-act-1868.md) | first version |  |

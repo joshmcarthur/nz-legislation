@@ -1,6 +1,6 @@
 # Explosives Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2d298521379324cfad40403782c726d5dc5017e/17-explosives-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/17-explosives-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f5a74d26e0b3549473af154949fae238efa040b/17-explosives-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/17-explosives-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/17/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbbf15961852ee44b70ee056961fa689b8016ce0/act/public/1978/17-explosives-amendment-act-1978.md) | first version |  |
+| 9 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f786e64fc4b977c2b64b6192d93420b3c7676172/act/public/1978/17-explosives-amendment-act-1978.md) | first version |  |

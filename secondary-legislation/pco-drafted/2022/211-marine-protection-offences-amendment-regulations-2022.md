@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b964bec162cf593f30835adf3a5ef94a997afa41/secondary-legislation/pco-drafted/2022/211-marine-protection-offences-amendment-regulations-2022.md) | first version |  |
+| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16383c6843f4c6392582de6b243df91c9c7c56e8/secondary-legislation/pco-drafted/2022/211-marine-protection-offences-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 August 2022: [Marine Protection (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e68f169f65e6c6076aa0ce1da80ed4fb4522fadf))
+- 26 August 2022: [Marine Protection (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a071ad614d0a63b30a05ae779fe8f7a35e4f8f47))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ada371cc481116998290364c20290f868a6f34ad/secondary-legislation/pco-drafted/1989/315-airport-authorities-dunedin-airport-limited-order-1989.md) | first version |  |
+| 1 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9299b4a7f85c990cd3f80c99583e126d8c5149f2/secondary-legislation/pco-drafted/1989/315-airport-authorities-dunedin-airport-limited-order-1989.md) | first version |  |

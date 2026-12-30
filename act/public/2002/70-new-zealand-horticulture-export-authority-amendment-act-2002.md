@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e2aca647af5b1b8d7b526d3f94af463f10f7f03/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e2aca647af5b1b8d7b526d3f94af463f10f7f03) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c0ee0e805ba5460b941dd3b646f22459472de6a/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42e8c1b71664a5ca8b844816d138b798bf5f482d..f3ff8700b031e445de036b9616c682ce4e355632) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/add0528ad46cc7241aa0230a1b794942c38cdd1f/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/add0528ad46cc7241aa0230a1b794942c38cdd1f) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/096b4e28df08d15dfc1cd25ee7a4437600d4034d/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b1a7188a4232faabe378a8b149fb5b34b392b6b..235a6f4276daf64ee7f38f641b4c7c4d41147b64) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c39ae24db76a7abbafaf87b3fe0a8d2ff100d04d))
+- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d19f77ad144e384ec1d0601d81613f87eeeb34ad))

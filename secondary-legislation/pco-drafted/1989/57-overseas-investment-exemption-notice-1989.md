@@ -1,6 +1,6 @@
 # Overseas Investment Exemption Notice 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d7c2360ecf7b6f9005e3ee470a9ed03b3f0aeba/57-overseas-investment-exemption-notice-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5df1a7ba73515f03f61963125e58d17e82278565/57-overseas-investment-exemption-notice-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/57/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1989/57** · Ended on 6 November 2008. Not on `main`
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d7c2360ecf7b6f9005e3ee470a9ed03b3f0aeba/57-overseas-investment-exemption-notice-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db3ce9414005b01a9f1984944a74ce260e7f7f3f) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8810de14ff8029eed203b6ed39c33626ecfe6362/secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf5a4093c63289ee847d74e421561179b7b14891..5d7c2360ecf7b6f9005e3ee470a9ed03b3f0aeba) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5df1a7ba73515f03f61963125e58d17e82278565/57-overseas-investment-exemption-notice-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/965ca8e6ff2e43945d159896b643d01b4ab9515f) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e8b6d7f1ab377c810618336a5ab75ea30c3067c/secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24de140466725542f58cc6cc7aca4938578935fc..5df1a7ba73515f03f61963125e58d17e82278565) |

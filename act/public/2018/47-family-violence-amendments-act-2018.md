@@ -8,20 +8,20 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce9a2a56528e6ecf64d5a721cf4bc09fe9bfb7c9/act/public/2018/47-family-violence-amendments-act-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370cac4ceebde62aa43e56f36e2b33c9956bbb6f/act/public/2018/47-family-violence-amendments-act-2018.md) | first version |  |
 
 ## What this law changed (13)
 
-- 3 December 2018: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbd0679120fe55a886479ffec79e39ea49565f4b))
-- 3 December 2018: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4347a7fd2a6bba7065a0d5cb11629f7cd14a1c9))
-- 3 December 2018: [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b39ab8ba61f4354c941496116ceac6142d04244))
-- 3 December 2018: [Maritime Crimes Act 1999](../../../act/public/1999/56-maritime-crimes-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93a563b41e34fce58b350f5c40e25ebd99385018))
-- 3 December 2018: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e0ac77a422bc1b3d9bae595f1def9d93f802ee5))
-- 3 December 2018: [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/433613d96c03663fb606478e8c112436d6a174c4))
-- 3 December 2018: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c94f32d2ec5b0c2d4e670fb65bdc758004af777))
-- 3 December 2018: [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dfc743ded0313e3e3ca0dc3474511fa24443fea))
-- 1 July 2019: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e5edeffe8f8fe5ed5e4ec8f6f0fd4e63247a841))
-- 1 July 2019: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b0963967c370bfa0b4742cf7d90fed9f057941c))
-- 1 July 2019: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3727db093dda6771c730bf615efdf6204d6278f))
-- 1 July 2019: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a712afaa061a05f4ffa4c3c9949d6e4e298fdcd6))
-- 1 July 2019: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0359ec2b21195deb990325395e7bc5c9607d0260))
+- 3 December 2018: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43c124ed083ec3a63f0b405701b9144b86260f5c))
+- 3 December 2018: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31b5c72394add04290535c155967c48d5dd581b6))
+- 3 December 2018: [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0124f913ea9db76378ee2d040bf0c2aaa13df37))
+- 3 December 2018: [Maritime Crimes Act 1999](../../../act/public/1999/56-maritime-crimes-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7e83cc2aca788867a2e840eda881b8cdabc9715))
+- 3 December 2018: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e412e911e31118c2f5544c4ee7fec63751a2adc6))
+- 3 December 2018: [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6285dd0780b3f063a9f810fabc6698d26ad195dc))
+- 3 December 2018: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f8b98b2146713ef94480cb573405f2ec2fb49ea))
+- 3 December 2018: [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d063609d86bd80bbdaf2f22f40c27467ab4cda19))
+- 1 July 2019: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f5fcec33bd53cebb4fdd1ca1b43fc8294460585))
+- 1 July 2019: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a2674597ed6e496e4e2676edf76a7fd0bcac9cd))
+- 1 July 2019: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cca718643e852e448380d5ffb0af8d0c828ab8d0))
+- 1 July 2019: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f174bb4dd05b93ccb27eb684a739f0ae6c994ffa))
+- 1 July 2019: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76daeff0d7d6e0abb0fd460f4c46317afeabaa36))

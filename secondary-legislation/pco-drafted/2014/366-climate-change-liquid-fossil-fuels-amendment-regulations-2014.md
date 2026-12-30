@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ffe2da5e2ce3d3dd2d3b74aaed30b1e09a65a0f/secondary-legislation/pco-drafted/2014/366-climate-change-liquid-fossil-fuels-amendment-regulations-2014.md) | first version |  |
+| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db406ea8cfd897d9e69b908479e015e42e9129c8/secondary-legislation/pco-drafted/2014/366-climate-change-liquid-fossil-fuels-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 March 2015: [Climate Change (Liquid Fossil Fuels) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f32e1406ec7538166b029f2c4c5840a914f3a7d))
+- 4 March 2015: [Climate Change (Liquid Fossil Fuels) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2409792b7af9c08f0e4335dd5bda9ca0e5c7015f))

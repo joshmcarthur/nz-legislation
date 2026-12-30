@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26132c44b4180284e5d19af3d7667ea1ef262e71/act/public/2000/51-animal-welfare-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26132c44b4180284e5d19af3d7667ea1ef262e71) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca405136e16e6f53779ee5b0ec3f9ef7d98c9c88/act/public/2000/51-animal-welfare-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/773978826541ccd960227fa3b2bd468d29ad3cc8..3e75fcbf55822b0ccaeef06d1e353ed0fadb2ff3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f492a7055f7c4fc45d52727488f2c144062194f/act/public/2000/51-animal-welfare-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f492a7055f7c4fc45d52727488f2c144062194f) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5958802e3e3b3546e6cb72d514ed316b28e8d6a8/act/public/2000/51-animal-welfare-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67a380755ffab1bcbc0087df8e72023f9ccae94a..d8ef7a881b94062e3718324c197a702490e283e5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c92d42468a98a897ace1b6e3687f77a2b959ae92))
+- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a4029a3d7f16108f3da47f2377479395b18b9db))

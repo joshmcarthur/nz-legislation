@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79047bd6a7a1497917e1c8666086e59bb4d2c7b0/secondary-legislation/pco-drafted/2019/208-fisheries-import-prohibitionsouthern-bluefin-tuna-regulations-2019.md) | first version |  |
+| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60e381a9be24d03ea250a6c21c3f3b1b601f8067/secondary-legislation/pco-drafted/2019/208-fisheries-import-prohibitionsouthern-bluefin-tuna-regulations-2019.md) | first version |  |

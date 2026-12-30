@@ -1,6 +1,6 @@
 # Securities Act (Feltex Carpets Limited) Exemption Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0e6bb5c19f3bfce225c66adda2497a087d28d056/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6364c49534c29006be8b54f6cb2e78177fddbcbe/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/10/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/10** · Ended on 1 May 2010. Not on `main` · Securities Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e6bb5c19f3bfce225c66adda2497a087d28d056/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f147f2ff2dbcf42f40abd70e19dce88d000830b) |  |
-| 11 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9b6c97ae971b12a13010219a49e5b9234b57e6b/secondary-legislation/pco-drafted/2005/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b9205908fd2f0ebb5fd7cc4b4a40fb00c212c42e..0e6bb5c19f3bfce225c66adda2497a087d28d056) |
+| 1 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6364c49534c29006be8b54f6cb2e78177fddbcbe/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95f7c8acd8560af6ddc75dac3fcf753886df3ced) |  |
+| 11 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4063148091f3624e993215321ed30d178e8344ec/secondary-legislation/pco-drafted/2005/10-securities-act-feltex-carpets-limited-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0dd7857c6b322a1bea9494d5ec9016f1b539ea8..6364c49534c29006be8b54f6cb2e78177fddbcbe) |

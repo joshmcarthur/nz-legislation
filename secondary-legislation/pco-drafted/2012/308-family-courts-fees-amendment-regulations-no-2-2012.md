@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9afe40287894e98df4b28f2e8673927b09440adf/secondary-legislation/pco-drafted/2012/308-family-courts-fees-amendment-regulations-no-2-2012.md) | first version |  |
+| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ccebd0ebacdb8d52e1f48cf9bfd1d49dc5e9d27/secondary-legislation/pco-drafted/2012/308-family-courts-fees-amendment-regulations-no-2-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 November 2012: [Family Court (Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/099feaecf067699be12f2cea057539176de9fcb1))
+- 2 November 2012: [Family Court (Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47ff2c36a345d6a88ce835822429de4fbcc1b714))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ef5b3e314ac09b8d371898eb09680792a8df77/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37ef5b3e314ac09b8d371898eb09680792a8df77) |  |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d4a890c12e897661046545f80ded91d152fc285/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0422fa5022e6d0464bab465e9a773895a436d1a..055e2ffd3078bd62e31d0adb3f293fde707c9537) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63fc84e4443f555f2d97e5d76da002cca3ead841/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63fc84e4443f555f2d97e5d76da002cca3ead841) |  |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ab35918a26ac2b1b7344a7c48a0404f8d48c29b/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58329f88d906ec75b17f44efa8df830d3a93756a..0a36003402a9f282498d430f5917ae9113d41fad) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Proceeds of Crime Act 1991](../../../act/public/1991/120-proceeds-of-crime-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d86b9d1d2505de7b7c439a956306f1be8e71fc91))
+- 3 September 2007: [Proceeds of Crime Act 1991](../../../act/public/1991/120-proceeds-of-crime-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06f0b4306b31c6bb095a47d3a92d45b112dad8aa))

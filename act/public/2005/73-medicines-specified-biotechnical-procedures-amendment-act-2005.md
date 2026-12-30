@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/227c9296c4b65b091be8add199c25021ca119b86/act/public/2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/227c9296c4b65b091be8add199c25021ca119b86) |  |
-| 23 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2d9a78cd9f34f4b31683658f5288ada5788f9e7/act/public/2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7316314b1f48647b281010f0f6becb67d8c35880..010f1ae37eea13af6a6923fbf5570b355e7c50de) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262ff694717fca41489642ddd4dcda31e85cb03c/act/public/2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/262ff694717fca41489642ddd4dcda31e85cb03c) |  |
+| 23 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e67f9308be5e080f84fb7bd0c76dfd38d343b333/act/public/2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c0897dfcb1aaa6aff8be25b052e62af6154f849..5423ea27848b200a125e4f11d390af35a19e17a9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfb427074a0f401ba0bb323366f877de1eea4d16))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))

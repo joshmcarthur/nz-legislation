@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b12fa08cb6782a5b9da76405f08a7f73fa8e5153/secondary-legislation/pco-drafted/2010/146-double-tax-agreements-british-virgin-islands-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e4560aabc1777fbd1c04aa26264cab0acd033ae/secondary-legislation/pco-drafted/2010/146-double-tax-agreements-british-virgin-islands-order-2010.md) | first version |  |

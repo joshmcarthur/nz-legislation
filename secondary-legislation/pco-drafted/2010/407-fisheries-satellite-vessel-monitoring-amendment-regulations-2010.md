@@ -1,6 +1,6 @@
 # Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b568efd37ffab6cd6597fa2feed3243af549e360/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/407/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff0319a8b61f203a58704795d082d425c46538f3/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/407/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/407** · Ended on 1 October 2017. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2017 | [Fisheries (Geospatial Position Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b568efd37ffab6cd6597fa2feed3243af549e360/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b3e2b93eb93258df378d3caea20454f5ad29ea6) |  |
-| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892243fff94cfe121849421d7dd86eeefc6b0ba5/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b0ac3bab02fa6dd3b0bd56649789ab3d13ac153..b568efd37ffab6cd6597fa2feed3243af549e360) |
+| 1 October 2017 | [Fisheries (Geospatial Position Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff0319a8b61f203a58704795d082d425c46538f3/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b66ae8c35371640a18203307358647a0e3ddc27) |  |
+| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e75b9eee913add70e974a128bdeff0eb0a5d8e/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80983a504b526e05561c695b776ea1f1b973cfa0..ff0319a8b61f203a58704795d082d425c46538f3) |
 
 ## What this law changed (1)
 
-- 16 December 2010: [Fisheries (Satellite Vessel Monitoring) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96a506ccceaeadad89b69000ee81bf1e8629ef73))
+- 16 December 2010: [Fisheries (Satellite Vessel Monitoring) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d52c1c77553e255f61531160b15b96e158c201f7))

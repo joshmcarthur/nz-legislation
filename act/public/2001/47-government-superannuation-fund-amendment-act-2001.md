@@ -10,21 +10,21 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84fb591e234eace63102947246323acd7c427e4e/act/public/2001/47-government-superannuation-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84fb591e234eace63102947246323acd7c427e4e) |  |
-| 21 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2c614c47c78a07c0a64c3f637608012e6c95723/act/public/2001/47-government-superannuation-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e1551cfb4663e6facf9fa3ece6ff98aded0d8bb..a6f8a9c76d2c5d27162178a81f02e8e200ae068a) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/477ba6bca9d606bc94c43c242c118e66b6165fd5/act/public/2001/47-government-superannuation-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/477ba6bca9d606bc94c43c242c118e66b6165fd5) |  |
+| 21 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7da0de30f2d5e309a54bc7b0a98a60d8fc86c6/act/public/2001/47-government-superannuation-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b23db1389bb14a86c8c8f4d55b3f5e6b92cd7ae..20238da82ec242cce1fd2f5abd7ad2572e510962) |
 
 ## What this law changed (13)
 
-- 1 March 2002: [Finance Act 1961](../../../act/public/1961/120-finance-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11029a687c2198982150d6c0a79ebe9e4ab7bec4))
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b811282e116a427eeebd8a0ccced0b4ed5ee917))
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a134daa82c07d90ee2862e2212b17610f555d6fb))
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c55c9025b1fad218e7500b720a5ac1ab55dcf0b))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6ca6ea6f975ee1967be6ff33517a5ab8f495ef))
-- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80f096b2f626b71aa49fb2f25a151e8a8bce8469))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfeb270d02bf05d65d57aa998008e31360434ef))
-- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebcc735e4dfb47fd9e987ac343cf20d3242f8d26))
+- 1 March 2002: [Finance Act 1961](../../../act/public/1961/120-finance-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/927b26d950991b0aa35a6ec9dc9d9f57644eca00))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc20c378a4d537ccc415893887aab4f08c5b16c2))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0e86591e66f9929f6af9f3613154c7ab94fb66d))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38543d25fe3dde43e9d66933153564b93f58a22d))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07575ce84e17ebe4f59359cf3e922fbb829f5751))
+- 3 September 2007: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68dab86ca69d83ecb3b3d65d6ebc20acb51393e0))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfe4a87044d99203abfe0b182877680f3a9e3208))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd5dd8a8c1edcb2c2ba858af272a88ee2b71352))

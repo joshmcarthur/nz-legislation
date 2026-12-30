@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c9284cf8cf7df3b28fe68f927cf7c11b278c03a/secondary-legislation/pco-drafted/1969/280-royal-warrants.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc7b81ae68edf971542da29b0706898684497bb8/secondary-legislation/pco-drafted/1969/280-royal-warrants.md) | first version |  |

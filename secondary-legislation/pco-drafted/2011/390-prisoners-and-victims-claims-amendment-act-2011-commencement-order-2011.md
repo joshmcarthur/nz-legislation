@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b19612c1953137d69f7e59ccd31b55da29d828f/secondary-legislation/pco-drafted/2011/390-prisoners-and-victims-claims-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/becbe17dc0964a1be3f95b35107847e48ff1c554/secondary-legislation/pco-drafted/2011/390-prisoners-and-victims-claims-amendment-act-2011-commencement-order-2011.md) | first version |  |

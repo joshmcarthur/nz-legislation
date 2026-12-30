@@ -1,6 +1,6 @@
 # Sale of Liquor Amendment Act (No 2) 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d5f0038c0c5d3ac727bad322c6bb84324d3bb0f/130-sale-of-liquor-amendment-act-no-2-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/130-sale-of-liquor-amendment-act-no-2-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/50c49425a902cb258b57ac74df9aea1ac450bc98/130-sale-of-liquor-amendment-act-no-2-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/130-sale-of-liquor-amendment-act-no-2-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/130/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 130** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48010f56adc5272cd85633911633a5f95be7aa7e/act/public/1969/130-sale-of-liquor-amendment-act-no-2-1969.md) | first version |  |
+| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd58924cba5aba5795e251b4591a04907811263/act/public/1969/130-sale-of-liquor-amendment-act-no-2-1969.md) | first version |  |

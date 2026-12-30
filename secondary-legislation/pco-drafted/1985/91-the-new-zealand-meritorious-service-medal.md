@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4ea52149b48c7a1d3186c02fbe3f83a7b37698a/secondary-legislation/pco-drafted/1985/91-the-new-zealand-meritorious-service-medal.md) | first version |  |
+| 17 May 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d87d370f24182d0a9ccae1cb3d01c12337ff7c3/secondary-legislation/pco-drafted/1985/91-the-new-zealand-meritorious-service-medal.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/950fb82dff1c866b067c65199cb7aafd853dafe1/act/public/1994/58-rates-rebate-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/950fb82dff1c866b067c65199cb7aafd853dafe1) |  |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/603641401c19271dd7ddabe9d6be5a2d843fcd8a/act/public/1994/58-rates-rebate-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40020ddf28f89e05e90121e5b140dc3f5a3b21ae..d0507c8d9c477b8b6a7bd3e36dbd799e2a85f3c8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9f208669cec2b76c9a3f12086c98178280b3e94/act/public/1994/58-rates-rebate-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9f208669cec2b76c9a3f12086c98178280b3e94) |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c80fc8d22afcd0c23a22e1dd39f35b9857ea01d8/act/public/1994/58-rates-rebate-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7e8c4cc21613c113c2b7c5f89afe91b01cc1bd0..dc5f3d981bcd65bd16d751815cf6933f691a82b5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abe25b943772d28e52a1b7c1e3074578293dd557))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/928244660e35259a0c277a1bbfd47e2d949074c4))

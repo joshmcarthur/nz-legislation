@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bff87003850870fd5f8e1bafcaf389920f14d67/act/public/1903/76-admiralty-house-act-repeal-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bff87003850870fd5f8e1bafcaf389920f14d67) |  |
-| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cabb130f687012deda335d3356923029231966df/act/public/1903/76-admiralty-house-act-repeal-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f402586d464899ab8b160fe130d59c2a350213ae..f8fa970de268998a2baae3ffbbaa48524f48d795) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/002058a3936eb74a61039fa92c17b20ef45173df/act/public/1903/76-admiralty-house-act-repeal-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/002058a3936eb74a61039fa92c17b20ef45173df) |  |
+| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6da2234e67fe67cf7d76f50958d904be3b5e474/act/public/1903/76-admiralty-house-act-repeal-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8f40cc3ec000e415fb4edcbf42151af5670c8e9..1b3c27b2a60b3f440fef6f970fdd9110e0c59084) |

@@ -1,6 +1,6 @@
 # Wool Industry Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5e0fed1dbebd4b0c72a17853bd729b44eb00d2d/119-wool-industry-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/119-wool-industry-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/119/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/786e5a9eb8f60c54dbf047c5f397d496dc4c6bda/119-wool-industry-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/119-wool-industry-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/119/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 119** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73094aaeed9b02239bc87c8759cc4a76aedcd147/act/public/1961/119-wool-industry-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/864fa53318b5eb3a98d93a4fa07b138c0fe7504c/act/public/1961/119-wool-industry-amendment-act-1961.md) | first version |  |

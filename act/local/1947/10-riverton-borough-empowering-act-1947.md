@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1c273afd1ba5358d9db51df4b413c34207fe930/act/local/1947/10-riverton-borough-empowering-act-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b1c273afd1ba5358d9db51df4b413c34207fe930) |  |
-| 18 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/291b03d4e2a918b9ea0963d7c41c80840de7f1af/act/local/1947/10-riverton-borough-empowering-act-1947.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e91ae8e1eff2bd0356405d1172d5e78b11acb0f..a6c75c06affc3530aa78997dba078110e6cac45f) |
+| 19 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed37ef61d7fa57aa1efa453ed702716a61c80c1b/act/local/1947/10-riverton-borough-empowering-act-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed37ef61d7fa57aa1efa453ed702716a61c80c1b) |  |
+| 18 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc0d27f7b619ef5b3e8fed8403b67ed425d1bf37/act/local/1947/10-riverton-borough-empowering-act-1947.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c23e2110cfc33c6536344658f30d975febfe253c..be5c56dab232146a51e11d0d2b4a58281cbdfbcc) |

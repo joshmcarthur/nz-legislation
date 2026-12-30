@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8efb641cdb600f261a613f03e21f08ce5d07d19/act/local/1911/19-dunedin-technical-school-site-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8efb641cdb600f261a613f03e21f08ce5d07d19) |  |
-| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2435e2568a1c72494b195371a4e9a9400ca1d5da/act/local/1911/19-dunedin-technical-school-site-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a16e54a689ab4ca3d2c9908edd65192111f93f44..298115142bc1396f499156108bec57fe5d214a6c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a879b57359716064e608f8e8e21c17289b11d918/act/local/1911/19-dunedin-technical-school-site-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a879b57359716064e608f8e8e21c17289b11d918) |  |
+| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3649a2307fd80a17c591532093fd458d60e7922b/act/local/1911/19-dunedin-technical-school-site-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8feb565fdaff8f1f368bf941c6ba3f5040c40f32..659ec299f5f0697cd193ca7ccbf39d8be87c91b9) |

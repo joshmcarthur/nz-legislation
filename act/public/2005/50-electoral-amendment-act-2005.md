@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7167060199dccca82ad70ccd15303add35f4c125/act/public/2005/50-electoral-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7167060199dccca82ad70ccd15303add35f4c125) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b8d9a719a895a952d40d87c993cfdd664a9de32/act/public/2005/50-electoral-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c1df8728eb6ec26e5648e435b5e365c2331e001..eec335dadaf8f9512407fdcf239548b6a6b3aa16) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f9b1ca34a4834cf470497f478e02ef30abd2db6/act/public/2005/50-electoral-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f9b1ca34a4834cf470497f478e02ef30abd2db6) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d997683fc02271db1480c8a5e0dfea729d41e1bf/act/public/2005/50-electoral-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9413492aae8d3d5b1d15850dde44af393c1a071d..21f312b9f931959822472e835806ac35c3b98396) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d9f915d64024cd1651e62423aa9e78bcb9592b8))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/617d5c16aff8bc00e06bc583fcc7714ca141754e))

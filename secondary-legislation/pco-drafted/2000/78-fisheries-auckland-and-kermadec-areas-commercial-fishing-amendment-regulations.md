@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acc41861407e96c650ef203cb443d9f94df55f77/secondary-legislation/pco-drafted/2000/78-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1847c416c2a8c1d776b625b3c6698a540cb8ffb/secondary-legislation/pco-drafted/2000/78-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a0249acf87d37f97df73f07b1bc8b38a5de9c19/act/public/2007/113-electoral-amendment-act-2007.md) | first version |  |
+| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6dd3972266a93f48ff8927124cbe448715da19e/act/public/2007/113-electoral-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 December 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcb89238ec28d9961fd9c63e54ee82321009a7f1))
-- 1 August 2008: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8fd140f3653dff49facc9817a5212349f4d3fd1))
+- 20 December 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78980ab2f6acae13c9d60ced7a1c7134d3e56268))
+- 1 August 2008: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ee28b4f4d46df1681c71f244e3230304a70378))

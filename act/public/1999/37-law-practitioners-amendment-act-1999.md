@@ -1,6 +1,6 @@
 # Law Practitioners Amendment Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/21fbaaa30ef64e3578cfaafdf0789558acf0cdb2/37-law-practitioners-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/37-law-practitioners-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/37/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3307aeecb7c62bcd646c262c3f396d03da50156f/37-law-practitioners-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/37-law-practitioners-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/37/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 37** · Ended on 1 August 2008. Not on `main` · Ministry of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2008 | [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/21fbaaa30ef64e3578cfaafdf0789558acf0cdb2/37-law-practitioners-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4be8540246265c46354bc5b8dd2ecd93c222b0cc) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3106bbdaffe7c8b1c67987706200aace0c59309/act/public/1999/37-law-practitioners-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3106bbdaffe7c8b1c67987706200aace0c59309) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d34158cabe580d17cdbdcc7321e5d03c7990be7..21fbaaa30ef64e3578cfaafdf0789558acf0cdb2) |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d322540962ec848ce4c86cca0d3108187fc061c2/act/public/1999/37-law-practitioners-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f1654206647c996b2413cd0122c15ef196039df..21fbaaa30ef64e3578cfaafdf0789558acf0cdb2) |
+| 1 August 2008 | [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3307aeecb7c62bcd646c262c3f396d03da50156f/37-law-practitioners-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df9acc6be2781c04da1d6be0dcfb2374f7098c35) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8687a263dcfaaca1b3f875064e0e8f4ee90ec11f/act/public/1999/37-law-practitioners-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8687a263dcfaaca1b3f875064e0e8f4ee90ec11f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/244fe97e42bddf37773dd7eab110898efa80bccf..3307aeecb7c62bcd646c262c3f396d03da50156f) |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2d2659b3d3ae0703d2ddea3521c27f798bda30/act/public/1999/37-law-practitioners-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b38eeaa0f80485fd060e9d14f287a9f80cfeb82..3307aeecb7c62bcd646c262c3f396d03da50156f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Law Practitioners Act 1982](../../../act/public/1982/123-law-practitioners-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d99e335365e32dcfac7ffb856fe9191e2da14ec6))
+- 3 September 2007: [Law Practitioners Act 1982](../../../act/public/1982/123-law-practitioners-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8890a6a49e51fcaeffee088ef979a05ea8e85a29))

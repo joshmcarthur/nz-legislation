@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2934500cb9a6b085e5b4c97521ca073046c0616/act/public/2008/111-electricity-renewable-preference-repeal-act-2008.md) | first version |  |
+| 23 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48b4c50a65703fe49807b53b7d14be7449ed2104/act/public/2008/111-electricity-renewable-preference-repeal-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 December 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e7591e371b9bd74b562e7586f48ad1dfd0bdd3))
+- 23 December 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb332e6d40f4f5f4638d6827df3980bbbff60b79))

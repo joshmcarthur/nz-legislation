@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4dd230caf0d5289d07e34e54286a24bbdd7688d/secondary-legislation/pco-drafted/2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) | first version |  |
+| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/378374941dfb9f473d1a4c38f819c550b4385b33/secondary-legislation/pco-drafted/2010/173-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36a396002487eae90c2ddd8a9ad9c4fd2b55d54d))
+- 1 July 2010: [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a97884d5333aadcd80a8e3bf8957bfde0e17a12))

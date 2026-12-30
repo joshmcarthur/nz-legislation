@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdfe5d41a4ea8dc856e7bc5e0c726c1ad3a1534c/secondary-legislation/pco-drafted/2014/13-non-bank-deposit-takers-debt-securities-and-suitability-concerns-regulations.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/608742b50c45432cf0dfa8169e4cf73e53350e01/secondary-legislation/pco-drafted/2014/13-non-bank-deposit-takers-debt-securities-and-suitability-concerns-regulations.md) | first version |  |

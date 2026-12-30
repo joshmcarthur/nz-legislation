@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d26a1c6cc01e6dede9668b86e3fba0466b7e87/act/local/1906/18-auckland-girls-grammar-school-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e2d26a1c6cc01e6dede9668b86e3fba0466b7e87) |  |
-| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfa5df6e6d248eeb32435cd3955ee5320508637/act/local/1906/18-auckland-girls-grammar-school-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/286b6ed4259b467f3643c56a9377bb4242d7142b..ea9bf708eca87e565f6e3fcddb3e5b0462c1a1a3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fb48937bb587dfc5ab245923bc2b79e34f278a3/act/local/1906/18-auckland-girls-grammar-school-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fb48937bb587dfc5ab245923bc2b79e34f278a3) |  |
+| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e2294dbbfdc586457fd8357a4aec4860617781f/act/local/1906/18-auckland-girls-grammar-school-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf6371589cd96237ae55b6adbabb9a8f71b4d22b..794f49a214b98a6fec9751c1e480ab9be7d2b5e7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Girls' High School Act 1878](../../../act/local/1878/55-auckland-girls-high-school-act-1878.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f4cfae9dc9edee4babca7101861fbcee6704370))
+- 3 September 2007: [Auckland Girls' High School Act 1878](../../../act/local/1878/55-auckland-girls-high-school-act-1878.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea0ecd372c21a61276ace2dd1ab614b4fd4d3d19))

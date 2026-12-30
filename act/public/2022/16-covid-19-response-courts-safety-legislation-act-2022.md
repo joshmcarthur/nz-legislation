@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ac893a39d09b3aaaba8020751592d4f1706b5c0/act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md) | first version |  |
+| 20 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e1d47f776d7f4077f33262a98c9bb1ba4df7f41/act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md) | first version |  |
 
 ## What this law changed (5)
 
-- 21 April 2022: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53723f49295bdde7e6db66835aae6f18a6653016))
-- 21 April 2022: [Courts Security Act 1999](../../../act/public/1999/115-courts-security-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0799ddbbc2d415562d9d47565a48814be3796b52))
-- 21 April 2022: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9203b12b51f2d8bc63ae886643cae1b4d7280b70))
-- 21 April 2022: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad65f9d0350c1f66729b363d2d2db099d69bd3e5))
-- 21 April 2022: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29900cb71b0f664608a635d70545f6f4eaeb64e4))
+- 21 April 2022: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24df62b3d7da5532a4ca8297a76752e3909353fe))
+- 21 April 2022: [Courts Security Act 1999](../../../act/public/1999/115-courts-security-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92b5ccc6e9647324577db31d5d74face76f9a9da))
+- 21 April 2022: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c3f424bd2a1b9685f0ebe63a8703cf9edc1d9d9))
+- 21 April 2022: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef08f520f6e62de4bba6226ec756fbe1474d2751))
+- 21 April 2022: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb25198a16ca2716d39ffd8d8f2ae50aaaaa2c19))

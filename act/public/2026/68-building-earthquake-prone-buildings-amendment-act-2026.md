@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f5bbe724e188dad3a479be45e2b3585ea676134/act/public/2026/68-building-earthquake-prone-buildings-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f5bbe724e188dad3a479be45e2b3585ea676134) |  |
-| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e00fcfe5be61bb05b101fde84008bc234589e93/act/public/2026/68-building-earthquake-prone-buildings-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca5fc289e7528887da940b200e236c490294af81..41d6d309e55a784fca79dbff7d30812edcc500bb) |
+| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d6aedf72664e1c991244c1499e5fc7343073495/act/public/2026/68-building-earthquake-prone-buildings-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d6aedf72664e1c991244c1499e5fc7343073495) |  |
+| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f85a7a2d18e7864052c6d6099b4f1c820a05ab11/act/public/2026/68-building-earthquake-prone-buildings-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b3c003894ac8595557079ce8a26d38939a26f8a..3b3e27eea42247e2cba3283eb6e7f8b72adc20e7) |
 
 ## What this law changed (1)
 
-- 26 September 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5587a3dec0f58a42e52904796f52fdb5b17f3bcc))
+- 26 September 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d103efe81666358ecbb74fa207cba8465cf10ce7))

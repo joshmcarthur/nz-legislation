@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25e797c41e9ece8793f2768d3351a8407882817c/secondary-legislation/pco-drafted/2012/105-immigration-carriers-information-obligations-amendment-regulations-2012.md) | first version |  |
+| 28 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41d6e1ab717f6f012ee239b9be86294c14d8818f/secondary-legislation/pco-drafted/2012/105-immigration-carriers-information-obligations-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2012: [Immigration (Carriers' Information Obligations) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a1a8c17707a5108626c6ef4e89cf136dd079d74))
+- 1 July 2012: [Immigration (Carriers' Information Obligations) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c8e3d0f28c180c4bebfbadf339eb9f0118080fb))

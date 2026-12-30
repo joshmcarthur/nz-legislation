@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/509f9cf27ef2bdbb85f50e1af196fc652bdefe7d/act/public/2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md) | first version |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a4935cb88a2fafd818ddda4a2cbef97a8c7474f/act/public/2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 23 July 2011: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9202291557d2d7e5fdac4794d1a17761f7f1383d))
-- 23 July 2011: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3918403fa4f26abbcc1f6a2d64cb068d04f974c))
+- 23 July 2011: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5fed5b9efccf87400cde19531cc7b3bf7c86d06))
+- 23 July 2011: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9cfdf6b9ccb17578d3f9281628c09f08b262eea))

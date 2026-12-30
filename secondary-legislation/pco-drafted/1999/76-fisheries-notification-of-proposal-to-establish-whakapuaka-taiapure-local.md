@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf04713abfc86314409920e2d93eb8202356d96a/secondary-legislation/pco-drafted/1999/76-fisheries-notification-of-proposal-to-establish-whakapuaka-taiapure-local.md) | first version |  |
+| 26 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21fa6920504ce791fcc0bcf03b5be72e7d78c6a6/secondary-legislation/pco-drafted/1999/76-fisheries-notification-of-proposal-to-establish-whakapuaka-taiapure-local.md) | first version |  |

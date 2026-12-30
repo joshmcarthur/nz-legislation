@@ -1,6 +1,6 @@
 # Public Works Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5392ac27af56d215f7ea584af4666ff0ba6f6da/165-public-works-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/165-public-works-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/165/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2544bccbf53a8f4d9b68ee1dbd1a8be0d66be6b/165-public-works-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/165-public-works-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/165/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 165** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ae8aab01a97e8617b74ef0488560071b54d0bd6/act/public/1976/165-public-works-amendment-act-1976.md) | first version |  |
+| 14 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/914cb7a6e55ecc60f1fb949e8802cee8425a9f78/act/public/1976/165-public-works-amendment-act-1976.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14272c1380c0279d85c1fd5dc402ef07559e4abe/act/public/2010/70-juries-amendment-act-2008-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3665bc33d5dad69a1df43c05b5a01008a3c766a/act/public/2010/70-juries-amendment-act-2008-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Juries Amendment Act 2008](../../../act/public/2008/40-juries-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a51037967a091c3b4a1b490eef98e374f1b23e9))
+- 7 July 2010: [Juries Amendment Act 2008](../../../act/public/2008/40-juries-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4b1cbdf76a080a030cb6610a56a73053b336e59))

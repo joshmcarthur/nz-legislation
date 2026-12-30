@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bcfca8baa6ae5a8602a7d009070a9fc747713ba/act/public/2015/104-income-tax-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c89fff7add741dae2ea5aa93c15c229cd98cfe30/act/public/2015/104-income-tax-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccccae5222629da6023d1d6056bdde9bd709b2cc))
+- 7 November 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c1a8d6161429bb44d4e804a5c4048a98a5d26a1))

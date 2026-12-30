@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e76e9f13611120f37f1a2cf9589fe69c8c9364b/secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e90dada0ab0c1867828ca59d75fc7ce07119d593/secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/820cd995266f30de9fb0ddc0a6e699f5055d9b53))
+- 1 July 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee6421f28f321ca3c89af94c70ede44e87d7adc4))

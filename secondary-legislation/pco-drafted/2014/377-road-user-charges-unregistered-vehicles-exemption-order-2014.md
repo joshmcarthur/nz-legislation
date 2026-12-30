@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99072ec0a08a58565373639c7e14af31fe072f5b/secondary-legislation/pco-drafted/2014/377-road-user-charges-unregistered-vehicles-exemption-order-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a2845ee50934cd7c76a500dea4222f0d3a510fc/secondary-legislation/pco-drafted/2014/377-road-user-charges-unregistered-vehicles-exemption-order-2014.md) | first version |  |

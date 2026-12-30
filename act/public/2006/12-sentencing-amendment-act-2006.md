@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8901b871dc8a5f3cdd9637371290870df416bd2f/act/public/2006/12-sentencing-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8901b871dc8a5f3cdd9637371290870df416bd2f) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/403c77e05349847447bd8a8823dd94b7540ab17f/act/public/2006/12-sentencing-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da927480e49dd77ecd5b6d76d8a43f5521b2202a..cf7b8194d010d7372e1cc220b2c562f7c6c9e167) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14503e3c019817e5272d3d27c3c289c4e6abb22f/act/public/2006/12-sentencing-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14503e3c019817e5272d3d27c3c289c4e6abb22f) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d30f4514a802d2722271bc3b5710e96e0db88c/act/public/2006/12-sentencing-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd8caf8b5267b28cac43e81dfb35b7a5323deabd..214ee90763cef815b2d3f36af4e2ee1e47c9f3d9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3b04680c9a6fbce3bff94bd8d7b5924b1dfdfdc))
+- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c90bf2f353b720a527112aa06de26b509bb9515d))

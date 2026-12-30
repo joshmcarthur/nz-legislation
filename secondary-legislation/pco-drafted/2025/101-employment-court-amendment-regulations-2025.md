@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35344f0dad932bdcacaa6f36e40128daaa53caf1/secondary-legislation/pco-drafted/2025/101-employment-court-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da4a8afb19af44bb3afa9db0784f6e688ea36e60/secondary-legislation/pco-drafted/2025/101-employment-court-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e2f9b685bb67f7d22959f70cb76d8d83a138e54))
+- 1 July 2025: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/442d501ca2adc4ecd7e2a7a795fff9db3b8f5bda))

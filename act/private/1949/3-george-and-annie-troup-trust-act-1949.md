@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68f59e3e61439022894fa6036606cea697def7f0/act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68f59e3e61439022894fa6036606cea697def7f0) |  |
-| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a41bc7d9d42c9162112f61b14a0954c145bc3493/act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4e3209d7825e39c6caa0118acc06d67a3dd96e6..10d408e1847e9a5506fb22d09cec70bb567b92dd) |
+| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c522b5437e9840249f3ce2fbd37db4c79e2ccb52/act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c522b5437e9840249f3ce2fbd37db4c79e2ccb52) |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44a295b4c1f4ede8aad8f3c01f884191fefedc5c/act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12c88bba2c43a247e5be7fbaa5db2394549934f2..d61a76503e2500638f880c7654fef1ff7687b3b9) |

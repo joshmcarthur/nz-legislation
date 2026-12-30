@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4377526704e6efe71e4a8b10ce4a39789e71977/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4377526704e6efe71e4a8b10ce4a39789e71977) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190511bd2d76527ad2d30404590e6eaec1d899ee/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07a77a09d08129640c4e173cc60beb6cae6a5e75..5e63060e0c7d3bdd5e699d9eea6d339a1a30958d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee0fa9dfeadad89c8a6c83e729928893c1dc9570/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee0fa9dfeadad89c8a6c83e729928893c1dc9570) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32546c36be1a8fb50465698231ada4914e1efb8b/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0269eb8f3f4b887b2aced2e4fa0201e72fd65706..ffa768fe804b86bb6e3dc78d208a50783a2a7ec9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab552e6dad1d104c2926eb8db34f0c67fa2da02))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d146fe1b1a3392916b646c71995ac2105904aab))

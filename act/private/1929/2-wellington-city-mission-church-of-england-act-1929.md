@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1965 | Wellington City Mission (Church of England) Amendment Act 1965 | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e520db4aea051c739fd73d0e931023a2b6232bc/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e520db4aea051c739fd73d0e931023a2b6232bc) |  |
-| 31 August 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bebba7740515a0f5320bda6f3088c28d205857e3/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/063d08d1e905bee475670a8d21f172025855f8ec..0ab06b7c39c1c547edc20e48ed62a0ebf4b51996) |
+| 19 October 1965 | Wellington City Mission (Church of England) Amendment Act 1965 | [text](https://github.com/joshmcarthur/nz-legislation/blob/34f10735aff0ceb683b9c46275059727abf91b86/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34f10735aff0ceb683b9c46275059727abf91b86) |  |
+| 31 August 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3570ba2ba2740efb8406c4b8c46aec69c1ae7469/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe719b5ec1458a2803f18ea61a9a4947f97c52bf..68d1f7faee5741d02a534c5827b2161ea8008373) |

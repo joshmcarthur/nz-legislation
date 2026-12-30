@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d89aaccec0a2c29b4cab68e7a6519f67d96ed532/secondary-legislation/pco-drafted/2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |
+| 19 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4986b61860e0ce2a82336cd0261a13910255f6b1/secondary-legislation/pco-drafted/2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 March 2025: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4255f8add4c397326669a11abd3bce9f9dc711a0))
-- 30 September 2025: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa026f10c6aa33a9124fe8410a9822f02595269))
+- 31 March 2025: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d94f31429e76227130de0237a756510421aa2460))
+- 30 September 2025: [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfa2f258bff61f356ad69f26e37a3f608d766812))

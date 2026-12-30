@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ed24147d562f27a21f3a538d4556a370134f1f2/secondary-legislation/pco-drafted/2001/6-diplomatic-immunities-niue-order-2001.md) | first version |  |
+| 2 February 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/461b45f928824a5e24246b69a09ce8431d071d57/secondary-legislation/pco-drafted/2001/6-diplomatic-immunities-niue-order-2001.md) | first version |  |

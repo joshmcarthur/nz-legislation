@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fcc75216eb57710d815d48fc7e437cbc7a92f24/secondary-legislation/pco-drafted/2010/99-income-tax-social-assistance-suspensory-loans-amendment-order-2010.md) | first version |  |
+| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41a493a70250cae3e5ece12617378a2b214da60e/secondary-legislation/pco-drafted/2010/99-income-tax-social-assistance-suspensory-loans-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Income Tax (Social Assistance Suspensory Loans) Order 1995](../../../secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e222db3aa918e5f0ea1acee08b2424342807c38))
+- 1 July 2010: [Income Tax (Social Assistance Suspensory Loans) Order 1995](../../../secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2317e39f54fc80086b1e81124de874d56f8f5a36))

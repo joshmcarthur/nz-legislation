@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4e8d99db2fa2f5c3f520032be9424f71effd736/act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4e8d99db2fa2f5c3f520032be9424f71effd736) |  |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3831e8107a9057fd7078642add5f685592643e29/act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c73f5052f08807e5a84cf5ac0e15b5f138197f5..41a183cff7eff27f3a936457fb89b55e1cf0a9ac) |
+| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e3d893d841a9fd392b1f67406e4baac25fcaabd/act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e3d893d841a9fd392b1f67406e4baac25fcaabd) |  |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef65a6a036ba29ac65cf8353fd829151b2ea7d4b/act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0d97750449c94fa5018001e670477208536e6ee..34650ec3c685845916c08bace7bd3e9223e07ed2) |

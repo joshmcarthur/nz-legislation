@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8aadbf18fa1876e5089ca906e1ec7dcbb898f8f/secondary-legislation/pco-drafted/2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md) | first version |  |
+| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30463b9c4c123a2cb748b98d6a6c883cd2219175/secondary-legislation/pco-drafted/2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 June 2023: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6336c529c74eaa0b8c33db911cc0b81d99e1a2f6))
+- 21 June 2023: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f516319f67300e0dc60e7e7b6ab8a057d379376))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40ea5ab728adc3798bb84defb2dd12d6d4e42ab2/act/public/2025/67-companies-address-information-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40ea5ab728adc3798bb84defb2dd12d6d4e42ab2) |  |
-| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e6310605cfcbf3036ad0fbc16a4143f274ad415/act/public/2025/67-companies-address-information-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff3f382bfdafceee9a12e3695354a33dfe2968e5..0f90c14374708b9a363f9e089a98bc38b4b84f50) |
+| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/168b66a8f04d542eee57d8b620e55601bea89ca2/act/public/2025/67-companies-address-information-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/168b66a8f04d542eee57d8b620e55601bea89ca2) |  |
+| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ebcfdcab35d69ee9c07ecee0156ba55f9f2c8af/act/public/2025/67-companies-address-information-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03ee084317a7b5058f34f46627d4fb1aaa28fae5..7a624c00cae3c37352ca687657196d4c28ed577d) |
 
 ## What this law changed (1)
 
-- 18 November 2026: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/788c930c3067ade7d66ce7860985749195e26bef))
+- 18 November 2026: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c9c3106b27ed06cbb9efc8130bf67f45569b846))

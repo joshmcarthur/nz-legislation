@@ -1,6 +1,6 @@
 # Noise Control Amendment Act 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cbda2505aa47a24c44b7656e18cc32d5cec23bab/84-noise-control-amendment-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/84-noise-control-amendment-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/02a6d0c3323f6b4a95684228e1c3bdad5a5c3bec/84-noise-control-amendment-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/84-noise-control-amendment-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/84/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60e43bdf821cb040ea0b4f832091cecd840e4ef7/act/public/1987/84-noise-control-amendment-act-1987.md) | first version |  |
+| 28 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c860d8482cce22f043690901564ef26fb77020e/act/public/1987/84-noise-control-amendment-act-1987.md) | first version |  |

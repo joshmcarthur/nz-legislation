@@ -10,14 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Health and Disability Services Amendment Act 1998](../../../act/public/1998/74-health-and-disability-services-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed74868b4f171414d486f690217ca516417f78f3/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed74868b4f171414d486f690217ca516417f78f3) |  |
-| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a802a1bbbe12ac40e48eed3163a7daa1149b36bd/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e800aef7aa232a315223f8f2b75ac1a987feae67..9be951a66cfa2c6b9080b061445c1a338d74cf6a) |
+| 3 September 2007 | [Health and Disability Services Amendment Act 1998](../../../act/public/1998/74-health-and-disability-services-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84fb7bb6eab37693b00c1ce978b9377175a1548d/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84fb7bb6eab37693b00c1ce978b9377175a1548d) |  |
+| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49c5344ee916c809c61dd48a836884c25226664e/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31cad81b57f82da71bd11bfba6714b15dd9be97b..7e221966622f3606a55a79dbcf6960f0b2e1a077) |
 
 ## What this law changed (6)
 
-- 3 September 2007: [Tuberculosis Act 1948](../../../act/public/1948/36-tuberculosis-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04521c85d30f22d175ff613986f6e91de947f28c))
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6ca6ea6f975ee1967be6ff33517a5ab8f495ef))
-- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bac8bed55a9584213e227f89b57d0ff1fd60fd33))
-- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db2d49081c619c7453bb6edf48283701dad57552))
+- 3 September 2007: [Tuberculosis Act 1948](../../../act/public/1948/36-tuberculosis-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2ef850dabe8822a42a822416f586fac97dfacde))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce4fbc345a0153b04caa6ae78eb6e106ffb62c))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07575ce84e17ebe4f59359cf3e922fbb829f5751))
+- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/386a3492808381737376654ebdd9e6b5fbd16c2e))
+- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9285c49722e66743803c274380274e437a4e0eb))

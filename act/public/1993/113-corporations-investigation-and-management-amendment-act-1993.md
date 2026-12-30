@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e00fb63c726f98ce96ee43ff5bba75e90e99204f/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e00fb63c726f98ce96ee43ff5bba75e90e99204f) |  |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b9a47d66d7592a75a33da7d45fe3f720f87ac3/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16fad2e569ad71d7400c55ecfc6fdcf19cf9a242..358dab8f96c766d617b0eb7961e5b828d9d916f5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52ac5772f01506455daf213c90bfea7a82d4d8b0/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52ac5772f01506455daf213c90bfea7a82d4d8b0) |  |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/113145d4f504911cf8cfe318538697a9e34bbcd2/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0de3a19e542890d6d1e10ed208c9bef8a5042886..546c66aa7e3bce80dd6a46d2d0e1e95d135aaf63) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d83484c12f56f40553f07572a7c971456b127c92))
+- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8631e55f87b1daf987cf8991289ab97cfa2260c9))

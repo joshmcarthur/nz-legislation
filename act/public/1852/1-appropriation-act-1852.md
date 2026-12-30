@@ -1,6 +1,6 @@
 # Appropriation Act 1852
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c7213bb4732cd287505ea5ddad1e7d6b6aa387f/1-appropriation-act-1852.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1852/1-appropriation-act-1852.md) · [Official version](https://www.legislation.govt.nz/act/public/1852/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0514474ec134032db05abc2a8144c4b7bca9699a/1-appropriation-act-1852.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1852/1-appropriation-act-1852.md) · [Official version](https://www.legislation.govt.nz/act/public/1852/1/en/latest/) · [All legislation](../../../README.md)
 
 **1852 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 December 1852 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2c4b82494e4630c6e6f60a6d9492477d7eb7baa/act/public/1852/1-appropriation-act-1852.md) | first version |  |
+| 29 December 1852 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/984a0f6d49593525a09798f1f6f211c456973b42/act/public/1852/1-appropriation-act-1852.md) | first version |  |

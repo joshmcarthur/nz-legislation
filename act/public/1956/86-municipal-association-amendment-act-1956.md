@@ -1,6 +1,6 @@
 # Municipal Association Amendment Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/083bd5fe3bd9de7cc6c31f3771ec79274f2b0065/86-municipal-association-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/86-municipal-association-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/86/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/653ccbfeda961e9981840a7c2e7993a0cb1d900b/86-municipal-association-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/86-municipal-association-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/86/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 86** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/601066e32d98416e6bf93e21ff7cc3c1cd79fab9/act/public/1956/86-municipal-association-amendment-act-1956.md) | first version |  |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/252e61e76bac4a7176cc24c771947441fc33d320/act/public/1956/86-municipal-association-amendment-act-1956.md) | first version |  |

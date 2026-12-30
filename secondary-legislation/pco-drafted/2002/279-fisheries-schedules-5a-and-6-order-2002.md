@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38586011483489ba2deb98f2f5685091f86e64c1/secondary-legislation/pco-drafted/2002/279-fisheries-schedules-5a-and-6-order-2002.md) | first version |  |
+| 16 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81a668e41f371f92acb4fcf73050098dfd2b2aab/secondary-legislation/pco-drafted/2002/279-fisheries-schedules-5a-and-6-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6336423eb76b69060896465723ff6219e33da214))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2848d14a03cf9003d6998e9624261afa4055ab96))

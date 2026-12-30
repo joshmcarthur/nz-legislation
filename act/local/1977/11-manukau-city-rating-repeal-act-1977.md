@@ -1,6 +1,6 @@
 # Manukau City Rating Repeal Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/026f173af962d8795dd6dc8fdbabf13875bb3300/11-manukau-city-rating-repeal-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1977/11-manukau-city-rating-repeal-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/local/1977/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee0a54bce2db82c005dda02852684cea764e1d42/11-manukau-city-rating-repeal-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1977/11-manukau-city-rating-repeal-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/local/1977/11/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b681cdb45548529aa931f18fe05c91d9fd34cf8e/act/local/1977/11-manukau-city-rating-repeal-act-1977.md) | first version |  |
+| 1 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/add144bcfec25bb1094796976138b8ce4550d3fb/act/local/1977/11-manukau-city-rating-repeal-act-1977.md) | first version |  |

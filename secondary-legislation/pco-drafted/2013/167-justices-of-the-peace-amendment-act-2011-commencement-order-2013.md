@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4750c929e2f0de88ebca1871a5a751b7eb01d431/secondary-legislation/pco-drafted/2013/167-justices-of-the-peace-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7ce637fb09c8a7b092f756e6da06203ddc3189d/secondary-legislation/pco-drafted/2013/167-justices-of-the-peace-amendment-act-2011-commencement-order-2013.md) | first version |  |

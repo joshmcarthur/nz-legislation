@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c9eb3cf436a7f748441d2f441d872d4946e4e9/secondary-legislation/pco-drafted/2019/139-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8c9eb3cf436a7f748441d2f441d872d4946e4e9) |  |
-| 26 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1ca4b23466fac67a0d551278b2fd13cf0002d98/secondary-legislation/pco-drafted/2019/139-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/378fa55bbc2a48efcd384edf59509a5ee9db3d26..6ecfcf6a1e8f423c85e4767e71af2ac2b78d75ce) |
+| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7a01896b2da85e51b3bdff1756e70a518ab2d0f/secondary-legislation/pco-drafted/2019/139-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b7a01896b2da85e51b3bdff1756e70a518ab2d0f) |  |
+| 26 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bed07d67bd1a92e974e22fde3176969da6cd37e6/secondary-legislation/pco-drafted/2019/139-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bae6ec9277274f20d8985aa45068ea6b59d2088f..3e8923fb7ce4c1d83fa6a80f986209e28f31a4c7) |
 
 ## What this law changed (1)
 
-- 27 June 2019: [Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017](../../../secondary-legislation/pco-drafted/2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cad73e6796b1c41d87d608c51bf6532795beee03))
+- 27 June 2019: [Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017](../../../secondary-legislation/pco-drafted/2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e909497585d924e860e7ce3a60b06511887e8c3))

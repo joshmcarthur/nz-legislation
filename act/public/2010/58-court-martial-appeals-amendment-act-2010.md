@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd483ebc2ab13a42e5bfdc4c6c2e8e8e66368c3/act/public/2010/58-court-martial-appeals-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e505fa4364da10bc8062093362635ab0f1add73/act/public/2010/58-court-martial-appeals-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c96d1eea9eb1a20743a22d5b138c9ec40f67c7ee))
+- 7 July 2010: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5aea4bb16ed14db038156d11ad27e0779d2de280))

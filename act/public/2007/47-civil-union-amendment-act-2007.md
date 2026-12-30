@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa9b9f1de69faca6f9cf925ccde7fc556298770a/act/public/2007/47-civil-union-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82811957cf34c51c9dd5dda9ccdd9d5f7d803f5e/act/public/2007/47-civil-union-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbadef35f01487c95d30769cb694a3eb37302e7f))
+- 20 September 2007: [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5709051c9be7d3c0097421b9181d3a0d4b7d269d))

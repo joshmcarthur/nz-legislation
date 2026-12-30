@@ -1,6 +1,6 @@
 # Family Proceedings Amendment Act 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad7115c60e3bbf53c0896f41907a6e1a847d9791/79-family-proceedings-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/79-family-proceedings-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/080f75bedf6436215eab05878731d2c9756c1201/79-family-proceedings-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/79-family-proceedings-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/79/en/latest/) · [All legislation](../../../README.md)
 
 **2008 No 79** · Ended on 31 March 2014. Not on `main` · Ministry of Justice
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad7115c60e3bbf53c0896f41907a6e1a847d9791/79-family-proceedings-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b62d5fd238e8691df8927c9ea8d5bd6f0babeb6) |  |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8076c3b22440872c5ecdfd5e4bd1e999ca2bb363/act/public/2008/79-family-proceedings-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8076c3b22440872c5ecdfd5e4bd1e999ca2bb363) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96e5667fb66d3d310dad956171dc7b441c6fee8d..ad7115c60e3bbf53c0896f41907a6e1a847d9791) |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9efdd41d9aaa0e0da44ccf9e3cc72cce82e0e22/act/public/2008/79-family-proceedings-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77ae009beeec8581764170914dc1a14b74d3e6ee..ad7115c60e3bbf53c0896f41907a6e1a847d9791) |
+| 31 March 2014 | [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/080f75bedf6436215eab05878731d2c9756c1201/79-family-proceedings-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebdf2b1cf00f3cadd5bae4a4f53158cb88c32fce) |  |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91f6fafd94c539811133ac8255ac04abb4c1d8b9/act/public/2008/79-family-proceedings-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91f6fafd94c539811133ac8255ac04abb4c1d8b9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/231c17500d7e12d4470a5d0068556e0a8c2ba3eb..080f75bedf6436215eab05878731d2c9756c1201) |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f14b7ae543324ca32381a7ccc7d0f3fc4a1b5b8/act/public/2008/79-family-proceedings-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ab1ae97b085f61c3a662e67c9887f66aecd7db3a..080f75bedf6436215eab05878731d2c9756c1201) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e97ba22e3458f8386dd9b9fccd078e7c1a73953))
+- 18 May 2009: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d65e35fcfd1c8a2c6a625c65908d2a789d9700d9))

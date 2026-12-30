@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f737b5658d2b1b84b2dd845f775ec9871245ffd3/act/public/2013/127-passports-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c6bb325650d0519cb18c0993ddb78ae1bc6a2a8/act/public/2013/127-passports-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 5 December 2013: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b50a95b2118e75f25759dc5b41e9064a3a5383fb))
-- 5 December 2013: [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b34fe444281ec0d32aa2786813446b4954345051))
+- 5 December 2013: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/506d136a483dc54504fd2c6e69c79f14a185d564))
+- 5 December 2013: [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a07e3d574fdde9062ee725e4894517781f71ccc))

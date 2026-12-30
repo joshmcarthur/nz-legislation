@@ -10,14 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Misuse of Drugs Amendment Act 2000](../../../act/public/2000/47-misuse-of-drugs-amendment-act-2000.md)<br>[Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md)<br>[Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b0578fb73eac7d6a128ab2f29cd5aadb46b506a/act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b0578fb73eac7d6a128ab2f29cd5aadb46b506a) |  |
-| 11 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a06f9ba5226d3c38b73bbbcbf0cfbb9f55eb618/act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e73b2888f821f6cb138c17b68a944f30c5d2879c..05fdcedea1bb130d0833f0a43847af213364bbb5) |
+| 3 September 2007 | [Misuse of Drugs Amendment Act 2000](../../../act/public/2000/47-misuse-of-drugs-amendment-act-2000.md)<br>[Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md)<br>[Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c84385b0ab8ce857cf02990e469bd98345af13/act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84c84385b0ab8ce857cf02990e469bd98345af13) |  |
+| 11 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/021bfd37b3017c4aa30888e7ad4edb1953ce314a/act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b03ffbb1eb6bc8a5d0fbb34b7aa91d795d291e7..04a5cb8fa5b32f976c3c11b794dce9d2a59897af) |
 
 ## What this law changed (6)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8cfcdf0f0c9f1c32bbad3efc7a4b0889d23d33))
-- 3 September 2007: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea85bbb0117a7b26a2e813b03c842867cd8db5c1))
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d30a093c2780ba1538f3db6c81084597c925bbb3))
-- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da917e2fab84c97a3a9e2882756475b667333feb))
-- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebcc735e4dfb47fd9e987ac343cf20d3242f8d26))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))
+- 3 September 2007: [Minors' Contracts Act 1969](../../../act/public/1969/41-minors-contracts-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8dbb9d2226494f81a4a6ef4ce1564838beedbd))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b24461b26ce24be729ab5a48507dada27580547))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48631cfeb9a23b6bdc1ba357febc09d99ce776a8))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd5dd8a8c1edcb2c2ba858af272a88ee2b71352))

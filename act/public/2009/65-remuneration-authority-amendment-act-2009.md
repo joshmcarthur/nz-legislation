@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7adf6fcafc4a94ad1a2c776a7f4fc4e546815584/act/public/2009/65-remuneration-authority-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db25e10a87e592094fcc264e0161a1ff12a98957/act/public/2009/65-remuneration-authority-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 December 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/520934af06c461a622cb532ed164bed99538fa11))
+- 8 December 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98f52554384fa0ba099a7b9bd341c9e6d6ec705e))

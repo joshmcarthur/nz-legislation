@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eec0e7a4047d4e7faf7d1f784f85e2142f83cdd9/act/local/1886/14-port-chalmers-fire-brigade-site-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eec0e7a4047d4e7faf7d1f784f85e2142f83cdd9) |  |
-| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83ff0ee1369c008bee5ef9ff7352152891136f51/act/local/1886/14-port-chalmers-fire-brigade-site-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff85710b72bfd861a599cd2a9cc8aa41945d07fa..5394f903a13c80ed724937866bce313a2fa8bc41) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50737e9b5cd1bdcd6ea8b30d144ebff33ed0447a/act/local/1886/14-port-chalmers-fire-brigade-site-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/50737e9b5cd1bdcd6ea8b30d144ebff33ed0447a) |  |
+| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fe9467729277411c070b78bb0a79884c26e5d9e/act/local/1886/14-port-chalmers-fire-brigade-site-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d133f79500728657cadd853b5a524065785c3cc9..f0dd8209526321b029e8a6affa284c09ea79a3fa) |

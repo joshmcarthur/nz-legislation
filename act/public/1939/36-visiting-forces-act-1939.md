@@ -1,6 +1,6 @@
 # Visiting Forces Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6973a76081ac99d43de0a6df1b7e9fe9a0ef459/36-visiting-forces-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/36-visiting-forces-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dfcd906c18a9fc073c8a67da9def680bb0755126/36-visiting-forces-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/36-visiting-forces-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/36/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b667b869512679e846c3117e1aa0c20c214db2f/act/public/1939/36-visiting-forces-act-1939.md) | first version |  |
+| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa51ee29cec12a73e38891c048726ed21f0a8ded/act/public/1939/36-visiting-forces-act-1939.md) | first version |  |

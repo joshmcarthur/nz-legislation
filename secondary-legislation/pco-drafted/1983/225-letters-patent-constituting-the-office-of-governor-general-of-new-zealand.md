@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6488760e74ff018cc3d69dabb9bbf42f153b5e1f/secondary-legislation/pco-drafted/1983/225-letters-patent-constituting-the-office-of-governor-general-of-new-zealand.md) | first version |  |
+| 22 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ac8680ee04a4ba875157a7496fc785c4b2a5e74/secondary-legislation/pco-drafted/1983/225-letters-patent-constituting-the-office-of-governor-general-of-new-zealand.md) | first version |  |

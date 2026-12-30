@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e78f21f3b25947d27277dad2ffcfe55a5d7bd778/act/public/2003/58-administration-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e78f21f3b25947d27277dad2ffcfe55a5d7bd778) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f537b8f210fbf63b4d0fe33e15fd85ea903b9043/act/public/2003/58-administration-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b91bd1b553e8ddd32c2ca4981b81f96ccaefdaa..7de4bc5a99f40c5e1e8a2993abd96a82c961c599) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9555b189bbc046330790c5b879e13e0640ff01b/act/public/2003/58-administration-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9555b189bbc046330790c5b879e13e0640ff01b) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9f77d9efdc91229014743f5f6b493d3d83bc8bb/act/public/2003/58-administration-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1462db0a409bea648d40bcdaa9105c61e21253a4..a686c7e4eda6d7eaccb3653f044bbecfbf97843a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c55c9025b1fad218e7500b720a5ac1ab55dcf0b))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))

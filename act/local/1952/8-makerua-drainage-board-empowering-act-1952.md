@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e57522fc3cb973c6e653efaa241d35ff96e0974/act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e57522fc3cb973c6e653efaa241d35ff96e0974) |  |
-| 16 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/feb414169af004e09a144d0713dd2a498e2e7580/act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b7cac489b7ddd13f8984912c1f690c0860291031..5e33b705c931927335705d33f7cb708e49aa97ed) |
+| 17 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adf83b681859355f8404806f128d3afa9517ad07/act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adf83b681859355f8404806f128d3afa9517ad07) |  |
+| 16 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c7d05a8bfa1f64b5bef60ad3c410a31c915ae67/act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5456fad063a59f9a2809ad46a0a5c94df7a7f4d7..f5ea8b4dd1940a4f31db09164af972e1283df99c) |

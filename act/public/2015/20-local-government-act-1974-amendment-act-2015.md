@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2faf30d695b993443d9fb8e6001e3c6dde34201c/act/public/2015/20-local-government-act-1974-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5e84980f0b887834591a9c12058d2712625056b/act/public/2015/20-local-government-act-1974-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66861c58338a61af824f65cb9f10c85769550816))
+- 26 March 2015: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4539ef172bea0d9bf44005f29cea5b96d4ba6531))

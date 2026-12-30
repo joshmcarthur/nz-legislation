@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c106431bd4fc0181c02841969e14daf01279831c/act/public/2008/7-cadastral-survey-amendment-act-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73fcb31a1dca0755d2a1689843d27565ebd32096/act/public/2008/7-cadastral-survey-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 March 2008: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73bf312b2b7d7d9a7c7808f000625414c6fe8b9d))
+- 27 March 2008: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f2a344857def69b706c51a37a8350cd57271060))

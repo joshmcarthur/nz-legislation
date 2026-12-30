@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a844112cfaad768ec42b26a41a7c9b216eaa9d43/act/public/1985/113-maori-purposes-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a844112cfaad768ec42b26a41a7c9b216eaa9d43) |  |
-| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/422f373d65702e79175b883bfe26638fff9094bd/act/public/1985/113-maori-purposes-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20d13ada82fedcb9eafbf0d1e870721272ad4502..1521a2e2c3515287d6e3af0bebd3310fe8d0f0ef) |
+| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9518cc8eb8face807a3063aa5451027578cae520/act/public/1985/113-maori-purposes-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9518cc8eb8face807a3063aa5451027578cae520) |  |
+| 30 July 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5390729e69cfa418adb5621d502810342cb2d8e/act/public/1985/113-maori-purposes-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03c91b69996680ab3e1d0163cc7d3511d0a44ee5..4610854fa1e49452f46005723b9beb83f75e58e4) |
 
 ## What this law changed (1)
 
-- 1 July 1993: [Maori Purposes Act (No 2) 1973](../../../act/public/1973/106-maori-purposes-act-no-2-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0b89a1222311d710b3b59bfd566172bbcc71d96))
+- 1 July 1993: [Maori Purposes Act (No 2) 1973](../../../act/public/1973/106-maori-purposes-act-no-2-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c728715ae435103bdf258eadc77b3cfb53b91004))

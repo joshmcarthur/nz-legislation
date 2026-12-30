@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da590b691aa28509b591b4b5627ef4f1e552d1d4/act/public/2001/95-citizenship-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da590b691aa28509b591b4b5627ef4f1e552d1d4) |  |
-| 9 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/839349bf0da34b54b4210a390c625dac15ca927c/act/public/2001/95-citizenship-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/912cab980b861abbdb8a7261a3d05f7f5ed4b362..44f74ab6ecc781ddc87cd23fb742d2a8e4617a42) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aac0f845ea512d918d3a58213c88b2ee91956384/act/public/2001/95-citizenship-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aac0f845ea512d918d3a58213c88b2ee91956384) |  |
+| 9 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c774d796c930b8fe6b2b99d35c8f108d46b94d8/act/public/2001/95-citizenship-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae43d652b8264f83a7367edac96433bdaadd69de..c9bc998e6a5d1c60ef1ce1500a0b0f46983c2401) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f311ad43d6d3ed0b659816d57e1e446261bf1307))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d171d476ea281142682b590918687999ff8e476d))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7344ce32a20be47d616099a82a51d0cbfe21837/secondary-legislation/pco-drafted/2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md) | first version |  |
+| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aab24da0218d18b07067747eeedd795ae1f74915/secondary-legislation/pco-drafted/2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/281f8f8ed29f2df2d79df4b080e9815ad74bcf53))
+- 1 April 2008: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/071764a70e67745faaa3e5c4e993a67e432218ac))

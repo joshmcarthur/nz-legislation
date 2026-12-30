@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c758def9f94ff94c4e7690b938d8a050010fb03/secondary-legislation/pco-drafted/2010/370-local-government-auckland-regional-parks-amendment-order-2010.md) | first version |  |
+| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c984629bbf237ceb8880ba6325006900a3f0cef/secondary-legislation/pco-drafted/2010/370-local-government-auckland-regional-parks-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 November 2010: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24d3f86941f9fc11a1d27fee0b5d693471db9c99))
+- 18 November 2010: [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca8949ead493a33d255a1298d3dcc0b71a1dfece))

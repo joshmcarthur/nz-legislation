@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f1e4b621768d6873e06797fbad6feb50f6d7578/secondary-legislation/pco-drafted/2025/152-smokefree-environments-and-regulated-products-product-safety-requirements-for.md) | first version |  |
+| 21 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25edcc12256b02afcf7bce3a32b09b4262010186/secondary-legislation/pco-drafted/2025/152-smokefree-environments-and-regulated-products-product-safety-requirements-for.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2025: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/097f30c533978df850a0f22658f1c7fec49382f5))
+- 1 September 2025: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/769d93d926d11e62a361785c074b481c1f41532c))

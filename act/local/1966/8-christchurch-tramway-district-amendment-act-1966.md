@@ -1,6 +1,6 @@
 # Christchurch Tramway District Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/71ff9ba1127622bbf270bc7f9cfc1380dae0ea96/8-christchurch-tramway-district-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/8-christchurch-tramway-district-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58ac8c49b59781b51d94ad5fea294427e567e09d/8-christchurch-tramway-district-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/8-christchurch-tramway-district-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/8/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed48614ac7c9c86c6eadc9d8f6ce370d382ac7ad/act/local/1966/8-christchurch-tramway-district-amendment-act-1966.md) | first version |  |
+| 12 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cfc26fdf72011fd853d5023b85b8207312daeeb/act/local/1966/8-christchurch-tramway-district-amendment-act-1966.md) | first version |  |

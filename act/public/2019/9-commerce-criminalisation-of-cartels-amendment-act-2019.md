@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63f7fac1b98eb01854bc2218898620d018ff5909/act/public/2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md) | first version |  |
+| 8 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c3715903b9cda0a8948ecddb76c553d4235db04/act/public/2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 April 2021: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16695d1bf8317bb0e97fa73deae7bc51c7577197))
+- 8 April 2021: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ceb7c6b02338f9b8a840ed919d5d218c77cc602))

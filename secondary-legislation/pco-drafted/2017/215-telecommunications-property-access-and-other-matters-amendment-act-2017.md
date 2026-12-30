@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af29c5ad4308f3cca7cc56ca6333fe7ef0983438/secondary-legislation/pco-drafted/2017/215-telecommunications-property-access-and-other-matters-amendment-act-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b32a69e87455cec7837e7583f4522df19920dce/secondary-legislation/pco-drafted/2017/215-telecommunications-property-access-and-other-matters-amendment-act-2017.md) | first version |  |

@@ -1,6 +1,6 @@
 # Christchurch District Drainage Amendment Act 1935
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/86f2bd8936ec74b4027e02825f753a6538935df5/9-christchurch-district-drainage-amendment-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1935/9-christchurch-district-drainage-amendment-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/local/1935/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b29fce3ff61381b5f9a542e3aac5f22fd5e87e3/9-christchurch-district-drainage-amendment-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1935/9-christchurch-district-drainage-amendment-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/local/1935/9/en/latest/) · [All legislation](../../../README.md)
 
 **1935 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60cfa70713a55f8f4699ac0df29709f9c73ebca5/act/local/1935/9-christchurch-district-drainage-amendment-act-1935.md) | first version |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb3446a0be7afb94984675e4c0f713169f299d8/act/local/1935/9-christchurch-district-drainage-amendment-act-1935.md) | first version |  |

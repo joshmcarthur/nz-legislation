@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d772f8fdb27343aec805117a3478504e8dea5056/secondary-legislation/pco-drafted/1993/386-energy-companies-trustpower-limited-vesting-order-1993.md) | first version |  |
+| 17 December 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/380018aba0fafc052e07d95e0d396760a1ef79b4/secondary-legislation/pco-drafted/1993/386-energy-companies-trustpower-limited-vesting-order-1993.md) | first version |  |

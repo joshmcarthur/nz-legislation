@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d089253ab557b9de68e6bccf604fb868d425959/secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md) | first version |  |
+| 9 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79b18a5f76f574b76632c959f04f9b44fc148f2a/secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2020: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9819e1f3ec30462ada92747465209938bf26de0))
-- 1 April 2021: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/451c3fb56e5ce1cf41ef27c56c2a40eb160b7fc5))
+- 1 April 2020: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb276e9f9a357fb0649d058239b89ae67ee7b807))
+- 1 April 2021: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10cfebf17bc96afe95d8ee659baa21a931218706))

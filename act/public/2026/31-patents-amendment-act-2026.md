@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12b2dc7920d4b6d03ed92b3c7f4b71f1cac30209/act/public/2026/31-patents-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12b2dc7920d4b6d03ed92b3c7f4b71f1cac30209) |  |
-| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ce0ae0547cecce246718b2a09a04eceb8048473/act/public/2026/31-patents-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55a04d85f4d5b67daad5860a252aab9938570e7b..b9d3dad079be6475b8cff266cea70083122306de) |
+| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b46b32de8927c2a74f5e8bde519f0de70828ff7/act/public/2026/31-patents-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b46b32de8927c2a74f5e8bde519f0de70828ff7) |  |
+| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75ae67952063e918eceb16819a7ae32978a0f8fa/act/public/2026/31-patents-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5dc0b3bf7f46930081a0846f6baccf72d2e9d6d9..724205afd120b6c4df6c473527e2b3dd55753801) |
 
 ## What this law changed (1)
 
-- 6 June 2026: [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/869792efb9d417b916cf4cfd98507a4e644d9ec1))
+- 6 June 2026: [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/131f9dbc0a2c9d8be8d293cf3af802b643282c22))

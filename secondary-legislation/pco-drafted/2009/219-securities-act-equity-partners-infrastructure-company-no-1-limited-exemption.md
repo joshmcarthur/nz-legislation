@@ -1,6 +1,6 @@
 # Securities Act (Equity Partners Infrastructure Company No. 1 Limited) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed35870c4fa60fc5c9a2631ec91453eb4c302c7a/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/219/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/39d5cf579e17fbacc66e9fbd0b55ebdd386b7eb2/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/219/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/219** · Ended on 1 January 2010. Not on `main` · Securities Commission
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed35870c4fa60fc5c9a2631ec91453eb4c302c7a/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e5942a558e7c4b8e9f0171952c06f6c22567ef1) |  |
-| 11 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79f17dcd434e2b3d8a0f1bf3c8094c76b44da8c6/secondary-legislation/pco-drafted/2009/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22eda243b61dd67c4384d9772289ac33c65e2aba..ed35870c4fa60fc5c9a2631ec91453eb4c302c7a) |
+| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39d5cf579e17fbacc66e9fbd0b55ebdd386b7eb2/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff3a9ffa032268d58699177f80c1644008889f75) |  |
+| 11 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2813ce71e988f04a24603664b808d6a820ac44fe/secondary-legislation/pco-drafted/2009/219-securities-act-equity-partners-infrastructure-company-no-1-limited-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/805a1bdbb41c34f4ae410c0004cbb56f2335dd4a..39d5cf579e17fbacc66e9fbd0b55ebdd386b7eb2) |

@@ -1,6 +1,6 @@
 # Marketing Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/603859e4179ebfc8808cb09f76ea7983aee59e24/84-marketing-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/84-marketing-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd7c16fc3cd84a57458d9196c12584c4d7a4bbbc/84-marketing-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/84-marketing-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/84/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e456029b62ba201027ab179fd83dc8f56ac8876/act/public/1962/84-marketing-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69a088ed04f77645019697c17bace88b0b032a7e/act/public/1962/84-marketing-amendment-act-1962.md) | first version |  |

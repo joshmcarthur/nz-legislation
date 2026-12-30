@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47406d588bdd64831e21625ba608ba773c707444/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47406d588bdd64831e21625ba608ba773c707444) |  |
-| 4 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/935884532564bd191bacea67f45b5177255acd7b/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2af858faea64899e14b749e5e26802abb90f2781..307d3df37aa8efc1829ddb005bd08049a8942886) |
+| 5 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b777ff1202ea46a7348b00020722d5549a63f8a6/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b777ff1202ea46a7348b00020722d5549a63f8a6) |  |
+| 4 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad2f8a46d3676d0f105ff0f0881c0853aff099c6/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c39a4adfb37f75d7eaac5d6d1596da4efea282c..ce20544947a5472fe1c73fe72d6f59749cf32e42) |

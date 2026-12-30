@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16b6f22aaa4062b1818ef522686e5d215d5a7c2/secondary-legislation/pco-drafted/2014/299-fisheries-reappointment-of-te-runanga-o-awarua-tangata-tiaki-kaitiaki-notice-no.md) | first version |  |
+| 29 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b411f07e1124d6c27cc9b26241cc66d56affdea/secondary-legislation/pco-drafted/2014/299-fisheries-reappointment-of-te-runanga-o-awarua-tangata-tiaki-kaitiaki-notice-no.md) | first version |  |

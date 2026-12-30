@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6971be00d0f48d15104d99c359096e05aa486c56/act/public/1999/63-broadcasting-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6971be00d0f48d15104d99c359096e05aa486c56) |  |
-| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/564df016e88466fc6e54cb4d84ec386dc8810115/act/public/1999/63-broadcasting-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c71728aee3b5de31e13a4daad4e10cd4313eab71..540b0b5cb0affeb1816e4231902185d3666f0145) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/847515f7a9f8878c4ed5956533a71fc369d81823/act/public/1999/63-broadcasting-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/847515f7a9f8878c4ed5956533a71fc369d81823) |  |
+| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6329cb0bf5094fb5f5358879070cdbc794df394f/act/public/1999/63-broadcasting-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8db34f274949201a2bf5fc9f9b48c90dad7298a..e7f97db687b575def7b3cb5133592803bdaf684f) |

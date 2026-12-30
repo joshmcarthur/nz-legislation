@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02cf19d716010df1c60d67fc917018f786b82ba1/secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bb9ece41eab1d68629d821b1f06a2b5359405e2/secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 May 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2cea5b60e211a752b287f3bea54d70b2afc79f))
+- 31 May 2019: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4e4e8e59dffd1ecdfbffc503fc5579612ef2d5a))

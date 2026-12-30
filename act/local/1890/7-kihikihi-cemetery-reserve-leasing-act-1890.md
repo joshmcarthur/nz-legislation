@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc6f496d2b48e74657222548d14e134e1be91f35/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc6f496d2b48e74657222548d14e134e1be91f35) |  |
-| 1 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c1fb12ccd9b3370b39f1866c624b65b13b80285/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d80ca2794020d292637e3b9e05ed311a16d51809..e72c804c7cd4119e7d6456c24ec450e68713334e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e671c138a3f2bbb99061117e3ad6c6f073673ec7/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e671c138a3f2bbb99061117e3ad6c6f073673ec7) |  |
+| 1 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/351251e2190563e3ac5048dc493b3f63e7f42805/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b59e3b62534300fe21f7f9ae435b6c46a046a4b..632dab22f1d96990a984fe2b472a16f1ec344e34) |

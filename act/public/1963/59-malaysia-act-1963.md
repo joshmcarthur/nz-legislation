@@ -1,6 +1,6 @@
 # Malaysia Act 1963
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe1b9790f29f8db6e5edea7eaf9665c676e9e79c/59-malaysia-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/59-malaysia-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/658a50137940150f135ea961f4995b9e2478a7b0/59-malaysia-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/59-malaysia-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/59/en/latest/) · [All legislation](../../../README.md)
 
 **1963 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b55c8779b743ed54c9219673ca5fff6152e46742/act/public/1963/59-malaysia-act-1963.md) | first version |  |
+| 23 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5132da2c96482f8071704d2d5202a83867253856/act/public/1963/59-malaysia-act-1963.md) | first version |  |

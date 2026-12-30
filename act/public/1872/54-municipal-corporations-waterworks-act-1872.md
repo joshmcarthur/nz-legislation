@@ -1,6 +1,6 @@
 # Municipal Corporations Waterworks Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/27b0da3f8ec8be687f6ec940c3af48bc6718e992/54-municipal-corporations-waterworks-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/54-municipal-corporations-waterworks-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/54/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d082018d9a456e362377de89e360799f9e38a5ad/54-municipal-corporations-waterworks-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/54-municipal-corporations-waterworks-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/54/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 54** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aee626a0bbd71aeb11361707bb09d494d4edd968/act/public/1872/54-municipal-corporations-waterworks-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74784608f7b0f74179ebc240f99a43a500211150/act/public/1872/54-municipal-corporations-waterworks-act-1872.md) | first version |  |

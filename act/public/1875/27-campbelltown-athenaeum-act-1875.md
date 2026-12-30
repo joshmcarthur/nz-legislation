@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/716f300d9a0852a756bd292c81da626014f6752a/act/public/1875/27-campbelltown-athenaeum-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/716f300d9a0852a756bd292c81da626014f6752a) |  |
-| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb7713c171f93f213703dbf0f5d6aaedfa9b1702/act/public/1875/27-campbelltown-athenaeum-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3a910122952564a49e602778c8c22fa38a88110..8581243f7edb165d00c96877f4ba80e092d82d7c) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b37972144f388dc4097d37f509059b5a750e04e6/act/public/1875/27-campbelltown-athenaeum-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b37972144f388dc4097d37f509059b5a750e04e6) |  |
+| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4e4b7495d32f0f8c1b2637a700411cd5eb986d/act/public/1875/27-campbelltown-athenaeum-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b7f4b777862a3cd3f3b3d454a430fc39076a64b3..5722eb49312b7eae955c8656a147e64de7acf8e1) |

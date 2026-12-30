@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bde73008fb079c5896f2759136cb403bb36ada4c/act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e2f6afaf8977a952d97f5c79ccfcaed68a42d2/act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md) | first version |  |
 
 ## What this law changed (5)
 
-- 26 November 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c11ec4d27e92cc13cba0afa619230a32a36c38c0))
-- 26 November 2024: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d77c1dc9b5601fd8b269a1dd43c7065502a46da6))
-- 26 November 2024: [Climate Change (Agriculture Sector) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/396e617ed39eec01a61f64b32174901b85b9f65d))
-- 26 November 2024: [Climate Change (Agriculture Sector) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d92b75089ac50a753a2940eda722236d979a707d))
-- 26 November 2024: [Climate Change (Animals–Farmer Activities) Order 2023](../../../secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05d01060c6eaf26cfc3a22cc25a75ad384040d66))
+- 26 November 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2f56412534dbdfac3c9349001a78d9780be694d))
+- 26 November 2024: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b374c0b242d197250d07ed95b4e86fe0b92d07c8))
+- 26 November 2024: [Climate Change (Agriculture Sector) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f685022710293ba8687324c91bf33def323f682))
+- 26 November 2024: [Climate Change (Agriculture Sector) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65c7a2669ea297e901881692f1e5456f9473df89))
+- 26 November 2024: [Climate Change (Animals–Farmer Activities) Order 2023](../../../secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eed33ec6958dbd2b723850ac0072fd01b465fa00))

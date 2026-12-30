@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87bdd61a05d510b6aa24240bbef102a5262a8f85/secondary-legislation/pco-drafted/2003/285-revocation-of-fisheries-cost-recovery-levies-orders-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad996c5d7397bffde3f56be82741cdbc52689bb7/secondary-legislation/pco-drafted/2003/285-revocation-of-fisheries-cost-recovery-levies-orders-2003.md) | first version |  |

@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dd0250f3234ded1c52872fe5522fa25172a21d4/act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8dd0250f3234ded1c52872fe5522fa25172a21d4) |  |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5518e0b0023d01dfc93395f8f02de874636d036/act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b681040043bdc6b9798f7c277526c55e337e5c2..b99d3461f0e6f074c9b0c84e360c37dea09c00e8) |
+| 21 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93a45b37150fe2a0329aa5aa95347bf8cefaeb8a/act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93a45b37150fe2a0329aa5aa95347bf8cefaeb8a) |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c35e23d2c90b034e4681ef269243e26d73d58851/act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f3dd42da811554716365cfa34ef34c3756d1eca..f5a200b225cfcbea8c0c2265a5ef42853ff47ed3) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898](../../../act/public/1898/39-reserves-endowments-and-crown-and-native-lands-exchange-sale-disposal-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a86e5a3b5130cb7c1d312150f4f14478a7ce27ad))
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1906](../../../act/public/1906/60-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1906.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa973db7d1159705db55ccd4931ebbf28486463))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../../../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4b466bda8e863234c634f26a3eb9efd33df931f))
+- 3 September 2007: [Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898](../../../act/public/1898/39-reserves-endowments-and-crown-and-native-lands-exchange-sale-disposal-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d54c6a725802663ad434726f29ecca9c90613929))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1906](../../../act/public/1906/60-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1906.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04c5a4d46ea46f2c7f53cbf3357de312b2723de5))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../../../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a8f94516a39ec68d235470b7e4d7425d6663fea))

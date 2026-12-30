@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f9f0aa852fb6fc27829d686cf3176df4c12a0cc/secondary-legislation/pco-drafted/2026/19-family-court-amendment-rules-2026.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7466f987d058af2811089deca7840c6542079d7a/secondary-legislation/pco-drafted/2026/19-family-court-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdfa31c2584c95fe2c4a0407064f1aea1c6830c4))
+- 26 March 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93dc7f2c8959ab388931cad6f6ea9700505bfbfc))

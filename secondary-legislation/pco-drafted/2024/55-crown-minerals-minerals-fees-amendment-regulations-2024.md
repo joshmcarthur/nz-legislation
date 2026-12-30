@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68b85c4eaaa49f63cb68b7c244897aca95e22b55/secondary-legislation/pco-drafted/2024/55-crown-minerals-minerals-fees-amendment-regulations-2024.md) | first version |  |
+| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eef88e0bf0f4dbab83e0d40a074121cec33a38a/secondary-legislation/pco-drafted/2024/55-crown-minerals-minerals-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2024: [Crown Minerals (Minerals Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/827cd73ea036c629885665432a844c0e3e925172))
+- 6 June 2024: [Crown Minerals (Minerals Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c258668897b56929d75709eb4f22993bf67241c))

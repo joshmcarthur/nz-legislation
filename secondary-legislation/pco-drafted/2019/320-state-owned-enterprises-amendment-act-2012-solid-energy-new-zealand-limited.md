@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba385f9918935cc8fec673c8f8ad0e973b20f184/secondary-legislation/pco-drafted/2019/320-state-owned-enterprises-amendment-act-2012-solid-energy-new-zealand-limited.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6838c3bdc6f86d59b0ccece7bfe1915a12715f4c/secondary-legislation/pco-drafted/2019/320-state-owned-enterprises-amendment-act-2012-solid-energy-new-zealand-limited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2019: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6f56fd655a1a5fa024574592ba85826e38a0c06))
+- 20 December 2019: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/978f870d2a42b749717a74fa94c0e0647e1be798))

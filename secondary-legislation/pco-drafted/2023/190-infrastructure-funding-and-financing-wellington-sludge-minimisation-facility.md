@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c943cb6b252a25613a058227c7dbd8f4a6d20e/secondary-legislation/pco-drafted/2023/190-infrastructure-funding-and-financing-wellington-sludge-minimisation-facility.md) | first version |  |
+| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef25716749e26f00d177a52e441aef80845ec768/secondary-legislation/pco-drafted/2023/190-infrastructure-funding-and-financing-wellington-sludge-minimisation-facility.md) | first version |  |

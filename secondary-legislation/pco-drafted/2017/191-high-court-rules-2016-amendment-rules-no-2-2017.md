@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c90e360242a4268ac826db4aa92d3c256c4c3e16/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c90e360242a4268ac826db4aa92d3c256c4c3e16) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7813e54ff6fbf38c68b297399afdfcd0ddcb3b7/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de37e80c474dd8cca1fc121089236256e31e0717..95b6f80fb5afcc14e109a00bca5ee1e93e3b7085) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/450d9b1eb194bbaf6fb58838b7ed80a6ab011cc1/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/450d9b1eb194bbaf6fb58838b7ed80a6ab011cc1) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8b9f539c4f0b16a0672655c04def2881ffc5ae/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d48ad0bbe216b8a06531112b190b837f1903cc5..b2b1f460432ee6218f2a8af8878f0a928fecedc5) |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77c16418bc618b83107735078a8b4622508e13ae))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/045c1f4203bd49e354a1ba53fba865b86d52afcd))

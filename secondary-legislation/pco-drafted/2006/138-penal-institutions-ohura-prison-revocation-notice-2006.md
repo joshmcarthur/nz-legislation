@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb33838fc394522e71acc02ad6d61cc0a6051f0f/secondary-legislation/pco-drafted/2006/138-penal-institutions-ohura-prison-revocation-notice-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f21734807231b210e1b2dfb227ca7783527b43f/secondary-legislation/pco-drafted/2006/138-penal-institutions-ohura-prison-revocation-notice-2006.md) | first version |  |

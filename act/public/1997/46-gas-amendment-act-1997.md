@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ddcf4b69dfb87b6d68bdcb70f8b8fa74190ce34/act/public/1997/46-gas-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ddcf4b69dfb87b6d68bdcb70f8b8fa74190ce34) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/196f3e351c50efc82b5b81f247fef543bafda2fa/act/public/1997/46-gas-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/379c84bc053e8ec526efb965f413135998d7d3bb..9ef87e9c54f5c13d7620ddf6928400b58a13882f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c18f089974d7d21004198eb13fd6fe5f74e4886b/act/public/1997/46-gas-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c18f089974d7d21004198eb13fd6fe5f74e4886b) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e488f995c99677121367d6293d110f2fe8aedd73/act/public/1997/46-gas-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15aa24fb63cd247f0466b53480324f3641110f27..edc37e3861b9f11ceea5b282f90e6f884ab1ed6c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/faae7ee1180e85d9bb4bf0b1c1f0cacef725364a))
+- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/873a47ff89a779699e51efab4e66e3531e54ab37))

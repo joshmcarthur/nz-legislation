@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df0d0312338120893ec72866846ad88542ac4e0/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1df0d0312338120893ec72866846ad88542ac4e0) |  |
-| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62d37b704032480a23a1e01fd2435d10f89c17f7/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9132f6da9093a28fed42bf16c792cb7d0b1977a5..a529e69cebe21b25654705167539eec8990a9adb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8620bdd1f677fc478e82aa9e73b78e438fc583ca/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8620bdd1f677fc478e82aa9e73b78e438fc583ca) |  |
+| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14fdc3aed49f6311a361adb0d6ff352eb45dfbbe/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b60f7aee1c425ae4ae9931b8dda87339c8c51096..b0636a71637baa40d411b13b1b41cd1610c1d34f) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7062cac0baf433543a08a449db7ce3031984219/secondary-legislation/pco-drafted/2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
+| 30 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8677c2047edf58a12a8bec950740bbac8ae22600/secondary-legislation/pco-drafted/2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/356397637d24cd1edc1431ad5bf3fc4a535c83dc))
+- 1 October 2010: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd6f2592f46fcde6027fc52502c57f7047a8f850))

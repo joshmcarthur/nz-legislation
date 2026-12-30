@@ -1,6 +1,6 @@
 # Land and Income Tax Amendment Act 1944
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ce3ce4193d0abb7ea230d0c472818a03dd17b7e/28-land-and-income-tax-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/28-land-and-income-tax-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e519b4b36b64bc7a4c85a60791c9d94084c83aeb/28-land-and-income-tax-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/28-land-and-income-tax-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/28/en/latest/) · [All legislation](../../../README.md)
 
 **1944 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e37011ec581bb3999e8364e9a15f62362c874925/act/public/1944/28-land-and-income-tax-amendment-act-1944.md) | first version |  |
+| 15 December 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baf999dabd2bcc77283b49c8cfceeadabcc6b67a/act/public/1944/28-land-and-income-tax-amendment-act-1944.md) | first version |  |

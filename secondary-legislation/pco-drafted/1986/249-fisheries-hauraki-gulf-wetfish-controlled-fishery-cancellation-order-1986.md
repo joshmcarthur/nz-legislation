@@ -1,6 +1,6 @@
 # Fisheries (Hauraki Gulf Wetfish Controlled Fishery) Cancellation Order 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/268e77c4dd6285268c013770cd4f70bd160f2761/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/249/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb12c528a0b11f4de5b356b7b65030e6dbf4b099/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/249/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1986/249** · Ended on 11 July 2002. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/268e77c4dd6285268c013770cd4f70bd160f2761/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | first version |  |
+| 11 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb12c528a0b11f4de5b356b7b65030e6dbf4b099/249-fisheries-hauraki-gulf-wetfish-controlled-fishery-cancellation-order-1986.md) | first version |  |

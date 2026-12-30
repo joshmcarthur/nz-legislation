@@ -1,6 +1,6 @@
 # Maori Social and Economic Advancement Act 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7adbeb3a87978a2fce1aa5003f5ef6eded39d644/43-maori-social-and-economic-advancement-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/43-maori-social-and-economic-advancement-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8dc11e6c12419ebbe4a3d2a5a215d2ffcacc0d92/43-maori-social-and-economic-advancement-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/43-maori-social-and-economic-advancement-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/43/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 43** · Repealed. Not on `main`
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e5704f69e5a051915021beeacdbab5c90b4d37b/act/public/1945/43-maori-social-and-economic-advancement-act-1945.md) | first version |  |
+| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc64f39c48011c7d1182eb35e49dd953a01cd362/act/public/1945/43-maori-social-and-economic-advancement-act-1945.md) | first version |  |
 
 ## What this law changed (4)
 
-- 25 October 1956: [Maori Purposes Act 1933](../../../act/public/1933/50-native-purposes-act-1933.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f43caec803b27db10fa7a5b8d3f914a8349e911b))
-- 20 June 1991: [Maori Purposes Act 1938](../../../act/public/1938/23-native-purposes-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dd93a984708289536ecc5bef9fb12c5a387a39a))
-- 1 July 2003: [Maori Purposes Act 1936](../../../act/public/1936/56-native-purposes-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5988d25e2dcdca732b01f79a85d0944277499593))
-- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09331b596a17566dc421bfeb7cd50cf9cdad8f8e))
+- 25 October 1956: [Maori Purposes Act 1933](../../../act/public/1933/50-native-purposes-act-1933.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d87ed60c1eeff093eb27bc5c66666cab612cd958))
+- 20 June 1991: [Maori Purposes Act 1938](../../../act/public/1938/23-native-purposes-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41646377eb5b86bbb3819b8e6f1b7cced92283ab))
+- 1 July 2003: [Maori Purposes Act 1936](../../../act/public/1936/56-native-purposes-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e494403de46d20f5b19c5c18249b38bbbd92322))
+- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c40bd5be0c0e50b949c35bea0b4a01e178dab0bd))

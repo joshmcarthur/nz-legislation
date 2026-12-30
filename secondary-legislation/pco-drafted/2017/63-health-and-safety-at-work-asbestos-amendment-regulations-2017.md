@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b068cab2b6998afd1f320b4b1bb9ae1890b5d9d9/secondary-legislation/pco-drafted/2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md) | first version |  |
+| 10 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c3cc083af8677371601286f14c4f7a3b7114aec/secondary-legislation/pco-drafted/2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Health and Safety at Work (Asbestos) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02fe23795fb7a1455f8e04f34e83209e75e69bed))
+- 15 May 2017: [Health and Safety at Work (Asbestos) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ded3b00e544bf7070e618c930103feb4f7ef90e))

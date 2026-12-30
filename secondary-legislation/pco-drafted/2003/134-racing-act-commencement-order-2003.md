@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdd94341c84e1714ca3682a1b96d6b312047ad2d/secondary-legislation/pco-drafted/2003/134-racing-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/458641e575b6f54d7506c1070d9f65bc3fc5f7a7/secondary-legislation/pco-drafted/2003/134-racing-act-commencement-order-2003.md) | first version |  |

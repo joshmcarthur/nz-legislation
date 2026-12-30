@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c42ca714bdb6633ad004ca57cdde5c4faaa528c0/secondary-legislation/pco-drafted/2011/149-resource-management-marine-pollution-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b56f7ca791e7a1bd595bba9b822a22fbab2165fa/secondary-legislation/pco-drafted/2011/149-resource-management-marine-pollution-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 June 2011: [Resource Management (Marine Pollution) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cecc13a2283b0d536032441b200f6d6d2d39e21b))
+- 23 June 2011: [Resource Management (Marine Pollution) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a62bf09a0d34ce5bda833ae59f9e564a0f6a96f4))

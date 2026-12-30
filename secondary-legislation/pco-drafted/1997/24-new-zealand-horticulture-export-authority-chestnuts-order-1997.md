@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 February 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c2186179b527eb38603c7ca90a42dd84eedd192/secondary-legislation/pco-drafted/1997/24-new-zealand-horticulture-export-authority-chestnuts-order-1997.md) | first version |  |
+| 28 February 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f23c5803b2f02b7f106cdf66477154afbf598848/secondary-legislation/pco-drafted/1997/24-new-zealand-horticulture-export-authority-chestnuts-order-1997.md) | first version |  |

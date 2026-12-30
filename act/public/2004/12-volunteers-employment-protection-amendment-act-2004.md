@@ -10,14 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b624699aaef28aac22fc9d36c8f9f335728268a/act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b624699aaef28aac22fc9d36c8f9f335728268a) |  |
-| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/588877db60b10737944bd2ece7d8dcc412774c6f/act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2373ffb40266654d3dae66ae98a106cd6c9129c9..97a2808fe95a214e4f6abf5b4816b5e5e7e39e9f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64dba494a93c8bab767666e1bfbdf47ec509e3a1/act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64dba494a93c8bab767666e1bfbdf47ec509e3a1) |  |
+| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43c638507dfa5101ecd5ae8b518fce126cc2490d/act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb377c5c98fd1dcc0c5bb48ca17083faf4bc9ee0..6ad409e0000c5c2a6dec0f0d7f58942adaa63477) |
 
 ## What this law changed (6)
 
-- 17 May 2007: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/072a4bc57dc4787406cc5b5ebbca74d02d19bdd5))
-- 3 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2b406f99ec5743f1cd103ffd7f654d4ceba6e12))
-- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f46477201b36cd56f9bf8cdc657e65c12f993be6))
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))
-- 3 September 2007: [Companies Amendment Act 1999](../../../act/public/1999/19-companies-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe755180334506f1f1eaab3d86a3cc501b3e00b4))
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/448d51fa4c43759ca73d50b721f0fe8c25fa10f0))
+- 17 May 2007: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbdac9524c14916ff35c527d686728b35f746003))
+- 3 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dfd69349c3ae8cebc09d67b7e8afb1cf6b81c6b))
+- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d5fd73bb87ec4af69f4c21a6d8292ab91610365))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))
+- 3 September 2007: [Companies Amendment Act 1999](../../../act/public/1999/19-companies-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c5ed7dce91d1a31605f840c26297ee9ac6157d9))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27034cc203fbb047b40092150b9e666cb30fcef6))

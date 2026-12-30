@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eedb0cbbea7702a864b1280fd5b5e54a37e3528/secondary-legislation/pco-drafted/1998/4-telecommunications-network-operator-university-of-canterbury-order-1998.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/910c710314a864b05177db2f3cbdc117b644d028/secondary-legislation/pco-drafted/1998/4-telecommunications-network-operator-university-of-canterbury-order-1998.md) | first version |  |

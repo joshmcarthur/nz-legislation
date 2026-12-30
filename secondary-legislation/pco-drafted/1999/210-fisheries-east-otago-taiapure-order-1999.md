@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2815a17f7e5eeb3bafb2ed8f2bf9cd5b6fe473c0/secondary-legislation/pco-drafted/1999/210-fisheries-east-otago-taiapure-order-1999.md) | first version |  |
+| 2 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75c4c0a0ab285b2e266c7b9eaea9a3508509fd11/secondary-legislation/pco-drafted/1999/210-fisheries-east-otago-taiapure-order-1999.md) | first version |  |

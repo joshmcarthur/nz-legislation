@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fde129f5271a6753b54b9800ccdf1d0cb413d31/secondary-legislation/pco-drafted/2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
+| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/329f66dacc011f44247f82350383d9f6fd9f7b2f/secondary-legislation/pco-drafted/2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 June 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/091869adb238ef23908c4f400e654308db8d45bf))
-- 1 October 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/422a4cf9a96fc790cdca699f1bff2df864230993))
+- 28 June 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4798a9f37a57d8de36ad66bc15f1edea0b6438aa))
+- 1 October 2018: [United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23c64fbd0a235fc1489052ddec592aa9b05ec912))

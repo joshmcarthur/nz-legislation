@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26df25ef3ef99d1cfb21d4f6d5543ab1738fadfd/act/public/2011/92-new-zealand-bill-of-rights-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26df25ef3ef99d1cfb21d4f6d5543ab1738fadfd) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e6228a076a3344ac70cceed2f7eafa0a62bc246/act/public/2011/92-new-zealand-bill-of-rights-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0133c639a2304ed32fd858ed5170f235359c617..c68d81827cdd11856fab498d1c1eb2889d9d495a) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8721f8d38c06184f06458de889efee412e10620b/act/public/2011/92-new-zealand-bill-of-rights-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8721f8d38c06184f06458de889efee412e10620b) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00facda7b6f6a12115ef07a405d130114341ec0d/act/public/2011/92-new-zealand-bill-of-rights-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80d3f80da0259a94849427a20cdda122f5f7b289..26203c1b89ddf92f730f48c8b7e562173ea4bda7) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfbca2dcca521d2b4c924ad748ee801b31daa1be))
+- 1 July 2013: [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/321b14a9fd277f5161a2c513a19b1126d9647374))

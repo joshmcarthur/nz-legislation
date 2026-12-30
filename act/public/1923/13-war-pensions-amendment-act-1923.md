@@ -1,6 +1,6 @@
 # War Pensions Amendment Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/55f550832981289eca883b13b8bc0f555415e6ef/13-war-pensions-amendment-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/13-war-pensions-amendment-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ac24af9a2f13ae03ec08ebf259c302d6c584f36/13-war-pensions-amendment-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/13-war-pensions-amendment-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/13/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7f69d303dd4b01822f753ac92103718f8b91b76/act/public/1923/13-war-pensions-amendment-act-1923.md) | first version |  |
+| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08948eaa10d3fcd55b6cfdf0f746361e2556f491/act/public/1923/13-war-pensions-amendment-act-1923.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/174f7d79704abf7354a044cd4fe5b9099a9aab78/secondary-legislation/pco-drafted/2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/054fd7db0179e7ec188d406cc90957ae11506fc7/secondary-legislation/pco-drafted/2005/40-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |

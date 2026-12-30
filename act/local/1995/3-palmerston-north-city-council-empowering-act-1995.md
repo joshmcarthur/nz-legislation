@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e46525bc3191a9fdbe50ac65605516192641ec/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9e46525bc3191a9fdbe50ac65605516192641ec) |  |
-| 30 June 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b2478eeefb6f1e6eeee7178a57ad53812c4cc63/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13e2d0f97a0a7360e8d5a8b1c754f2507e63b5e7..577563aa5eb8c921841488eec094bee756d50f6f) |
+| 1 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e09bc51a9c821922364ac025e646143c084c2229/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e09bc51a9c821922364ac025e646143c084c2229) |  |
+| 30 June 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7722f89f3482362a2d4f7645d45851bf650211a/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b13aa0f2ebd25ac6f3d08d9e4a5a500b26cbf9b..02858493b6b2eccc926263cb5d1d395957d50e47) |
 
 ## What this law changed (1)
 
-- 30 June 1995: [Local Legislation Act 1939](../../../act/public/1939/25-local-legislation-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9f8a9d2b9fcc94d102eb1e5711c06afb643dbbc))
+- 30 June 1995: [Local Legislation Act 1939](../../../act/public/1939/25-local-legislation-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94d38c728d48f86e21a50a22b9e3ab916e3717eb))

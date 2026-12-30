@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c370b5fb28685c3a4bc2e9e153ab6dafd1d7bf73/secondary-legislation/pco-drafted/2024/136-financial-markets-conduct-managed-fundsloan-disclosure-requirements-exemption.md) | first version |  |
+| 18 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a23fee48f0f99f5babca43833ffd8f89ec1504f7/secondary-legislation/pco-drafted/2024/136-financial-markets-conduct-managed-fundsloan-disclosure-requirements-exemption.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f159eab2ee09ccdf8801d2e98e229c58f73ab8d5/act/public/2015/39-wildlife-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b481c06f7cbf505b8790bd0f992fc1798b2c9a1/act/public/2015/39-wildlife-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42b587baded3a2b1f0790603e9dc8fe37e3e7085))
+- 26 March 2015: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef39b4d5f32eedf5dc1a951171851706395d4d53))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a08b5e6bd6cdf24d397f2f7b6f6498ce3c996a4/act/public/2005/97-corrections-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a08b5e6bd6cdf24d397f2f7b6f6498ce3c996a4) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ca2efe2551ed04f8b424fae2e03d0ca2da945c0/act/public/2005/97-corrections-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c33dce490a02115f8d584f5c445f17fafaf5f0b3..3668538ffa445f36eb0fb1ff2b445d7282aaefac) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc58d48bc374f036071fd4750dbedcb1bf1c08d8/act/public/2005/97-corrections-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc58d48bc374f036071fd4750dbedcb1bf1c08d8) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/130211dddf877c20c9f3bf2b0e51e549100cc580/act/public/2005/97-corrections-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/331e5438c596662dc5447f0f1d4cd7b490b20d38..05ee15fb714944aa6cea71a7ebf8fa27e6bb1502) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1990231dcd9c6e577e1616458409213694928497))
+- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb20e9ad65d156c4d4b2114f408300c169e1abfc))

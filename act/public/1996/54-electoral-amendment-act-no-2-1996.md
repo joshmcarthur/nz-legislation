@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/591630556ebdcc69ac39203f54c60ddf353d7c70/act/public/1996/54-electoral-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/591630556ebdcc69ac39203f54c60ddf353d7c70) |  |
-| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aececa9e73f57e7a9c8cbcedf1f8ba77b6a415e9/act/public/1996/54-electoral-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcfcd0621fb86f28c91a0a61c81504de74c85895..be65d230df8c11032d8b533b0821ef5b444dd77b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50e2de2ffc5e26a4f40cb72a59fea6beeb2115be/act/public/1996/54-electoral-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/50e2de2ffc5e26a4f40cb72a59fea6beeb2115be) |  |
+| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d251a760b113ec78e357b5815ed1a0e0c08e53/act/public/1996/54-electoral-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a646eb9faf8051bde883763a6e1d8a6bdc6dc302..5aa0c41a0bc42d648c4869c8f3c04f944e3e4c71) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d9f915d64024cd1651e62423aa9e78bcb9592b8))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/617d5c16aff8bc00e06bc583fcc7714ca141754e))

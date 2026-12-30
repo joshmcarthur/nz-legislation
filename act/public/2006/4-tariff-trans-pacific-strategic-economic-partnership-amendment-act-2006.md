@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dca75dd3aa34d1a7bb165c2551cd58c16d32edb/act/public/2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9dca75dd3aa34d1a7bb165c2551cd58c16d32edb) |  |
-| 6 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e305e0bdb972750ec4503c590d3aaa2107a1989/act/public/2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb6fd2612a14afaa905697ddaa851c5b4dd72590..d903d63a825d028612e96983a7b2e024db4ce7e0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34acdcc78902e96e9cc7557b989747ce11a77f7f/act/public/2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34acdcc78902e96e9cc7557b989747ce11a77f7f) |  |
+| 6 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/954f30efc6f1afdb271ddf3a9d2fff50f5eb4ff1/act/public/2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40b8dfb1ea0b5f5ac3137f8d645799429693b188..e86b91fe3a82dc55f1fb988cf8b7e8da1efd6d9a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d02ffbe71af5633a3709c3c67da4921ab8c759df))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fcb30c55aa80c1e7d57d48da7692ea98ad3a85))

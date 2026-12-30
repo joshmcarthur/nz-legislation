@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57f8bb7e44944163e5f0386f532e5d31152ec2be/secondary-legislation/pco-drafted/1967/118-burial-and-cremation-removal-of-monuments-and-tablets-regulations-1967.md) | first version |  |
+| 9 June 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb0365734391c526dd94d950bf01b9733b3babd/secondary-legislation/pco-drafted/1967/118-burial-and-cremation-removal-of-monuments-and-tablets-regulations-1967.md) | first version |  |

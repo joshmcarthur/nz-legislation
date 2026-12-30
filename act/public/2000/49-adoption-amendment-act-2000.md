@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b0623dd6936912a92ec7a549e17ae92218c063a/act/public/2000/49-adoption-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b0623dd6936912a92ec7a549e17ae92218c063a) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0876b33d1e4e7689d959b8199c077b9d9a362400/act/public/2000/49-adoption-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e283d80a52f27f796329ee76262e9254bf78f804..76b44ec02f1d2cfdd278a090f54ac0d23b46942c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd2e115ef9f0cd5b2c7d3211114f41f37041ff42/act/public/2000/49-adoption-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd2e115ef9f0cd5b2c7d3211114f41f37041ff42) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26e2d3a8dfebbd81bb60ea362692f5fbde8b45fe/act/public/2000/49-adoption-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c594a5d2661017bac983a08f8c930892a3f68807..c1eb23fdb8465693f910624d7abcdf3b3612df61) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47812b3ac2c26f49e27a1ce0d290e12829dcbf2c))
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d870268c8a302dfba859500cffdad0fedadc426f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7541f71f9bf3fed9ac5840492346605efa581e77/secondary-legislation/pco-drafted/2015/114-financial-reporting-amendment-act-2014-commencement-order-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24a7b8f714fda0c503c796125b21296c3c3c6797/secondary-legislation/pco-drafted/2015/114-financial-reporting-amendment-act-2014-commencement-order-2015.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18b23f236429f13552ad538cb9bab009bac0617/act/local/1993/2-canterbury-area-health-board-reserves-and-other-lands-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d18b23f236429f13552ad538cb9bab009bac0617) |  |
-| 30 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e48a5c43556a626a05348a40eb8b3087d94738e7/act/local/1993/2-canterbury-area-health-board-reserves-and-other-lands-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a67a7855c936451b21016a6251186a26fefb8514..aeb57703b814ae0542d16faed280aa9bbfa987ae) |
+| 31 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aae4c60762aad550df38a56acae5757ad3bf9491/act/local/1993/2-canterbury-area-health-board-reserves-and-other-lands-empowering-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aae4c60762aad550df38a56acae5757ad3bf9491) |  |
+| 30 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97120ec6d165e2b6b7134b29a7fa12a0d7172370/act/local/1993/2-canterbury-area-health-board-reserves-and-other-lands-empowering-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d140e6d26df201e21750c3b300a5f812919dc9d..2bf877aa142de03e14bae21486167bf535a1d53c) |

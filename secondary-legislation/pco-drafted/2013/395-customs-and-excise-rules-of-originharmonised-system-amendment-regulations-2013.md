@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f80d5fe9472b0a9664ef6ac6886a7389acf7c515/secondary-legislation/pco-drafted/2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md) | first version |  |
+| 26 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1238421a62fd9353492e61c25ea1e12a7a1ef287/secondary-legislation/pco-drafted/2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/423730481c635b9b2bd7541d5ec48888a216eeca))
+- 24 October 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a60f7238d9a33f13434fbba7d511134870e9e945))

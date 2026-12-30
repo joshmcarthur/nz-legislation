@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f3f852c5f7973c33a8efd184b33c3ac5ebafb80/secondary-legislation/pco-drafted/2021/129-wildlife-amendment-regulations-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0c738e55ba22fe0891a0bbe67b7bdbe344c2af2/secondary-legislation/pco-drafted/2021/129-wildlife-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 June 2021: [Wildlife Regulations 1955](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9bbbf991195c3cd2a0c5086d6447e10febd7689))
+- 25 June 2021: [Wildlife Regulations 1955](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdb91a83c388112974ccc0d770b54184283c23e3))

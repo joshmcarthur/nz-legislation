@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4519d76bbf563d4d34dd2ec0b36ff237e8ef364a/secondary-legislation/pco-drafted/2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md) | first version |  |
+| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27441ba136a885712fbdd899b293cc7073074df2/secondary-legislation/pco-drafted/2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Accident Compensation (Ancillary Services) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e5a9aa51d1b78c04e840d60b0e21fe448937a72))
+- 1 October 2010: [Accident Compensation (Ancillary Services) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/291656a6d70b15d1d70797d946021a65bf2f4c0c))

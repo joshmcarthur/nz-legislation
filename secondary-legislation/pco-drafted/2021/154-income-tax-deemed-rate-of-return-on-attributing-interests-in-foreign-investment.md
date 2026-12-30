@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6d299bb3ed3bc714a761d14a8816bdb76de94ea/secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 14 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23cf25a3106a997e7c78dae0fd93cfd93246cca3/secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 June 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7eede1c7a9de718e0851ade2cca5f18f3dbca999))
-- 27 May 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c50a11f32dac15736ed49175650395990f32ecf))
+- 18 June 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbbc813ba2e3d62fc89d51ba235ccf4ec1c32b7e))
+- 27 May 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7d84ad74573ee07e5e86d6bb0cc73476b4469a0))

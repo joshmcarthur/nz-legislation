@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09a4b05c26e2e2f3c5ff4b393db284940da8eca3/secondary-legislation/pco-drafted/2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8303249ac0d01a86d1e7ab7f6f18bf7b73018f73/secondary-legislation/pco-drafted/2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Land Transport (Clean Vehicle Standard) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b246a47d3b83adffdb8f5595aff786e6ef0a9dd))
+- 1 July 2025: [Land Transport (Clean Vehicle Standard) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/475de23673e5afeb0a9c3bd3b15485fa33a1739c))

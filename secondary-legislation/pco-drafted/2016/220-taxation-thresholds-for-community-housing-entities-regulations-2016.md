@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/640dcbfe14a24584e7dc18ca45dcbba9a1afa892/secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md) | first version |  |
+| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fe786419f0a7ba1a63d7b919703734212a579d0/secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d63087e1bf898cde19aaf1403157b5bd8e906ad3))
+- 29 September 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f66d486cd3a50a6a42b59ed7957fa34ac23ef8a))

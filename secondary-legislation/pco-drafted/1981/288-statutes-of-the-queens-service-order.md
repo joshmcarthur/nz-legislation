@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3afcdf9cb5bc7afb40886a3c0577559e8722424c/secondary-legislation/pco-drafted/1981/288-statutes-of-the-queens-service-order.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7b4506c738b74bc79c286e50db85497560ed27f/secondary-legislation/pco-drafted/1981/288-statutes-of-the-queens-service-order.md) | first version |  |

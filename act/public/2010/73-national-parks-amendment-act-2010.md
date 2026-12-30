@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3321ed6da5cce3dff6b630f055a464f39981c57d/act/public/2010/73-national-parks-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17e024a0a834c9c3f0c7c61b8db4c46401c261d0/act/public/2010/73-national-parks-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2f26a516836fbfaa730d96e778090b3843e5ae4))
+- 7 July 2010: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02206cc6e2488a2ab288735d160ae54f830a6fde))

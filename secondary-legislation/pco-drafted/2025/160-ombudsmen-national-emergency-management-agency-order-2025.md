@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbb50dbfb296f9e149d49d263e0003810d53da38/secondary-legislation/pco-drafted/2025/160-ombudsmen-national-emergency-management-agency-order-2025.md) | first version |  |
+| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6112a0fedd09c2ac67e54fe2256c30c15aa9e3/secondary-legislation/pco-drafted/2025/160-ombudsmen-national-emergency-management-agency-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d3f53c660f4c4af830d9214b44c930f4ffdf55e))
+- 25 September 2025: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a912d813153f62c2a5bc79679971fff966f71b4))

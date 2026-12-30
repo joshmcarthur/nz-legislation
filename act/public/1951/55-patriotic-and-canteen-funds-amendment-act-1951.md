@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e82e35ae3fb99c70bd9c37b61a111c0f2aa0ed04/act/public/1951/55-patriotic-and-canteen-funds-amendment-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e82e35ae3fb99c70bd9c37b61a111c0f2aa0ed04) |  |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1dd3857a072d125f73be06881cb64a7d5c4dd23/act/public/1951/55-patriotic-and-canteen-funds-amendment-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d41bc94a04b2ed40f13540b69efee8b6be9e252..9efab1efc6c67647a31d3ae900f255ffbf74da9f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7fb4a32f4e0f7493952f1438d55a1bab7178e14/act/public/1951/55-patriotic-and-canteen-funds-amendment-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7fb4a32f4e0f7493952f1438d55a1bab7178e14) |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87328da01880699ddc284dacfa2cc7d5eebfb64d/act/public/1951/55-patriotic-and-canteen-funds-amendment-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3133780fe1285fa12dd09c4d24e3cc646d77751..4dc12f033cd85451c7d1b1560b680b29e45695e8) |

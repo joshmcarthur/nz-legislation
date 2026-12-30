@@ -1,6 +1,6 @@
 # Minimum Wage Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/59448dffbdc5ed267604984ab1e5f0aaf7c2f063/9-minimum-wage-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92f8671300f7ad2a872b30ab7849d1afb8195424/9-minimum-wage-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/9/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/9** · Ended on 1 April 2021. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2021 | [Minimum Wage Order 2021](../../../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/59448dffbdc5ed267604984ab1e5f0aaf7c2f063/9-minimum-wage-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/984d01a450c2ba4ae167fe32c863563b3c4017e5) |  |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e37bb86e669ce2062035af68264593d020870d2a/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e37bb86e669ce2062035af68264593d020870d2a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4909a7c56883b370f02056f6924b4ab856f9c16e..59448dffbdc5ed267604984ab1e5f0aaf7c2f063) |
-| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8702737d32d1301443166037a7644360ae7c76a/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dde6697236549caf52ea8d265c73b5e332865dc6..59448dffbdc5ed267604984ab1e5f0aaf7c2f063) |
+| 1 April 2021 | [Minimum Wage Order 2021](../../../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f8671300f7ad2a872b30ab7849d1afb8195424/9-minimum-wage-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1033a881dbc6710341b3de3aa97b7012962d4678) |  |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2f910b877b9987a46abd85b31e71fe90743b958/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2f910b877b9987a46abd85b31e71fe90743b958) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e26b44a038a68feac38e4abe9bd3d3646b6349f..92f8671300f7ad2a872b30ab7849d1afb8195424) |
+| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31823e3e7b01c6981e47e636a7173d9cce18a68d/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fd048566b03232e46042898eebaffcf108e5a6b2..92f8671300f7ad2a872b30ab7849d1afb8195424) |
 
 ## What this law changed (2)
 
-- 1 April 2020: [Minimum Wage Order 2019](../../../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b97d78e2b0e993d776c6704ce5e4147156685329))
-- 1 April 2020: [Minimum Wage Amendment Order 2019](../../../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2217fea7f90628065fb5a105815989794bc887bd))
+- 1 April 2020: [Minimum Wage Order 2019](../../../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b24d855cd66d7338a8811095cfa4238de1b594d))
+- 1 April 2020: [Minimum Wage Amendment Order 2019](../../../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9674b67df3eb031ce1b8f9aab4585708ea06bf4d))

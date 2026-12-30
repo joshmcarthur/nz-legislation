@@ -1,6 +1,6 @@
 # Securities Act (Lion Nathan Employee Benefit Plan) Exemption Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/619286bd235a1827e921cbf268b2553e4f7b657e/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/238/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d3fdf361d6f73c345a4b86c92e3cd2fda9d726ba/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/238/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/238** · Ended on 1 August 2010. Not on `main` · Securities Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/619286bd235a1827e921cbf268b2553e4f7b657e/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64b7bdedf34bc0bdfff56e1dc0577c3ea965ac2e) |  |
-| 12 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faba35787a8c9e3b945e3331709b92c3f1df03f3/secondary-legislation/pco-drafted/2005/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4defee4b23e95a1178892454e8ad1abc445687fd..619286bd235a1827e921cbf268b2553e4f7b657e) |
+| 1 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3fdf361d6f73c345a4b86c92e3cd2fda9d726ba/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f309e6d40b3bfe2b19674a8dcba81314151d1bf9) |  |
+| 12 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc00a25aa1e3cff763ed04e90efa759c945ae6a6/secondary-legislation/pco-drafted/2005/238-securities-act-lion-nathan-employee-benefit-plan-exemption-notice-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f941c86c77359e8b431cb776e714474610f0436..d3fdf361d6f73c345a4b86c92e3cd2fda9d726ba) |

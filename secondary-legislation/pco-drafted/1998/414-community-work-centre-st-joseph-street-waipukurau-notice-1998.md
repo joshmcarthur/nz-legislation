@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a349bacb1e2671b013b0dc00e0be061583614736/secondary-legislation/pco-drafted/1998/414-community-work-centre-st-joseph-street-waipukurau-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2f785c471c6ca96a1bf9bc73025a7471035e4b0/secondary-legislation/pco-drafted/1998/414-community-work-centre-st-joseph-street-waipukurau-notice-1998.md) | first version |  |

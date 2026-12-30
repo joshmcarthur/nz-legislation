@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e1e948506703b8fc0116b84fde43156b8eb5ad2/secondary-legislation/pco-drafted/2000/271-airport-authorities-tauranga-district-council-order-2000.md) | first version |  |
+| 15 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/290290d383c7b6f248fe0a88b543d8309547b4e4/secondary-legislation/pco-drafted/2000/271-airport-authorities-tauranga-district-council-order-2000.md) | first version |  |

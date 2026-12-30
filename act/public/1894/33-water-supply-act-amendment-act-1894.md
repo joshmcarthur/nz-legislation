@@ -1,6 +1,6 @@
 # Water-supply Act Amendment Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/689a5919178dd7e76ed79f0f394a2013e4ddd06c/33-water-supply-act-amendment-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/33-water-supply-act-amendment-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/096e74f2175d646057277050c2bd2593ad5c36a8/33-water-supply-act-amendment-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/33-water-supply-act-amendment-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/33/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80d8dcae6aa61806912d94e5fcfcbde6db89df97/act/public/1894/33-water-supply-act-amendment-act-1894.md) | first version |  |
+| 18 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c59c6dc5a582db392dfbc5240caf45fa03a1910/act/public/1894/33-water-supply-act-amendment-act-1894.md) | first version |  |

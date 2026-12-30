@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4a11e44fe6cbed930e813d0ed76df8cfe6aac2a/secondary-legislation/pco-drafted/1999/137-maritime-transport-amendment-act-1998-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1405fa8cedc6a7904041b1087384f00613c80d01/secondary-legislation/pco-drafted/1999/137-maritime-transport-amendment-act-1998-commencement-order-1999.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md)<br>[Foreign Affairs Act 1988](../../../act/public/1988/159-external-relations-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3f4e988a6ac24c86ce73a8a196620bb589d22a/act/public/1974/124-tokelau-islands-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f3f4e988a6ac24c86ce73a8a196620bb589d22a) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c605ea2850174f751e239917e6c905ef821f6c94/act/public/1974/124-tokelau-islands-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25087a68ccdba681c760b2a33d611654ab1d664d..4086e61b1c63140b76fff3e6afdf89a5f3098041) |
+| 3 September 2007 | [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md)<br>[Foreign Affairs Act 1988](../../../act/public/1988/159-external-relations-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/37fdd8c31b782a48fa72d71bb203e5f42394334c/act/public/1974/124-tokelau-islands-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37fdd8c31b782a48fa72d71bb203e5f42394334c) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0fc290c4bca268e7fbd13ae521dc0efd3b7d42c/act/public/1974/124-tokelau-islands-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69238876b16297440898c1a34629324e6fc504b7..e965b32755f4ef7e5b98978a1f6c21ed716fba4b) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f26771a110306b459b3d05c7cb4cae7f0d00c46d))
-- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a951ee756de8f08569f8883c62243c8eccb259a))
+- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b57edf1b710dcf69d8bd9ddd319fa3eec3971a0))
+- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0cc780a47db3e37891c7b93f07acf63905cc073))

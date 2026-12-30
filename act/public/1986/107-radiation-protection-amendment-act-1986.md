@@ -1,6 +1,6 @@
 # Radiation Protection Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4e4339e7939ec00b4214155871f9e561f988530/107-radiation-protection-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/107-radiation-protection-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/107/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b23b74c6e02e73580685e87692eaf74ebcce4c5/107-radiation-protection-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/107-radiation-protection-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/107/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 107** · Ended on 7 March 2017. Not on `main` · Ministry of Health
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2017 | [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4e4339e7939ec00b4214155871f9e561f988530/107-radiation-protection-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16ad3ea4fb12dced77ac79cc0eaef7958b34a555) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a69f9191f7c450b863d568d115b60ea4cec04fb/act/public/1986/107-radiation-protection-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a69f9191f7c450b863d568d115b60ea4cec04fb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b399a945f6113750d656d95283d0ec85947ae3f..d4e4339e7939ec00b4214155871f9e561f988530) |
-| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b1e68c9845ad442ca7d4a119ae4e4ae9daab76b/act/public/1986/107-radiation-protection-amendment-act-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9726aa5cc22f8d6b6d7bb261505de056b5761f9f..d4e4339e7939ec00b4214155871f9e561f988530) |
+| 7 March 2017 | [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b23b74c6e02e73580685e87692eaf74ebcce4c5/107-radiation-protection-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e22449fbc0d375e43146db25c43991c680bb5a12) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4119ace4cc0abf0e5da4fda5f3d6d633c65cfe06/act/public/1986/107-radiation-protection-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4119ace4cc0abf0e5da4fda5f3d6d633c65cfe06) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a975d8cd9c51435622f9686362f1a98897abebda..8b23b74c6e02e73580685e87692eaf74ebcce4c5) |
+| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5321ad8aaf3cd3bb3b778b0476b33d04abc260d/act/public/1986/107-radiation-protection-amendment-act-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e538f0ca26d9810511b8fd9bc7b6e8b6466ff98..8b23b74c6e02e73580685e87692eaf74ebcce4c5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiation Protection Act 1965](../../../act/public/1965/23-radiation-protection-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/844ba2588d57c2c8f745ecabdd62258d91da8db5))
+- 3 September 2007: [Radiation Protection Act 1965](../../../act/public/1965/23-radiation-protection-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3706ebf3b6342eb1a7afce58e352c90afa75c52f))

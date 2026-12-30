@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f57b0bffdaadda17b86d4a6cfa483c00cf1f9835/act/public/2022/80-electoral-amendment-act-2022.md) | first version |  |
+| 16 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25ac3ef41f4789c56d5cbcd9b3a0cda5766894c2/act/public/2022/80-electoral-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 January 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ab51af72fb3e1bda8a849c58a09e663e4814927))
-- 1 January 2023: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e5e9888b379b7370da928d3092b027676cb938e))
-- 31 March 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cabeb30776736d6b597561fb5cc2ee82de0e36e1))
-- 9 December 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a742b4263ba818b531f20c484cd8dba1afbdb99b))
+- 1 January 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7223348a2444928db7d6dd8257cba81961971cbf))
+- 1 January 2023: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dd4187277f3e1d09ff8da2d6945d21b14e2cced))
+- 31 March 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e45a48382d70f1b788b4be4fa6d2655be6a5a90))
+- 9 December 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a95c1a7e46eab9583ea6a7d6ac7e25d1544832e9))

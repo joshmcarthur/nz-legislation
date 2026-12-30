@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93d788e3218f2965f5c794543b9d57ac487d3785/secondary-legislation/pco-drafted/2021/348-takeovers-code-voting-agreements-for-schemes-of-arrangement-exemption-amendment.md) | first version |  |
+| 28 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbbad7f33e82a248512ea407541089845b00fb72/secondary-legislation/pco-drafted/2021/348-takeovers-code-voting-agreements-for-schemes-of-arrangement-exemption-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 November 2021: [Takeovers Code (Voting Agreements for Schemes of Arrangement) Exemption Notice 2020](../../../secondary-legislation/pco-drafted/2020/252-takeovers-code-voting-agreements-for-schemes-of-arrangement-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c28ced3b4d5a858c349625c504613bb11fc4e593))
+- 8 November 2021: [Takeovers Code (Voting Agreements for Schemes of Arrangement) Exemption Notice 2020](../../../secondary-legislation/pco-drafted/2020/252-takeovers-code-voting-agreements-for-schemes-of-arrangement-exemption-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c518ab1498d8e5184814c50110bc5617fe6731c8))

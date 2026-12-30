@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8bc5c804957231fc37c054af461fa8b1ebfc075/secondary-legislation/pco-drafted/2005/237-marine-protection-offences-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/400808998ddf9742163e2a84d0e9c10887610e06/secondary-legislation/pco-drafted/2005/237-marine-protection-offences-amendment-regulations-2005.md) | first version |  |

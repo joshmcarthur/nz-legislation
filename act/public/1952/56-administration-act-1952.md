@@ -1,6 +1,6 @@
 # Administration Act 1952
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70bdb12df91257fd99b8ec6379b4bec78c3e5f5d/56-administration-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/56-administration-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc701538aff1d00c7405a7f70ee3b84b4ced6da5/56-administration-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/56-administration-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/56/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 56** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d643c6a276823688de4cecac2f045a4c12739cbb/act/public/1952/56-administration-act-1952.md) | first version |  |
+| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/768d4bc9d987f2a3d2bf6e1515c8921f20c59262/act/public/1952/56-administration-act-1952.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))
-- 3 September 2007: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e1d0a46357672239b5e157416beb91765e5eb8))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))
+- 3 September 2007: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7407f552f74c905d3f2c51c22edd0b3dfbe70b32))

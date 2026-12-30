@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67858b67f11b452b8ed3ca8da007a6f859b14705/secondary-legislation/pco-drafted/1983/5-double-taxation-relief-republic-of-korea-order-1983.md) | first version |  |
+| 25 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce122b9f4aba1083f928803c9f5d8b64a29d9281/secondary-legislation/pco-drafted/1983/5-double-taxation-relief-republic-of-korea-order-1983.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24a97678b7b713a6d54b8618572b25270c6e4a9b/secondary-legislation/pco-drafted/2003/264-new-zealand-general-service-medal-thailand-regulations-2003.md) | first version |  |
+| 26 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2836302f00d61da4677b1c45e0008f49ecd576b6/secondary-legislation/pco-drafted/2003/264-new-zealand-general-service-medal-thailand-regulations-2003.md) | first version |  |

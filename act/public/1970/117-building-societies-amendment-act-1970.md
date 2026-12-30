@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Building Societies Amendment Act 1982](../../../act/public/1982/169-building-societies-amendment-act-1982.md)<br>[Reserve Bank of New Zealand Amendment Act 1973](../../../act/public/1973/16-reserve-bank-of-new-zealand-amendment-act-1973.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f982535f9bef9be2fcefdff99fbcea9b15804519/act/public/1970/117-building-societies-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f982535f9bef9be2fcefdff99fbcea9b15804519) |  |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4deca0c1b898bf4adcfb00e3319f88405c2445/act/public/1970/117-building-societies-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41226d6d1edd93f829469bc6a6f95f179c98de09..5edb601fd6b5b7565e61db3a71b1d7716d85528f) |
+| 3 September 2007 | [Building Societies Amendment Act 1982](../../../act/public/1982/169-building-societies-amendment-act-1982.md)<br>[Reserve Bank of New Zealand Amendment Act 1973](../../../act/public/1973/16-reserve-bank-of-new-zealand-amendment-act-1973.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/11f65271e520b5e750d8bf98a73529bdfcbe6f92/act/public/1970/117-building-societies-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/11f65271e520b5e750d8bf98a73529bdfcbe6f92) |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cdcfcd91feca5a4d19acd2313d6534a227b781a/act/public/1970/117-building-societies-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61fe25a2a20f9bd31e59163a743b12a3c13e506c..0b74ac2a405498f2e990146f1f6b9c676ff4626a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3230ca1e22f1fed1f52ee037c84d4523bdfdafdd))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac4d3ef5eebb074c2937a906dd882d2d4354953))

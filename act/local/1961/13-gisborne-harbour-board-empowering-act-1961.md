@@ -1,6 +1,6 @@
 # Gisborne Harbour Board Empowering Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4355b707bac3e598eb87c1831587c06d9b705c9c/13-gisborne-harbour-board-empowering-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1961/13-gisborne-harbour-board-empowering-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/local/1961/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b3d5864ff0aa196bada1526bb32d75286f274d3e/13-gisborne-harbour-board-empowering-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1961/13-gisborne-harbour-board-empowering-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/local/1961/13/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cec69b0f9e7c110ec5431831727fefc1bfab3f3/act/local/1961/13-gisborne-harbour-board-empowering-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e44b6c739056cd247de9d072e5b93c9605b194f/act/local/1961/13-gisborne-harbour-board-empowering-act-1961.md) | first version |  |

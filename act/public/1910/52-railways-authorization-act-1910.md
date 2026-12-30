@@ -1,6 +1,6 @@
 # Railways Authorization Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b6af0bb4f9f1654ffa68c8d0a598a3a0b542611e/52-railways-authorization-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/52-railways-authorization-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/12447560816698e88ee35b215bef2955a2ddacc9/52-railways-authorization-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/52-railways-authorization-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/52/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c7ad684ff0723a3a79c9dc4de384422e3eba23c/act/public/1910/52-railways-authorization-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ccfa5c61dee201c7d4e98151925f0befef76226/act/public/1910/52-railways-authorization-act-1910.md) | first version |  |

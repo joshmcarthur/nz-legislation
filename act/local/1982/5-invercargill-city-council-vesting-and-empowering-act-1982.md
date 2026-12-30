@@ -1,6 +1,6 @@
 # Invercargill City Council Vesting and Empowering Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0a6f57f2f3b7809b98bfbf21030c8cd9191a68e9/5-invercargill-city-council-vesting-and-empowering-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1982/5-invercargill-city-council-vesting-and-empowering-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/local/1982/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8b9acc1b2afcfe27042064f9a3798752d48b75b/5-invercargill-city-council-vesting-and-empowering-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1982/5-invercargill-city-council-vesting-and-empowering-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/local/1982/5/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b559b524f8d87ce3054d673f3bc6df69676f0bdf/act/local/1982/5-invercargill-city-council-vesting-and-empowering-act-1982.md) | first version |  |
+| 26 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcaba500e60360a269d84e0e71924a59e9099164/act/local/1982/5-invercargill-city-council-vesting-and-empowering-act-1982.md) | first version |  |

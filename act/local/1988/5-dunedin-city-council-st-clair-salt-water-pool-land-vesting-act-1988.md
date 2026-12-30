@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea855ad7850e54941403ebe9d63686f55bcaa06e/act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea855ad7850e54941403ebe9d63686f55bcaa06e) |  |
-| 19 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/742236631fed52248a59c4884fe2b1142c36ce18/act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d0732a1dd7ddaa20dd8074a03668a8a0b4a7e53..125048938709e59f986a5d638a0327521f3a69a8) |
+| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8101a3f87887fc6c611523d344088958afa823c8/act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8101a3f87887fc6c611523d344088958afa823c8) |  |
+| 19 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6634843155822c098680e5ea1a31c907875f56ab/act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c8e2132638b0ee3af8202ec04c888a02614425f..4433cf51b4aafeb6dc7296a711b79b62dbc65913) |

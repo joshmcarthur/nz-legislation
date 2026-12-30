@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ad435d51991409550dbb56c16f85942da206c27/act/public/1967/86-land-amendment-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ad435d51991409550dbb56c16f85942da206c27) |  |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58878cbd6917ead8c2f2f04c54581acdc2ca1217/act/public/1967/86-land-amendment-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ef40997fe7df810912184bec3e80a18dcf30eca5..ad692be703ee27a5ebb528d0afdfebe51740985b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84d70d610ce06edd89c7a7ec3180d2becec0b152/act/public/1967/86-land-amendment-act-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84d70d610ce06edd89c7a7ec3180d2becec0b152) |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb10e0e71b16d67c7d94c3b7af3bc9b95d15dd1d/act/public/1967/86-land-amendment-act-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5305c7780521a2452f36139f062d17b3056ef29d..754f19444b04315afabc69a928d9d0149140c8f1) |

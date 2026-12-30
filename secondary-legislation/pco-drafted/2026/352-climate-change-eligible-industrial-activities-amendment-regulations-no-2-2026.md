@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/093e8bb2e8d154f47cd65f3d907209873501affe/secondary-legislation/pco-drafted/2026/352-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2026.md) | first version |  |
+| 2 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae59b99e1ade827e084b6b3c795a7e00780be281/secondary-legislation/pco-drafted/2026/352-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2026.md) | first version |  |

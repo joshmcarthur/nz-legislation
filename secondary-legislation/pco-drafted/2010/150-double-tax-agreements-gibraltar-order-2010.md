@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9c44fc925bb636411877ae16ec75bd7c017393/secondary-legislation/pco-drafted/2010/150-double-tax-agreements-gibraltar-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e0d64af615c5ca2a4d3b550ae8518cbd70c0847/secondary-legislation/pco-drafted/2010/150-double-tax-agreements-gibraltar-order-2010.md) | first version |  |

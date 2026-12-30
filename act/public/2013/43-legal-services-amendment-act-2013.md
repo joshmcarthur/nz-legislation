@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 | [Legal Services Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/409e093911e17a6788a3ad1d1cc99369fc5a7cba/act/public/2013/43-legal-services-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/409e093911e17a6788a3ad1d1cc99369fc5a7cba) |  |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fa33d883d38a3cb77066fe47480b56437ba1e7c/act/public/2013/43-legal-services-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fad4a12b48fbc909ef43be15d65369c52b8cbdb9..dd699e2a3101c625eddf3d8b8ae279383cdf67be) |
+| 2 September 2013 | [Legal Services Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/712034a6be0a1b72da45b11cbd3b50ad95c5593d/act/public/2013/43-legal-services-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/712034a6be0a1b72da45b11cbd3b50ad95c5593d) |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de9e7b232cf1e916a9545752579d27413e65ac8/act/public/2013/43-legal-services-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8b1ce590705c65c0a3573b005aa1d302da1838f..1e94eb4920c1cdb095aecec78be70a29ddb59a55) |
 
 ## What this law changed (1)
 
-- 2 September 2013: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec4339e95bcde794071df4ad0f82641a58b8888c))
+- 2 September 2013: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d746104937c6a9371a99ee3ad206385f9c3a07b))

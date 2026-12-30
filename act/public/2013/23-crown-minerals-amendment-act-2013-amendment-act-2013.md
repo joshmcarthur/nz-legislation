@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9496ab9b4ca970a24730032a85f8261f19e726f/act/public/2013/23-crown-minerals-amendment-act-2013-amendment-act-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f95801f14a88aac058384ad7e409966cffc98876/act/public/2013/23-crown-minerals-amendment-act-2013-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 May 2013: [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66908922ee1708cf06ca431d2c9edf1e4d117ff7))
+- 21 May 2013: [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a072d71113219111892f87a1be70823330dc66a8))

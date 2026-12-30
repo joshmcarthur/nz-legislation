@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/759b18a00a4e14800d047a3635ec117068a3c80d/secondary-legislation/pco-drafted/1947/22-tram-drivers-regulations-1947.md) | first version |  |
+| 1 January 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76645402fd76f745ff97f8b0268671d67cb7b779/secondary-legislation/pco-drafted/1947/22-tram-drivers-regulations-1947.md) | first version |  |

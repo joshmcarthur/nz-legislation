@@ -1,6 +1,6 @@
 # Social Security Amendment Act (No 4)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e46777c07b3bc78b8f5bb37a9564d02682acce6/124-social-security-amendment-act-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/124-social-security-amendment-act-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/124/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/780376e0af07041f7d563e9eb00ced00c23108c2/124-social-security-amendment-act-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/124-social-security-amendment-act-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/124/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 124** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75f597cb61839422adc38a5de0eb98cf71166fd7/act/public/1991/124-social-security-amendment-act-no-4.md) | first version |  |
+| 9 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8328ff414df23d9555ff698b443c10f6d2aad380/act/public/1991/124-social-security-amendment-act-no-4.md) | first version |  |

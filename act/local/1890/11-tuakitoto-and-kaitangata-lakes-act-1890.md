@@ -1,6 +1,6 @@
 # Tuakitoto and Kaitangata Lakes Act 1890
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05aa68166c692090bc657c888ef241fcc869aa27/11-tuakitoto-and-kaitangata-lakes-act-1890.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1890/11-tuakitoto-and-kaitangata-lakes-act-1890.md) · [Official version](https://www.legislation.govt.nz/act/local/1890/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81e9b2ad83a40bd5f3ef77ab916ccf6aa8df2e07/11-tuakitoto-and-kaitangata-lakes-act-1890.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1890/11-tuakitoto-and-kaitangata-lakes-act-1890.md) · [Official version](https://www.legislation.govt.nz/act/local/1890/11/en/latest/) · [All legislation](../../../README.md)
 
 **1890 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/617331fc03a8f113e0daed1192f77842a82c54a5/act/local/1890/11-tuakitoto-and-kaitangata-lakes-act-1890.md) | first version |  |
+| 3 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36ebbc79eef0395cc98791990a31354e78ab73ea/act/local/1890/11-tuakitoto-and-kaitangata-lakes-act-1890.md) | first version |  |

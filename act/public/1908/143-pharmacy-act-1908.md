@@ -1,6 +1,6 @@
 # Pharmacy Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a12e6293776069519d7326859d8a6d643f4981c2/143-pharmacy-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/143-pharmacy-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/143/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1144616b79e52d59c17dfe16198b91eb20974170/143-pharmacy-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/143-pharmacy-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/143/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 143** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06d74d4da7e213d795d9bbf36b474931be4f568f/act/public/1908/143-pharmacy-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a19c1d1d3d318fdaf19e8c85393ae0eb5af3a8af/act/public/1908/143-pharmacy-act-1908.md) | first version |  |

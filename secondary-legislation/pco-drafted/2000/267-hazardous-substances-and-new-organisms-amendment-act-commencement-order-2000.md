@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428420afe7365e2a3f9dac9cbfadcc534cac4500/secondary-legislation/pco-drafted/2000/267-hazardous-substances-and-new-organisms-amendment-act-commencement-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/247b4852733ad015dddf540dcd35c3f5e09cc9c4/secondary-legislation/pco-drafted/2000/267-hazardous-substances-and-new-organisms-amendment-act-commencement-order-2000.md) | first version |  |

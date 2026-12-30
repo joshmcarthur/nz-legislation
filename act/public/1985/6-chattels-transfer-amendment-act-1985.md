@@ -1,6 +1,6 @@
 # Chattels Transfer Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7ffee5594f57f46a3cdd969dfe16a840952f599/6-chattels-transfer-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/6-chattels-transfer-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a90489899249b727bebd7dca27ecf6973a5f4513/6-chattels-transfer-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/6-chattels-transfer-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/6/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/695d598bf749b8838ef89ef9671abd75220599c4/act/public/1985/6-chattels-transfer-amendment-act-1985.md) | first version |  |
+| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81ba7285b31b29688b68e8daf8c0b3a0fe5543ac/act/public/1985/6-chattels-transfer-amendment-act-1985.md) | first version |  |

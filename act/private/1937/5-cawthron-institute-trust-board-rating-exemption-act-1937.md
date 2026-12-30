@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af1d214b2476d834dfe4e325f99bc1736fb06a5f/act/private/1937/5-cawthron-institute-trust-board-rating-exemption-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af1d214b2476d834dfe4e325f99bc1736fb06a5f) |  |
-| 11 December 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b43f7fa9c7cf95b09e26f16b006a10a14f37c53/act/private/1937/5-cawthron-institute-trust-board-rating-exemption-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/deb74b546efcdc277e8939d15cffeaa5573c4826..f8e79e1e5127373b9e3414f0fe018b4f48eb8e33) |
+| 12 December 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9c2577a38172b1b125b14aa65fd6d70a13a5839/act/private/1937/5-cawthron-institute-trust-board-rating-exemption-act-1937.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9c2577a38172b1b125b14aa65fd6d70a13a5839) |  |
+| 11 December 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e66c5fa83fcb0dafc48bbfb71ea532013e5ce16/act/private/1937/5-cawthron-institute-trust-board-rating-exemption-act-1937.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e77b3fd005ee0f001b950e91060633aaf2a99a60..46f033c47c3c46d999478202c179c7652cbdb9ea) |

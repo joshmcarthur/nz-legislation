@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/421f60dbed7e7685f7358c2ad8946e9102345efc/act/public/2013/140-unit-titles-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbcf24f10437e75ce2772b009ca9c2f15614313c/act/public/2013/140-unit-titles-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ff817b16a52b8c59a50bc4b723af82945b65a61))
+- 5 December 2013: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13990f3ffc9cb13e90d9d6fe7b191653bc032d1b))

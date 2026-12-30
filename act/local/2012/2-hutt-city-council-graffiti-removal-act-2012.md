@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/639ab67f610df9421fbc18aefabab18a8e0c9b17/act/local/2012/2-hutt-city-council-graffiti-removal-act-2012.md) | first version |  |
+| 21 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/354d0e4ad81d2bac78cfeaf4fba1c8ff2456d42b/act/local/2012/2-hutt-city-council-graffiti-removal-act-2012.md) | first version |  |

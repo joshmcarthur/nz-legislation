@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b90cce969ad3c14c2e593cd42d381676abe5abc4/secondary-legislation/pco-drafted/2024/1-commodity-levies-kiwifruit-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b90cce969ad3c14c2e593cd42d381676abe5abc4) |  |
-| 23 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9b7fd65d86f184dd40d5f89eceffd11e2ed0577/secondary-legislation/pco-drafted/2024/1-commodity-levies-kiwifruit-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/863e43f0ea447e1d36f9caa06f3737648261ea91..c539e61763cd9e191d7dc93a354d9250f89a82c6) |
+| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9beac5c568aaf1da33ec6e7114f481bcda1a8257/secondary-legislation/pco-drafted/2024/1-commodity-levies-kiwifruit-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9beac5c568aaf1da33ec6e7114f481bcda1a8257) |  |
+| 23 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba32a40d87cb1c2a086e859899fe7be6f953db6a/secondary-legislation/pco-drafted/2024/1-commodity-levies-kiwifruit-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a9a62dee621cf57488384c8605e5f8535d405762..4ee92e822b6bab396100fc2c58014a669b0dbe70) |
 
 ## What this law changed (1)
 
-- 28 February 2024: [Commodity Levies (Kiwifruit) Order 2017](../../../secondary-legislation/pco-drafted/2017/282-commodity-levies-kiwifruit-order-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0239aa9d7e5226fe428bac553384db33df20364a))
+- 28 February 2024: [Commodity Levies (Kiwifruit) Order 2017](../../../secondary-legislation/pco-drafted/2017/282-commodity-levies-kiwifruit-order-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/698fc466f7167397a84c136af4c2ae2b79d4594d))

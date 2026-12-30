@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Tokelau Amendment Act 1996](../../../act/public/1996/31-tokelau-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91cb5c22f588e9abdf2b95cbf93199769991e887/act/public/1986/31-tokelau-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91cb5c22f588e9abdf2b95cbf93199769991e887) |  |
-| 10 July 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a9f1f3097c5b945798c39bd6e07c6f8078f25f8/act/public/1986/31-tokelau-amendment-act-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2efa0ab86d8121d73e28b56f68c646cee5544dbb..66e76bca1d0c38c0631d3d8f28cc540cfe8863ee) |
+| 3 September 2007 | [Tokelau Amendment Act 1996](../../../act/public/1996/31-tokelau-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3791210690797f0fc950266255e60b1cf6731af6/act/public/1986/31-tokelau-amendment-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3791210690797f0fc950266255e60b1cf6731af6) |  |
+| 10 July 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66165930994311861602cfdc5e3bd850e39c7212/act/public/1986/31-tokelau-amendment-act-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8660aa450f59165ce82da158fab437a0551477f..b1cba65cb78b9e75dc39d94f63bc8f54e8f499a3) |
 
 ## What this law changed (4)
 
-- 1 May 2001: [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88d46d25f56bd930ff5c1c5feaf0f9ca75f36ad6))
-- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f26771a110306b459b3d05c7cb4cae7f0d00c46d))
-- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a951ee756de8f08569f8883c62243c8eccb259a))
-- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5594d54ff2b15db8df52af5882d8f9b2abf764bc))
+- 1 May 2001: [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b475c9398302835f3ceef4fe2c214ef62eecc43))
+- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b57edf1b710dcf69d8bd9ddd319fa3eec3971a0))
+- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0cc780a47db3e37891c7b93f07acf63905cc073))
+- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/501b5ac3cf81107a1be4b9ca8f4d10974108a871))

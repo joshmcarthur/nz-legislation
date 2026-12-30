@@ -1,6 +1,6 @@
 # Golden Bay County Foreshore Licence Order 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a037fb82f0361da1f1e0a16ab87f3ec23b45789/69-golden-bay-county-foreshore-licence-order-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1960/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f352784c6eb11b939a4eca6c75c8e2854b7a63f/69-golden-bay-county-foreshore-licence-order-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1960/69/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1960/69** · Ended on 29 April 1999. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a037fb82f0361da1f1e0a16ab87f3ec23b45789/69-golden-bay-county-foreshore-licence-order-1960.md) | first version |  |
+| 29 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f352784c6eb11b939a4eca6c75c8e2854b7a63f/69-golden-bay-county-foreshore-licence-order-1960.md) | first version |  |

@@ -1,6 +1,6 @@
 # Christchurch District Drainage Act 1875 Amendment Act
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5cf1ad342569f19e64fa1beadec0dde4a398188d/4-christchurch-district-drainage-act-1875-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/4-christchurch-district-drainage-act-1875-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb00b651c5860355ea5e9b511378e6636d2d7b7f/4-christchurch-district-drainage-act-1875-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/4-christchurch-district-drainage-act-1875-amendment-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/4/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa26a87995b0e8b84ecc1787e9563346602bf74/act/local/1902/4-christchurch-district-drainage-act-1875-amendment-act.md) | first version |  |
+| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66c4f77f22dcebd830f87caeebeb1e209669d639/act/local/1902/4-christchurch-district-drainage-act-1875-amendment-act.md) | first version |  |

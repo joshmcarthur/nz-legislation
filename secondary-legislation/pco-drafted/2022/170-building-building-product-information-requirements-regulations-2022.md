@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6dfb0baad9250102e9e6115f7762baa57ccd3ba/secondary-legislation/pco-drafted/2022/170-building-building-product-information-requirements-regulations-2022.md) | first version |  |
+| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17fedd230aac3e87d19030346f66e021eb1b0cc8/secondary-legislation/pco-drafted/2022/170-building-building-product-information-requirements-regulations-2022.md) | first version |  |

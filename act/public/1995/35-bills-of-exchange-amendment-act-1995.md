@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/684542fa9dc598d516e189947c7ebb6e1ef77cf4/act/public/1995/35-bills-of-exchange-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/684542fa9dc598d516e189947c7ebb6e1ef77cf4) |  |
-| 30 June 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31d09316e5e9631a798cfb0f6e0853eb2300f8c2/act/public/1995/35-bills-of-exchange-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db9d1006cf7b41a435e1ea6516bb9c32579986a7..a571ff01e5194f57a0bcfe431fccddf7bd67dd9c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2f4ca5d60e522d6e973235a2ce9e2c4bb7d7d2c/act/public/1995/35-bills-of-exchange-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2f4ca5d60e522d6e973235a2ce9e2c4bb7d7d2c) |  |
+| 30 June 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f975573057740b88a4b2fa8a392253188fe4010f/act/public/1995/35-bills-of-exchange-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6d213b5a4773557d0eb859f6f57f74e14a6f0ce..a57140873fa00f5fc8796f0979ae193ca343a15f) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Cheques Act 1960](../../../act/public/1960/17-cheques-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5db1ca12237a66fb27615ac9d04d63f9422e1b71))
+- 25 January 2005: [Cheques Act 1960](../../../act/public/1960/17-cheques-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d432f0952729c0e70ea056cf38df9d450449f42))

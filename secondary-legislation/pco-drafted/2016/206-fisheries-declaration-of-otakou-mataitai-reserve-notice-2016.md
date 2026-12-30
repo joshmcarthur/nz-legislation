@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/806c144861676b699ddfef5478d16b6a96dad776/secondary-legislation/pco-drafted/2016/206-fisheries-declaration-of-otakou-mataitai-reserve-notice-2016.md) | first version |  |
+| 6 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43711e404207a263251ac257c8bffce3d0d1e5c0/secondary-legislation/pco-drafted/2016/206-fisheries-declaration-of-otakou-mataitai-reserve-notice-2016.md) | first version |  |

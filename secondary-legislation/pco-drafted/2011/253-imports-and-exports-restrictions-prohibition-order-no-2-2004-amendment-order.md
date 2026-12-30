@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe5a42607162b2d735ce128f9190b2075aba4518/secondary-legislation/pco-drafted/2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | first version |  |
+| 18 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d0a4d75f6f124c46bafd5f2cb45374c7a6dd5e/secondary-legislation/pco-drafted/2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 August 2011: [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c256d65257f1443fd45687cef4a04b00e15fc33))
+- 18 August 2011: [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dddbb462450001ffe6f736993f611b37322f78c1))

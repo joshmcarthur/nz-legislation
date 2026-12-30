@@ -1,6 +1,6 @@
 # Customs Amendment Act (No 2)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a172e5e4c1620432643a5087843114c2050310f3/75-customs-amendment-act-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/75-customs-amendment-act-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/752f6702cf2c26fbf4a93a31b0f05d3770b39b23/75-customs-amendment-act-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/75-customs-amendment-act-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/75/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cd125514f26d4a2ae1c2accc4a5fced51b178b9/act/public/1987/75-customs-amendment-act-no-2.md) | first version |  |
+| 21 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f822ad2be41e74404497f9c8260f6b028ffd3dc/act/public/1987/75-customs-amendment-act-no-2.md) | first version |  |

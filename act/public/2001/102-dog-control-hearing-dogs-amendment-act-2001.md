@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a09ddcd21c0e3c16322ce8ca2329c2fd953a031a/act/public/2001/102-dog-control-hearing-dogs-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a09ddcd21c0e3c16322ce8ca2329c2fd953a031a) |  |
-| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b0eec380de7c54d376b8ff13e1e941840d80497/act/public/2001/102-dog-control-hearing-dogs-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9df2a21de67c7eed8acebf7c0731d809291cbee9..f871321de2a0027d8a49121dcb4b3da0c5adc5a5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d110c5d0a77468ad657d4a5de9647f9f361762e/act/public/2001/102-dog-control-hearing-dogs-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d110c5d0a77468ad657d4a5de9647f9f361762e) |  |
+| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9493779f9202116311a83496d7ff441184efa1f7/act/public/2001/102-dog-control-hearing-dogs-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8b5630424d2b06704804d4426ad3d758331ecb8..ec402d536f48361682888ba80caf76a2e871b04a) |

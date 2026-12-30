@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63e35e42bc9ca743e0fd87bc49886e7db2875476/act/public/1995/67-misuse-of-drugs-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63e35e42bc9ca743e0fd87bc49886e7db2875476) |  |
-| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3485883326fd0faff69ce681508f4c9c941dcee4/act/public/1995/67-misuse-of-drugs-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da199612d8b10048e567910e1cecf3702108113a..0a37dffe2f92af188239b071c47c5506062021b6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3ac7898cb62d8113f0450fe8d5dfb04aa0ee452/act/public/1995/67-misuse-of-drugs-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b3ac7898cb62d8113f0450fe8d5dfb04aa0ee452) |  |
+| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3db240b8a2cdd666024f1dcc229c1da12505b2f/act/public/1995/67-misuse-of-drugs-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5bff3475bc755ab0fd50f4d49e9ed37264b92f5..928d4b4c7a89bf3e407beb4fe515337b5bbe4cdf) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da917e2fab84c97a3a9e2882756475b667333feb))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48631cfeb9a23b6bdc1ba357febc09d99ce776a8))

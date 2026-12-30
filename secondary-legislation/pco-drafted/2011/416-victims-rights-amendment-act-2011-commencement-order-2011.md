@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c08df43d732e1b374a7c1b52379c1e27c89a946/secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ff7d1afaf1070e91c111ac871fc4d7e44a70289/secondary-legislation/pco-drafted/2011/416-victims-rights-amendment-act-2011-commencement-order-2011.md) | first version |  |

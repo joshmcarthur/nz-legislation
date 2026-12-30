@@ -1,6 +1,6 @@
 # Finance Act 1917
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e329c6ef9b4ab2e76a37524c5bd488c6d37a1aa7/9-finance-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1917/9-finance-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/public/1917/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9cb66c660f75df81719a1d226944ec4847fb61ac/9-finance-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1917/9-finance-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/public/1917/9/en/latest/) · [All legislation](../../../README.md)
 
 **1917 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f50d29a10eb9765f0f9eacba00ee057060143fe4/act/public/1917/9-finance-act-1917.md) | first version |  |
+| 15 September 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69bc621397f52407991e7cf636897429422b9d9f/act/public/1917/9-finance-act-1917.md) | first version |  |

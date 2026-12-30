@@ -1,6 +1,6 @@
 # Accident Rehabilitation and Compensation Insurance Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84961ff60dbddf758c2d2c0e3f2103d1aa7c3958/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7acdd95c248f121697eff7ef14ebdafcfa490e5b/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/13/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 13** · Repealed. Not on `main`
 
@@ -8,23 +8,23 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14c99dfb1b2a03b605114edc4c530f2025085e1f/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) | first version |  |
+| 1 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46ff2e555780426e2bcf1332663f802d7f5ae818/act/public/1992/13-accident-rehabilitation-and-compensation-insurance-act-1992.md) | first version |  |
 
 ## What this law changed (16)
 
-- 30 April 2003: [Finance Act (No 2) 1952](../../../act/public/1952/81-finance-act-act-no-2-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71f59c7f9b2d1b9a3625f52006c3293dff7bf260))
-- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/062b0ddc3b91ca5f8bb3847746b26806adeb3d71))
-- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38f777497428f0ab0594d787b1c97d8b149f3089))
-- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc6efe08cdc54ea1e63a8b3a1104f5860c7e3b27))
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9a789bff9f60874d20ef28ae28fcae7cc3a627))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
-- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c1fd96435dc9eb68e0a255199d38a0337643983))
-- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cf13cb4acf57997bcdac5a75c31acbe2ee2cb51))
-- 3 September 2007: [Forest and Rural Fires Act 1977](../../../act/public/1977/52-forest-and-rural-fires-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4520f1d9393fab8763744bb3412432f60d8ff17d))
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))
-- 3 September 2007: [Criminal Justice Act 1985](../../../act/public/1985/120-criminal-justice-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43a6e89f9e60dd2a9388a829e00dcc075be2b5cb))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2589cd491af44d9d4d61763630517708d713c52e))
-- 3 September 2007: [Transport (Vehicle and Driver Registration and Licensing) Act 1986](../../../act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d518d84a0f1b3dc63def85312ad724ee90d7cbe1))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9bbf902d67ef9dbab421eb79eb899e741e640866))
-- 3 September 2007: [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](../../../act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ece6fd27afb825816af2b68325f570a8fdd40d13))
-- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebcc735e4dfb47fd9e987ac343cf20d3242f8d26))
+- 30 April 2003: [Finance Act (No 2) 1952](../../../act/public/1952/81-finance-act-act-no-2-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96d19f8adfaca58d032fc1619e20c1659942a1e8))
+- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22ad7e39039ef8dd72f17d65afd30a694d1b0246))
+- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba58b12296c5f1041339d47e4da8f555ea4a8481))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27183ee8c813778c8e04ef3474eb3302ea11b61))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a0a05ca3601c1a09a81aca61bb8ec589d8b6709))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))
+- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93b5eec046b0e76d1cf64fa9a8cda9b249147641))
+- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e308f14ee6ba4f981ba92b87f19998467c7f49ef))
+- 3 September 2007: [Forest and Rural Fires Act 1977](../../../act/public/1977/52-forest-and-rural-fires-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/227ebea5b16d595f731c550b3b960415578753f9))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81f5f7340e5b7f882652b87fa47ae178c89e32d7))
+- 3 September 2007: [Criminal Justice Act 1985](../../../act/public/1985/120-criminal-justice-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6d70b243f524d273f7c27757c75d1c138f7ee6f))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd947a182bafef30f2e81705c1fb95c26dc4f9c7))
+- 3 September 2007: [Transport (Vehicle and Driver Registration and Licensing) Act 1986](../../../act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf6a1c1b30e6d8314b66195d8f671c166539eac5))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa61dab9925d08c8cbedf232346d23d231687b8))
+- 3 September 2007: [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](../../../act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/479a9f290ba33aebea11bffe6396526581c55b6a))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd5dd8a8c1edcb2c2ba858af272a88ee2b71352))

@@ -1,6 +1,6 @@
 # Food Amendment Act 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fa756a32ced7395f57a8401df8507f9e330c0f37/26-food-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/26-food-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b33c941f12d5e7bbe41e5e7c62eabdb5d525ad76/26-food-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/26-food-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/26/en/latest/) · [All legislation](../../../README.md)
 
 **2002 No 26** · Ended on 1 March 2016. Not on `main` · Ministry for Primary Industries
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2016 | [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa756a32ced7395f57a8401df8507f9e330c0f37/26-food-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc6744b2ae0c3024569effb6903d75a7aeb240d3) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58875a591f6eb363e53c6d1d82f98fc6cfeaa56a/act/public/2002/26-food-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58875a591f6eb363e53c6d1d82f98fc6cfeaa56a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4baf91d70bab8d2558bdaa149f569f5be401ca19..fa756a32ced7395f57a8401df8507f9e330c0f37) |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea938d61125a3dc6bf0ae1b714e27ac4e8f31e65/act/public/2002/26-food-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5109524bd1d47b91db252d145512504cc394b54c..fa756a32ced7395f57a8401df8507f9e330c0f37) |
+| 1 March 2016 | [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b33c941f12d5e7bbe41e5e7c62eabdb5d525ad76/26-food-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/269ddb4ac0bf8724b91665ba68968e6d8a74d358) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/539cef22d2591e3e235587d23b51fa7dd19830d8/act/public/2002/26-food-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/539cef22d2591e3e235587d23b51fa7dd19830d8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f7e31c9d987ab2edb1f972211dfd177174a5f82..b33c941f12d5e7bbe41e5e7c62eabdb5d525ad76) |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50e268cedc68d973a41a6fcf9d2094b12e2ce6bd/act/public/2002/26-food-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b62cc4111ba0c8fd8002ec98410233cfd3405c13..b33c941f12d5e7bbe41e5e7c62eabdb5d525ad76) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Food Act 1981](../../../act/public/1981/45-food-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2aa30e587e04c819876d01f0f7da5a0ba98008f))
+- 3 September 2007: [Food Act 1981](../../../act/public/1981/45-food-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fabbd86be43e8dc9eff00fa311bac51ec6b71144))

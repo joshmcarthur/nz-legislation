@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5d36150e509b06a52fde943cde0be19404a5416/act/public/2010/57-court-martial-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdbd7e33a5a33c86ff17361a028bc7e0c32b2d64/act/public/2010/57-court-martial-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afb2069b6912893fd925e4f4d5316e2fd1051ba3))
+- 7 July 2010: [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c969da8e5bc2679572e981ff0d500a49841069fd))

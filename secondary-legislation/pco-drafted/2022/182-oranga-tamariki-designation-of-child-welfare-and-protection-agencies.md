@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e5659be5ff5b55a12d6cd04c1ab1d6993e7da62/secondary-legislation/pco-drafted/2022/182-oranga-tamariki-designation-of-child-welfare-and-protection-agencies.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1706d4485cb2880bb8ae48d96f3a0de72a3d404b/secondary-legislation/pco-drafted/2022/182-oranga-tamariki-designation-of-child-welfare-and-protection-agencies.md) | first version |  |

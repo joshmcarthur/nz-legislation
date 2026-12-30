@@ -1,6 +1,6 @@
 # Climate Change (The New Zealand Refining Company Limited) Exemption Order 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a0fe921adda205fa32ead4c63d9893922998209/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/372/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9aae91f6b904e1eb1f317122193bdba36e775fc/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/372/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/372** · Ended on 1 January 2023. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a0fe921adda205fa32ead4c63d9893922998209/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67e42264837b7e3c35ba2296bc8d6b818421cc2e) |  |
-| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a4e489fca6adfbfe028bc7cb82dded4dafcb71/secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84a223dde90988986f9800e32e92cfd07e98c758..1a0fe921adda205fa32ead4c63d9893922998209) |
+| 1 January 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9aae91f6b904e1eb1f317122193bdba36e775fc/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f30df336c703578cfb67b33dcf116fc65f8cd95) |  |
+| 30 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08779513ef9dbfe67f1f2b9961104dd58109b0c0/secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6599c45bca548a4649a15a83ddbfac3f25e8e296..d9aae91f6b904e1eb1f317122193bdba36e775fc) |

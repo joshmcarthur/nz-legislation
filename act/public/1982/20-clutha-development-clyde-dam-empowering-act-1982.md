@@ -1,6 +1,6 @@
 # Clutha Development (Clyde Dam) Empowering Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e9216ca76e8664698cae66b1786e6685aa23c8e/20-clutha-development-clyde-dam-empowering-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/20-clutha-development-clyde-dam-empowering-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3422cb8df48ed62443fee71d3bf369a55c52de64/20-clutha-development-clyde-dam-empowering-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/20-clutha-development-clyde-dam-empowering-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/20/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74648aee7ab3799099ef2ec279af1a86f9a0cc62/act/public/1982/20-clutha-development-clyde-dam-empowering-act-1982.md) | first version |  |
+| 30 September 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89a0e2cbfcc2db8159a606f245ca983c139a4682/act/public/1982/20-clutha-development-clyde-dam-empowering-act-1982.md) | first version |  |

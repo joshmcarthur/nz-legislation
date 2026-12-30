@@ -1,6 +1,6 @@
 # Electric-power Boards Act 1918
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19845e33d84a527229201f04f213070e5e9d2635/5-electric-power-boards-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/5-electric-power-boards-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e45e3f246b7cf6591fe711df73dd32d9d387525/5-electric-power-boards-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/5-electric-power-boards-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/5/en/latest/) · [All legislation](../../../README.md)
 
 **1918 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95c3ad20a2c444b385a7eb7430623092cfadd7be/act/public/1918/5-electric-power-boards-act-1918.md) | first version |  |
+| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/272302fb6ec0e9463ed05991bc4ac57678e049c8/act/public/1918/5-electric-power-boards-act-1918.md) | first version |  |

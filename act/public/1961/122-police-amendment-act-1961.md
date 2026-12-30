@@ -1,6 +1,6 @@
 # Police Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4d116b9899e925f5d14ac9eedde374e964798ea/122-police-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/122-police-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/122/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/09b6f1966ad79a25bf139df034d5582ca09a1038/122-police-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/122-police-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/122/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 122** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f009d79b710de9bddbab3ff8474f99a4f580e823/act/public/1961/122-police-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3376036c727a7d53279542abd8f494f0dc7f2aab/act/public/1961/122-police-amendment-act-1961.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))

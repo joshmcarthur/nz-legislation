@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de02ac6c86c35a5f844f7824e55b5e14c944759c/secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6228ff2a5ddec513bba28dd1dcce3ebf81f0eb73/secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md) | first version |  |

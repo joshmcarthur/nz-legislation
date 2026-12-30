@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4b2e46b7c29fef671a4149a248cbe619744a8cc/secondary-legislation/pco-drafted/2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md) | first version |  |
+| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1699da5db5e642e8a3f6ea8ea51b786ce5372dc7/secondary-legislation/pco-drafted/2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2015: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5db2be401981f326b1a826844353813135cab94e))
+- 1 September 2015: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffff88e4ae05cdcee98d0887a9622c0b656e0aa1))

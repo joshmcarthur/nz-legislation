@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e072bf399fa07ed324ceadc0de6dd9f1d7b5d81d/act/public/2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d0c0526bd8f91db54477cf0923dae8c20f76bc2/act/public/2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c772d38b445112b481d3e369e435b85fb8ef694))
-- 1 July 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eefb3fa73651d2d61ceff9a2277c59a6fca35ae))
+- 1 July 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a3646686a14fa1b0f8c9e35c9f954e6b9d3964b))
+- 1 July 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/167ba70cdaeaccbc6e2ce2dfb74a498840e97e31))

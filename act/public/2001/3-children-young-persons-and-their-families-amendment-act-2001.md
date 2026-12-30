@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab33e863360ed74a711e953eadb66978e44aba94/act/public/2001/3-children-young-persons-and-their-families-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab33e863360ed74a711e953eadb66978e44aba94) |  |
-| 27 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac4c1601c65cfd742da129a8871f98cc4ad49b3d/act/public/2001/3-children-young-persons-and-their-families-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8486f08154c3249ea1f9e00e44cbaf3782a4cca..f13e50fafaa4704ffdf61cbfc3311c60c00dddd0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8114fc99a21733dcf865c27ee575b527e89f33e8/act/public/2001/3-children-young-persons-and-their-families-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8114fc99a21733dcf865c27ee575b527e89f33e8) |  |
+| 27 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83f805122a2b4b52f7269de5c7eb4a0f95c35985/act/public/2001/3-children-young-persons-and-their-families-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8aa9cf8f16b77d1a5d10823648c30137a7389029..7a017ff17e89e71cce626f1aaabc0c9e657f91a9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63764b3eb82d56bd4ba56111507635f6acf3f162))

@@ -1,6 +1,6 @@
 # Canterbury Earthquake (Transport Legislation) Amendment Order 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96c326dfd03351ee4d6746fe3610c79a289b33a6/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/152/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a49615f6f1d4efd3b10c091d18858fd081baa391/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/152/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/152** · Ended on 19 April 2016. Not on `main` · Ministry of Transport
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2016 | [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/96c326dfd03351ee4d6746fe3610c79a289b33a6/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/182a59a3c1bd5d38646cfcbaa9e0eba35b9cb8b2) |  |
-| 1 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccf4052db8a4353ab1d30120091568b2b3354320/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20feed9a64d50d52ee01a70f3c3be8c290e1c7ff) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccf4052db8a4353ab1d30120091568b2b3354320..96c326dfd03351ee4d6746fe3610c79a289b33a6) |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/385d1208d71c89f923aa895395d55e3765f40af8/secondary-legislation/pco-drafted/2011/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35e803fdcde085633192887f08f8c7dfc84352d0..96c326dfd03351ee4d6746fe3610c79a289b33a6) |
+| 19 April 2016 | [Greater Christchurch Regeneration Act 2016](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49615f6f1d4efd3b10c091d18858fd081baa391/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8795f91038fb8578ee64dbb9d6696c10eb593364) |  |
+| 1 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bab9cbe9954dff7173ea192335af9f4d54dd7dc/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80afa728b61b4dd56dfe8dcb431dc945ca5697d0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5bab9cbe9954dff7173ea192335af9f4d54dd7dc..a49615f6f1d4efd3b10c091d18858fd081baa391) |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4328e2fb74a534c2241d36970b908effcb9397/secondary-legislation/pco-drafted/2011/152-canterbury-earthquake-transport-legislation-amendment-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/936bc544d101b3f25ddc0f5d5844254c7e551843..a49615f6f1d4efd3b10c091d18858fd081baa391) |
 
 ## What this law changed (1)
 
-- 27 May 2011: [Canterbury Earthquake (Transport Legislation) Order 2011](../../../secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa46d8038b060707adabef148217a1319aedff55))
+- 27 May 2011: [Canterbury Earthquake (Transport Legislation) Order 2011](../../../secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59986c1e9ae13ecab4443923842fa5a5a4c95816))

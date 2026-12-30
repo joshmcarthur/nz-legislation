@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/157d336986a76a77416778f3dbca245a7d83c149/act/public/2021/60-sexual-violence-legislation-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/157d336986a76a77416778f3dbca245a7d83c149) |  |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ad5eaea83fee411b36f9a24aae74b21cfbee7f2/act/public/2021/60-sexual-violence-legislation-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c519f4070a4a244b8a10e3626efc497886a7e96..ce1f7d556ee4a82884394a84174542e7efe8636f) |
+| 20 December 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/887c39ab697969092f3822f4d369cdfe3dffe440/act/public/2021/60-sexual-violence-legislation-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/887c39ab697969092f3822f4d369cdfe3dffe440) |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f794c5eddfe55abca40e34d1d87dc3eb75e3405/act/public/2021/60-sexual-violence-legislation-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/32beb2c649b4ca70178930531227be0ab1931b2d..b641e28197f8f5f428462d6307a4c6589871f5c2) |
 
 ## What this law changed (7)
 
-- 21 December 2021: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31f6c5f4939c63a79414f860afc9e77f550060ff))
-- 21 December 2021: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a09fc48c2546b0e4e060a8306fa57ed9dd00425f))
-- 21 December 2021: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38b747fcab71a23efe6d2248ca0d83c9a16d144b))
-- 21 December 2021: [Rights for Victims of Insane Offenders Act 2021](../../../act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2deff9b02eb8c49828b8de25bf4026cf44a7f250))
-- 21 December 2022: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6078c207aca18fa82c25bcd5845e22ad63d56730))
-- 21 December 2022: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b802b78a45f8b9a038c1072ab105f66250ad938c))
-- 21 December 2022: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b4ed1571161795453fdb703fed5029670bd3166))
+- 21 December 2021: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bf73cfbfda68c89e6cf014c0dcbf0540b527660))
+- 21 December 2021: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bac8368911dcb4eca532586877109518bcfa5fee))
+- 21 December 2021: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/baa7734e3c1f694cbdd1eea9b989f7931d6cd73e))
+- 21 December 2021: [Rights for Victims of Insane Offenders Act 2021](../../../act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2ac8eb1bf4b48c2bf367143bda6c5c91efccdd6))
+- 21 December 2022: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/489eb1b4ecffda4f7bfcdf0d98010f7e4384563e))
+- 21 December 2022: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5365c950f02bc76a42cfe25a8c75c93c60fc47d1))
+- 21 December 2022: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e68b2c10d381713ab8867832e779b86cb0bd6a4))

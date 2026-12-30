@@ -1,6 +1,6 @@
 # Electoral (Expenditure Limit) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/acb4479d117757fd75db9e0744ac3e8a6133820e/92-electoral-expenditure-limit-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/450cf53ee4ed58105c8a4cb66ddf5a5ba4868a77/92-electoral-expenditure-limit-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/92/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/92** · Ended on 1 July 2021. Not on `main` · Ministry of Justice
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2021 | [Electoral (Expenditure Limit) Order 2021](../../../secondary-legislation/pco-drafted/2021/125-electoral-expenditure-limit-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/acb4479d117757fd75db9e0744ac3e8a6133820e/92-electoral-expenditure-limit-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9a32e54d5fb59d15bcca5996e9f314598f001ce) |  |
-| 18 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f949039f9847aa8e7a750970f56186b7749ca7b/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c08f6a18cf9eed646e409e969d1b0fe6ec37d3d..acb4479d117757fd75db9e0744ac3e8a6133820e) |
+| 1 July 2021 | [Electoral (Expenditure Limit) Order 2021](../../../secondary-legislation/pco-drafted/2021/125-electoral-expenditure-limit-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/450cf53ee4ed58105c8a4cb66ddf5a5ba4868a77/92-electoral-expenditure-limit-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3650c8066fa4cb7a064ab048270df22c7f4dfb8f) |  |
+| 18 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/300bca03f3ea46a0c36f6a48bd5a2aee8373dbd5/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f8a9d8823f2696f53f2c478bc62819c35bd8928..450cf53ee4ed58105c8a4cb66ddf5a5ba4868a77) |
 
 ## What this law changed (2)
 
-- 1 July 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e6494812698066c415ca3e1e5b07dd69c251afb))
-- 1 July 2020: [Electoral (Expenditure Limit) Order 2019](../../../secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ff7b5b487a646d5a0806a3f65fe5c563209e1cf))
+- 1 July 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5654a5d30dc45289be42ff894379f154d32d5d6))
+- 1 July 2020: [Electoral (Expenditure Limit) Order 2019](../../../secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61c1fb613af7e4738777215009f7cf3b2144650c))

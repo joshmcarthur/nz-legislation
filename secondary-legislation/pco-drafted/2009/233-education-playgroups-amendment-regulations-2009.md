@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8de328da54013673b0fe59631a91440b0bfb07e/secondary-legislation/pco-drafted/2009/233-education-playgroups-amendment-regulations-2009.md) | first version |  |
+| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0998b58764fa5d7bb459012c15581d0629af85a3/secondary-legislation/pco-drafted/2009/233-education-playgroups-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 September 2009: [Education (Playgroups) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a623ca082b8a736f547b9ee77d29d1f1d8a8c2ab))
+- 24 September 2009: [Education (Playgroups) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e888dca21fe95b7dabdf6fe4e502be5552ecdd3))

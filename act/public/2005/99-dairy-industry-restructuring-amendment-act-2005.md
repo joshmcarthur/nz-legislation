@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41e629318963edbfd0ac8fef1b0c1bdca6f09080/act/public/2005/99-dairy-industry-restructuring-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41e629318963edbfd0ac8fef1b0c1bdca6f09080) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6630bb4a0a89f79bbce92b50f63f1d74ca195a7a/act/public/2005/99-dairy-industry-restructuring-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48d6b253b67b4a90022eeca9d8f8db8b17ae8488..a827c7ce3584cdb4d11893e5b30cc3469c1ae49a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d09daad0170c4b68131565f32d7b2e175ad8c053/act/public/2005/99-dairy-industry-restructuring-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d09daad0170c4b68131565f32d7b2e175ad8c053) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddc497ab87f8efff10390989fe8c1885a5a3bda5/act/public/2005/99-dairy-industry-restructuring-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/72ecfba00cf1b03a1dab52c7c4bdf887ed22f227..38c507acd7ffad17041e33d1a8fbfbecd16288e1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33d90b8c607650788b6a514c3e31d9597128ab8))
+- 3 September 2007: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfe09d53da3782b7fe4b9c9af8ec1e785db6477e))

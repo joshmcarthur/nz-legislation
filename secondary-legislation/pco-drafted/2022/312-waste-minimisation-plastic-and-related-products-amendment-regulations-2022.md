@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ea9e8a81ed0f61d4d1b7d2d6eac517c671d21d9/secondary-legislation/pco-drafted/2022/312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e2f04ae280f917d9bd4b505b51784a122ec46f/secondary-legislation/pco-drafted/2022/312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Waste Minimisation (Plastic and Related Products) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b531b6dbb1df008aed2e704dcd7df7b4d87a48bb))
+- 1 July 2023: [Waste Minimisation (Plastic and Related Products) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76bdaa5bb005926a90ff643087ceaa725a1c2543))

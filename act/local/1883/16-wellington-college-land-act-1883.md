@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fa471c98b2d3eb3a59dddfc3f603ab77375e2a0/act/local/1883/16-wellington-college-land-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fa471c98b2d3eb3a59dddfc3f603ab77375e2a0) |  |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b48a5e0258ae26870a559c93061d5c2962890ff/act/local/1883/16-wellington-college-land-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35c587c9f42ef46c9f54b8c35e5f4980fe34cbea..7a2b0a7056b42b1341ad5937c61128be481ab822) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2257a2bf022672ae87e2b1071477ab827d08c95/act/local/1883/16-wellington-college-land-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2257a2bf022672ae87e2b1071477ab827d08c95) |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58034a1b471f22a376857ef667517aa88b4d9515/act/local/1883/16-wellington-college-land-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afa28d834446222ddb91da663c725b7f3cdfe4c4..928ae1900a0ecece3211ec42acaf77a1410a0a51) |

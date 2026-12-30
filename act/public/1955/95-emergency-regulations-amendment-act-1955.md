@@ -1,6 +1,6 @@
 # Emergency Regulations Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e2f6ff420f73a48d35022771a6301c2dd1fae2b/95-emergency-regulations-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/95-emergency-regulations-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72319c76142f1efd168f27a36a28bbbb95acf870/95-emergency-regulations-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/95-emergency-regulations-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/95/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 95** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2626d20a6303153b6ed57965c47a60600446837/act/public/1955/95-emergency-regulations-amendment-act-1955.md) | first version |  |
+| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deadf20a867d52e6e10ac2c98408be00b7cb14b6/act/public/1955/95-emergency-regulations-amendment-act-1955.md) | first version |  |

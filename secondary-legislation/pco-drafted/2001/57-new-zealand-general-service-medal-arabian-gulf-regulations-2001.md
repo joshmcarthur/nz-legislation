@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7954eec9af2771cac5ec6130b9c1d7dfe3c5d17/secondary-legislation/pco-drafted/2001/57-new-zealand-general-service-medal-arabian-gulf-regulations-2001.md) | first version |  |
+| 6 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d17fb30a4432c339ef309121729ca6bc755d257c/secondary-legislation/pco-drafted/2001/57-new-zealand-general-service-medal-arabian-gulf-regulations-2001.md) | first version |  |

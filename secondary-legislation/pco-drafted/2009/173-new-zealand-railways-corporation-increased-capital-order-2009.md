@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1593c531f2cdc3ba290a35140955502de2cb8d36/secondary-legislation/pco-drafted/2009/173-new-zealand-railways-corporation-increased-capital-order-2009.md) | first version |  |
+| 22 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99bb30e271f390fa5897f3b7501cc1bb048880c6/secondary-legislation/pco-drafted/2009/173-new-zealand-railways-corporation-increased-capital-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2009: [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008](../../../secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43a70ef63c017220647e64d145fa248ad4ccc798))
+- 26 June 2009: [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008](../../../secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd9a93509707e8c2e779a996d80a0cc793c11214))

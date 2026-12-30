@@ -1,6 +1,6 @@
 # Surveyors Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10ad073db2d47aa60bcd886d19aae083acc3cf7c/91-surveyors-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/91-surveyors-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/91/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24ee3219badf568eae5ef8738f81205ccdc26fdc/91-surveyors-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/91-surveyors-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/91/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 91** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58f4d110c0788bc3663025e5a03f0f83df5cf469/act/public/1960/91-surveyors-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da146a41f4eda4ee9b62838d51b44fb271a8ed04/act/public/1960/91-surveyors-amendment-act-1960.md) | first version |  |

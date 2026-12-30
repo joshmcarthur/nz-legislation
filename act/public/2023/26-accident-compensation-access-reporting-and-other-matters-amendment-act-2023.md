@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e51352af3c7fb4f06bd121cb163d8c59dc2e6f97/act/public/2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05da554b37ced0255ebfe622c0a15a26cf87b029/act/public/2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 June 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/503857a4044b9cd8ba4e55976ff9f9764657a878))
-- 6 September 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4304b582c815e3e120ccc0d397559ff1b3cfe3fb))
+- 7 June 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24df4644c788dc69cfc055dbf616ee00c747cc99))
+- 6 September 2023: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/615cb50d7fa2b5e8941ef62cfabfc44c1e4b157c))

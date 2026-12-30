@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96e92f660300d08f048b6f51248aa66a74269fc9/secondary-legislation/pco-drafted/2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57f42be0c60f2b394007041a2ba8ecced4a52850/secondary-legislation/pco-drafted/2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |

@@ -1,6 +1,6 @@
 # Niue Act Commencement Order 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abd07c49b8b702077635882990207f77eb640f03/232-niue-act-commencement-order-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1969/232/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a553a6ec2366dd31134755fe784f5ea72a19e797/232-niue-act-commencement-order-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1969/232/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1969/232** · Ended on 20 September 2007. Not on `main` · Maori and Island Affairs Department
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2007 | [Niue Amendment Act 2007](../../../act/public/2007/71-niue-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/abd07c49b8b702077635882990207f77eb640f03/232-niue-act-commencement-order-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/002d3c9c6f44e81e11cd254f609387d6c2ed0683) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5995519f1c3a702961cd9b7c6a3f508e1a9f7d6e/secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71d1d409b0cb1de72a7cf35749bf64394581cc7f..abd07c49b8b702077635882990207f77eb640f03) |
+| 20 September 2007 | [Niue Amendment Act 2007](../../../act/public/2007/71-niue-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a553a6ec2366dd31134755fe784f5ea72a19e797/232-niue-act-commencement-order-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e50dd116e4157b8551a7b6deca0072ab9f96b72) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eeb9b6a67dc499b4be3c398c988c898897a073e/secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04920637fbfb05244d80d6a3e1903ee78ab7c434..a553a6ec2366dd31134755fe784f5ea72a19e797) |

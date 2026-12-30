@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81e93052ac7b19b96fda41371a9a01dbb31701aa/act/public/2006/24-litter-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/81e93052ac7b19b96fda41371a9a01dbb31701aa) |  |
-| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/202ab7a23b4208ae28f0271c6c8665cb4675e722/act/public/2006/24-litter-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c73d59cee109e11256f80f3da8d32786a781f48e..1212b4b798c04052169bab0be46d9d4cf86b9cfb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d9b5436d2d6b1dc721b3a6e872c6aa72839ee92/act/public/2006/24-litter-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d9b5436d2d6b1dc721b3a6e872c6aa72839ee92) |  |
+| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee71378ba70c5ae3b2cefa430e76228b2d0783e/act/public/2006/24-litter-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/007b0ce418e76a1797931412b3e7798834b3156b..e0a113023c01f974bd3a8fccac5ba67ebb447604) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47b4f8eec9b2956da3ba85ca1222b132377db600))
+- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9773ff1f0027846672bd2a92b4dda3986735a01))

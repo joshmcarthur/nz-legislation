@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/857b573ed1928e568798e746ab8e73a097dd9643/secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md) | first version |  |
+| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23d9bb883f229f5b3bd9b180c93b0f2e791e9014/secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 October 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7184d811e65b3c3497642bcc4cc2533f2a5d87f))
+- 14 October 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3abdf6aebfc06d8c31abe64095a63b6beb9619b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/611254500cd35af88090ce67e4007234721889ab/secondary-legislation/pco-drafted/2026/336-education-school-boards-amendment-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b677f9ca6b1aec5def5ad0a2613888252230f0ea/secondary-legislation/pco-drafted/2026/336-education-school-boards-amendment-regulations-2026.md) | first version |  |

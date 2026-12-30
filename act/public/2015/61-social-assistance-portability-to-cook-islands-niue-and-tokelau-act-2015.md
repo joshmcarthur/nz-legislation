@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f14ae5996f3490bbfd5068aa9d645e88228b1f16/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) | first version |  |
+| 24 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/225b38fdc68ed6ac438ec2ea488ed2fec44b113c/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2015: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57366c4180cc75b2958ab813a55a73d7e2f8131c))
-- 1 July 2015: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74b903ef41c372613249aaf951acd14ca149e3df))
-- 1 July 2015: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebbd5fc51d8e40f178b1f5da75c580e174e121c2))
+- 1 July 2015: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c98d06800b23ebef0f76e0be6cfe20e9177d96f6))
+- 1 July 2015: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14bfe0dd24b545308702e76ac27ef4c886e19278))
+- 1 July 2015: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ea6c7ab66416e3898af2306797ae640ed79ad5))

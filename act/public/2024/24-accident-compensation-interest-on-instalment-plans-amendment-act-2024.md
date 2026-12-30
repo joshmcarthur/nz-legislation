@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74222bb5cc3c55244ac685931f8fa9ec204c4259/act/public/2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md) | first version |  |
+| 29 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031ff97e4c9391d9e3fcb1af2c0b7bfee46a23bb/act/public/2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2024: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e9f0f08ec02bb0c489936d5a706e9baae8caf6e))
+- 30 June 2024: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eba25a24715fa7c399207d1b376959fdcafd4017))

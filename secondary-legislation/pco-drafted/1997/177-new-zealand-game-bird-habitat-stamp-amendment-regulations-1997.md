@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0563042c7938275e9d0ba7666b1cf313a8be113b/secondary-legislation/pco-drafted/1997/177-new-zealand-game-bird-habitat-stamp-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9203fbf1637d5e59158fd8277645af32d1ca42db/secondary-legislation/pco-drafted/1997/177-new-zealand-game-bird-habitat-stamp-amendment-regulations-1997.md) | first version |  |

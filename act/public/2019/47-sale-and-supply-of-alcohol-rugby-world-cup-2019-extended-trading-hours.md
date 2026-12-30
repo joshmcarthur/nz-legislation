@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/521eaff1f7c9384e8c88bd457138319e69842a64/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/521eaff1f7c9384e8c88bd457138319e69842a64) |  |
-| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f03464e6f5f84b7824384d4c0ba98a130bf208a/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e20cb5079e2091938c9c1ce79c27b417d268e58..29346215aaf94c7f6a3f94aa122d0ecc2bdc04d8) |
+| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52c05dcc57b1e6fd15d99cd5575f086095335bc1/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52c05dcc57b1e6fd15d99cd5575f086095335bc1) |  |
+| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/386a2089b53b64d13a9a7cfdea0c8c20410b9645/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16274a9ff5af13e35f5b0ec7fe36e7fc6bb55686..3a32abfa0ad5c18687460d5bd8b163802c3f0baf) |
 
 ## What this law changed (1)
 
-- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55c7eb9ce34c2d5411e8d1ed68d4df3990f1d34))
+- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d52d3a5acebeee1ff92e57c797b22f5fd4b1fd29))

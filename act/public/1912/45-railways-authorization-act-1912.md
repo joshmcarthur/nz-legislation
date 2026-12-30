@@ -1,6 +1,6 @@
 # Railways Authorization Act 1912
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ba3f5be4b65cff94d13c72f10273ad3bd2eb517b/45-railways-authorization-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/45-railways-authorization-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9155ee0a434a7d8b75e89575bbe63e85a044e9c/45-railways-authorization-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/45-railways-authorization-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/45/en/latest/) · [All legislation](../../../README.md)
 
 **1912 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/129359e60285f0e562d684a615254ef75f8ccff0/act/public/1912/45-railways-authorization-act-1912.md) | first version |  |
+| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1455cfc66d26b0881fd138728a0a44db75e90e3/act/public/1912/45-railways-authorization-act-1912.md) | first version |  |

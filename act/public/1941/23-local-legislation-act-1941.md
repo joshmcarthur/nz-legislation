@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 | [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ae01dd18b31f8ba7b03c15dd0b5fe582d4a5b82/act/public/1941/23-local-legislation-act-1941.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ae01dd18b31f8ba7b03c15dd0b5fe582d4a5b82) |  |
-| 13 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47c664abe4f61fb488fe4447f67c3c3faa47f9bb/act/public/1941/23-local-legislation-act-1941.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d4739bcb0c84b8199027047293bef27fb629a3de..45a01b32cd086ce20ee73c64b940b526c9f07561) |
+| 1 July 2003 | [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e844880cc1f9481b6e70d2950f460ba216fb638c/act/public/1941/23-local-legislation-act-1941.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e844880cc1f9481b6e70d2950f460ba216fb638c) |  |
+| 13 October 1941 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ed0b377d0390d7edba1d61458ef85d6337f1bb6/act/public/1941/23-local-legislation-act-1941.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be8205a65ba3575aae3766b7dc89e946fbba686e..a508ad4a535a79f7f672c1f3c4520d2946284166) |
 
 ## What this law changed (2)
 
-- 30 June 1995: [Local Legislation Act 1939](../../../act/public/1939/25-local-legislation-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9f8a9d2b9fcc94d102eb1e5711c06afb643dbbc))
-- 1 July 2003: [Local Legislation Act 1932–33](../../../act/public/1932/47-local-legislation-act-193233.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d97d5013de7047b3fb0beb91b0104c821b6ae74b))
+- 30 June 1995: [Local Legislation Act 1939](../../../act/public/1939/25-local-legislation-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94d38c728d48f86e21a50a22b9e3ab916e3717eb))
+- 1 July 2003: [Local Legislation Act 1932–33](../../../act/public/1932/47-local-legislation-act-193233.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36074e93ca7eea9491339e09af24a40a53a38080))

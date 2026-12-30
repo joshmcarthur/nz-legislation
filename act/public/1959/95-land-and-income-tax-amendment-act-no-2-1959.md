@@ -1,6 +1,6 @@
 # Land and Income Tax Amendment Act (No 2) 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eaaec3bf3937203dc63b287bbff43d39e7f3baff/95-land-and-income-tax-amendment-act-no-2-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/95-land-and-income-tax-amendment-act-no-2-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d7c3e587e3828c56961d682125ebd874f8dfa61b/95-land-and-income-tax-amendment-act-no-2-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/95-land-and-income-tax-amendment-act-no-2-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/95/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 95** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de4b4eab26011b7e0be759e8ee7557a117f4ff24/act/public/1959/95-land-and-income-tax-amendment-act-no-2-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3cf0107c317980911a21beadb4690b416e2e955/act/public/1959/95-land-and-income-tax-amendment-act-no-2-1959.md) | first version |  |

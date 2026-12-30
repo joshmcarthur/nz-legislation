@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/161939781284da03a510c7ddf3a67e2df77df0ce/secondary-legislation/pco-drafted/1994/144-energy-companies-rotorua-electricity-limited-vesting-order-1994.md) | first version |  |
+| 15 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abe73a21ce1bb218dd0d97172ccd6eb62e82acc5/secondary-legislation/pco-drafted/1994/144-energy-companies-rotorua-electricity-limited-vesting-order-1994.md) | first version |  |

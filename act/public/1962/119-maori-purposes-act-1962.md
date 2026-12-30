@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1968 | [Maori Affairs Amendment Act 1967](../../../act/public/1967/124-maori-affairs-amendment-act-1967.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/196c4f0d1046748750994d5fc5908cfbaf040a16/act/public/1962/119-maori-purposes-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/196c4f0d1046748750994d5fc5908cfbaf040a16) |  |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ff33cf1cd0ff215aaed00e6ab70a1688e79bba/act/public/1962/119-maori-purposes-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b8618ac33d8c0338d2d6cd12d12908d3a8501c8..fd5ff22208d5789348eda04ebac770588060fd7a) |
+| 1 April 1968 | [Maori Affairs Amendment Act 1967](../../../act/public/1967/124-maori-affairs-amendment-act-1967.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b06da2cc9b7204a0bc138ee2bb140c0f983a794/act/public/1962/119-maori-purposes-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b06da2cc9b7204a0bc138ee2bb140c0f983a794) |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c6f73b52e07bce2847a77c6d301f286a282568/act/public/1962/119-maori-purposes-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/955f82a2d1e24a123a5ef3af3dc4a1c327277472..0abdff0600d5fc5d538062af83cfcd845ce10ff6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71216900718c2918db1a454d43eed460c4c34295))
+- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5c4496be602340d9f3b2409bec2117c67cc9346))

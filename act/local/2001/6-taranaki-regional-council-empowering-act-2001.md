@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76b6bff7a35970a3b0af4406e2fe13a07424cdeb/act/local/2001/6-taranaki-regional-council-empowering-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/76b6bff7a35970a3b0af4406e2fe13a07424cdeb) |  |
-| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b36beb272ed36b734753c9108af1d2953e2e2778/act/local/2001/6-taranaki-regional-council-empowering-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d95e3b024286b5fafae1e0c1381563b664ff1360..d58223cbd3dc065f731b31ce3a3879eb309e4249) |
+| 14 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d1010d4746ecfe7f2ab75639292fbd3a16a8c1f/act/local/2001/6-taranaki-regional-council-empowering-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d1010d4746ecfe7f2ab75639292fbd3a16a8c1f) |  |
+| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d5f7e887cdc39725e6b227c85d5e1a1a84d5648/act/local/2001/6-taranaki-regional-council-empowering-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a6ae2c82e946375a327b8c6b0a6119c5ac8d7fb..0255bfc98a2f287a198e75907399f8a123028a0f) |

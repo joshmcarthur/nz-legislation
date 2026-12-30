@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c602bfdd872f9679c58dabc2ff8a55be6575c5/act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/83c602bfdd872f9679c58dabc2ff8a55be6575c5) |  |
-| 24 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f207150cc597cbac205023df36a3b91a68873912/act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7955bf94cf492cf0f173bb25c4b79619a47b3041..d85102c3729aaec71a4b34366fcb11cd8308165d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd622ba88b426a68dce3f17b4139d31137777860/act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd622ba88b426a68dce3f17b4139d31137777860) |  |
+| 24 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a77c86c5b399448d046b18d6c008a8b42658035f/act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0aecdd6fdd02b20f908695a2a18e5fcdd50de0b5..4674026c89de9154d5ebb66708315ff311875c27) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Affairs Restructuring Act 1989](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24c5868e5475e03389e4b17af871b8a7b74c3521))
+- 3 September 2007: [Maori Affairs Restructuring Act 1989](../../../act/public/1989/68-maori-affairs-restructuring-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67a4fb9b587be27bf5b4437a9c3b1d4544b29270))

@@ -1,6 +1,6 @@
 # New Zealand Society of Accountants Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43675b6b43fe6469a9be60de975642dd7b57dd11/69-new-zealand-society-of-accountants-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/69-new-zealand-society-of-accountants-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4252782c1a5c83860ff57de117512fd1be2f3107/69-new-zealand-society-of-accountants-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/69-new-zealand-society-of-accountants-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/69/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 69** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee65558fcf7da00e37ccc1c85f29f1781f2b07e/act/public/1977/69-new-zealand-society-of-accountants-amendment-act-1977.md) | first version |  |
+| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2291237b9279da471b96fe6d3e1814759ff56c0a/act/public/1977/69-new-zealand-society-of-accountants-amendment-act-1977.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4e6de118aa003bdb737619dd617cc9d42a06537/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4e6de118aa003bdb737619dd617cc9d42a06537) |  |
-| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81b6505851796d9de55975d62ce37c24675dd1e4/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df6dc19f4ec1d19203efd2096fea9620c2a4c4f0..3612701d3c85c37409d56fccb4bd68b49cecd92a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7b32bd914527fe8b8e6ec40c41e09df31f19eac/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b7b32bd914527fe8b8e6ec40c41e09df31f19eac) |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c8ff7f11acb14d5891ed3b549d448c7c5e1f1cc/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38f0ce96896d437ae2ddc1e30b629fcc391c3902..bedcfa87d2aa11bd18de8d25acdd56922b13c5cf) |

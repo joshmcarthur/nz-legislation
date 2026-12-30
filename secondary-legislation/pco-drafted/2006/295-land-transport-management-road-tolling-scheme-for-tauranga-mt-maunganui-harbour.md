@@ -1,6 +1,6 @@
 # Land Transport Management (Road Tolling Scheme for Tauranga-Mt Maunganui Harbour Link) Order Revocation Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff525107c501c6f78ec618d17bfcf1e299d1706f/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/295/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0fe615fcc8d48257a673fe186853645a293748d/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/295/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/295** · Ended on 6 November 2008. Not on `main` · Ministry of Transport
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff525107c501c6f78ec618d17bfcf1e299d1706f/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31df176e99d60a03be5ca3fa0d85e7a97743e625) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d531379c2dc5f76c79c77638e635e8e3eda8b20/secondary-legislation/pco-drafted/2006/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e18d9b40b2890d979d93f47214c4cb7bf645d1dc..ff525107c501c6f78ec618d17bfcf1e299d1706f) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0fe615fcc8d48257a673fe186853645a293748d/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2bc382ab8a60e38706b012d27df74aa8c66aca) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74a632f7daabe4d49eb3a5f5d3ff7a06061948bb/secondary-legislation/pco-drafted/2006/295-land-transport-management-road-tolling-scheme-for-tauranga-mt-maunganui-harbour.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ab5e5dcd61123ccf091b1d26dbaa3e03c4ec221c..e0fe615fcc8d48257a673fe186853645a293748d) |

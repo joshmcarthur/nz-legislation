@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/536ad6a23dbe019ffd386489d28f139566292394/secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd1b582d28c496a12a1b0a5621b8a334d4659992/secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 November 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35b428044d3554bc1a3c4efbee042ffe7cd8974d))
+- 15 November 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b111351a36dda6c8e1c309359991706ad4630c13))

@@ -1,6 +1,6 @@
 # New Zealand Native Reserves Amendment Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/815f49cbf6ea6782de1a240c816441528c30c7c1/47-new-zealand-native-reserves-amendment-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/47-new-zealand-native-reserves-amendment-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ecf24d95162ee65ea2e4fa1f8aa3b0b10fc0c64/47-new-zealand-native-reserves-amendment-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/47-new-zealand-native-reserves-amendment-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/47/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ef7f7daf8b8393adef2f2424486271d1de79175/act/public/1858/47-new-zealand-native-reserves-amendment-act-1858.md) | first version |  |
+| 10 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9291380f9e892b5c062642edd7299654f2fddad/act/public/1858/47-new-zealand-native-reserves-amendment-act-1858.md) | first version |  |

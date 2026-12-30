@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d9386acdc57d0c3de71fcce49754a31ad593221/secondary-legislation/pco-drafted/2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f76fc85111b731fbe5d2e5b763f7e47ee5b508d9/secondary-legislation/pco-drafted/2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2023: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78c00498bb914c1c101aa54ee822b6bfd775c2b7))
+- 8 June 2023: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfdc5cf53d1f23dc4bab6447cb93c328e61570f8))

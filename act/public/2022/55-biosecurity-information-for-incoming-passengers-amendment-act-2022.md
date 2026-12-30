@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0259383f22350fbd098f91846ec6a68b5a9e744/act/public/2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md) | first version |  |
+| 21 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/288cdf97bd184c36c17f14ea27f4aa680dc2fb0e/act/public/2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 October 2023: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41406d5c1359f1bf43ba78bb1a7dd864da7ef0c9))
+- 21 October 2023: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b3194626449f18b551fedd2f038b1e35924d252))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50d7e51dd3552b5b322ff883c79a43ba37a5c5bc/secondary-legislation/pco-drafted/1998/248-disputes-tribunals-amendment-rules-no-2-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a888b6593621984ca8e916a806448df55e5b2e4/secondary-legislation/pco-drafted/1998/248-disputes-tribunals-amendment-rules-no-2-1998.md) | first version |  |

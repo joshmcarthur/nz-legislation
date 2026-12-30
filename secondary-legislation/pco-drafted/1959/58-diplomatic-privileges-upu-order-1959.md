@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/717ff98db883ec42ba386d2338688a8ee5491d09/secondary-legislation/pco-drafted/1959/58-diplomatic-privileges-upu-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/764f231093239d48566495534da09e0055c78169/secondary-legislation/pco-drafted/1959/58-diplomatic-privileges-upu-order-1959.md) | first version |  |

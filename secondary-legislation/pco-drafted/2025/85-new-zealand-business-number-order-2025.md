@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8e07fd0a210f344c5932c63038ed5219e75314b/secondary-legislation/pco-drafted/2025/85-new-zealand-business-number-order-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a8032d09c9b2af1fee1244be976e1a731a126d8/secondary-legislation/pco-drafted/2025/85-new-zealand-business-number-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 June 2025: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0a53eb294ed47d15ca174ad5f466c288e415b46))
+- 12 June 2025: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1caff4920972be46d5ab816d94f2d79c645984e9))

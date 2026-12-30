@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bec6d8ed53d46d90486ac7bea517b21d11cd1205/secondary-legislation/pco-drafted/2012/179-community-work-centre-rewi-street-te-aroha-revocation-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/744ef7bcf05c1de7e6eef59a01348a8fe1078d09/secondary-legislation/pco-drafted/2012/179-community-work-centre-rewi-street-te-aroha-revocation-notice-2012.md) | first version |  |

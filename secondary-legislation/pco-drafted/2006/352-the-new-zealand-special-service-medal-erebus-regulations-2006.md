@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b721f69c0720d08c59a95ed0cbb89e47b0b4c3e7/secondary-legislation/pco-drafted/2006/352-the-new-zealand-special-service-medal-erebus-regulations-2006.md) | first version |  |
+| 1 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7a060bfbce1996d27f60be423cb75783c0443e1/secondary-legislation/pco-drafted/2006/352-the-new-zealand-special-service-medal-erebus-regulations-2006.md) | first version |  |

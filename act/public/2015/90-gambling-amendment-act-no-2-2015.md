@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2016 | Gambling Amendment Act (No 2) 2015 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/762d16f3d6dd23a73297f74058f9d6b1455b10ce/act/public/2015/90-gambling-amendment-act-no-2-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/762d16f3d6dd23a73297f74058f9d6b1455b10ce) |  |
-| 20 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e60485a8a9e51b214b4237432aa176adc64b9d7/act/public/2015/90-gambling-amendment-act-no-2-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a711ae4e3206d91a74cca36848b87deebb303cc1..3570b64add71ee531c1ca22f4f99cc05645f907e) |
+| 3 October 2016 | Gambling Amendment Act (No 2) 2015 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/10f33b652592309701d33211b418a91dc909c827/act/public/2015/90-gambling-amendment-act-no-2-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10f33b652592309701d33211b418a91dc909c827) |  |
+| 20 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2f4c75f121c2ffcfc7a678ec36018cca829b63d/act/public/2015/90-gambling-amendment-act-no-2-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/470f274d0602f8b7225592e07ff61eb584032d17..3b5a194aa4c2eb1083143040cf30753362c728d5) |
 
 ## What this law changed (2)
 
-- 21 October 2015: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f83eb89aca5975efc26c73e965161831daba015))
-- 3 October 2016: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64b717322fdff9506d1c2ec6f42f4f2db070339d))
+- 21 October 2015: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33762d6b08e61d22c75076d3a41446d8bc9f107))
+- 3 October 2016: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46e0890d8af4c5b9c39461ad140e0cb517fede07))

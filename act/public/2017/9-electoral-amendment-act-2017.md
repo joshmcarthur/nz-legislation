@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36323bd7b2158b7272544c95a220553e3af6fa12/act/public/2017/9-electoral-amendment-act-2017.md) | first version |  |
+| 20 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee50a43ea4c84fc0bc159180b4980276864de677/act/public/2017/9-electoral-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (7)
 
-- 21 March 2017: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b73b8fad7598ee1c6a52065061da2ead79de2f8))
-- 21 March 2017: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/686f085f02db79cdf33f735d2cafda2b8890571c))
-- 21 March 2017: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20bf127200f54f5e301df3c3dfc2c365b9c7df1e))
-- 21 March 2017: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb6ceba8f79d4931849bf29767c023ac4e9f1b83))
-- 21 March 2017: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa0452fbbdd4117b46d4450fd8cbd5d1c6ce4dfd))
-- 21 March 2017: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/163d25db8192d072199d94e353b2958567606d14))
-- 1 May 2017: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a3b95c9026d1b048bf75d9bd8b8ec098d9cde3e))
+- 21 March 2017: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e863442457b19d21e0a29738a90461644076b510))
+- 21 March 2017: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d80b1fe59f32dffe48666eff6ccc96d3f2e1c55))
+- 21 March 2017: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd1421303f6ba3453d255772828f33f5a8f0a749))
+- 21 March 2017: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/317fa8729e407394ac3215bbdf854efac20e270f))
+- 21 March 2017: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35f36c63280374c127ba774114c6eaaf5deb6dbe))
+- 21 March 2017: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a753691cd17c5a6813ec8c23e9e722b5809d98b0))
+- 1 May 2017: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/403a5369d0797a7a67e71474243e4e577e42fe1e))

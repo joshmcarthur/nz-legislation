@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4c61fb092dbef348ebb66738e45dd1ab134a170/secondary-legislation/pco-drafted/2006/271-radiocommunications-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee176f9c08951b7962d156b73e164fec018981b/secondary-legislation/pco-drafted/2006/271-radiocommunications-amendment-regulations-2006.md) | first version |  |

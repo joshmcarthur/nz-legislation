@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Property (Relationships) Amendment Act 2001](../../../act/public/2001/5-property-relationships-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df9c64ea1ac4c462df688de5e8b3a104a18d27d7/act/public/1983/3-estate-and-gift-duties-amendment-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df9c64ea1ac4c462df688de5e8b3a104a18d27d7) |  |
-| 29 July 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4587e27526988808f2a76690c495b1f981fd28/act/public/1983/3-estate-and-gift-duties-amendment-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a3f3bf1643f6642250be11d099d9114fb666436..5eb62e2d228badf86887072f6033138f48fdcdfc) |
+| 3 September 2007 | [Property (Relationships) Amendment Act 2001](../../../act/public/2001/5-property-relationships-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/74783070ab2073b4ff94dda875d71fa169740037/act/public/1983/3-estate-and-gift-duties-amendment-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74783070ab2073b4ff94dda875d71fa169740037) |  |
+| 29 July 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de56e3011643453dd9ffc4fe8c551080bce8e981/act/public/1983/3-estate-and-gift-duties-amendment-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b537c3a675472aa94300e0e8f677a488c3ded02b..ca0d4d962e66246c4680d5320b0bea578ae9137a) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/370bd4c0a360ba2a08199d5ee829bef5cb913efa))
-- 3 September 2007: [Estate and Gift Duties Amendment Act 1979](../../../act/public/1979/24-estate-and-gift-duties-amendment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/794b2dab22c29854af226f7c74820dd1caf70c8a))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48339cae04f4efa4bc76938026bfc8d479e5ade9))
+- 3 September 2007: [Estate and Gift Duties Amendment Act 1979](../../../act/public/1979/24-estate-and-gift-duties-amendment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2aef42676851a545e1b65297cfe138c7f9a064e))

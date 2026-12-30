@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad9217d3f40bc1b92b8c3e2552f6b66da2ebad88/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad9217d3f40bc1b92b8c3e2552f6b66da2ebad88) |  |
-| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fce5621e48d97b7309fb3e96eb44bb4cfaa4e26f/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bedccf8bd12693c736d0b5af0bda9d3a0957fd62..b4ba90615dafdf00cf11ce69ccc6ec3cf586f403) |
+| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0436d740d7a800a430c1c1865399366a26384a58/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0436d740d7a800a430c1c1865399366a26384a58) |  |
+| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c276ae2122cea49d4c40e989ff9d9fd82597daef/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc4e815429ce8831473b8cbed69b3cc67410570a..7c9d5cd52aea53bb0748492bbe2d593dd95eed83) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/26508058911acc28601bd4106ed87ba60d8bc874/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26508058911acc28601bd4106ed87ba60d8bc874) |  |
-| 24 December 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c28e19d2208aa6885074c57e18fb609fddf931f/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c2d8a086f1b3dc9e62ec955ddf6355f10c2edbb..d55a12ac2ebf20bde89657f7f3152e776857ac03) |
+| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5616beeecb3f7049cb12ffa584628a33bf26eadf/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5616beeecb3f7049cb12ffa584628a33bf26eadf) |  |
+| 24 December 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1fbcd4b91b764b19025e85121c7eaefca440bd4/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfcdbe55518e2daf1918804b4ec94ac5a89df51e..2b9f23787f43d0b75d18c139c3237726d9cbd971) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))

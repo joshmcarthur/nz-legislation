@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd5f515ef413f48d71276729556c3aea16c79605/secondary-legislation/pco-drafted/2017/140-companies-act-1993-amendment-regulations-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fe89828dc5794e62398f2cd0c75ecf0e645a464/secondary-legislation/pco-drafted/2017/140-companies-act-1993-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea3b701722300f68607bb192e26617f7e62fd809))
+- 1 July 2017: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84790549a5a003a4217c4b0146b59200ed107ee6))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64f31b58abb2c984d34835c2c674b4545d941a2e/act/public/2003/32-commerce-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64f31b58abb2c984d34835c2c674b4545d941a2e) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de78291f955c88f52e17b3d373bed8cb29ea4887/act/public/2003/32-commerce-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10a73a8bea25f1724615ece8108a744695818379..b17e003dffa687e90cda2232581fe962797c7d3d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1afc17776ebe1322e531b1b9bac5a83736a05dbf/act/public/2003/32-commerce-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1afc17776ebe1322e531b1b9bac5a83736a05dbf) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38192ec81981a13e903b8da7fb850f8264209f1e/act/public/2003/32-commerce-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/09171b84d001b2b0a7b7c3ed4c5e0a4f0d958c00..371471ebcf37667f10cfe939642f9d0331b7781c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d03c769739dede0a2c99bb004159877578bc22))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))

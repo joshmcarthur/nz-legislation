@@ -1,6 +1,6 @@
 # Insolvency (Maximum Priority Amount) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/03ee8d0ef64999f99b8e051302ad3125f2ae1a3c/285-insolvency-maximum-priority-amount-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/285/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/188a4309b3a89436cfa9ff7f9dd5b07f3b260a8d/285-insolvency-maximum-priority-amount-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/285/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/285** · Ended on 30 September 2009. Not on `main` · Ministry of Economic Development
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2009 | [Insolvency (Maximum Priority Amount) Order 2009](../../../secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/03ee8d0ef64999f99b8e051302ad3125f2ae1a3c/285-insolvency-maximum-priority-amount-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e83044c98d17351fcc96cf7b814a787a912682d) |  |
-| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a6a258a6b7cffbc491b20b57a04b9c5b18b0fa3/secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e35e741ecc88893ff87f0712f8476be45d3d83f..03ee8d0ef64999f99b8e051302ad3125f2ae1a3c) |
+| 30 September 2009 | [Insolvency (Maximum Priority Amount) Order 2009](../../../secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/188a4309b3a89436cfa9ff7f9dd5b07f3b260a8d/285-insolvency-maximum-priority-amount-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd72f60b599d32d3cde8b834a0ed28b8e469d31c) |  |
+| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ae15d182e02cf99d5e4a2469f10645c947b7c49/secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/08fcd52616618822b81493b10f5a657bcecf0205..188a4309b3a89436cfa9ff7f9dd5b07f3b260a8d) |

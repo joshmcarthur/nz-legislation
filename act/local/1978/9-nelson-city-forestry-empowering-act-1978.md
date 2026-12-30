@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43d72e3bf5aea2eabfb6fc9806f5a49d09de1831/act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43d72e3bf5aea2eabfb6fc9806f5a49d09de1831) |  |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e3ad8a599997fa7b74512a53f38b2cf9a3d9b7d/act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61df02390a52269c575e65336c1b01ade2f38b1b..ed6cb7ed9c6d92793d5919188a6a3db6f1f7cbfe) |
+| 21 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4ee60068a49e004b07e5876afae96f5de1d51b3/act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4ee60068a49e004b07e5876afae96f5de1d51b3) |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fdf99b9ff8f95536dcc55c3756b159c7db1d6c7/act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a261889fd1391a5ded8f4d81d5fa7209a29c94f8..e589cf996a8e4768bd7f430631db8e083b1a96b3) |

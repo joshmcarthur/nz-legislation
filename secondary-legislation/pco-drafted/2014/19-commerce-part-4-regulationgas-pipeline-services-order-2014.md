@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea1ef3d0e6363f5df2f1d19dfa398ce935673f4d/secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33b1828bbbb2d0900c2fe3fbf5172887c09510ca/secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 February 2014: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90224ae6605bc25620541aa04d7dd8cd490e144b))
+- 21 February 2014: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02135d17fc566210beba618dccdb91ca33e5041d))

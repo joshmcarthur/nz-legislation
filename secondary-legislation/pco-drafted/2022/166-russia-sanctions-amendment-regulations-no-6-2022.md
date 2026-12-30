@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/528598797256f1ba6ced006d7c304475161a50bb/secondary-legislation/pco-drafted/2022/166-russia-sanctions-amendment-regulations-no-6-2022.md) | first version |  |
+| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b5101441a972d3b0c4428c6c62150f55323bc00/secondary-legislation/pco-drafted/2022/166-russia-sanctions-amendment-regulations-no-6-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2022: [Russia Sanctions Regulations 2022](../../../secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa86faee357a25cd69dbefa015fa17df8c627b9))
+- 8 June 2022: [Russia Sanctions Regulations 2022](../../../secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9116624048510befafb5832c6ec564b96ebe448f))

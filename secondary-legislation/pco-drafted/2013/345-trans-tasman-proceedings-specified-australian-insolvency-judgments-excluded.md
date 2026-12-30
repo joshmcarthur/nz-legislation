@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6452154dba5ae67bcff8f4eaf5fd3208f0839fc/secondary-legislation/pco-drafted/2013/345-trans-tasman-proceedings-specified-australian-insolvency-judgments-excluded.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d253ff14887d4b8ed2aa1e230c05697b4c5bba4/secondary-legislation/pco-drafted/2013/345-trans-tasman-proceedings-specified-australian-insolvency-judgments-excluded.md) | first version |  |

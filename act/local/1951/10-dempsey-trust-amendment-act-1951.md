@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56fb0e756c22d1dda6665ac777e8eb9e85242899/act/local/1951/10-dempsey-trust-amendment-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56fb0e756c22d1dda6665ac777e8eb9e85242899) |  |
-| 9 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bca49d8960e360d553c0a49e642cef31584f641/act/local/1951/10-dempsey-trust-amendment-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/442f7254796a1415677fd609533b5a15c9056821..7c15c867034646c8305c096151ac086c921e62f2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e9ee10bb0738b0b3ced10aadce493a5c7cd116c/act/local/1951/10-dempsey-trust-amendment-act-1951.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e9ee10bb0738b0b3ced10aadce493a5c7cd116c) |  |
+| 9 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f69ded58c0fc05dde197b39ab58fa2da800b285/act/local/1951/10-dempsey-trust-amendment-act-1951.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a00fca45785be4738c796956929f03ddc67a85f..84f848708e4d702a1181c32681a00d4dbe6f8496) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Dempsey Trust Act 1892](../../../act/local/1892/11-dempsey-trust-act-1892.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b46ee0b2b60000b6ab3a1d6632f65e1afe8e0e6d))
+- 3 September 2007: [Dempsey Trust Act 1892](../../../act/local/1892/11-dempsey-trust-act-1892.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d95c6d7c90d3c7e384e9517e733f246711cae65a))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aca912fa45bbb2cbcd8b6dee3ca3bd9d9bc7e626/secondary-legislation/pco-drafted/2020/319-financial-markets-conduct-licensing-of-administrators-of-financial-benchmarks.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0e8d8dee155188764d96c6de319f8d2476c45c7/secondary-legislation/pco-drafted/2020/319-financial-markets-conduct-licensing-of-administrators-of-financial-benchmarks.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/679f98f6dd91f18f9d106a84b4b635543bc66d97))
+- 15 March 2021: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d775d7793f8c99406df5c6a1264b71ac7ca0d6d))

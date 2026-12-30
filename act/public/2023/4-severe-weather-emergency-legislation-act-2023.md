@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/449a721f21f1d86c80e69c9fc7304c4fa4674c7f/act/public/2023/4-severe-weather-emergency-legislation-act-2023.md) | first version |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf9b8fd35db5b958348099ce486ff84bdbf58e63/act/public/2023/4-severe-weather-emergency-legislation-act-2023.md) | first version |  |
 
 ## What this law changed (5)
 
-- 21 March 2023: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99f5a60945d0f905dab88d8d7c917dd3fd4f081d))
-- 21 March 2023: [Civil Defence Emergency Management Act 2002](../../../act/public/2002/33-civil-defence-emergency-management-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee624ec8321f9a60464f06a5cc753b27a0d9ee80))
-- 21 March 2023: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5a8da084f52990b2b1d7ccb9e9ed1eeb179e060))
-- 21 March 2023: [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0d59b7794700ef1ba6475d7d5959d413f734550))
-- 21 March 2023: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56d77dfce7bf9606f62fe5991f56f654439cc121))
+- 21 March 2023: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc5e917b5233fe9a58d9ce85dcbce0aeefc8a55))
+- 21 March 2023: [Civil Defence Emergency Management Act 2002](../../../act/public/2002/33-civil-defence-emergency-management-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b53a5721428682cbef0d632ef1474babada41607))
+- 21 March 2023: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b387f1de7f71d3163c4e700e2bb4cee5a43be43))
+- 21 March 2023: [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd2900bfe705fb3a9e3f7880e70405bf16d90010))
+- 21 March 2023: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7616338c0d12842f84187d7bbfedb25360cea199))

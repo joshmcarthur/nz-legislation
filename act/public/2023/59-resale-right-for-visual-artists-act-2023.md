@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c7ea0a7515c9a5af44103ad6277fe2ee6bbc8e3/act/public/2023/59-resale-right-for-visual-artists-act-2023.md) | first version |  |
+| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d6d2bfc729372efb8e83513b8e701c6f21ec520/act/public/2023/59-resale-right-for-visual-artists-act-2023.md) | first version |  |

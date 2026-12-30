@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d99cc88ddbb4c0ccc20f468f857dacab1ce348c9/secondary-legislation/pco-drafted/2022/246-major-events-management-fifa-womens-world-cup-australia-new-zealand-2023-order.md) | first version |  |
+| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/099001411621ac7ad603edcd7d812bebc1fbb233/secondary-legislation/pco-drafted/2022/246-major-events-management-fifa-womens-world-cup-australia-new-zealand-2023-order.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d26a5dd64a61d883c23bed3a83da24a32479423a/secondary-legislation/pco-drafted/2008/133-traffic-amendment-regulations-2008.md) | first version |  |
+| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa469f01a18ab4e541ef0729f353cedaf830ea2f/secondary-legislation/pco-drafted/2008/133-traffic-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2008: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83e7f4b73cca52797f2a595c0fb8c7efedc7ff35))
+- 26 June 2008: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/752b1e0ceb740096b3223d8643f7815f9d1c964b))

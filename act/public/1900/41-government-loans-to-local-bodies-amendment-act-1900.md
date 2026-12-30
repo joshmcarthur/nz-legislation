@@ -1,6 +1,6 @@
 # Government Loans to Local Bodies Amendment Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df472922c417bfa763e6dc8a90d77f9736e794bb/41-government-loans-to-local-bodies-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/41-government-loans-to-local-bodies-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a8ce019ce97a2ff23ec416db7089e2b3bab4c07/41-government-loans-to-local-bodies-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/41-government-loans-to-local-bodies-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/41/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6009ed36c3f43ef350a5adbfb2eb61158ee48467/act/public/1900/41-government-loans-to-local-bodies-amendment-act-1900.md) | first version |  |
+| 18 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e082072b9e22c1e4b99f379a2dc62df498081002/act/public/1900/41-government-loans-to-local-bodies-amendment-act-1900.md) | first version |  |

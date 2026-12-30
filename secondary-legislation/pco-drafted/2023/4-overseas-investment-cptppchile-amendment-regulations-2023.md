@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/557988926f9d9b08a6b32aad0acddac02cc8d517/secondary-legislation/pco-drafted/2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md) | first version |  |
+| 8 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21611740aefadd308cb924b634305d6cbe0ddc25/secondary-legislation/pco-drafted/2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 February 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf1440e663a17bdbd0d3804d56a7fca0d8ce34ea))
+- 21 February 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d71191ce3336accac1abe3fb36d84581d1907cb5))

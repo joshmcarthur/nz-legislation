@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af9515d4d276b23f656b68a98be7b4afe50684ee/secondary-legislation/pco-drafted/2005/168-infectious-and-notifiable-disease-enterobacter-sakazakii-invasive-disease-order.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0592a0e9a88c277c34dbe63278d967978073f12/secondary-legislation/pco-drafted/2005/168-infectious-and-notifiable-disease-enterobacter-sakazakii-invasive-disease-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce4fbc345a0153b04caa6ae78eb6e106ffb62c))

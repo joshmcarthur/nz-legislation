@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d243b917089a4e71358d5926dbcca7e9a24f559/secondary-legislation/pco-drafted/2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a07855c1d2602f53dedee5c7dd938b16ba50372e/secondary-legislation/pco-drafted/2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019](../../../secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59891ef864b3b0cc5f518aef17bebe92c042f258))
+- 1 July 2022: [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019](../../../secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aae9680e93576f6ca1122a43a77de7f5b70b49f5))

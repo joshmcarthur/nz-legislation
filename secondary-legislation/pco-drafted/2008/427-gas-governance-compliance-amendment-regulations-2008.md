@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3beb9e11372719208be77ca90316c5bde5a8356d/secondary-legislation/pco-drafted/2008/427-gas-governance-compliance-amendment-regulations-2008.md) | first version |  |
+| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72326b2805a6f81b51f490a2afefbbb1e1d768ed/secondary-legislation/pco-drafted/2008/427-gas-governance-compliance-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 December 2008: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fa160392dce3675d810557fee647043b21a7b14))
+- 4 December 2008: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3243afeb7a05e17227d5f77668904bca6eb4eaf2))

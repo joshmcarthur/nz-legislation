@@ -1,6 +1,6 @@
 # Leases and Sales of Settled Estates Act 1865
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4556a75470fe5f172326386cdeb45fa87ca13d59/3-leases-and-sales-of-settled-estates-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/3-leases-and-sales-of-settled-estates-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/703786f2cee18353a7dff502e54a80e77831f4d5/3-leases-and-sales-of-settled-estates-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/3-leases-and-sales-of-settled-estates-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/3/en/latest/) · [All legislation](../../../README.md)
 
 **1865 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55ee9db5c7dbaa2341615b0268d0d7f444400fd3/act/public/1865/3-leases-and-sales-of-settled-estates-act-1865.md) | first version |  |
+| 25 August 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfcdcff63fd84f548074ba83e5e474f8555393ac/act/public/1865/3-leases-and-sales-of-settled-estates-act-1865.md) | first version |  |

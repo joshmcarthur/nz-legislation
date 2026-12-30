@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Insurance Law Reform Act 1985](../../../act/public/1985/117-insurance-law-reform-act-1985.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf2dda1c0845b44383934f529d641547a96039d8/act/public/1925/25-life-insurance-amendment-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2dda1c0845b44383934f529d641547a96039d8) |  |
-| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b8c3d8fe4e57ea532b06cead17acd91597cf412/act/public/1925/25-life-insurance-amendment-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04e61f8a1c4b7590b8c2043112b44af2f4f43ad5..156b8ad90d79456e2b5f423c2b90c83e75811ed8) |
+| 3 September 2007 | [Insurance Law Reform Act 1985](../../../act/public/1985/117-insurance-law-reform-act-1985.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4e87dfb31f2419b1d014ce6d4578e92d9558a50/act/public/1925/25-life-insurance-amendment-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4e87dfb31f2419b1d014ce6d4578e92d9558a50) |  |
+| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0058c2ac27fdaf7badb5b51033303a65262a38ea/act/public/1925/25-life-insurance-amendment-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bae15f1369314afa8b1df94bb950701808fe8b94..edfe545adb057151bdabca782530f86da57ab117) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e02d2c856b80717c87d2962b9e99080a4900946))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/081bf2cb1f19008f85af6cb104597680a29a8c76))

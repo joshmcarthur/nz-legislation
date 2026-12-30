@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2763e075634f7a8e1ba396d9f3d08a66b108ea4d/secondary-legislation/pco-drafted/2017/232-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1232f2a174b5536e49c89bd4dfa8133e9890b6d0/secondary-legislation/pco-drafted/2017/232-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2017: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4af3d4d5da0d651c8fc6867cf4e3d3f9317380bd))
+- 1 December 2017: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e205cccbbcfb9eecdc03d48ead540d4ec5ff63b7))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b56cab5ffeee44bdaec75b6ca9369714136cb28/secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5acf8b8d3ab9bc692988e546a239bdd7665f025a/secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2015: [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](../../../secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02eb1e1d2f86e1fd59bf6200bba1f9a6b7f760a5))
+- 1 February 2015: [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](../../../secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4d9ce6ea11c3fb3bc7be96ac6d76f144bf33b88))

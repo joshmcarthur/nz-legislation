@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bafed324a4f61ca2b9e1a7d8e6c8a761744468d/secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md) | first version |  |
+| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5ef06c73afef4b30ee67ab50c68449cf533b477/secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 September 2014: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fd46552a3e4409e03ef8fb97e7ff06364ec9d52))
+- 5 September 2014: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2037b83e4c71764a656d6b386ade888b0e907f14))

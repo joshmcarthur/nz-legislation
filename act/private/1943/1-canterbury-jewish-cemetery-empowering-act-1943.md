@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1221d2d19cb9489c0868fc60610c1f229f5d7a45/act/private/1943/1-canterbury-jewish-cemetery-empowering-act-1943.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1221d2d19cb9489c0868fc60610c1f229f5d7a45) |  |
-| 25 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ed1e102a3e6322683661d24d9adf1e9f35ace27/act/private/1943/1-canterbury-jewish-cemetery-empowering-act-1943.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afed491890c687fe866d8283357dee46839ce088..906d8ffb829d2256ae0e2ce4bbfd8d6ee25675ec) |
+| 26 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d17c8270e32972ade422b0f9a88729723c97244c/act/private/1943/1-canterbury-jewish-cemetery-empowering-act-1943.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d17c8270e32972ade422b0f9a88729723c97244c) |  |
+| 25 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/196c74d8739cbe4919c369a1b1e3cc0ac515aac7/act/private/1943/1-canterbury-jewish-cemetery-empowering-act-1943.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3c6369eb273722f8db8c8f24df51faec902722a..fab0b47bcd853cd01993ea407ef038d8b36148e9) |

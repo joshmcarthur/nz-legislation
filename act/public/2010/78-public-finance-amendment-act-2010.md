@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce20164a385ac917a22873c6a38a17974b8f4fcb/act/public/2010/78-public-finance-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e90fdddaf9e8c9b44e8107adf56cd231489438b6/act/public/2010/78-public-finance-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76abb5f9f467dbfa154391ba4284b9f652f6b8d2))
+- 7 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b90f9994728d5a80e1d22e7b72bbc6ee09da3395))

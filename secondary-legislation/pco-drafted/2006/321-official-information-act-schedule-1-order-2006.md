@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f20884cc43b2d65222985ce3d2d5d8ea3a981fe/secondary-legislation/pco-drafted/2006/321-official-information-act-schedule-1-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5875b50e85eefd18ce362d4d961f23b539d2b2d/secondary-legislation/pco-drafted/2006/321-official-information-act-schedule-1-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48b468525a767c0eb2dbc0a5dd9340a5233d3851))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db5a6585e626b8d916014af6b474b0572f4147e))

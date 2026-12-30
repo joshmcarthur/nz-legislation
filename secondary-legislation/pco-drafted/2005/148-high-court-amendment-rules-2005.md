@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b2bc46aef621f23c1700c4d5012b74e5ac60dc6/secondary-legislation/pco-drafted/2005/148-high-court-amendment-rules-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7208f10c8f52e409a04ca0d91beb2233e449a65/secondary-legislation/pco-drafted/2005/148-high-court-amendment-rules-2005.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))

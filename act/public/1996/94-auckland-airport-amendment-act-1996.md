@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409ab03777167deb75415e063a670f7ec32e6125/act/public/1996/94-auckland-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/409ab03777167deb75415e063a670f7ec32e6125) |  |
-| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fa13136902cd46a1091542e998e682dd48731a1/act/public/1996/94-auckland-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54fb19b0d29a8316b80e11a5be58655fd2dc82c2..8b4742d4ddf33b149b48ac8767b4175cff9add0e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13f4d8e72c21bd26bee4902500b42f9d3b8b14e4/act/public/1996/94-auckland-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13f4d8e72c21bd26bee4902500b42f9d3b8b14e4) |  |
+| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37f022836396302d4d98ea43945caaeeb0cb4328/act/public/1996/94-auckland-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/269936804d4b3fa1645cf68b1b5773b5b724674e..d62021c4b2702e97b46e9db72a2fb133a736ea05) |
 
 ## What this law changed (1)
 
-- 1 July 2003: [Auckland Airport Act 1987](../../../act/public/1987/195-auckland-airport-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e7c318208adcc81c29de7e3936f83a8d223f16a))
+- 1 July 2003: [Auckland Airport Act 1987](../../../act/public/1987/195-auckland-airport-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90eaaf17ab86cc445bab662f2ea08ead98e1cdf4))

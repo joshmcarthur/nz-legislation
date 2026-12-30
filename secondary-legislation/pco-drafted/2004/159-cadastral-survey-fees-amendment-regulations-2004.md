@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae071141c5991c6a0a5e74ba5aba57cf7b92281f/secondary-legislation/pco-drafted/2004/159-cadastral-survey-fees-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a53fc061f376feea94b0036ce28cb30def68c008/secondary-legislation/pco-drafted/2004/159-cadastral-survey-fees-amendment-regulations-2004.md) | first version |  |

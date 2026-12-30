@@ -1,6 +1,6 @@
 # Whakatōhea Māori Trust Board Order 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c691dc71ba98bf0f5117ea907f67c258b7d7dbd6/258-whakatohea-maori-trust-board-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/258/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abbf2ab884b41e82a84e4bc472f7477443edf5d8/258-whakatohea-maori-trust-board-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/258/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/258** · Ended on 5 June 2024. Not on `main` · Ministry of Māori Development—Te Puni Kōkiri
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2024 | [Whakatōhea Claims Settlement Act 2024](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c691dc71ba98bf0f5117ea907f67c258b7d7dbd6/258-whakatohea-maori-trust-board-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/769c567b7e0f2aadd4f2407e4198876473b8a263) |  |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cc26d4cb38c3d625c313be48f49f554340a0e30/secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4d57363c37fe928f0038819bbc5bb95bec82e13..c691dc71ba98bf0f5117ea907f67c258b7d7dbd6) |
+| 5 June 2024 | [Whakatōhea Claims Settlement Act 2024](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/abbf2ab884b41e82a84e4bc472f7477443edf5d8/258-whakatohea-maori-trust-board-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79948b518bb1fddbef6162d89cd00193869716a0) |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3923ef367d5d3d1554347e769a8a5eceb8e8edec/secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/73ba2743245388a4a08daca86169d43feefc0fcb..abbf2ab884b41e82a84e4bc472f7477443edf5d8) |

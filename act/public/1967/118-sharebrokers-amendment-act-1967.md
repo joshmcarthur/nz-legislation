@@ -1,6 +1,6 @@
 # Sharebrokers Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d3ad236291482d2e502604ceaa27c76ddeb3350/118-sharebrokers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/118-sharebrokers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/118/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9855efc2b7b818c78e6bd471769e7d57b9309893/118-sharebrokers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/118-sharebrokers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/118/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 118** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58ab5d6ceaef01353ff3a7a1e8d8b0243666e419/act/public/1967/118-sharebrokers-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/126ab8ff659791344bd5e0dc336e342e42d3cec3/act/public/1967/118-sharebrokers-amendment-act-1967.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d7af063bbb4ff6c697006e7629bfb54b593525e/secondary-legislation/pco-drafted/2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/816b6c29277a24d8980c9fccfdfb23a77e907dbc/secondary-legislation/pco-drafted/2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 21 February 2014: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0eab75cadc22bd75c95488ff11d971ab900450b5))
-- 1 April 2014: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df8c2e17ee548f05e90655bb2ded92000215edfc))
+- 21 February 2014: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38942fca8468edf2d579762f187ee3cd8c186852))
+- 1 April 2014: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da31d2faa497ac4fe3005e64defc2dd4c8127b4e))

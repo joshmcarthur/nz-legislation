@@ -1,6 +1,6 @@
 # Health Sector Transfers (Provider Arrangements) Order 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d31180277a9ab4e07358952a504c417f4a2e190/219-health-sector-transfers-provider-arrangements-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/219/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7d24c5e1697f31a561685eac965ed55d5584222/219-health-sector-transfers-provider-arrangements-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/219/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/219** · Ended on 1 July 2022. Not on `main` · Ministry of Health
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d31180277a9ab4e07358952a504c417f4a2e190/219-health-sector-transfers-provider-arrangements-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/128574e9e4c6c4f656f62de55bf51ea620a2507b) |  |
-| 5 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63784eaa54cc555c797402d792fce04f41849d64/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9ac4ea82914d8a66cce039f95191b24085bfe87..2d31180277a9ab4e07358952a504c417f4a2e190) |
+| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7d24c5e1697f31a561685eac965ed55d5584222/219-health-sector-transfers-provider-arrangements-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1db5e486331100496c71da479d9543b919eaf321) |  |
+| 5 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae70a92816fa9c5e500f2003460a5b61454f3b81/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/391176a42534fb1f76ef240fa083196bf1e208cc..b7d24c5e1697f31a561685eac965ed55d5584222) |

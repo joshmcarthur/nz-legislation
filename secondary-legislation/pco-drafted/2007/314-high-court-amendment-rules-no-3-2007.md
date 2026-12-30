@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e38f9d6b288295d096183197eba9a042d3609b65/secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fe60ec44e9fad8878ff7a6ce33afd2378d219e3/secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51c2f5a77d652b9072dd8d3d5edff2f6aafdcbe1))
+- 1 November 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c150f5e038215bddca1369d2c41d4a9b36221ad5))

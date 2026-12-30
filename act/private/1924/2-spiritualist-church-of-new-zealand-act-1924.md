@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c081397fe0a73770876532488fa134d5e1d52b8/act/private/1924/2-spiritualist-church-of-new-zealand-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c081397fe0a73770876532488fa134d5e1d52b8) |  |
-| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/095b4ecaa79ef374572404711f6f4cea46bf7612/act/private/1924/2-spiritualist-church-of-new-zealand-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16435c9fcbe0d528f32803b88a2406979d87fe52..a897216e38c25a2c376277cfa3d19207bb77cddf) |
+| 23 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/020bb6457b895e8d9b8a5bffdac10fc84e5f98ba/act/private/1924/2-spiritualist-church-of-new-zealand-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/020bb6457b895e8d9b8a5bffdac10fc84e5f98ba) |  |
+| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0f210ccb1c4da77ef0896756411d531f2a0483e/act/private/1924/2-spiritualist-church-of-new-zealand-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75b6ffe7ee34017c2e3c6b71fe67416af5dc39c6..68e2ea27df8d8a28adc95503d16c5a35682745aa) |

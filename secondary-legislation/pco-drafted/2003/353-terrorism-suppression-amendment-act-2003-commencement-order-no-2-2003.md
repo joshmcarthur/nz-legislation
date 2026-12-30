@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47ab3f2cdfda20932e2e21e1131aa2ecd46470e9/secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33005cd2a44e70e99eb29e17b274861749cacbd8/secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md) | first version |  |

@@ -1,6 +1,6 @@
 # Aliens Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20525b1cd235f8a07ac5fc6cfe34faa95b805bfd/5-aliens-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/5-aliens-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89827872236b06e5a05e961b15ec745aad6a384b/5-aliens-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/5-aliens-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/5/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ab73dd5243b19d929c328a159bc2a6fa6b2703d/act/public/1908/5-aliens-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4379bb814614501d799ff817446a45ed54f4d000/act/public/1908/5-aliens-act-1908.md) | first version |  |

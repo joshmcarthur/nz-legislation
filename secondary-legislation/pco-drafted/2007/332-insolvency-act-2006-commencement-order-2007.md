@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b622dc54e24fcca876c2c3312cc73110fa0e1bb7/secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fcc7290f9cc1901f7fa7b321844564f5b3a0c81/secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 December 2007: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c70a54d025a3e188aeb462de65871e472238fa87))
+- 3 December 2007: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13c317e97ad2be242916b9a9c0cc6afbb726fe95))

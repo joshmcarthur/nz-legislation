@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (MASH Trust) Order 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7eadde32331a8438726152917e0abb60df0badd9/75-sleepover-wages-settlement-mash-trust-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/75-sleepover-wages-settlement-mash-trust-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/482e2d27049adb0987bfc8313b031742357dd459/75-sleepover-wages-settlement-mash-trust-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/75-sleepover-wages-settlement-mash-trust-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/75/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/75** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 | [Sleepover Wages (Settlement) Act 2011](../../../act/public/2011/98-sleepover-wages-settlement-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7eadde32331a8438726152917e0abb60df0badd9/75-sleepover-wages-settlement-mash-trust-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87bf2c9a0e40546200bd0c492d6e9f76bae982dd) |  |
-| 2 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/655c85a3ed53d91ef40eb881fd5547bf29fdb2ef/secondary-legislation/pco-drafted/2013/75-sleepover-wages-settlement-mash-trust-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35d87eb7b1cfa3a607a97a00f1c822c5913d6936..7eadde32331a8438726152917e0abb60df0badd9) |
+| 19 October 2016 | [Sleepover Wages (Settlement) Act 2011](../../../act/public/2011/98-sleepover-wages-settlement-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/482e2d27049adb0987bfc8313b031742357dd459/75-sleepover-wages-settlement-mash-trust-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/671b438e32ab3c169d78fe14726931be2cf8c428) |  |
+| 2 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5aede0e49a785c2f9d1a3fd89fc0ad26fcfa8081/secondary-legislation/pco-drafted/2013/75-sleepover-wages-settlement-mash-trust-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88c6934e6c88e0943bfe485ea7758d2d64230ac1..482e2d27049adb0987bfc8313b031742357dd459) |

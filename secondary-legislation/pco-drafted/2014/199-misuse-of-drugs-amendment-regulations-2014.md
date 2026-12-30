@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29fbbc2cb2eebd50a19cf60d255611fd8b1c2acd/secondary-legislation/pco-drafted/2014/199-misuse-of-drugs-amendment-regulations-2014.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f472d5b0f281a1726eed02ea7a16d4362fe045a9/secondary-legislation/pco-drafted/2014/199-misuse-of-drugs-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2014: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21177055b47aaaed1529306a05f473058b3a5696))
+- 1 July 2014: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1a3d9ef527f0b71121da05ec4b96ff96cf80474))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df8f42ad5dac424b2daaa37ac6d87dd59fe3c3a/secondary-legislation/pco-drafted/2012/414-climate-change-unit-register-amendment-regulations-2012.md) | first version |  |
+| 13 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e61b0d772e98fd58ac6047858cfcb81ed78d2f54/secondary-legislation/pco-drafted/2012/414-climate-change-unit-register-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2012: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0be45617dd8d6b90eac8656c3501f3355fca6036))
+- 18 December 2012: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33deda2771cb1c07ef35f20527a3e41abecca290))

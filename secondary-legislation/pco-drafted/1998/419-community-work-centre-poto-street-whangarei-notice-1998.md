@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/595be0ea42e9aa583ac19161aee12250e146f6a5/secondary-legislation/pco-drafted/1998/419-community-work-centre-poto-street-whangarei-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fba7e37c2a8f8fb45900ba231a0f6229b0eb6130/secondary-legislation/pco-drafted/1998/419-community-work-centre-poto-street-whangarei-notice-1998.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ce9d7c5ed9bd9946a1edffa5dcec202e80e9dcb/secondary-legislation/pco-drafted/2025/297-education-and-training-manukau-institute-of-technology-and-unitec-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7474147527aaa10d5b8dda84df821e971ac8451b/secondary-legislation/pco-drafted/2025/297-education-and-training-manukau-institute-of-technology-and-unitec-order-2025.md) | first version |  |

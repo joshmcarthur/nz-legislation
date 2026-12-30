@@ -1,6 +1,6 @@
 # Native Lands Frauds Prevention Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b890fb9f7174b9a99589fefb99f117570bf059a5/75-native-lands-frauds-prevention-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/75-native-lands-frauds-prevention-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2274ba45de194126c31c284065afd84acaa266e7/75-native-lands-frauds-prevention-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/75-native-lands-frauds-prevention-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/75/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abd56b046126f02f4707d8bcb2eaf76dd2fa3be3/act/public/1870/75-native-lands-frauds-prevention-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed5e330bed9ba264f3e6d894b79b5b3210da1ac8/act/public/1870/75-native-lands-frauds-prevention-act-1870.md) | first version |  |

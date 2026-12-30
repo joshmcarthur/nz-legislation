@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/103b014400c28e52cd85dad85b58409f36dc82ec/secondary-legislation/pco-drafted/2025/205-family-court-amendment-rules-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ec49143667e2b204f7326a2d828542c9d8c76a2/secondary-legislation/pco-drafted/2025/205-family-court-amendment-rules-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 October 2025: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/340d241ea1dc227da43d651ca96f4c5b54fc3ceb))
+- 17 October 2025: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50010ac0c40b502d2ebacbac4e1a6a50cc13a419))

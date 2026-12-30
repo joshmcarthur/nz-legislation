@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c82dd785492340b3a3fe2ffa83f5b2576682e4dd/secondary-legislation/pco-drafted/1996/202-flags-emblems-and-names-protection-ruakura-order-1996.md) | first version |  |
+| 19 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bf4f92c3d168b488b88613d6f92de2fa504349f/secondary-legislation/pco-drafted/1996/202-flags-emblems-and-names-protection-ruakura-order-1996.md) | first version |  |

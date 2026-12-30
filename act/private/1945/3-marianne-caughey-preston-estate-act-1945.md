@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf6da6d1c7a3932226aa6e7cb42c6b7a8c454163/act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf6da6d1c7a3932226aa6e7cb42c6b7a8c454163) |  |
-| 24 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff782b8cb302fe61c11c7dbdd2c97ba6176a73d3/act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3956075e69c502644c6db5449e926c30ba412b03..b5b55221c9941395afdc8fdbc796d0c0b4940759) |
+| 25 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b81f9a4df4f341abea8f32d274c639928384b72/act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b81f9a4df4f341abea8f32d274c639928384b72) |  |
+| 24 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec3864785fcdeddd6be973060111ca33f296195c/act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aae9c6ddf68ad1bd3e4c705620fd19ad374ed125..4c6c2eca088fbded7a8b89e2b7c6c6b2503640d1) |

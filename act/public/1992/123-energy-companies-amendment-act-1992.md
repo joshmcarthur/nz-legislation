@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a96b88965179c647039a3e8014751dc0de330ee1/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a96b88965179c647039a3e8014751dc0de330ee1) |  |
-| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a694956f767ca5360566cf0890d127540e5b1af0/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e387632e5ca3eea16116f26a593114f27cef0c3..d782d8d779cdb3c033fa14853974522cfe45ce10) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c74e01ad1fcb14ca41d098a5de5fbc6a109071cb/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c74e01ad1fcb14ca41d098a5de5fbc6a109071cb) |  |
+| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45343daf175029b24fc43b481b6ca6807e82ad84/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/909c5008f572e419917f6d92901d0d993f794186..41a66bfdce2f5ab2791a922008dc318431341f8a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e3f2ae560cd0538e4c2248eec1e4132f6af26da))
+- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2681adaa2cd8b16f7f9c953b507ccb288a5e0d1))

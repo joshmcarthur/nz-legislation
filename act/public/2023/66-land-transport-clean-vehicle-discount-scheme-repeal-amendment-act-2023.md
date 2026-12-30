@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba52b432f99848acdbf56c4468397d4843eae452/act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md) | first version |  |
+| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d33f24496f8d1f5d7a542670a73e3358bdbbd7b9/act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (5)
 
-- 1 January 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68ec13cd244014edb7c9603f0b44c04583198726))
-- 1 January 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39604a035e6b6ff427f683ede0884c747125116f))
-- 1 January 2024: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bae30fc60a8f2fbad5da46be8dcd5240bc7a8782))
-- 1 January 2024: [Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4280bd70da70cf118a282b95776ac8df33283898))
-- 1 January 2024: [Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c840a3656ef6625e3cb3eb06faf744e32682ee28))
+- 1 January 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/780eb7bfae57198e5dcba730b40873056a2a79b1))
+- 1 January 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a116114408f010bcf60c19f431b6a5b4eda5f7d5))
+- 1 January 2024: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99b397e8b9450d017c8d2aa99f4ad94e29628cca))
+- 1 January 2024: [Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4726ca9e59fab79eab238f2e82c1b11f8a248b5))
+- 1 January 2024: [Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf076a4fb4621e0ec2bcd004e3c3b66c31c3bf58))

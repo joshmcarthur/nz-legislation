@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 | [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md)<br>[Maori Affairs Amendment Act 1967](../../../act/public/1967/124-maori-affairs-amendment-act-1967.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0094b4ddcf63e0fe01d6903ad0e67172c369c4b7/act/public/1964/46-maori-purposes-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0094b4ddcf63e0fe01d6903ad0e67172c369c4b7) |  |
-| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bb7ceb5235abd5212b164285348628127adc7e4/act/public/1964/46-maori-purposes-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3d770e0e927423c7b3bbe550ef5fb3af8b6db8c..fef0515afe4b3ce6aa8fa6da5a952b1fe5a023fc) |
+| 1 July 1993 | [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md)<br>[Maori Affairs Amendment Act 1967](../../../act/public/1967/124-maori-affairs-amendment-act-1967.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/98867bd2ce8747ddd95fea8dab242a2877a2bc4b/act/public/1964/46-maori-purposes-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/98867bd2ce8747ddd95fea8dab242a2877a2bc4b) |  |
+| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/193a8b60cd131dad4bc2b3786597ad43416ac639/act/public/1964/46-maori-purposes-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa8119a9baf6e42a3a6e88ddd17e8899f6436376..df48fe1cd22bca191eabf7d6d4a19a9fc0bef1c5) |
 
 ## What this law changed (3)
 
-- 11 November 1964: [Maori Purposes Act 1948](../../../act/public/1948/69-maori-purposes-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1288b820d919716f6ecdbd55e39fbbc2e52fe421))
-- 1 July 2003: [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36a343bd75fdb808199d9d2997cbc2e089b94e0c))
-- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09331b596a17566dc421bfeb7cd50cf9cdad8f8e))
+- 11 November 1964: [Maori Purposes Act 1948](../../../act/public/1948/69-maori-purposes-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17cafd1662f11ed3332683a5f7d20145c5fc9aa0))
+- 1 July 2003: [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6e4c3c929cb4ff0e773c34e049e75e734be943f))
+- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c40bd5be0c0e50b949c35bea0b4a01e178dab0bd))

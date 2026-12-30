@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 1988 | [Canterbury Provincial Buildings Vesting Amendment Act 1988](../../../act/public/1988/106-canterbury-provincial-buildings-vesting-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/66a37d76bd8d27a79d7690a44d0e9e22e91b6c88/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66a37d76bd8d27a79d7690a44d0e9e22e91b6c88) |  |
-| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70b9e59635dde06a0d0e7e1094b63ef11935a23f/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/285e3ff6567d21ec872c87e4757db61964632317..b42317ff819e8848403c09435af2db185410f94c) |
+| 14 July 1988 | [Canterbury Provincial Buildings Vesting Amendment Act 1988](../../../act/public/1988/106-canterbury-provincial-buildings-vesting-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/75c51fae27f5b58082e3ca262a038b2a7b48876c/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/75c51fae27f5b58082e3ca262a038b2a7b48876c) |  |
+| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ce8a8077b0738a8a333adb9dd20940b59427d7d/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca51cc18101ce28422b279b89aa1bd46412fb7d0..e38184d484bf5d58f39f44158adb63a12280af9e) |
 
 ## What this law changed (3)
 
-- 8 September 1999: [Reserves and Other Lands Disposal Act 1955](../../../act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34af8bf7c06db33e294097849d8f2a81370c1cfe))
-- 3 September 2007: [Taranaki Harbours Board Empowering Act 1908](../../../act/local/1908/9-new-plymouth-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cab47ef45596da7d1b94438d11b29c7a779c2fa))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ea562e7b22942af8a0699787a3b82553aa04e2))
+- 8 September 1999: [Reserves and Other Lands Disposal Act 1955](../../../act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d1254a0f59bcb16520c30d6a91d7792c9c3fa8e))
+- 3 September 2007: [Taranaki Harbours Board Empowering Act 1908](../../../act/local/1908/9-new-plymouth-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62e3bfddf76eb9f6c2c830efe97b0c4320faa388))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4827530713cde6b1068f5806d1517396437d108))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adbbd11856e8fccb4069d70bfc06471ad8ee992e/secondary-legislation/pco-drafted/1993/303-energy-companies-mercury-energy-limited-vesting-order-1993.md) | first version |  |
+| 24 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/637b5d0db29aeffc8c9e8cc6b3aecc5f29e4d054/secondary-legislation/pco-drafted/1993/303-energy-companies-mercury-energy-limited-vesting-order-1993.md) | first version |  |

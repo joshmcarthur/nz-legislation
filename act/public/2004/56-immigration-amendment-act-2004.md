@@ -1,6 +1,6 @@
 # Immigration Amendment Act 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dde5b5d292c6386c17606377323d7f562e7e2fcc/56-immigration-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/56-immigration-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f2b4ed2ea2888cdf1f478512726ad9c0251fbf5/56-immigration-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/56-immigration-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/56/en/latest/) · [All legislation](../../../README.md)
 
 **2004 No 56** · Ended on 29 November 2010. Not on `main` · Department of Labour
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dde5b5d292c6386c17606377323d7f562e7e2fcc/56-immigration-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7de22c8ba38e75f5e905b98ce4e17a5b2644de81) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/254d9fa34bb0f01f5cac43dfc9ab45a9effc626a/act/public/2004/56-immigration-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/254d9fa34bb0f01f5cac43dfc9ab45a9effc626a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b931962dc0c6b5ee6ec0a95a2a8187d1a38cc855..dde5b5d292c6386c17606377323d7f562e7e2fcc) |
-| 1 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a58179c1960e9d30bda8b4fe34b5b612e6d8d722/act/public/2004/56-immigration-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d2865a76e8433b5a8a829a45bffce44e75432c70..dde5b5d292c6386c17606377323d7f562e7e2fcc) |
+| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f2b4ed2ea2888cdf1f478512726ad9c0251fbf5/56-immigration-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eaa3df95b6d20fd318989e84436db66615c10258) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cd4160e7da2387c6de4b58fb89d946bd4545b80/act/public/2004/56-immigration-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd4160e7da2387c6de4b58fb89d946bd4545b80) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a58ecaed887c2235b40069642a1f7b8991b68521..0f2b4ed2ea2888cdf1f478512726ad9c0251fbf5) |
+| 1 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a31ab977cbe72ec47301032a72f0f5ed065b61bb/act/public/2004/56-immigration-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/368d7106733762d702d62669f4e9dd8135fa3b6e..0f2b4ed2ea2888cdf1f478512726ad9c0251fbf5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2228b3e44bb84f64a5d65a5dcbe1aa6e527dabd))
+- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9eead4ae833f7dd3b143551bd7f7b8341900530))

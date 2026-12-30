@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8983545a82e16bbc0be7252fed4d59a9371e0f32/act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md) | first version |  |
+| 5 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/907a61644bca4d5d76f159e1eab969978f2085ff/act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (4)
 
-- 6 March 2024: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d63b3dd27a597a72973b6ab1b85d53aa06ed8c5))
-- 6 March 2024: [Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5f515b921c706196eb84edcdcdc525c48e0328b))
-- 6 March 2024: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b381c5b6a539c7f6ef06e9503ac2057a63c0522c))
-- 6 March 2024: [Smokefree Environments and Regulated Products Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adc7bf8c05f391c726e7d6038d3d9457af412f78))
+- 6 March 2024: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d963021f450a18f8736488a6216591c5aa7e16c))
+- 6 March 2024: [Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e095fc76b7cd3b95719230c6f9efd7ccd2884e9f))
+- 6 March 2024: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/564040824a18d94c978bd3fcf9d434ec46c588e4))
+- 6 March 2024: [Smokefree Environments and Regulated Products Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dc278e7c090f89c4903aff6c06a4afddccbcea2))

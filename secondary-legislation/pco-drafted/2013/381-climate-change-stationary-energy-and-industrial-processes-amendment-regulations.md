@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60d241610ac48e6e1c7cd4d6c793dc6afff1ca33/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8277e6398dc819e306765f8d41db3844db219b1/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b8d680cf7dea7ef90b4906b1b88a9754fc76bde))
-- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d53fa9d2a230cd6ff2fd89209035abd28db3461))
+- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b55cd2b50ccd54930e27b5c44ab110106d7f998))
+- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f494560130e127f92589de858658f6b9fe590003))

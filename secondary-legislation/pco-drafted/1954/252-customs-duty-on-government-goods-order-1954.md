@@ -1,6 +1,6 @@
 # Customs Duty on Government Goods Order 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c305020bed4cea35a5f853a432f64cf4f0d31a8d/252-customs-duty-on-government-goods-order-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/252-customs-duty-on-government-goods-order-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/252/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbc875ea1ffff83a98ee9865efc9c872fb3ae425/252-customs-duty-on-government-goods-order-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/252-customs-duty-on-government-goods-order-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/252/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1954/252** · Ended on 28 February 1972. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 February 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c305020bed4cea35a5f853a432f64cf4f0d31a8d/252-customs-duty-on-government-goods-order-1954.md) | first version |  |
+| 28 February 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbc875ea1ffff83a98ee9865efc9c872fb3ae425/252-customs-duty-on-government-goods-order-1954.md) | first version |  |

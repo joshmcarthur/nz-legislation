@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e68517c25331b86075f0edc12d034afd49453406/secondary-legislation/pco-drafted/2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md) | first version |  |
+| 5 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d938490016e16a4ebbf1c1dab8262930c428ffe7/secondary-legislation/pco-drafted/2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 January 2023: [Resource Management (Stock Exclusion) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0266781ba2f13efaaba74360c122c4b500100c9))
+- 5 January 2023: [Resource Management (Stock Exclusion) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfe0d096feb1309ae39d1abf20a01e927c14d061))

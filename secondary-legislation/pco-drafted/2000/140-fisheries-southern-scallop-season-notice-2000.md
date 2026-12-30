@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 February 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d46afc5416d93ac09107fdf91fdd067bb35002cf/secondary-legislation/pco-drafted/2000/140-fisheries-southern-scallop-season-notice-2000.md) | first version |  |
+| 14 February 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/010c6f7f35f3c87016c62476c9a2da6f6b5179fb/secondary-legislation/pco-drafted/2000/140-fisheries-southern-scallop-season-notice-2000.md) | first version |  |

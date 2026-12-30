@@ -1,6 +1,6 @@
 # Social Security Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9942e9c2fb6891b4c21235b4c3409cc38b8d9e17/80-social-security-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/80-social-security-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1131bd59aa7c0b7e4a33c3de70e056bdcedd0030/80-social-security-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/80-social-security-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/80/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 80** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28ae41c353ee84226589ea0401bf6e48011cc687/act/public/1959/80-social-security-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11dc30acbd31d5eb84ff15a1f1f634efa9b9b09d/act/public/1959/80-social-security-amendment-act-1959.md) | first version |  |

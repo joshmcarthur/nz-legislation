@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/216b083d73806874c17217b7d74d175a2e3a2536/secondary-legislation/pco-drafted/2000/98-community-work-centre-winston-avenue-christchurch-notice-2000.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5ac02852182c6485ee24d7a657ecf5152909c11/secondary-legislation/pco-drafted/2000/98-community-work-centre-winston-avenue-christchurch-notice-2000.md) | first version |  |

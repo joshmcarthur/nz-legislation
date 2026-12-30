@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9df04a0c4d1522c0a54c050b74ab77c310fea2a/secondary-legislation/pco-drafted/1995/223-huka-falls-scenic-reserve-bylaws-1995.md) | first version |  |
+| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23f7830341337cc05b308ad0165b30664041cb19/secondary-legislation/pco-drafted/1995/223-huka-falls-scenic-reserve-bylaws-1995.md) | first version |  |

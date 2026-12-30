@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffc03f3c5f39284206a8f6ab500267b719f757f5/secondary-legislation/pco-drafted/2007/236-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5201751b1003c68fd3b4e915753d3966be7c15c5/secondary-legislation/pco-drafted/2007/236-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/281de8ee9d2ca7df51d483a91cd470c87a979518))
+- 1 October 2007: [Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f21c375b31d973421ddae3c06d1cfbf613a37ae0))

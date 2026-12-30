@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae2322f857b8c90533f7e425906f36d16e6cc7fe/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae2322f857b8c90533f7e425906f36d16e6cc7fe) |  |
-| 1 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21971f40601cfee458370713cf5ecdc855a4a48f/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb4d3dc99c360c2d4cc3274d43cd3b339053131c..87fe165152912823c8b696e3d4a0f82ef1be66f3) |
+| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a93a2e98fbb4040ad63364b657a115601b079472/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a93a2e98fbb4040ad63364b657a115601b079472) |  |
+| 1 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d92ccee4559e61c465d96ccad215a70754f95a6d/secondary-legislation/pco-drafted/2020/238-new-zealand-defence-force-long-service-awards-regulations-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b27aa1259600097736afe2705c5585ad6d4c682a..4a4caa3c07641bdd9a481b676dea1a273d769f9b) |
 
 ## What this law changed (3)
 
-- 2 October 2020: [Air Efficiency Award Regulations 1954](../../../secondary-legislation/pco-drafted/1954/15-air-efficiency-award-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c75b3866d4529289a50b7d2dc7c57838622f1e2b))
-- 2 October 2020: [Efficiency Medal Regulations 1966](../../../secondary-legislation/pco-drafted/1966/34-efficiency-medal-regulations-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e1e8ed0427b3b1daf2b3c3d3d128f9bcbc56e44))
-- 2 October 2020: [Efficiency Decoration Regulations 1966](../../../secondary-legislation/pco-drafted/1966/35-efficiency-decoration-regulations-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae859b990ba2bbf8cfedf6fd599ee50405006641))
+- 2 October 2020: [Air Efficiency Award Regulations 1954](../../../secondary-legislation/pco-drafted/1954/15-air-efficiency-award-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5bd0b578294adb8febf4b50beea8800964f2e77))
+- 2 October 2020: [Efficiency Medal Regulations 1966](../../../secondary-legislation/pco-drafted/1966/34-efficiency-medal-regulations-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcde3dc794bcdca918820d9054c1e9b34f8a5ef6))
+- 2 October 2020: [Efficiency Decoration Regulations 1966](../../../secondary-legislation/pco-drafted/1966/35-efficiency-decoration-regulations-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/736b1fe37cb074d3f334f70fb86bac357b625fa8))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7dfc9e186abe97f0e89b45df77b7435998b7d41/secondary-legislation/pco-drafted/2006/331-tariff-chile-order-2006.md) | first version |  |
+| 3 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60677e60695e9442e9cfce14015fad86d115ac3c/secondary-legislation/pco-drafted/2006/331-tariff-chile-order-2006.md) | first version |  |

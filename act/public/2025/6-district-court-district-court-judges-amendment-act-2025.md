@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7e79e372ad7b34d0ced619ab70806e9607ab3c0/act/public/2025/6-district-court-district-court-judges-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7e79e372ad7b34d0ced619ab70806e9607ab3c0) |  |
-| 12 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00b6464c7e219aa3b844bccf688f8e1a0042e27b/act/public/2025/6-district-court-district-court-judges-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8efa160ecedc8f4083faa7a57e7a9118f5e02eb..5ec24068ac949491c5393037f56b3cfd8b06c626) |
+| 12 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/442ec338e1edab40a6428c26fb72ac6586e5183a/act/public/2025/6-district-court-district-court-judges-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/442ec338e1edab40a6428c26fb72ac6586e5183a) |  |
+| 12 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e8efb221f100e641dc45a22e755f96e8628c33/act/public/2025/6-district-court-district-court-judges-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0085bb768d65c7ae22d0a99def866a81c799721e..1e6c9f7342dcea1d71a10c05a8ad0b9b14de1750) |
 
 ## What this law changed (1)
 
-- 13 March 2025: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7648fcd0e3d941f95736f047dcc6605c17841fb))
+- 13 March 2025: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f793bcf8c608d16dc1f3c07f0582cbbab97702f2))

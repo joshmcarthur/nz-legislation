@@ -1,6 +1,6 @@
 # New Zealand-Australia Free Trade Agreement Order (No 2) 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/548c537442de48e66f06df476154b8f7626388f8/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/312/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d4b3a52ecda656fcd3f3ff7a1289926ca5826d2/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/312/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1976/312** · Ended on 1 January 1983. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/548c537442de48e66f06df476154b8f7626388f8/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) | first version |  |
+| 1 January 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d4b3a52ecda656fcd3f3ff7a1289926ca5826d2/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) | first version |  |

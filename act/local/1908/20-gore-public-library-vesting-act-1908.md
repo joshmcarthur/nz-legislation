@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bfd91a4a3dbe23a7aab3be05d612025b31b7da5/act/local/1908/20-gore-public-library-vesting-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7bfd91a4a3dbe23a7aab3be05d612025b31b7da5) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/583bf10c451c2ca32ed505ddc750c24e993a4225/act/local/1908/20-gore-public-library-vesting-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/190b2310dcf8500ebd62002534912e741d8d923a..b96d7121f25cef81f4e3497d5054b45fb316cd1a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abb8fe82d0face8d328aca1f2aa29aebfd42e30a/act/local/1908/20-gore-public-library-vesting-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/abb8fe82d0face8d328aca1f2aa29aebfd42e30a) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f5a0ca98081e26145deedf316796edf289f6f2e/act/local/1908/20-gore-public-library-vesting-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54258c2971ee93054d22241c38714b5d3479da8a..2153ba540e8029faa0388e725df8086bf3bb8325) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b11dbde045c2e3ac3c31b4227057514e3c31fce3/secondary-legislation/pco-drafted/2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac74c3bcf68d1dd1f12efab2906c4d3d2b2fa9bd/secondary-legislation/pco-drafted/2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/410dff9c3ac8f77b76db194626af513856205ec5))
+- 1 October 2007: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e5adc4fbe898dd7f255034882325d39d8029864))

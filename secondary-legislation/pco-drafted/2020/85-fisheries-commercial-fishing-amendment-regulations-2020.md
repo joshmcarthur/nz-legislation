@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5fd8111f36679e3caa32adfb0715cc9afadf2e5/secondary-legislation/pco-drafted/2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md) | first version |  |
+| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0ca7b068074eda8e5ed245a244e1d2fb586f88c/secondary-legislation/pco-drafted/2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80529ac0e4d951855a20eb2a337d6393a07bb2f4))
+- 1 July 2020: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a95e17acb04ba65b75f8a69ad1005fb1ffbfee2))

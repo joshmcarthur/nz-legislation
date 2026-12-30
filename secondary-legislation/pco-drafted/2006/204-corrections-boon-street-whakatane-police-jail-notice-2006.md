@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e0461e7248047400b8a7884f33914aac91a70f4/secondary-legislation/pco-drafted/2006/204-corrections-boon-street-whakatane-police-jail-notice-2006.md) | first version |  |
+| 4 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf8e49672ab33d9e91906039726d104477d34d5f/secondary-legislation/pco-drafted/2006/204-corrections-boon-street-whakatane-police-jail-notice-2006.md) | first version |  |

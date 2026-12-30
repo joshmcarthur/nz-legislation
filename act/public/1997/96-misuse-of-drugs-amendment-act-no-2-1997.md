@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4f2d6f96de6de5f3f40c41717b9d7b14c30c6a4/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4f2d6f96de6de5f3f40c41717b9d7b14c30c6a4) |  |
-| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c25a94e8c0e4b9ebd74d12e3fc437e2e139bb6/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2377bbc11fb681b61fa803b16db0f3e319fb5ecd..a43e5d87d8d78394b097325d7ecd2d448a7ed404) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9d7159b8e5ea7a9e720c3eb26387f33bdc4fa77/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9d7159b8e5ea7a9e720c3eb26387f33bdc4fa77) |  |
+| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03313743e6de8e877d34c15c72405548f5316ce2/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6fb3264df667f1f1be24c7e06eee43f9903be824..a6c7a9263ca59ecabeac2cd03fb9f131d6e7c7eb) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da917e2fab84c97a3a9e2882756475b667333feb))
-- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/271d2030abc19b026377413cf9363bf65eb5b8bb))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48631cfeb9a23b6bdc1ba357febc09d99ce776a8))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cea5e4a545cfe40c272d05f43c80701db5babe))

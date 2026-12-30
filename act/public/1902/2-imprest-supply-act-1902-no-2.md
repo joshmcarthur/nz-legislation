@@ -1,6 +1,6 @@
 # Imprest Supply Act 1902 (No. 2)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c9a66422d756d72cfcb43d8a87abfc601b89649b/2-imprest-supply-act-1902-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/2-imprest-supply-act-1902-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a05ebabddaa3d7f2003485c88e27dd755a2dc10/2-imprest-supply-act-1902-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/2-imprest-supply-act-1902-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/2/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06599ff087fb98e2204129117a2558f64a94791f/act/public/1902/2-imprest-supply-act-1902-no-2.md) | first version |  |
+| 29 July 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bb0cc5f60c0800bb00973e707a87ea95daa4d9d/act/public/1902/2-imprest-supply-act-1902-no-2.md) | first version |  |

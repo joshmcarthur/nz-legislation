@@ -1,6 +1,6 @@
 # Dental Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/682e2851a340d347496129b8a328cc335146ba0c/150-dental-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/150-dental-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/150/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05b7ecf6c23f3b38c964793ad71025c22ba26997/150-dental-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/150-dental-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/150/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 150** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/643d8edafb9a57f9796c5593199c2d4e8d911560/act/public/1988/150-dental-act-1988.md) | first version |  |
+| 16 November 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/665cfa4b98a41009da11d838e6fad763daab71fa/act/public/1988/150-dental-act-1988.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/decad66f006f95340f09da6bc78cc81ac108f95e))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a54f2af2ed0e28a7487b824c3a30432568fb2727))

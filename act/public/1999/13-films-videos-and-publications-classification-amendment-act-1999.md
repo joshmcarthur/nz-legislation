@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3447ab2ff7f36dbd8e0c2f253fa61e3e4b9c8333/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3447ab2ff7f36dbd8e0c2f253fa61e3e4b9c8333) |  |
-| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86c5ed1f322b902bcbe4bcb0af36b81612452120/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/776f9da8fab529fb2e2f0a78d063167798dffd35..03b0a6ba2f1438e1a46e2044699b23f25f047def) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bbdc31c34262c0a85143b475e0f257dc28f3517/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0bbdc31c34262c0a85143b475e0f257dc28f3517) |  |
+| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c704443fe9fdcbae39ddfda86a54d4b163b13af/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b77ce17ab9736f7b838a52c4cd734adfb887b8ca..7ebfc771e693e539810d3aa6a24bda4b5b1cd98a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eefa977e3a74ca424f90791f56d0635af89d35d))
+- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4bf3a22e979c5963536414d453b82e66d1c7dd8))

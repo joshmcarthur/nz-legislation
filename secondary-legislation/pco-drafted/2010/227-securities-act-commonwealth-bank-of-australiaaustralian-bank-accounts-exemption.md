@@ -1,6 +1,6 @@
 # Securities Act (Commonwealth Bank of Australia—Australian Bank Accounts) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b11b4f1525a20a1c2e47b6c530c633452ec044f6/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/227/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1e062973d1b7d30d2dc83069305877d2dd7121a/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/227/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/227** · Ended on 6 August 2015. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b11b4f1525a20a1c2e47b6c530c633452ec044f6/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0779f82d125c5d1c53965e89274874c55d6e7559) |  |
-| 3 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920fe24da3273fb12f19a9fd83284956a186767c/secondary-legislation/pco-drafted/2010/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d33bba71301f146e80039eea592f0bfaf451402d..b11b4f1525a20a1c2e47b6c530c633452ec044f6) |
+| 6 August 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1e062973d1b7d30d2dc83069305877d2dd7121a/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1007f4e7f02da34746e3e150a51a977d825675a) |  |
+| 3 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e610fcc598d0d9d1b055ff41068ebc60443b0439/secondary-legislation/pco-drafted/2010/227-securities-act-commonwealth-bank-of-australiaaustralian-bank-accounts-exemption.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c7a53668f9cf381b162a7735f6dc8f4ca9fcb89..e1e062973d1b7d30d2dc83069305877d2dd7121a) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8232350fc867d80f6d1b2533681c7da965ad3c9b/secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md) | first version |  |
+| 20 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6f28688d9f22ec59abaf1606d3f6b622dd58f89/secondary-legislation/pco-drafted/2023/11-tax-administration-research-and-development-tax-credit-deadlines-for-taxpayers.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 February 2023: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899f651ec5380aa300a0a436c5c7e481abf85805))
+- 20 February 2023: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76ba280bec4bb38d903cf0b6b691ac12b082c9e8))

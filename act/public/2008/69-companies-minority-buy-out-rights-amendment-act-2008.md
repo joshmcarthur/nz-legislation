@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ca3762f852f36c40b3b6977bd3ffe8e4b6caeac/act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md) | first version |  |
+| 16 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce2ecef83b3530b208b345c8d0d05ca4b84d350a/act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (4)
 
-- 17 September 2008: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef703167948a32f341ff3fc4741579bd5c21ff93))
-- 17 September 2008: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8abeee2fee40a74ffb1f521c6466ece8a5559ed5))
-- 17 September 2008: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0782930839a36ed78fe850983b7c7730571c8fe7))
-- 17 September 2008: [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a77bbae20261432ef508eb52f72d4b0071e34d69))
+- 17 September 2008: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e13dd7317bf94de040eae5ac6559fc10c09fe1c4))
+- 17 September 2008: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3301c36ee99d555105774d834004fbc815c44b34))
+- 17 September 2008: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f44a169f3419654e455ea2fe61be04ee06694fdb))
+- 17 September 2008: [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d923b179cb9b7268b3f7d512a107b8e9e217a842))

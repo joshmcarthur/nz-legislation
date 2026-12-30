@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606c30f573d05788c56580d1570f39febfddd669/act/public/1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/606c30f573d05788c56580d1570f39febfddd669) |  |
-| 12 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b6fdd9badbfb024a8cb33251fb90c86251505fc/act/public/1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b58dff9e07c47f002ce00364f637ed58f7c19757..270910ee2136788939bf3bf03f603425fca65d7f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ae5baea79ff8100259081cf0dd72d7168a496fc/act/public/1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ae5baea79ff8100259081cf0dd72d7168a496fc) |  |
+| 12 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddd6756a113a1ecd15ac01e2467d6baed8dd0244/act/public/1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b7951d6283195abba25708dbb4a30cfa67cc65c..b5cb152563f9c6fc37b2df4ece3cabf1687e838b) |
 
 ## What this law changed (1)
 
-- 1 July 2003: [Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945](../../../act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b33aaeb12d308d7c439da1e05f318548b1a366))
+- 1 July 2003: [Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945](../../../act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4384bfce0e3c439c612b5f407de933ecaa5fe3c))

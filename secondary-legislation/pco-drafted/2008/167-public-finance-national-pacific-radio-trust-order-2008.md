@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efb3f925ee500c835bc13c0399e3a4582bf4e4bd/secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05637a7a06412187c46358ffc8ec3b75326dd589/secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2008: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a02c3df4fa5de20e5f38dafa81616a940488bb97))
+- 1 July 2008: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35dc5193adebd0197a0fbb5d5f32722d521014e1))

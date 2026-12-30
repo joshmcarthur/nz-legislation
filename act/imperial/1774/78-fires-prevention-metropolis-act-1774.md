@@ -1,6 +1,6 @@
 # Fires Prevention (Metropolis) Act 1774
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d9c9a94ca8576602999200f935eb7d8be4f1cab/78-fires-prevention-metropolis-act-1774.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1774/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d26ef4bd843b72bf64cd0acc6733897094c7a85/78-fires-prevention-metropolis-act-1774.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1774/78/en/latest/) · [All legislation](../../../README.md)
 
 **1774 No 78** · Ended on 1 January 2008. Not on `main`
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2008 | [Forest and Rural Fires Act 1977](../../../act/public/1977/52-forest-and-rural-fires-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d9c9a94ca8576602999200f935eb7d8be4f1cab/78-fires-prevention-metropolis-act-1774.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60089ed488235bd952261ed8cf51ec82d1c6cf1f) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ca7ab7577b2b5eb2c56cb9dc610f8e4f40c4122/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53d6cbe0167d90844e5916345de68117f8d24de9..8d9c9a94ca8576602999200f935eb7d8be4f1cab) |
+| 1 January 2008 | [Forest and Rural Fires Act 1977](../../../act/public/1977/52-forest-and-rural-fires-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d26ef4bd843b72bf64cd0acc6733897094c7a85/78-fires-prevention-metropolis-act-1774.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6457f3f844500d9115a5c934c13794468a8dfe1) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2134317bddefa2176188e455c5fe674a3da4762e/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a113124d387c7c092ade690e979376d00588692..7d26ef4bd843b72bf64cd0acc6733897094c7a85) |

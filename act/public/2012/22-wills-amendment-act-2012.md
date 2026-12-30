@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05f6adb38cf0e13ce226c6888a37b0f84b121915/act/public/2012/22-wills-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c7043e4002669a89b0a56f213a36c22e6600215/act/public/2012/22-wills-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32f00580a2d0853efe8c282280f2278bcb7adc47))
+- 25 February 2012: [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca34bd7c178c7ed56949424cb9948d4789653696))

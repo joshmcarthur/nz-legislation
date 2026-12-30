@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af9e867ce8ad2a44854352f7d3f16b27be36fe10/act/public/2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e3ffea2281238fbd088153422994847aecbe0ab/act/public/2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2024: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6613648f12773ad32601a83ca146ffe055e1031e))
+- 4 September 2024: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5a9a5c1a7d21cec817c2a4a49b3462e84546152))

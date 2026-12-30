@@ -1,6 +1,6 @@
 # Resident Magistrates Act 1868
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2dcf196b9b6a52b6fa58b890b2012aa54685eb9/46-resident-magistrates-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/46-resident-magistrates-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73310653153f4b964aad4dd630ad146ed6963034/46-resident-magistrates-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/46-resident-magistrates-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/46/en/latest/) · [All legislation](../../../README.md)
 
 **1868 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7ce0db177764e2a42751d893709962f2a31069/act/public/1868/46-resident-magistrates-act-1868.md) | first version |  |
+| 20 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7dc6bca0ede05b0dc1e1a7103e7e518b51c37e4/act/public/1868/46-resident-magistrates-act-1868.md) | first version |  |

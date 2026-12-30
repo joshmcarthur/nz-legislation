@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 October 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f23cbe571f1d9ccf671cff30f3e34f42639ce109/secondary-legislation/pco-drafted/2026/325-governor-general-salary-determination-2026.md) | first version |  |
+| 5 October 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03f11e14a299e6cef44e24fe876172c0a4d57c77/secondary-legislation/pco-drafted/2026/325-governor-general-salary-determination-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2026: [Governor-General (Salary) Determination 2025](../../../secondary-legislation/pco-drafted/2025/218-governor-general-salary-determination-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d6d9ff7df5cafa4753a6ceae94623c0c7a66bdf))
+- 1 November 2026: [Governor-General (Salary) Determination 2025](../../../secondary-legislation/pco-drafted/2025/218-governor-general-salary-determination-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b52a2f01116fe6de41c6a435f273693b231f7a22))

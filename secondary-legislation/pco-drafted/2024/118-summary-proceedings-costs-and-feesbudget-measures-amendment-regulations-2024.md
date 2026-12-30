@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eca61eb76908a5d2b48dde9e05b3e16db06da3c0/secondary-legislation/pco-drafted/2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9095a2a3faa6066453b2c952adb9c0a6a3701f32/secondary-legislation/pco-drafted/2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2024: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e9b43b527dccee3d827f0c0bece3e5251cd34b0))
-- 1 October 2024: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57c4c45a20778d21fc0cc4348220ee5f57ccf798))
+- 1 July 2024: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f656ce2a3f38bdbb52acc65cec824de445d25329))
+- 1 October 2024: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65c51cd43b839b430ce4c33e8dfe327fcdfaa237))

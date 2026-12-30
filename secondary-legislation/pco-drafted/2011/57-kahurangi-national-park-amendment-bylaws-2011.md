@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5cfb1284b6902c8769210d1a0fb0c6f4ae73361/secondary-legislation/pco-drafted/2011/57-kahurangi-national-park-amendment-bylaws-2011.md) | first version |  |
+| 20 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25e057247757a752194c7b951c0720b5bb813d79/secondary-legislation/pco-drafted/2011/57-kahurangi-national-park-amendment-bylaws-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 April 2011: [Kahurangi National Park Bylaws 2009](../../../secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e44e3c80622555fca064523de2231adedded00b9))
+- 21 April 2011: [Kahurangi National Park Bylaws 2009](../../../secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e613c1600fb2b38292c498fdb169d249f82a28c))

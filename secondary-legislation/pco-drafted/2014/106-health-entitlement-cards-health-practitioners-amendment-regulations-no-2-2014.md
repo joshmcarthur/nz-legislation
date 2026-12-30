@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0954c31fea1c6628a90b7e0a81795915b181c59f/secondary-legislation/pco-drafted/2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550ffa43ccd05a76a76dd57ee7d0311815495373/secondary-legislation/pco-drafted/2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3172552bcaea5346f8078dc04460004b97a3fac8))
+- 1 May 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c4b5e8132911a39a5b5e1f9116abd4faf3c5bce))

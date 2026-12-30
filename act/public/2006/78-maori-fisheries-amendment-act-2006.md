@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd44981b7f19a7b9f252fd419ecef6bf14872e6/act/public/2006/78-maori-fisheries-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bdd44981b7f19a7b9f252fd419ecef6bf14872e6) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc51205680726cd22362809148e6dba9ecb85b3b/act/public/2006/78-maori-fisheries-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95fbe3e24b59865a4142fed7b4f7adf3d8a82950..d18118d0160816a1a96496ccb924ea33b9d2e248) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cb0a8764ce2067836fe8a4106cf95e84622fbd2/act/public/2006/78-maori-fisheries-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7cb0a8764ce2067836fe8a4106cf95e84622fbd2) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bde46f7eb8cb666a5cba180014827196d57e2bf0/act/public/2006/78-maori-fisheries-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61633dbaa3859bd9d3b29b23ab5c403fb265c140..2138b9e0de72a3ab53f4b1aacfbf70356149af51) |
 
 ## What this law changed (1)
 
-- 1 August 2007: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1c159ab39c7a32d06ef4e1193c8cfe5fed41d4f))
+- 1 August 2007: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ceff256cad4957d970d91da60a1c192e6ee8359))

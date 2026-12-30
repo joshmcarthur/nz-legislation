@@ -1,6 +1,6 @@
 # Local Authorities Loans Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/612a468d3b3f5f8f52635fb7ab9be15dddb0992d/27-local-authorities-loans-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/27-local-authorities-loans-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3f3c0b2789a95c2f9065cdaf25face7856d4b9b1/27-local-authorities-loans-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/27-local-authorities-loans-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/27/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 27** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5178303c11f8025a86dc1995253f02bbad9db49e/act/public/1971/27-local-authorities-loans-amendment-act-1971.md) | first version |  |
+| 16 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c3cdf3565baa2786c9e56da8fcb2cdcfd7e7f74/act/public/1971/27-local-authorities-loans-amendment-act-1971.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 1982: [Finance Act (No 2) 1939](../../../act/public/1939/38-finance-act-no-2-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69f7bd6b38cec00297fa90328c1e0e73079e1c4e))
+- 1 February 1982: [Finance Act (No 2) 1939](../../../act/public/1939/38-finance-act-no-2-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/075af2353b5478e99979ccd05400197a2f41228f))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a42b5a968fe1293075b1593a134e09998da2b43/secondary-legislation/pco-drafted/2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2f2efe899c33f92de0488cae60e9271271a211e/secondary-legislation/pco-drafted/2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2022: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdb6715ddfe410b2f42d1748a0489a944d5f7f4a))
+- 1 August 2022: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc1cc6e6b167b297df2a65127929b35aae5c756e))

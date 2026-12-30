@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e18df95add44069ef655803ba3c1aad56f6d121/act/public/1979/142-local-legislation-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4e18df95add44069ef655803ba3c1aad56f6d121) |  |
-| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b46b86975795041eac2b50c7002739c63667e1e/act/public/1979/142-local-legislation-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b61857e9397a309850c8c9160357208741ca934..320018d20f64e7deb8616313fb27a4ed5de22410) |
+| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8953adca15e81e44ac9392da1caff75001575c42/act/public/1979/142-local-legislation-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8953adca15e81e44ac9392da1caff75001575c42) |  |
+| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a33ed07e8212cc2735c559a018dab9a81fb60e58/act/public/1979/142-local-legislation-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c20e4b5b1c0fa0908ebc52a8b03206aeceaa03e5..4f63c2dfa0887e79390a5710d445a8f065fcbb60) |
 
 ## What this law changed (2)
 
-- 13 December 1979: [Local Legislation Act 1970](../../../act/public/1970/124-local-legislation-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76dd024d646fc793d8cbd73fa0c5a191c77e324e))
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a4ad6ed5e080757e19c4d20bd7722b703718ae8))
+- 13 December 1979: [Local Legislation Act 1970](../../../act/public/1970/124-local-legislation-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2693393103bf52845329e36b82a66d9d910d3e5b))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70f1a52dd9470466361fa8ac772f9ead698e4137))

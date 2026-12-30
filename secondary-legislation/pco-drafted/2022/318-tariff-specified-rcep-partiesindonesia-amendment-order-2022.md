@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e1d897ceb7e53af9b94686d3a3d1c640313bd93/secondary-legislation/pco-drafted/2022/318-tariff-specified-rcep-partiesindonesia-amendment-order-2022.md) | first version |  |
+| 5 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9a704a35d34bde0f5e7797cda23c35160708797/secondary-legislation/pco-drafted/2022/318-tariff-specified-rcep-partiesindonesia-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 January 2023: [Tariff (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0c4724e69408226868bea805a75b1d15bb4ba29))
+- 2 January 2023: [Tariff (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/406-tariff-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ed8fe246a9079268ffa6cec2a299793ec2e6429))

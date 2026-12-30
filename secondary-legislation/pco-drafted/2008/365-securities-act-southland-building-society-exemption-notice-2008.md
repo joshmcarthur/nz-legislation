@@ -1,6 +1,6 @@
 # Securities Act (Southland Building Society) Exemption Notice 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3cbf88fab4bb59aae8670237e3f06f5d3b0af2b/365-securities-act-southland-building-society-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/365-securities-act-southland-building-society-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/365/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb7940d34eead7dda74e6789d3f67c0d7e7ca117/365-securities-act-southland-building-society-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/365-securities-act-southland-building-society-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/365/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/365** · Ended on 1 October 2013. Not on `main` · Securities Commission
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3cbf88fab4bb59aae8670237e3f06f5d3b0af2b/365-securities-act-southland-building-society-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b901c91949d0251517c9b74f1b6edf7cdc02d21) |  |
-| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a69541e161be66902aa10b7717962d9094e3aef8/secondary-legislation/pco-drafted/2008/365-securities-act-southland-building-society-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/233cf69362f2421b749176a293f060c9f328c6ca..c3cbf88fab4bb59aae8670237e3f06f5d3b0af2b) |
+| 1 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb7940d34eead7dda74e6789d3f67c0d7e7ca117/365-securities-act-southland-building-society-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3bc900549a8dd7ea0d34bcfa816c6d02434c20a) |  |
+| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0e245adc04116fe6ceb87c13de4fcef986bd72c/secondary-legislation/pco-drafted/2008/365-securities-act-southland-building-society-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc529fc7576b58bf8ee89bdbcfe14a0c6133979a..fb7940d34eead7dda74e6789d3f67c0d7e7ca117) |

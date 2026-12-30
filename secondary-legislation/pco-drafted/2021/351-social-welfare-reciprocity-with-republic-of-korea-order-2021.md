@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d84ad18a82f7e313e860a4d97c7d6eb3a31c8e3/secondary-legislation/pco-drafted/2021/351-social-welfare-reciprocity-with-republic-of-korea-order-2021.md) | first version |  |
+| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d10da5d5bfc47abc24c2a885387aa32792b8da10/secondary-legislation/pco-drafted/2021/351-social-welfare-reciprocity-with-republic-of-korea-order-2021.md) | first version |  |

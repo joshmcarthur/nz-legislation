@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f80e85efe73e467225c8b3cca320aa3b8dbfb77e/act/public/1982/81-marriage-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f80e85efe73e467225c8b3cca320aa3b8dbfb77e) |  |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a711f189a037e714dc9da0f46eba31f6cd59368e/act/public/1982/81-marriage-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/361009fd102725b190e66b648a91dc23ac164671..05dc9b1d7006f718a372ebcaed306d44f4b4702b) |
+| 3 September 2007 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/692de53058aa7787a7e0cef89e180a7c2bce9f5d/act/public/1982/81-marriage-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/692de53058aa7787a7e0cef89e180a7c2bce9f5d) |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d47bde3a656d2c91a1c9445809a6810b4acd5f30/act/public/1982/81-marriage-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/efb8c337dd0dac455d241b90da8fdad38a6dec44..a37edf1d6d784744b1296d16b93f6fadb56b0153) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ee7f33f0c901046c23cbe86b309829f0c155ada))
+- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a87f3f8807719cd49fa7be67681726e4a50f12))

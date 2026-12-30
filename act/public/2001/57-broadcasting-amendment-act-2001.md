@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b630d81476e5af3c460bbda66ef8858b7a0767c6/act/public/2001/57-broadcasting-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b630d81476e5af3c460bbda66ef8858b7a0767c6) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b2cf84c3e375aad6e567627437a1f748a8d35b3/act/public/2001/57-broadcasting-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22eff58a7391f5b929d901705968c085c37df84e..f845ab46e11a39dd64b78c2934d2a91ad43d0399) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e5e6cd9104486e17d4a44268b21b94e815c3bb/act/public/2001/57-broadcasting-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9e5e6cd9104486e17d4a44268b21b94e815c3bb) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d7af29707b747f9c2c3ced0d4e16128be6764ad/act/public/2001/57-broadcasting-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d86f03790f0b179d064b8b0ea1c6a38b58567ea0..35ef3c2648abfc5301640b78d2d16604b7794130) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac4fad01ec5f8dd100375993251856553f35b17d))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6812522bc706be6cae4d506faeffb079cbf88afa))

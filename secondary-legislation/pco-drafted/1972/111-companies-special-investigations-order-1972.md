@@ -1,6 +1,6 @@
 # Companies Special Investigations Order 1972
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93893bf075b156741e22f52d7873e3137ed83847/111-companies-special-investigations-order-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/111-companies-special-investigations-order-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/111/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2380306b6a3e3cad69fd1d9ce46f49cd0b77d113/111-companies-special-investigations-order-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/111-companies-special-investigations-order-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/111/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1972/111** · Ended on 22 March 1989. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93893bf075b156741e22f52d7873e3137ed83847/111-companies-special-investigations-order-1972.md) | first version |  |
+| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2380306b6a3e3cad69fd1d9ce46f49cd0b77d113/111-companies-special-investigations-order-1972.md) | first version |  |

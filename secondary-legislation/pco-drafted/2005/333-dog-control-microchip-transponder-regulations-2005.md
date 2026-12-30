@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deb8969ffa9c0a838d00bb11fd4bf324065cf4a1/secondary-legislation/pco-drafted/2005/333-dog-control-microchip-transponder-regulations-2005.md) | first version |  |
+| 16 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b9630a041b9b57b4840119c0268efcee22e67fd/secondary-legislation/pco-drafted/2005/333-dog-control-microchip-transponder-regulations-2005.md) | first version |  |

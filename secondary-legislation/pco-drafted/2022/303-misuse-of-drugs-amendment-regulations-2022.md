@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/906db49bb25e3d69922d93d0fd37f46ddb8a4bfe/secondary-legislation/pco-drafted/2022/303-misuse-of-drugs-amendment-regulations-2022.md) | first version |  |
+| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daa0cc4389feaeb60b980feb1a7d9ffaaf84c8bb/secondary-legislation/pco-drafted/2022/303-misuse-of-drugs-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 22 December 2022: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc037f53196fc871c7228e89ca2f01abd0a3d459))
-- 1 July 2023: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4783a8ca26a82f230f19ca2751dd948af6a6d4be))
-- 1 October 2023: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bec5e87da06e375ed522107fecbd11221f92382a))
+- 22 December 2022: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3be9bc2f140b91fbc210c86959f18b2ae73767b7))
+- 1 July 2023: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/066990ff6e95074076ee265f2e4836b09a402377))
+- 1 October 2023: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/152f366297025b0407af734dff52f4ac1f67f4a1))

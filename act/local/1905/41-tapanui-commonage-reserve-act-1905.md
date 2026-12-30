@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/260a765f42ec268fff45378ab44bd99cf2181d80/act/local/1905/41-tapanui-commonage-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/260a765f42ec268fff45378ab44bd99cf2181d80) |  |
-| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6c2cec11309ea3a9e6402421b347541b8e2e76/act/local/1905/41-tapanui-commonage-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d5d7be2748b7318790887aee6cf4f11b1b582ed..6203766cdfcd91491483e208cfd80773b08ad8c5) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f390734caa3f52af1b05bdfe50c02eb22b987bb7/act/local/1905/41-tapanui-commonage-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f390734caa3f52af1b05bdfe50c02eb22b987bb7) |  |
+| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/574616d51a363f93944e83b2cebd4ee3ad722749/act/local/1905/41-tapanui-commonage-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00df67c823e1216ff417c1dbc52c00e6cf29f988..8814b0129428267f980302a1cba2f56cc8df9301) |

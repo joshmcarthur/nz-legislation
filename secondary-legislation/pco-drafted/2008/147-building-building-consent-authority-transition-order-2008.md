@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4c452ffec48e6c4dedfa6fed526af22c3b1b817/secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md) | first version |  |
+| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26811a0d53eb70cbd4af3fab5a1c5d3aa00a3888/secondary-legislation/pco-drafted/2008/147-building-building-consent-authority-transition-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e27827cbd79fc20ed3967d0a9f80fae56f34da4))
+- 26 June 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3b0bf7159019ae93887cb62977449910b4b99ab))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2026 | [Customs and Excise (Goods Management Levies) Amendment Order 2026](../../../secondary-legislation/pco-drafted/2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b9f6a90a2a54e61b1459d5bfbd19f7a151b3a69/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b9f6a90a2a54e61b1459d5bfbd19f7a151b3a69) |  |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9c2485a8f641637a5ddc8d33d761509f33e8fab/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27a153f16f8dc790bf96f5a19fead55bf4ac5cda..235b8172e35dc0c0dde724f32e34ca07cfe97768) |
+| 31 March 2026 | [Customs and Excise (Goods Management Levies) Amendment Order 2026](../../../secondary-legislation/pco-drafted/2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c034beac9a22b227e904fd0eda06d39d3cd8a60/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5c034beac9a22b227e904fd0eda06d39d3cd8a60) |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4db8fc8dc495e2649a2bea6a74d8cdfdfd02a8ac/secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1340e2e729f22d18bdcec6cb7d72728445428e89..d1e51dc104f89e5eddc17d3a598897c6f7ff4caa) |
 
 ## What this law changed (1)
 
-- 1 April 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc2cdcb44f5cd2ab9e91a6184031adc91d3eb69b))
+- 1 April 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e6d42c19c166c68b137cbc5fbb6845e8d69d1d1))

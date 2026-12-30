@@ -1,6 +1,6 @@
 # Royal New Zealand Air Force Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/118dc0d3bb211358c1d915fd2b34da76b848c6bb/88-royal-new-zealand-air-force-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/88-royal-new-zealand-air-force-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/88/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5f7ef19b1cc9aad1f72e433f67ad06475a2350e5/88-royal-new-zealand-air-force-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/88-royal-new-zealand-air-force-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/88/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 88** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a27808a34bf7b003775943c27f7a01b07b667814/act/public/1960/88-royal-new-zealand-air-force-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7fc7c1abc100910153d0989c244e42d15a5e7ac/act/public/1960/88-royal-new-zealand-air-force-amendment-act-1960.md) | first version |  |

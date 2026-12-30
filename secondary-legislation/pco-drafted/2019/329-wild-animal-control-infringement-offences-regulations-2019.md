@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8f85e2675cb037d120df83833c0aadde3ea5040/secondary-legislation/pco-drafted/2019/329-wild-animal-control-infringement-offences-regulations-2019.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b9abf4d4ff8380266c8d1ebe88cdebbfdbe63c2/secondary-legislation/pco-drafted/2019/329-wild-animal-control-infringement-offences-regulations-2019.md) | first version |  |

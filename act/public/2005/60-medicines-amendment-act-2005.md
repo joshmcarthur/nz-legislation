@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/927cf42764198e3c49ecb28c0c89e5960aa72ae4/act/public/2005/60-medicines-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/927cf42764198e3c49ecb28c0c89e5960aa72ae4) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b7cc8d648c687200e29b087d8008781097128e7/act/public/2005/60-medicines-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1063cdbd287096f0dac0f679afd5665eb9f48d33..d3e9e9421605c0a4a91cdfc89a8a11999528dfde) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6378c642aee1351d127b4b8ac3e41dd9c11ec8/act/public/2005/60-medicines-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f6378c642aee1351d127b4b8ac3e41dd9c11ec8) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d98affd365be108c07de0c1b4273bcb500b028/act/public/2005/60-medicines-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fda33a25391af2426362ee3cdb0175219281c3d2..be59055f31e0891ab1fb9ceb04f0b8ba5c05974c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfb427074a0f401ba0bb323366f877de1eea4d16))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8f1f024e4a5f9045c3e0d412bcbb40a131b989))

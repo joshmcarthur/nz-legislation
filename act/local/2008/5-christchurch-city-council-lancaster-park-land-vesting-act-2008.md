@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e551296c188bab5f90b1e8288b8b2e6bf3747ef0/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e551296c188bab5f90b1e8288b8b2e6bf3747ef0) |  |
-| 29 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03b9f399c0d6a44191440f53191d3d7ca843c4e8/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43761c029acb69e15f29e6e8eb5b16f6f04e7b15..29404e025803f3a6b003347c24313b2c7d8083aa) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/07eb03254ff17c55b08afed5d3448ab84304611e/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07eb03254ff17c55b08afed5d3448ab84304611e) |  |
+| 29 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2aedf0b56d49da3f146be34627e5e785ae3b8f9/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55ffb7a591c5b5e5851a72f7711d2ade9ff999aa..913df22974c8c4ad10dbe384614295b05cc3f202) |
 
 ## What this law changed (1)
 
-- 30 August 2008: [Victory Park Act 1919](../../../act/local/1919/4-victory-park-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c04fc445733bd79274d9807f6ae2571bd3f10c45))
+- 30 August 2008: [Victory Park Act 1919](../../../act/local/1919/4-victory-park-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b808941dca3c357040ae42fc5067654ea8057d30))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7716f2bd082d00aa5638d7a81ab85c331b6eef08/secondary-legislation/pco-drafted/2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md) | first version |  |
+| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/259fa40b4275c84faee3d4b1328722350e44d038/secondary-legislation/pco-drafted/2015/79-building-infringement-offences-fees-and-forms-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2015: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08fc44c94d16d4ab5090224587ad7f738ac748bd))
+- 8 June 2015: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac08b4ce7274e302a757f41fe3ed177e80dab7c))

@@ -1,6 +1,6 @@
 # Superannuation Schemes Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19316bc601931bf5ea84f5c542d44d3e2a449911/102-superannuation-schemes-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b553b6f673f06257011d2e306bb4e88dcf86679/102-superannuation-schemes-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/102/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 102** · Ended on 1 December 2014. Not on `main` · Treasury
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/19316bc601931bf5ea84f5c542d44d3e2a449911/102-superannuation-schemes-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf9cd5b35392e10bd18211b53c560527a4620432) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e01797550ec79069ada60a6c253440a8f116a7f/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e01797550ec79069ada60a6c253440a8f116a7f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00d42c56abf992993ece0d141d1580dc99a8904d..19316bc601931bf5ea84f5c542d44d3e2a449911) |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3bd7695bd0806d87c2ded4708942906205b3db4/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0623a535b8675bc618de0512d62eece3d8398ab0..19316bc601931bf5ea84f5c542d44d3e2a449911) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b553b6f673f06257011d2e306bb4e88dcf86679/102-superannuation-schemes-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6f20a1bb8746732e82f1e46e1d6943e99cb21f7) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d2cbcd07fd0c24cb51577e819d583c5ded9f6b3/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d2cbcd07fd0c24cb51577e819d583c5ded9f6b3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f4412b65fbd87374c7a6a85485bbc7418d4a024..8b553b6f673f06257011d2e306bb4e88dcf86679) |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93a1ca206d733f87d33eff26e1f0a2b24f899cb7/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac7ece3fe8fd7328d10ea963d13807650279e662..8b553b6f673f06257011d2e306bb4e88dcf86679) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Superannuation Schemes Act 1989](../../../act/public/1989/10-superannuation-schemes-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28f23ca5e03e46bca0b370d6039ca99eb9fca73c))
+- 3 September 2007: [Superannuation Schemes Act 1989](../../../act/public/1989/10-superannuation-schemes-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0ce2d8c05ebb75fbfa13549734cc62fc1afeace))

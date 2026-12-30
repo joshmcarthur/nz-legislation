@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59e0f7a31f397d4f1828eea5829a24c401ffbe43/secondary-legislation/pco-drafted/2009/126-crown-minerals-petroleum-amendment-regulations-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d97013bc1b2aed2217b6293fbfca857d984011be/secondary-legislation/pco-drafted/2009/126-crown-minerals-petroleum-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2009: [Crown Minerals (Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bde79bef8a50317ee9ee84f0b66c606c4a9d3f1c))
+- 11 June 2009: [Crown Minerals (Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7d0e15583e5a736f6be240d3c27b18b610c82da))

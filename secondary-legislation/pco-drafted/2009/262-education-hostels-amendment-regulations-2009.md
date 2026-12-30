@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f04fa6ee7b7c0e5a93cfb555f77b898971eaefd/secondary-legislation/pco-drafted/2009/262-education-hostels-amendment-regulations-2009.md) | first version |  |
+| 21 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e971183abbb5cd2e36c9e286a3e939de52e446a/secondary-legislation/pco-drafted/2009/262-education-hostels-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2009: [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41d58c514d3127f19ca8bb6c3637505bb909994d))
+- 1 November 2009: [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e571354d20f280d940790afde3e320be5c282caa))

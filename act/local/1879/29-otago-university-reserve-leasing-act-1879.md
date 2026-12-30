@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77036ce7a10e0d8a1c1b4830225651847a4eaf7b/act/local/1879/29-otago-university-reserve-leasing-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/77036ce7a10e0d8a1c1b4830225651847a4eaf7b) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adb9908ec5eb4f61db54e78a444ea3774146a2f7/act/local/1879/29-otago-university-reserve-leasing-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b804f58e06688c228efcca534279ccacfa608f1..67fd8ce6e65cbdeb531fb55061f5e74ca25c831e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6426a370572d2cac33df4f50216378561abc514/act/local/1879/29-otago-university-reserve-leasing-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f6426a370572d2cac33df4f50216378561abc514) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f658ce090ba3562001754c4a3fc329479718521/act/local/1879/29-otago-university-reserve-leasing-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b9c20dd4a193ec4e800e4b6707499feb524fccc3..576577c9cefecfcc952b8f0eabef29ca897f6d16) |

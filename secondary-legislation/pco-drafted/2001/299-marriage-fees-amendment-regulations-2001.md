@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b38c50d09a2c7611a082bcf40ed4d905dbabd51e/secondary-legislation/pco-drafted/2001/299-marriage-fees-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b0bca15088d4f27e584cf7449ac9ae1bed49f7a/secondary-legislation/pco-drafted/2001/299-marriage-fees-amendment-regulations-2001.md) | first version |  |

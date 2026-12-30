@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d7621008b1e108b70a6807aa0047c9def872a67/secondary-legislation/pco-drafted/1996/212-co-operative-companies-forms-regulations-1996.md) | first version |  |
+| 1 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892aad3f3bf75587efbf8469d3dd1af402e313b3/secondary-legislation/pco-drafted/1996/212-co-operative-companies-forms-regulations-1996.md) | first version |  |

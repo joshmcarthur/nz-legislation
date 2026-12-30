@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faa301effac1218099f61478d1ce361710065424/act/public/2014/30-climate-change-response-unit-restriction-amendment-act-2014.md) | first version |  |
+| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f46a414fb560f76b035b8773e747676326291036/act/public/2014/30-climate-change-response-unit-restriction-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2014: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d55aa5fade22eddbb8e4720d1448c4ef09bfe544))
+- 20 May 2014: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84f79b83db944f56354ebddc384368d59048115b))

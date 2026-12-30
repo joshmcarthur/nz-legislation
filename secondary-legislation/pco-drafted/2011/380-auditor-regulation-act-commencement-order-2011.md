@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98494dbdc4e15a1a937056dc8d3124c278f9fc9d/secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd9b344dd5d35f412041687c005bb19f65237a73/secondary-legislation/pco-drafted/2011/380-auditor-regulation-act-commencement-order-2011.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 February 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f527581cdfa26ed78b2ed65874a10d8f431e70e))
-- 1 April 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88094a2558c1cf42f18eb6506cc410d154181251))
-- 1 May 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f0ccc0e0db2b6b6dc13e0caafbeceff780612af))
+- 1 February 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4f3f0a8816eeda9dd18a5a5c66a3e6feabe9cb3))
+- 1 April 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2b74fe2998c1b32f9e62242233ecce4afc227f1))
+- 1 May 2012: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdc192ce0e6a2b47017fdd5ac340a624c4b74f93))

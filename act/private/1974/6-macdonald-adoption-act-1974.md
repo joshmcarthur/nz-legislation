@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57f50f3f0de05a5d12cf7ee04c3bf4a005d51e9b/act/private/1974/6-macdonald-adoption-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57f50f3f0de05a5d12cf7ee04c3bf4a005d51e9b) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8de3f5db920da786de10f5f0c5b252670dfd0c6/act/private/1974/6-macdonald-adoption-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5a2f69c1e2995ab0d1b7b4202a7d75c89e0af9d..8a51567ce66be46c32fbbcbc573e8df2928baae6) |
+| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1501a72ea27e945cc3e6bef5e785b1334ea4377a/act/private/1974/6-macdonald-adoption-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1501a72ea27e945cc3e6bef5e785b1334ea4377a) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c5772bac28c66b9272629b7f24a947536f6e0e6/act/private/1974/6-macdonald-adoption-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01045f3ead70f73be8464e054de686ca32b4e99c..f268858d1539919fb3aad869b874717db4267dc7) |

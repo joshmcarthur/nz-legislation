@@ -1,6 +1,6 @@
 # Imprest Supply Act (No 4) 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3f7774b62b1d099e4aacdb9c45c29856bc0e5e37/15-imprest-supply-act-no-4-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/15-imprest-supply-act-no-4-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15e377b30b88b0b632308474ffbf5a6d3bc11573/15-imprest-supply-act-no-4-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/15-imprest-supply-act-no-4-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/15/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8195b66a85ac72404492bb819b5981a6509df6/act/public/1956/15-imprest-supply-act-no-4-1956.md) | first version |  |
+| 17 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c4a0eef30fb62dc2e2b95be291a5eacb1b91a40/act/public/1956/15-imprest-supply-act-no-4-1956.md) | first version |  |

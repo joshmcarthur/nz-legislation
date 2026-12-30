@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8f5e6df02ae108440e33535399461ebb3c13a9b/secondary-legislation/pco-drafted/2014/11-community-work-centre-willoughby-street-thames-notice-2014.md) | first version |  |
+| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef1530e257f1071a3f7bcabb8ecc4f28aa530cf/secondary-legislation/pco-drafted/2014/11-community-work-centre-willoughby-street-thames-notice-2014.md) | first version |  |

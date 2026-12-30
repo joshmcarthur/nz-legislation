@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/222fe645b73bc5f40f4fc203921e15067f1163a2/secondary-legislation/pco-drafted/2002/223-the-new-zealand-operational-service-medal.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b99b10f5b9344c4a4421027224c01fb44a17d1da/secondary-legislation/pco-drafted/2002/223-the-new-zealand-operational-service-medal.md) | first version |  |

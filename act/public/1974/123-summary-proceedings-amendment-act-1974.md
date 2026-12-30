@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be354e6897b5855f9c6c8c3cf749869265f09f7d/act/public/1974/123-summary-proceedings-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be354e6897b5855f9c6c8c3cf749869265f09f7d) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fc4f1547d551dd70606bdd8a743fdb884ab85f0/act/public/1974/123-summary-proceedings-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d7de0b0ff33d5e5135ca751ef5baf3568ad28f7..9b70856c44af2363ea4de0fcd282c03a47d872ca) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6016631e028946641fc44a482d02d2a6dfc08c96/act/public/1974/123-summary-proceedings-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6016631e028946641fc44a482d02d2a6dfc08c96) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/131de0377451f246dea6dacf252ecbd39358c189/act/public/1974/123-summary-proceedings-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19b4c86a8be2c952b361505539e2f4cf225c86e9..23617046bce0f0a4fa082f13aa595e785ef374d6) |

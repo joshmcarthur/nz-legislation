@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e133e0e7852ae6465fc0236974ae8c00b530eb26/act/public/2004/23-commerce-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e133e0e7852ae6465fc0236974ae8c00b530eb26) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f36ffefd49d247335046f9021169e61dafcb726a/act/public/2004/23-commerce-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8b39f1b0d766d686f2dde966350b57fdcd2a13a..81c494809b39febd365eb775b79c527a391bcb67) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a39fabed56efdb8c082c04bbad412c373bd651a3/act/public/2004/23-commerce-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a39fabed56efdb8c082c04bbad412c373bd651a3) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/211c8b99aee6922ce6f2f9b28d31cb57c1e8e242/act/public/2004/23-commerce-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95c8973e83c29416223c09a3f007a92df222a549..b310251f02ef836aaa7bcc89f62deeac3eebbd07) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d03c769739dede0a2c99bb004159877578bc22))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))

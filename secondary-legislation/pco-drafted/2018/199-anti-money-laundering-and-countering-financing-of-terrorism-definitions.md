@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 | [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/87f2d537af79b46cb1941f555e8f804c4d66c65a/secondary-legislation/pco-drafted/2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87f2d537af79b46cb1941f555e8f804c4d66c65a) |  |
-| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17ae9ce453a5d2aa12d8f046673148573542545a/secondary-legislation/pco-drafted/2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75e9a19262bea8bb05fdfbf08e536d307ceb7164..a0fe340b380912941fbe25198b22318b00be41b5) |
+| 1 July 2019 | [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df71a00007fc9672bf9a5d0573a95887fb10e61a/secondary-legislation/pco-drafted/2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df71a00007fc9672bf9a5d0573a95887fb10e61a) |  |
+| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db6e41bb2f429ceaf910e61e9fd5c9e8379c0949/secondary-legislation/pco-drafted/2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccef44fd4d1928a29ad17f6cdf78d81891925806..7dd5bbe2d075b035867cd0e531651cf36ba68017) |
 
 ## What this law changed (1)
 
-- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14fea1193e3e3acb4e215d063fd29792bdd7363e))
+- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d58693d9add2a40145519664ae9e21556579576))

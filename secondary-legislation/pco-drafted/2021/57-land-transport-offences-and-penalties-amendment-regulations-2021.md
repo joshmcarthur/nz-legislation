@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebc17379decfb2011bd0e6b6495c54194d852665/secondary-legislation/pco-drafted/2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md) | first version |  |
+| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/019315379f2306f560a6e5aeb7f871e1d4840070/secondary-legislation/pco-drafted/2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 April 2021: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2a328971b03ae7a64fe6f4a7a470e364b04868))
+- 30 April 2021: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3ea8b6cf84f50058c3319477364db7dc294e57b))

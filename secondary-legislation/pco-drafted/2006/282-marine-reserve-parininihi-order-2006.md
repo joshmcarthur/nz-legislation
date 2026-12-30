@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c47f65c663db40b1ab3e5f61e9942fa2fad51833/secondary-legislation/pco-drafted/2006/282-marine-reserve-parininihi-order-2006.md) | first version |  |
+| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2093e5d913405de6ebb934b6a725ac0efa207b4c/secondary-legislation/pco-drafted/2006/282-marine-reserve-parininihi-order-2006.md) | first version |  |

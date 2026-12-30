@@ -1,6 +1,6 @@
 # Sale of Liquor Amendment Regulations (No 2) 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb1ebe6fe1bfd5dbc198d769d9fc69419b41aea9/331-sale-of-liquor-amendment-regulations-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/331-sale-of-liquor-amendment-regulations-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/331/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e215c47407ceae2599b8963bb5cc61022129fc1/331-sale-of-liquor-amendment-regulations-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/331-sale-of-liquor-amendment-regulations-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/331/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/331** · Ended on 18 December 2013. Not on `main` · Ministry of Justice
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2013 | [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb1ebe6fe1bfd5dbc198d769d9fc69419b41aea9/331-sale-of-liquor-amendment-regulations-no-2-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bbb2f7f70136f445405d3294093d1e49efd2e2c8) |  |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a6d8a8b60c8850c977a80577eb4e47d9bdee8cc/secondary-legislation/pco-drafted/2007/331-sale-of-liquor-amendment-regulations-no-2-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0df57d9d16195d49c83a4119af62b45a031195c4..bb1ebe6fe1bfd5dbc198d769d9fc69419b41aea9) |
+| 18 December 2013 | [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e215c47407ceae2599b8963bb5cc61022129fc1/331-sale-of-liquor-amendment-regulations-no-2-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a578050e221a4d30912baead6d6b678a306a479) |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c357393a666793950cda4d927fde8d589bf476c5/secondary-legislation/pco-drafted/2007/331-sale-of-liquor-amendment-regulations-no-2-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44110145632847d0eb73cf41d1364b1ebaf745ab..8e215c47407ceae2599b8963bb5cc61022129fc1) |
 
 ## What this law changed (1)
 
-- 30 November 2007: [Sale of Liquor Amendment Regulations 2002](../../../secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/505782f2de64feb847f2027acfb313fc67518d8f))
+- 30 November 2007: [Sale of Liquor Amendment Regulations 2002](../../../secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27f51492195d0ae510cd344bb286b725e6e0c7c0))

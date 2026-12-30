@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfc2881867ee9eda4a8731dd571733a5730f3574/act/public/2002/29-animal-products-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bfc2881867ee9eda4a8731dd571733a5730f3574) |  |
-| 25 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b30a095d06a2880a66e3a35c92466b0e7154eb57/act/public/2002/29-animal-products-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78f5654ae398cc7a80247b37f08a5b8affb8838b..351f3bd754c5f38fe0b47543d63ded0f923d23d4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/793b3eec4e4448028d2a9dc7cbdeba3a63e06ec8/act/public/2002/29-animal-products-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/793b3eec4e4448028d2a9dc7cbdeba3a63e06ec8) |  |
+| 25 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e7e86ef0c8a0a657030548d108d7deef73d1f2a/act/public/2002/29-animal-products-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ccf52cd2037bfaf4b4bada7ff0931a3090e2b9f..8fc70ab168eeefeede1678dea64810d7a74bc67b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b20cb753bf847c2a919368fdf70b6f6418fb7b83))
+- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9f804b0b6c51902a6a416093651820a0141639d))

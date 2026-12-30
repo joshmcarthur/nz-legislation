@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b77da8d587ae7d9210fe2120af41e3f1c33588c7/act/public/2004/63-local-government-act-2002-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b77da8d587ae7d9210fe2120af41e3f1c33588c7) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bc8daf8bdcc62bb8652ded476214e2bc690249f/act/public/2004/63-local-government-act-2002-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5854821e8d4e98998f4a926dc96e658308a4fa92..c24a09d9840c5b7db3874b4b30aa0ce7b4e34369) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4975e1abd695dfa3944747e69a3ea8f21ad50d60/act/public/2004/63-local-government-act-2002-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4975e1abd695dfa3944747e69a3ea8f21ad50d60) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e43fceb245226c08c19ddf08b0ffb75d76d28767/act/public/2004/63-local-government-act-2002-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f034c7af09598aa81aa0cf3d98c01ff6995f7eb..b85f4eaef673df907ba317ffdffd0d3138a6b616) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
-- 3 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68d654414939abaed042157362cafee0377e46a3))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1499c89a9134d7aeeb65477034d822795b723fb5))

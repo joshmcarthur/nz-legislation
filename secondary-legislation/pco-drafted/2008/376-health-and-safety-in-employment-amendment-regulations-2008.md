@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27826837977d7dcabeb06b68206208f18e1b0122/secondary-legislation/pco-drafted/2008/376-health-and-safety-in-employment-amendment-regulations-2008.md) | first version |  |
+| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3359138a1a288f03da506db80fbea370961f44f/secondary-legislation/pco-drafted/2008/376-health-and-safety-in-employment-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2009: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f888f8593ad83731f031b20a9074f78a7443d3f))
+- 1 April 2009: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a51a18df467dd592618563f1e2a7a7070ed65209))

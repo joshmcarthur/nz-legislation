@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c7b76e0391960e821f98cbcf5b634dffedbcc0d/secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bffdab20d46aa4812d0b5ea4f6d3fd3364b5e088/secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a1c66ded526e137351f57530b30e601cd9c573b/secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9524f5f3e6ca6b55a2969af3f7ad314176aafed3/secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (3)
 
-- 29 February 2008: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9468d57715fabdaf46ca55b911641fc8218d635d))
-- 29 February 2008: [Takeovers Amendment Act 2006](../../../act/public/2006/48-takeovers-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed6fc8bed85e0b91ebadfc47f7662704814ded64))
-- 29 February 2008: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df76f9ee2d83e86186b09cd687152d3f99377b17))
+- 29 February 2008: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/641d05444a6f119f335a14c993a64dc07d243365))
+- 29 February 2008: [Takeovers Amendment Act 2006](../../../act/public/2006/48-takeovers-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85251b749b19c3fa94ac7f16aa3b658b1d678e5c))
+- 29 February 2008: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/125d4e4656b64b2757fe85b88121e8be16e137f3))

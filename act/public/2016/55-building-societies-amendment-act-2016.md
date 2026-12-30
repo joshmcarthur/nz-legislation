@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58e72d63f9b136e284b611b90e7f2c28f654d7a2/act/public/2016/55-building-societies-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55f08f5174cd247f95ccce624faa6f6d119098fc/act/public/2016/55-building-societies-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2931bebc8e72cf518ef49a592b23c29cf6cf1f7d))
+- 1 March 2017: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d164d110c9114bba57a2492bbabfb4d2438db753))

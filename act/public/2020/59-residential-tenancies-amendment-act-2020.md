@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ebdefe2e34dca90030eac2182e13d324bd90315/act/public/2020/59-residential-tenancies-amendment-act-2020.md) | first version |  |
+| 11 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1385033a682c7d0734dfd1830af5572bc7ed0bb/act/public/2020/59-residential-tenancies-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (7)
 
-- 12 August 2020: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b8df08669e1805d8b0a52399eff0f4c64a404a0))
-- 11 February 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/756452645cb9d210d162c9124779b44166d9cab2))
-- 11 February 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52b15cb3b0c676ab3189635bb970d2d658906520))
-- 11 February 2021: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb2977f984f65b8b1dc3b980cb5aa49cb4c381f3))
-- 11 February 2021: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2970afbbd7beea6a05d18d23dc6853782866d372))
-- 11 February 2021: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db273837a1d33a111261d4aee10beaaac56255b1))
-- 11 August 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25affa7ef4e15e7f905ad22b2af99aa7b00bc54f))
+- 12 August 2020: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8ce1a25669633dd3831a4a33697f512bcae1d12))
+- 11 February 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5526e6bf5371c0b4d1ed3c2f0879ebaab8173f55))
+- 11 February 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b43b5f0c16b6424f880e4c1008b1fdda9d28460))
+- 11 February 2021: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d96446bd39bde23793f1c9c526b49b17f1e42a1))
+- 11 February 2021: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9196eb31b0529a93d637307533b882ad8e87f03))
+- 11 February 2021: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/186650276a9c381ba142f2f86137c49c5f77c3ea))
+- 11 August 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/301266936f5878c3e44673b4f356b2a69155f63a))

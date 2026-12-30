@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2021 | [Land Transport (NZTA) Legislation Amendment Act 2020](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f009be00c492cda33f717c1a058e3ddcee8bee15/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f009be00c492cda33f717c1a058e3ddcee8bee15) |  |
-| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b720db515c51eb4ecd58e84ec5b13b10c8d2e7/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b26e821cc658b810d05c2028517b23e01934e7d9..6bed6330a166759c983b1894e4d466fcb299351e) |
+| 1 April 2021 | [Land Transport (NZTA) Legislation Amendment Act 2020](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/464207d0aedaa0567501952d025944843aa81d90/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/464207d0aedaa0567501952d025944843aa81d90) |  |
+| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de4f610f3309e981c304ad4df4a0cf3b457c39af/secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c2a0d7524512a8d105be96f051d8727ea97c76c..7e55d593aba96b5fa703371d1df4102c0c5b121c) |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Railways Regulations 2008](../../../secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0688675e5f9821b678be90eaa00edfb9b4195140))
+- 1 January 2020: [Railways Regulations 2008](../../../secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9f0ed7ffabfa8927417b4050046dcf54187b24d))

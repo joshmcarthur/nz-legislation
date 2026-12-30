@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1988 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70ac5e4f48f93fc522c6db21e7d17c70977fb4c2/act/private/1988/4-wellington-diocesan-board-of-trustees-church-of-england-empowering-act-repeal.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70ac5e4f48f93fc522c6db21e7d17c70977fb4c2) |  |
-| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bcd1c14094edabd87b9ac331c6c5e9c2895a7c1/act/private/1988/4-wellington-diocesan-board-of-trustees-church-of-england-empowering-act-repeal.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30e2488b696b505c8f83f5bbd7f54827da4b2296..18c395f9eb50435ed733d9456c137b7dc786c0be) |
+| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae18ec42cb54ea66af93dab04e5539f7ae9ae360/act/private/1988/4-wellington-diocesan-board-of-trustees-church-of-england-empowering-act-repeal.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae18ec42cb54ea66af93dab04e5539f7ae9ae360) |  |
+| 28 July 1988 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b90cbef952ee1acf02d41894098021bdb08f9100/act/private/1988/4-wellington-diocesan-board-of-trustees-church-of-england-empowering-act-repeal.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/574ad6baa34f88b7961eac892c8e14146ebee7b2..5d1afcdd80f290751c13765771eecd31b068363a) |

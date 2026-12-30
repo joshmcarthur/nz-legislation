@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f663593ee3f1d4d9535013c42fbbf8673c956571/secondary-legislation/pco-drafted/2020/66-education-early-childhood-services-amendment-regulations-2020.md) | first version |  |
+| 21 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d098e93115741b046b0cb83c7acc7941d463397/secondary-legislation/pco-drafted/2020/66-education-early-childhood-services-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 April 2020: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b82da7de4609eb4ee63b21e75e9666256cd14082))
+- 22 April 2020: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e61501a3b0a66cd63d4caaac969d22b21b16a376))

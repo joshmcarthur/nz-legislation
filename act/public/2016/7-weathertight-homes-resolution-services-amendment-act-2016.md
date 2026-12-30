@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb54280499a58ce9d34ecaffb813ddd44ea3d8d4/act/public/2016/7-weathertight-homes-resolution-services-amendment-act-2016.md) | first version |  |
+| 15 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/572a9d945c58c1728f72bd7813162f50dca0c5cb/act/public/2016/7-weathertight-homes-resolution-services-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (3)
 
-- 25 February 2016: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ca052599abaeea176f9ef85b27edc15c7a357de))
-- 14 March 2016: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b0fd3ab5cabd965f648fe049b0b3ab4969c9d08))
-- 15 March 2016: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12801532fe6062ee6b3b20a4462e17f94b8b6672))
+- 25 February 2016: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e95309235675e7b643e51544b9e09d355d9d632))
+- 14 March 2016: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72983cfabcf871836e3471c5806968c8d85c0e00))
+- 15 March 2016: [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6127bacb463d82aa8d857b3c9beb3951b4c021cd))

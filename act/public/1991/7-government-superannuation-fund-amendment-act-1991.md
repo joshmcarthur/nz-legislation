@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/788fc28d1e812ffc94362996802819175e039374/act/public/1991/7-government-superannuation-fund-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/788fc28d1e812ffc94362996802819175e039374) |  |
-| 5 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95b0cba86c9a28919ac0362e52857253717b31dc/act/public/1991/7-government-superannuation-fund-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c92970a719a693d42a487e99a20b14106b6ce6fc..a1da1d7cd5212fca881ba82f25183b7c9d1e88d4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce3f8a3662f461fccd4930666b56ddce10ee204/act/public/1991/7-government-superannuation-fund-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ce3f8a3662f461fccd4930666b56ddce10ee204) |  |
+| 5 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1aa3b48b0526e052eae3aac7faf8b97899d4e90/act/public/1991/7-government-superannuation-fund-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2af8f9f548a3a172c0188213f33430a3106dce18..b3e55049a6bde61b60db715523ff3557fb7907f1) |

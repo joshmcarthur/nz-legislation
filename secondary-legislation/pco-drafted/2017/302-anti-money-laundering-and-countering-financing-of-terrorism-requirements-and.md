@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3587f4a72872a05bce5adad3e4c078a53ebdaa8a/secondary-legislation/pco-drafted/2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e213ec6ff396b3448c7ab66e3af5a11ea99b576/secondary-legislation/pco-drafted/2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b640626a8c76abe5921c4cb77069c3c7884c695))
-- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d47e90675026dbe2fb2cec80ad201093cd1b8fa2))
+- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b54b7f347fd1aefa21451c50fd2e29c726111901))
+- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fe6f19f10c46c837e871edb7f9c7954f77cc3f9))

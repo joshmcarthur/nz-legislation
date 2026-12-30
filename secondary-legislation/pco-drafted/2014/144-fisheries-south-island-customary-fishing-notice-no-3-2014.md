@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af1a6951518c391e51cbf10b74964309753298cb/secondary-legislation/pco-drafted/2014/144-fisheries-south-island-customary-fishing-notice-no-3-2014.md) | first version |  |
+| 6 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3974119c1467396991f2c5f909af71f7a4ecb07a/secondary-legislation/pco-drafted/2014/144-fisheries-south-island-customary-fishing-notice-no-3-2014.md) | first version |  |

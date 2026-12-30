@@ -1,6 +1,6 @@
 # Apple and Pear Marketing Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ede410d0fc23434bcc10fccb37d71fa33355be4/140-apple-and-pear-marketing-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/140-apple-and-pear-marketing-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/140/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1c1785f9841f0338eb4f3bd1f81954d0bbaae34/140-apple-and-pear-marketing-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/140-apple-and-pear-marketing-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/140/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 140** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe828da888c940ab1d7b514abf4add20737ed2b1/act/public/1967/140-apple-and-pear-marketing-amendment-act-1967.md) | first version |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f4220343c979054c3997f327f7d53a81cff8001/act/public/1967/140-apple-and-pear-marketing-amendment-act-1967.md) | first version |  |

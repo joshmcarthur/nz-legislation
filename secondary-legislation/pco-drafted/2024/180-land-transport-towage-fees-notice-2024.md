@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49160a96f8960c307c13729e9fd0fda0d8a85d75/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/49160a96f8960c307c13729e9fd0fda0d8a85d75) |  |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bbbeae19ea6af56fc3873a631db166e24c8cc78/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7aaca9ea4c1ad321e897dfce6cf69c881d1bdca2..1934c1845c4005482a97c3c209f26050cd68d612) |
+| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a147ca2048fe1f168162e455e9bd0e9bb2ca127/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a147ca2048fe1f168162e455e9bd0e9bb2ca127) |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5329d8b9018a88ea231e72b482ed9d2ad65beb4c/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2eccb443f5bccf05566ec88a1a629d03431f2595..fa06c420a66f05848b8aa15f7964fbad513463b3) |
 
 ## What this law changed (1)
 
-- 1 October 2024: [Transport (Towage Fees) Notice 2004](../../../secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de281af8ddd9528f0ae8d0e971f6ff8d05104c96))
+- 1 October 2024: [Transport (Towage Fees) Notice 2004](../../../secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/803a7ec827039cd327d11cc006dfc6f4ddbcb992))

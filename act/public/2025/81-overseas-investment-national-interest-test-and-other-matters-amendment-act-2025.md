@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a83228002fbce65e8ed444cea608a15c1bbbe40c/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a83228002fbce65e8ed444cea608a15c1bbbe40c) |  |
-| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d0c1df7bcf1f664551bebd0e1d60f4501b251b9/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07997ef73b904696a369984026703ddc4a37f3f1..5b00996d8c78387eaa314cdd44ea5fda0eb65260) |
+| 19 December 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd6dbacba349127830f51345502f4a7d87b39391/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd6dbacba349127830f51345502f4a7d87b39391) |  |
+| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/576dae8bbc2e12cc6a59be03b68fbc207f952013/act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56035e43ae42d726e50bb43bd41f4d4789e1053c..ce69a302959ca990a41f94271548117d98fa9ee5) |
 
 ## What this law changed (2)
 
-- 6 March 2026: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/392d1d2ff445f1738df6fa9e11a9fc279a363c2a))
-- 6 March 2026: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1570a015ce2ec7a4102b5d5cd9158468344b6439))
+- 6 March 2026: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f8bfc1b6d1c5a40d95744316b48c9164a3ca7eb))
+- 6 March 2026: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/576fc93d47d28500750247c544be9ed078bcf74c))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ba033e99d7d71699a9147ded3e699c304ae0980/secondary-legislation/pco-drafted/2018/24-student-allowances-amendment-regulations-2018.md) | first version |  |
+| 26 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f9a797015745b9a4ace4cfbe8c72a1088e961c8/secondary-legislation/pco-drafted/2018/24-student-allowances-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 April 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac184ba3165ea9397b2188bf190c1c217dfbf6f5))
-- 1 April 2018: [Student Allowances Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/519d206d5ce114f69c90b98da65d55a010994570))
-- 1 July 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24b02c966b850f770a69e82f0393a67908817c3b))
+- 1 April 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77ba099b4f580fa53f28208c9c093849315bf1c7))
+- 1 April 2018: [Student Allowances Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d58fcb2cb1421ef763dcb3a08df5d872bce6632))
+- 1 July 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e89d80e8915600671ea687d8a0d730d7947eb9e8))

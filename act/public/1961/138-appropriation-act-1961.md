@@ -1,6 +1,6 @@
 # Appropriation Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d01568b1d229cf0505ed739ecffd25eee9f2e053/138-appropriation-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/138-appropriation-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/138/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f790be2eb43cfdfc96db0417eec795461628ebf/138-appropriation-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/138-appropriation-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/138/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 138** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4838e3630f17da0982e69b027b1ed6748501466/act/public/1961/138-appropriation-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6259ba6aee446d6d45dde554836d5fd8b16117e/act/public/1961/138-appropriation-act-1961.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99054a501b7c67755d62ff61bfb2e11eb19f74b5/secondary-legislation/pco-drafted/2023/285-financial-markets-conduct-product-disclosure-statements-in-te-reo-maori-and.md) | first version |  |
+| 13 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8f63a48b426706b552d945a27899635709197ab/secondary-legislation/pco-drafted/2023/285-financial-markets-conduct-product-disclosure-statements-in-te-reo-maori-and.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2fc1352e17c4014fe5d02cc5f0115d20d8d8d05/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2fc1352e17c4014fe5d02cc5f0115d20d8d8d05) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29b8c384dc17e39cd758922ec6540a890b8769b8/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf8cfc68710683c6b5f8c1c62d6f716af5c5ca26..e0415277c7b3208f7fb1a0f1c2610fcb5c30ddae) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef30079f887ab51380634f6f8327c44f008ced67/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef30079f887ab51380634f6f8327c44f008ced67) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d057f1bc2b140a0c7cbc160ad99093d61fbf0d51/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69a43afd140a86d555ca8238027f68f127fa2310..c9ce4e25382a901ff340435fa0b7e64382bc300e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a59cb2cac1e3b806f810485b200930b180346756))
+- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d18d9ff5f197d77e60c2b73e975998181588d780))

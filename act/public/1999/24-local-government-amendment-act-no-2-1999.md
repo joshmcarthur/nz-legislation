@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8a6af4b41927e1b71fc25b759801b90ae60a70c/act/public/1999/24-local-government-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8a6af4b41927e1b71fc25b759801b90ae60a70c) |  |
-| 28 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/575a1adabcbf18fb991a3bb086b6bcd627e28e77/act/public/1999/24-local-government-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13c162ebd38ea6cc460d0fe7d6452c9965206cb3..477472532f76a3bc104fe1812d0f9397fba3b810) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a7007b6105b123acdb160688c40411f77b05d55/act/public/1999/24-local-government-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a7007b6105b123acdb160688c40411f77b05d55) |  |
+| 28 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035552725108179228ed48190bc62d8e1eca271e/act/public/1999/24-local-government-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27fb9af957f28c746f44edad383e1b8ad0f45d38..51dc6e84696faa7433eac1c197f33718146bb3dd) |
 
 ## What this law changed (5)
 
-- 29 April 1999: [Reserves and Other Lands Disposal Act 1982](../../../act/public/1982/133-reserves-and-other-lands-disposal-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3512b236fd98763d7361a94d1971bfddab7d112c))
-- 1 April 2005: [Finance Act 1941](../../../act/public/1941/4-finance-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/539468370fb0a3273f125e5cf12e85e5e149b414))
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
+- 29 April 1999: [Reserves and Other Lands Disposal Act 1982](../../../act/public/1982/133-reserves-and-other-lands-disposal-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/763e7003b24a4a8860870ab7c8908397b6fd01c7))
+- 1 April 2005: [Finance Act 1941](../../../act/public/1941/4-finance-act-1941.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9cc74d7fd465ef80c39a83eefa823e4e03115c7))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fff6f2e3a508a35c78ac4eee936b6a9c59934041))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fff6f2e3a508a35c78ac4eee936b6a9c59934041))

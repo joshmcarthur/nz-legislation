@@ -1,6 +1,6 @@
 # Income Tax (Family Tax Credit) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72446a7b296398895ade76bd9f1b7a8db3856966/344-income-tax-family-tax-credit-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/344/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d81b7e8ec692a9644e23f32e0f599969f5ec1818/344-income-tax-family-tax-credit-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/344/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/344** · Ended on 12 May 2011. Not on `main` · Inland Revenue Department
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/72446a7b296398895ade76bd9f1b7a8db3856966/344-income-tax-family-tax-credit-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9b2439669ced752be0036c48dc4aac84a50ddfae) |  |
-| 1 April 2008 | [Income Tax (Family Tax Credit) Order 2007](../../../secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eccbdcd355659d6249262a8a3710c5b5300392e5/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eccbdcd355659d6249262a8a3710c5b5300392e5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0dbc60aa1765ca7b609c80ba0e3d441619e2e7bd..72446a7b296398895ade76bd9f1b7a8db3856966) |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f50ec4e725889bc39a7198b81a6506609956a52/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ce4ad02e36b87e27cad48ba8a5cc19ca3c00846..72446a7b296398895ade76bd9f1b7a8db3856966) |
+| 12 May 2011 | [Regulatory Reform (Revocations) Order 2011](../../../secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d81b7e8ec692a9644e23f32e0f599969f5ec1818/344-income-tax-family-tax-credit-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef4e1ac5c8a36924a4d869d11b7e49e5c3fe0c45) |  |
+| 1 April 2008 | [Income Tax (Family Tax Credit) Order 2007](../../../secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/41ae9da62b8e122c02f84c1f1e6039058774a282/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41ae9da62b8e122c02f84c1f1e6039058774a282) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc8920be1644bd14d54a0794de1e14a6c30b1e03..d81b7e8ec692a9644e23f32e0f599969f5ec1818) |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c95ae768188effbffa89fee59843f7373413913/secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0e1b510dd438d440f1cfa1c6cb387adfc3e751d..d81b7e8ec692a9644e23f32e0f599969f5ec1818) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02ddca5dfc86bcd960fba73d1c1f48299063e0fa))

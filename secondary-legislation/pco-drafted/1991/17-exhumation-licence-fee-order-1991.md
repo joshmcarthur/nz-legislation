@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54875b5b069704137dd42e649fe889b08b4d9e7c/secondary-legislation/pco-drafted/1991/17-exhumation-licence-fee-order-1991.md) | first version |  |
+| 15 February 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1707235e276c766add12079de8f255460f09c461/secondary-legislation/pco-drafted/1991/17-exhumation-licence-fee-order-1991.md) | first version |  |

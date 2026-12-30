@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Auckland Improvement Trust Amendment Act 1986](../../../act/local/1986/3-auckland-improvement-trust-amendment-act-1986.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1558e66ecea83a45dea0ea50cfdd4ef340fcbf2/act/local/1973/10-auckland-improvement-trust-amendment-act-1973.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f1558e66ecea83a45dea0ea50cfdd4ef340fcbf2) |  |
-| 23 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b53527b7de9af00951171f277df8e3bdff8879f9/act/local/1973/10-auckland-improvement-trust-amendment-act-1973.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cba6c401620502c36dac1df8718c5cc6de48bf34..fd62d51be3fd889c643162493bc7b7e5e92749f3) |
+| 3 September 2007 | [Auckland Improvement Trust Amendment Act 1986](../../../act/local/1986/3-auckland-improvement-trust-amendment-act-1986.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7286f95de738d894ea762547ba48059023c104fe/act/local/1973/10-auckland-improvement-trust-amendment-act-1973.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7286f95de738d894ea762547ba48059023c104fe) |  |
+| 23 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2165f22b0e65cd1a13acbe02aea1f8f47e94ab8/act/local/1973/10-auckland-improvement-trust-amendment-act-1973.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2244d0bb9fd95194d6d7210763f964e94d33449..a6600b2f730778d52199405dac5f3c922be1b7f0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Improvement Trust Act 1971](../../../act/local/1971/9-auckland-improvement-trust-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4b06ef962d770dee5163395ac809a4222c89c63))
+- 3 September 2007: [Auckland Improvement Trust Act 1971](../../../act/local/1971/9-auckland-improvement-trust-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b61efebbb7e104605f52ca3a8cc3833c92fa155a))

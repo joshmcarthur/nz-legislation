@@ -1,6 +1,6 @@
 # Customs Import Prohibition Order 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6242e0fb59148912fb6fd0d35791149fca9b68fe/241-customs-import-prohibition-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/241/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04ba4044999039669d5e24458292ccf39743b362/241-customs-import-prohibition-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/241/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/241** · Ended on 1 October 2011. Not on `main` · New Zealand Customs Service
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2011 | [Customs Import Prohibition Order 2011](../../../secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6242e0fb59148912fb6fd0d35791149fca9b68fe/241-customs-import-prohibition-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b29183ca646ac3cbfc6f5334fbd3b154edae6520) |  |
-| 18 December 2009 | [Subordinate Legislation (Confirmation and Validation) Act 2009](../../../act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/29813603adfec625450742a38bb3697f796ee91d/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29813603adfec625450742a38bb3697f796ee91d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52c23e46235290f2ba55d20bedb3a7203356da9c..6242e0fb59148912fb6fd0d35791149fca9b68fe) |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab8fe6a74bfad4ba4870a04b499fd36a45e1b84/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c5a135f6e80384801bc9850da0afa1e5792cff4..6242e0fb59148912fb6fd0d35791149fca9b68fe) |
+| 1 October 2011 | [Customs Import Prohibition Order 2011](../../../secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04ba4044999039669d5e24458292ccf39743b362/241-customs-import-prohibition-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b80e309ff3b98884580b3d832d4401b3703790da) |  |
+| 18 December 2009 | [Subordinate Legislation (Confirmation and Validation) Act 2009](../../../act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8781236ffd729dfa17fceb3e62f9ab2eb8e90260/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8781236ffd729dfa17fceb3e62f9ab2eb8e90260) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c00c1ce1dc0ec7df71a6f5c544ffe3168fc0ef7c..04ba4044999039669d5e24458292ccf39743b362) |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c18340d945b632793d2af9c8fb742088e35d9459/secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfb8c7e000f430ef1488f89a321706156e68021f..04ba4044999039669d5e24458292ccf39743b362) |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Customs Import Prohibition Order 2005](../../../secondary-legislation/pco-drafted/2005/159-customs-import-prohibition-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/859d8d65916c4af19de13dd29b48cf6f83bb2ca9))
+- 1 October 2008: [Customs Import Prohibition Order 2005](../../../secondary-legislation/pco-drafted/2005/159-customs-import-prohibition-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd58d144ca1b5cedda37aca5dda8df361ed2417f))

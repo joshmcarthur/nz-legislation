@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae2634253d6f80c736b4786bf8862ad988093aa1/secondary-legislation/pco-drafted/1997/271-horticultural-prescribed-products-avocados-amendment-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcfabe04ac0c6f95f75c74b9fc54c6a86a12ebb5/secondary-legislation/pco-drafted/1997/271-horticultural-prescribed-products-avocados-amendment-order-1997.md) | first version |  |

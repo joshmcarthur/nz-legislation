@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d461772b5fcfc70266b00f0ddbd525d93927a120/secondary-legislation/pco-drafted/2012/240-major-events-management-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33764c8e8620caea579e0e957d380740033cbcf5/secondary-legislation/pco-drafted/2012/240-major-events-management-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Major Events Management Regulations 2008](../../../secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/889533f6b4cbeb996fcfcddf500ed1fb9ce99813))
+- 1 October 2012: [Major Events Management Regulations 2008](../../../secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57c13ca1f64c9f7777b05fa45aea85ea10ccc00e))

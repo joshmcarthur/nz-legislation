@@ -1,6 +1,6 @@
 # Plant Variety Rights Amendment Act 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5dee5a7607720616abfd9bdb1c4693259f9b23eb/82-plant-variety-rights-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/82/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cdc8ef4b9ff3c1e0b2cd9009ee58cb7cee974aab/82-plant-variety-rights-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/82/en/latest/) · [All legislation](../../../README.md)
 
 **1990 No 82** · Ended on 24 January 2023. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 January 2023 | [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dee5a7607720616abfd9bdb1c4693259f9b23eb/82-plant-variety-rights-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af4f74f805613b85d313a453ddc98a0ea52763de) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4774b799566093614039b9c7c9cf83222cb0972/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4774b799566093614039b9c7c9cf83222cb0972) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40b3d78dee0633eb044efecf2f0d7e4a87107b71..5dee5a7607720616abfd9bdb1c4693259f9b23eb) |
-| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/842ac5a671bfbfdbad669aa8cd7a56ee4c10ea39/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b13fcdf022b89a36f2802931b4e27ebba05556c..5dee5a7607720616abfd9bdb1c4693259f9b23eb) |
+| 24 January 2023 | [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdc8ef4b9ff3c1e0b2cd9009ee58cb7cee974aab/82-plant-variety-rights-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9316ba32af486e8e7ea73c7ae71e5c98395625da) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b5f1c41b29ca3ba0cb35255c25f32cbff4b45e0/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b5f1c41b29ca3ba0cb35255c25f32cbff4b45e0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e168d7372787ff35feb56923332a598cd9f6aa10..cdc8ef4b9ff3c1e0b2cd9009ee58cb7cee974aab) |
+| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa8e132d26eeed8c501405c8b5b4969107fb6dd7/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23cbaa04ba277c812fd484f146cc98f305312e77..cdc8ef4b9ff3c1e0b2cd9009ee58cb7cee974aab) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Plant Variety Rights Act 1987](../../../act/public/1987/5-plant-variety-rights-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ca84ae8c5f31c86e7d69ecff5fb66c54310610))
+- 3 September 2007: [Plant Variety Rights Act 1987](../../../act/public/1987/5-plant-variety-rights-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49dd7329d39205789068a8a1df1e30bdb47f5939))

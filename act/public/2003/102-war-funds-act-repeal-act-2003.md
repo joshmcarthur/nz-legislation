@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87de1ffea5bd9b46988bf3305b4c663bb3f1f02e/act/public/2003/102-war-funds-act-repeal-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87de1ffea5bd9b46988bf3305b4c663bb3f1f02e) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0eb451fbfb9459c63b825269a2a06a7a1582d30d/act/public/2003/102-war-funds-act-repeal-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e247d22dfe2a20067d226c34460e220c36ee186..53afb6eedb5fa9374d9b93cffade8361b8b6d8b6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41a642a92632ebe192ca5ab54cce98b1f1783b30/act/public/2003/102-war-funds-act-repeal-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41a642a92632ebe192ca5ab54cce98b1f1783b30) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/596341d2a7a2837b8bab79cebbe63e90e7faeaad/act/public/2003/102-war-funds-act-repeal-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/726c3b821b981a0b79200ee2aaae496a94c78a65..c53c0ff2edf2ea5486600fbdc22b20c191fc5842) |

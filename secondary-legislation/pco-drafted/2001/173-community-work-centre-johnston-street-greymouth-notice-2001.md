@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bd6dfbd48070f6b835cb0ec887528b9b4bae8a7/secondary-legislation/pco-drafted/2001/173-community-work-centre-johnston-street-greymouth-notice-2001.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61a0dd134ad55aa66a7a26a1b02be5cbf6987be3/secondary-legislation/pco-drafted/2001/173-community-work-centre-johnston-street-greymouth-notice-2001.md) | first version |  |

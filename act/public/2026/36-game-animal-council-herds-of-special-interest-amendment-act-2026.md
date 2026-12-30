@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/886dd9ce9f7903c3838012fc93686742177b036f/act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/886dd9ce9f7903c3838012fc93686742177b036f) |  |
-| 30 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7c90974260ffaed4f46781e60ac937e919ef864/act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e7e4f8406e1975660a1f8fe3053ed44f67f127bc..fbcb8fcaa6c2cac00ff368978872f0b0f918a652) |
+| 30 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0754b41888f7dd3161cc565a750a0e43c4d038c/act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0754b41888f7dd3161cc565a750a0e43c4d038c) |  |
+| 30 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7592d67c02fa057c152aa60a5cb068539a1ecc1e/act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/18495d8cbbb1a6a99245cc6410729712761734ae..818a7e82b2b4705b88581428277607f01b6886cc) |
 
 ## What this law changed (2)
 
-- 1 July 2026: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b5890b15898d13d1720a6ed4764a32eb84458f0))
-- 1 July 2026: [Game Animal Council Act 2013](../../../act/public/2013/98-game-animal-council-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4ce97e5f41581b5fb13c943a125eaae09d9ca3c))
+- 1 July 2026: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f8576028cf5e21f5647db6601703078425682d3))
+- 1 July 2026: [Game Animal Council Act 2013](../../../act/public/2013/98-game-animal-council-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca44d3ff4941fab4fd28c3070ded2c0ca1e9d5d1))

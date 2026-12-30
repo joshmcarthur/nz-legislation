@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65fc75a8b9e49e7c95fb03182bcfe15ab72013dd/act/public/2012/21-wild-animal-control-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4164c00a81c08df094969f7b8774082f731a88ca/act/public/2012/21-wild-animal-control-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10e6ed5399addbb76ebf0e484aaf5a2863dce219))
+- 25 February 2012: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/300b60ac8f24d0b690e882070e2b3e8daac0c857))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a58ae8fb947a43a0f4118d3162602d2d2234ab6/act/public/1989/103-crimes-amendment-act-no-2-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a58ae8fb947a43a0f4118d3162602d2d2234ab6) |  |
-| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b47a2aaef9183e383102bdb6e98ea3c19b65820c/act/public/1989/103-crimes-amendment-act-no-2-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c6cc8d61d5ea04d3023936ef26d212898435b50f..0f2626ff8bf7f54f36ad8fde169ab2232b155a86) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f789b18533fd1a976a3fb74dc8e833caa1bcb00/act/public/1989/103-crimes-amendment-act-no-2-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f789b18533fd1a976a3fb74dc8e833caa1bcb00) |  |
+| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34eb5d050ab022cf4ffa66efabe5a7c9e7895a2a/act/public/1989/103-crimes-amendment-act-no-2-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16a2f355eec97d12fc93c0708570bf803bbe074b..eb4e56695b3a5746589c81727985700af19ce1d3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8cfcdf0f0c9f1c32bbad3efc7a4b0889d23d33))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7b115c4cdd267657b3699a60390d73a310d4ae1/secondary-legislation/pco-drafted/2026/244-sports-fish-licences-fees-and-forms-notice-2026.md) | first version |  |
+| 26 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fba1879a4e662b95e61e0a92d3c49833192fbe2b/secondary-legislation/pco-drafted/2026/244-sports-fish-licences-fees-and-forms-notice-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Sports Fish Licences, Fees, and Forms Notice 2025](../../../secondary-legislation/pco-drafted/2025/177-sports-fish-licences-fees-and-forms-notice-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6623ecdd590744991773ecadebcd1f6cd12cede1))
+- 1 October 2026: [Sports Fish Licences, Fees, and Forms Notice 2025](../../../secondary-legislation/pco-drafted/2025/177-sports-fish-licences-fees-and-forms-notice-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/032046cfa00f772e9ef7d8464d64d535c925bd93))

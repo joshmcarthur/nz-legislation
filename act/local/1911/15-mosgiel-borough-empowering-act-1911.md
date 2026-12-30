@@ -1,6 +1,6 @@
 # Mosgiel Borough Empowering Act 1911
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ba447188d85500c5fe5fecbc643d3f7482cb935/15-mosgiel-borough-empowering-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/15-mosgiel-borough-empowering-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70a1b8ebcfaf4582b0b06eec7561481b3f3f1525/15-mosgiel-borough-empowering-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/15-mosgiel-borough-empowering-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/15/en/latest/) · [All legislation](../../../README.md)
 
 **1911 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a03a5060d530c498d511dbe0fea57f835e2f22d9/act/local/1911/15-mosgiel-borough-empowering-act-1911.md) | first version |  |
+| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ec5a969931748f53cf8894ba5da539909c22e6b/act/local/1911/15-mosgiel-borough-empowering-act-1911.md) | first version |  |

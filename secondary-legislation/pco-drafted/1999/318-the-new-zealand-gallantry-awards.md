@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7ba890fbe8b0d11133baf7386ddd2f18b5164fe/secondary-legislation/pco-drafted/1999/318-the-new-zealand-gallantry-awards.md) | first version |  |
+| 24 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeff538fe072d31f5f2ea865fb1d787336ba7961/secondary-legislation/pco-drafted/1999/318-the-new-zealand-gallantry-awards.md) | first version |  |

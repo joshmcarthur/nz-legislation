@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a17eb99efc29bd6b2e18507e0fdcea0a987ce810/secondary-legislation/pco-drafted/2004/281-revocation-of-fisheries-southern-bluefin-tuna-quota-regulations-2000-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c114101b24418d1480695636bb639f4a0a38c67/secondary-legislation/pco-drafted/2004/281-revocation-of-fisheries-southern-bluefin-tuna-quota-regulations-2000-order-2004.md) | first version |  |

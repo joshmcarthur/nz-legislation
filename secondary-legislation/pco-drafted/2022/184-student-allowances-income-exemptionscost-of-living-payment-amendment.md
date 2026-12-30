@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51b4c1221819e66cbc1af94a6c2c144922db3831/secondary-legislation/pco-drafted/2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/327917f95ccda66be9a654e9b29073a81973e5d8/secondary-legislation/pco-drafted/2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2022: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c8dd1c462e715bccead022519decaa69b9a6d19))
+- 1 August 2022: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1bf47e15acbcd2df58587c3c4b696bcaeab4170))

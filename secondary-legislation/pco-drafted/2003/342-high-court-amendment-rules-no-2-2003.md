@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c04ce9f805d5f4f44265151e2001ec78d6bf2b69/secondary-legislation/pco-drafted/2003/342-high-court-amendment-rules-no-2-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b3a0fff85114613c155cb32a956dca098479ca4/secondary-legislation/pco-drafted/2003/342-high-court-amendment-rules-no-2-2003.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))

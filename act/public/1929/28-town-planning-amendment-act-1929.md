@@ -1,6 +1,6 @@
 # Town-planning Amendment Act 1929
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f4f65f28914f2862b3fa365085f07d0e63875492/28-town-planning-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/28-town-planning-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1a56f5eac9c9e3a8638bc34e6931128b83e09e6/28-town-planning-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/28-town-planning-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/28/en/latest/) · [All legislation](../../../README.md)
 
 **1929 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/164d5fc3633ae1aee43f740584810fec900f94e2/act/public/1929/28-town-planning-amendment-act-1929.md) | first version |  |
+| 8 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28124f52d6ece95b63fbfc21409ef9e861044238/act/public/1929/28-town-planning-amendment-act-1929.md) | first version |  |

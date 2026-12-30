@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae92cd65d8038f8d0fe44716317cf826ab084601/secondary-legislation/pco-drafted/2021/277-te-runanga-o-ngati-whatua-order-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a1f0e2da1f515e4780179d292078f475ee77681/secondary-legislation/pco-drafted/2021/277-te-runanga-o-ngati-whatua-order-2021.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29543dcde465d649ae57de2f5e1fb524c7d28221/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29543dcde465d649ae57de2f5e1fb524c7d28221) |  |
-| 4 July 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a34a98f83326db2457148760ebd09fcd91556ba/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62d8f19da6bfe363b2c9b65baf0c2587e563fe83..b7d1630bb8a3d5ef2ec89340bc6bcb3747b5a52c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3c3fa8ffa477f47d54697c14416de8ed65ddfc/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3c3fa8ffa477f47d54697c14416de8ed65ddfc) |  |
+| 4 July 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d28b6496bbec41de0f95354e109db114adf9fb10/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2511857405bec8f5213165cbe35480b5d6c2fe4b..5a639f5fe332a7c23197ab70b18038c055d86c0c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a01c996abb5311c85f0e37c26f0e3a92f4e2c27))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8d7fb228e1c561db966bf49744ac5e1932ce843))

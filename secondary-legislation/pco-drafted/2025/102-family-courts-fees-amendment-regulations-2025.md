@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c5329561fba8278ec11f6e4d1c6e2d3507f1db/secondary-legislation/pco-drafted/2025/102-family-courts-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9243f1bb317a09e634d5098b127e4815017ce2b9/secondary-legislation/pco-drafted/2025/102-family-courts-fees-amendment-regulations-2025.md) | first version |  |

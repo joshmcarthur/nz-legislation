@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ea01d84a1b43b107d781df87d93968a464e1c19/act/public/2019/80-maritime-transport-offshore-installations-amendment-act-2019.md) | first version |  |
+| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4b99e208a6a7163e66ac4b949233910bbe7ee9a/act/public/2019/80-maritime-transport-offshore-installations-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2027ad04a00b8dae37c9f61ee9d2c1485cfe269))
+- 1 January 2020: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c68d60e2406205f1c471b3ad76ff84de98f0ef41))

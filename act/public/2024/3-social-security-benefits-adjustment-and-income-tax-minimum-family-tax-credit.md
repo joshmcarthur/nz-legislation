@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4a24f1fda335e4c883e9ee65367f1cc2816283a/act/public/2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md) | first version |  |
+| 21 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dae950dbfc5f42ec3a9d8f6190c614b861d904eb/act/public/2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md) | first version |  |
 
 ## What this law changed (2)
 
-- 22 February 2024: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6509a190ade33838c4052ce191af518af10d7317))
-- 1 April 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cd535d2d384b4c21b0a0ec1eb7177b0558d9591))
+- 22 February 2024: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec227413c9facd54cc2055444fb417ee918da080))
+- 1 April 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a0e52fbe8941416f5aa2b842961dd1f96c24558))

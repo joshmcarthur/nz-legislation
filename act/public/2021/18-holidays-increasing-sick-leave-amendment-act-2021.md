@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89a38186deea8f1540ecf07dceab35c1e5d24870/act/public/2021/18-holidays-increasing-sick-leave-amendment-act-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15a11287a1e5ec00a69aa25ea775b8438a1f0499/act/public/2021/18-holidays-increasing-sick-leave-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 July 2021: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c7acc96849890c6b1304766f88fec88511c2ae3))
+- 24 July 2021: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/428868238adfe81bf18a6843acb54d5f59fca0d3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9b794f15dde37e337384c3a871b5be4c7ecedf4/secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md) | first version |  |
+| 19 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac3e298482e4b887ad0a5a617e3d69323820ddae/secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md) | first version |  |

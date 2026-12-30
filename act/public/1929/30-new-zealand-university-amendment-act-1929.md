@@ -1,6 +1,6 @@
 # New Zealand University Amendment Act 1929
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/249a1e6b5a3ef5c7ccefc0df906e479d0501e16d/30-new-zealand-university-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/30-new-zealand-university-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/053a6bec92515e20797b34ca7c876f0ca0dc58cb/30-new-zealand-university-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/30-new-zealand-university-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/30/en/latest/) · [All legislation](../../../README.md)
 
 **1929 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ad34f1d57d22502f130071f01170feb72775c88/act/public/1929/30-new-zealand-university-amendment-act-1929.md) | first version |  |
+| 8 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41e1c66e1363ff8b46419a2d9a36c4b7784b41d1/act/public/1929/30-new-zealand-university-amendment-act-1929.md) | first version |  |

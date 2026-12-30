@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d78283c12bfbd5702ea6bbff518239d19c42b54e/secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md) | first version |  |
+| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c20085d65a4ccc8b051bf9744495b5a7436ef10/secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 January 2008: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/323b578bd7903db7ec53add06792b924be8d12d8))
+- 17 January 2008: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f937642fe5093a4a0dd319ddfcd02b4f4250055))

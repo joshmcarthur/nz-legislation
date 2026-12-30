@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/782cc4aa0b0028a24da8fd15bc1ce43138b46cdb/act/public/2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3b84e1cabf191a67ca7e85296f814c1ec73d9ff/act/public/2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2020: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bce46ec07b875f4a85a3ebabafed2ea2baad8c0))
+- 7 August 2020: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/913bfd945c5add0e6ba5d595f8cad935042c8ae8))

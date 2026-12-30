@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84ed71e327109c60b03b0f14102a69777fecd9a4/secondary-legislation/pco-drafted/2021/118-racing-industry-racing-integrity-board-regulations-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8829f284e4e2c59eb169f56db8611e53a1edab34/secondary-legislation/pco-drafted/2021/118-racing-industry-racing-integrity-board-regulations-2021.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c13223e736209d8789765b4a536ae1173cea9e0/secondary-legislation/pco-drafted/2014/214-family-courts-amendment-rules-no-5-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4e9eef9b315b3ee70eee80aee2e9f699e140fdb/secondary-legislation/pco-drafted/2014/214-family-courts-amendment-rules-no-5-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 August 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03277693bf39d09cb1aa97fd2d4e8a6c2417a49c))
-- 1 October 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2c6e3eb8050f26927b149bb1f62aceca809e5ba))
+- 1 August 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/086a70a73297035c0dbb74422631a85b56bcd6b1))
+- 1 October 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fc120c2d211c60280b47081d5bc89fac3f93899))

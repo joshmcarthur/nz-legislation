@@ -1,6 +1,6 @@
 # Customs Export Prohibition (Toothfish) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/397f83b80bb6b9333e3a3c466d6c662c858f87ad/73-customs-export-prohibition-toothfish-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/73/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2a6d47928f664dbc0fcc1d13d151a33f2ed241d/73-customs-export-prohibition-toothfish-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/73/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/73** · Ended on 11 May 2009. Not on `main` · New Zealand Customs Service
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 | [Customs Import Prohibition (Toothfish) Order 2009](../../../secondary-legislation/pco-drafted/2009/65-customs-import-prohibition-toothfish-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/397f83b80bb6b9333e3a3c466d6c662c858f87ad/73-customs-export-prohibition-toothfish-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2760d765f3a82d7c07e571a8eb8596ca30bf45e3) |  |
-| 29 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e84bf35e5c5dc0d57b2fbba533e4cbb2b8358da7/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d6153303fac2c048d5a96511d5fd651e721a5dd..397f83b80bb6b9333e3a3c466d6c662c858f87ad) |
+| 11 May 2009 | [Customs Import Prohibition (Toothfish) Order 2009](../../../secondary-legislation/pco-drafted/2009/65-customs-import-prohibition-toothfish-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2a6d47928f664dbc0fcc1d13d151a33f2ed241d/73-customs-export-prohibition-toothfish-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/556d439477862e35e6079433c8ff62c4cb241704) |  |
+| 29 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b52121bc4c4c01b1ce465d43f507d9e6c749ff/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0af42fa2daf926c21d9f2e7635b4eb465468328f..a2a6d47928f664dbc0fcc1d13d151a33f2ed241d) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd6b9b7aa999ff3e5bdaaa947d75591da7bece8f/secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md) | first version |  |
+| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff34c947fa40bfacb47e239821ff20d6607bd29/secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 February 2014: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ec71eaa9a17644e35a3fd662685181bbc56f333))
-- 31 March 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/313488503532a8f9106b4d78ec25a2ecf365cabc))
+- 15 February 2014: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0318d094a4bc92969dbb4269a525639bb99e0df))
+- 31 March 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a370960e169c2979e616226cdda8980ad15f7ae))

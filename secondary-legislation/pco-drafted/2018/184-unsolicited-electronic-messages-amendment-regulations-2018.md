@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/661e226b6b7a97cbfb8ec80a90afc50e62aebea4/secondary-legislation/pco-drafted/2018/184-unsolicited-electronic-messages-amendment-regulations-2018.md) | first version |  |
+| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e5d93c98b99ae0102fe972c52ca25d929f61b58/secondary-legislation/pco-drafted/2018/184-unsolicited-electronic-messages-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 October 2018: [Unsolicited Electronic Messages Regulations 2007](../../../secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f36140892f370607363bb81ba1a9daf3bfc6d67))
+- 29 October 2018: [Unsolicited Electronic Messages Regulations 2007](../../../secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2c24c0a631c5d8f4deea291dac65c1ff085eb6a))

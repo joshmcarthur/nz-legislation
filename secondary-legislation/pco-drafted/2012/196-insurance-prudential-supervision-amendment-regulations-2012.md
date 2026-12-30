@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a6242a79f1c5f731dd3f52305a0d029b7899d3c/secondary-legislation/pco-drafted/2012/196-insurance-prudential-supervision-amendment-regulations-2012.md) | first version |  |
+| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f0bbb4580b6a1ef685d9e18b64aa9efb36568fa/secondary-legislation/pco-drafted/2012/196-insurance-prudential-supervision-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2012: [Insurance (Prudential Supervision) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fe414c9624cf41d57c3ea4c24c70671f41f550b))
+- 1 September 2012: [Insurance (Prudential Supervision) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d0239a4de5c06296d0662ec17e2b006ea1080d4))

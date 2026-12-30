@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ee2dc8e52338386d259501d5f865e9277a07cae/secondary-legislation/pco-drafted/2019/53-credit-contracts-and-consumer-finance-amendment-regulations-2019.md) | first version |  |
+| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/607690429c414502d5161892059c4edeb2f8a7b4/secondary-legislation/pco-drafted/2019/53-credit-contracts-and-consumer-finance-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2019: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2e2dee44c4bd37ec8028d418114ef9719f8bb2f))
+- 15 March 2019: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a1db01469e16525ebaaf9ff25f885850c29cea2))

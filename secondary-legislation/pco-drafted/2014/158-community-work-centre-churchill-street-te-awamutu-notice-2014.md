@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9915537d67c96c1f76377ed71edf5904a74b6551/secondary-legislation/pco-drafted/2014/158-community-work-centre-churchill-street-te-awamutu-notice-2014.md) | first version |  |
+| 16 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/504783e655f5ba25ff5fc109860c84c3be6da411/secondary-legislation/pco-drafted/2014/158-community-work-centre-churchill-street-te-awamutu-notice-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 July 2014: [Community Work Centre (Walton Street (Te Awamutu)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/231-community-work-centre-walton-street-te-awamutu-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fc7b8b63619a70c95b54c7f9e7bda28a172224e))
+- 2 July 2014: [Community Work Centre (Walton Street (Te Awamutu)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/231-community-work-centre-walton-street-te-awamutu-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da68d1bfaf6e616224c39a371a20b33dd7583be3))

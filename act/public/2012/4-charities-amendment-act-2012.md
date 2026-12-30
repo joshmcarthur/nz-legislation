@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2012 | [Charities Amendment Act (No 2) 2012](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bf15a51f6fc992f7e98daa20bb5d9fbc4511dd5/act/public/2012/4-charities-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6bf15a51f6fc992f7e98daa20bb5d9fbc4511dd5) |  |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e81c669d40407fb19351c2c88833c04bc851f7a8/act/public/2012/4-charities-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3054fe10e13c4e7fd5e4bd68b2f6c75ada7e223c..f256d94a863a7a2213e8c2023173455b04cc862f) |
+| 1 July 2012 | [Charities Amendment Act (No 2) 2012](../../../act/public/2012/43-charities-amendment-act-no-2-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f4dbc13d1ab31a4a75657a4feb8a31afbfd513/act/public/2012/4-charities-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78f4dbc13d1ab31a4a75657a4feb8a31afbfd513) |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27b506002601f4a2ca96cd3febf55ddb73f53044/act/public/2012/4-charities-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9aafdbf4b63792297a914fcd4c03fe18ab1528b..22b66375e2d25724bf77558d5b6700400fb1707f) |
 
 ## What this law changed (2)
 
-- 25 February 2012: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3003bb7dca45a1c17e7be8ed2afceb98ca22cd8))
-- 25 February 2012: [Charities (Fees and Other Matters) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50ef6fc68951cb3504c354edc06ff711dd54559e))
+- 25 February 2012: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1defb6717c137f9aea313b4ba81e0e160a8024f0))
+- 25 February 2012: [Charities (Fees and Other Matters) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/301-charities-fees-forms-and-other-matters-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99e1e820ff5f2ce0040311fc5587091497f38ecd))

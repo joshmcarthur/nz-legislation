@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8335baa0478c5c66b3a24a7fbd9e37a6a5a176d/secondary-legislation/pco-drafted/2026/59-education-2026-school-staffing-amendment-order-2026.md) | first version |  |
+| 30 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0568a19a5cec8ceb7af9754ea44d9516ace10e43/secondary-legislation/pco-drafted/2026/59-education-2026-school-staffing-amendment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 April 2026: [Education (2026 School Staffing) Order 2025](../../../secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/445b55e1a16ebe3875f94c98e797b8cf389ba519))
+- 23 April 2026: [Education (2026 School Staffing) Order 2025](../../../secondary-legislation/pco-drafted/2025/163-education-2026-school-staffing-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac803189c2a8b0dc9a7316bb1209d72c98bb9729))

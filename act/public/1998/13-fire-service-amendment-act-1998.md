@@ -1,6 +1,6 @@
 # Fire Service Amendment Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce2629d5fc8f4c0312b6887eeff9f48818ab3126/13-fire-service-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/13-fire-service-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af890ec0e439505bde12b5eeca027c62e94d825c/13-fire-service-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/13-fire-service-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/13/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 13** · Ended on 1 July 2017. Not on `main` · Department of Internal Affairs
 
@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2017 | [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce2629d5fc8f4c0312b6887eeff9f48818ab3126/13-fire-service-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4fdbe4f3d18fdb961a7c7b5bc6c3af5f2580cfd1) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90e37146b828698aa497d79fc3f27d94a6b7d407/act/public/1998/13-fire-service-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90e37146b828698aa497d79fc3f27d94a6b7d407) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/90eb4aa0d2a9b2bd16875508614e68cbe2511b4c..ce2629d5fc8f4c0312b6887eeff9f48818ab3126) |
-| 3 April 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffaab792d5b2613cbcf00c5801b0c08f209d389e/act/public/1998/13-fire-service-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f2f75e25e0c9ef7ca91ed8b160f41940d475d0e..ce2629d5fc8f4c0312b6887eeff9f48818ab3126) |
+| 1 July 2017 | [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/af890ec0e439505bde12b5eeca027c62e94d825c/13-fire-service-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b18e3b03f8c3cb5ca3a0b8b645dd33a76734720e) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7787fea9ec60933afe0cdb18e88909f11444466b/act/public/1998/13-fire-service-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7787fea9ec60933afe0cdb18e88909f11444466b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e608ce3c3f50201274e4927a0cc8c3ea05557f58..af890ec0e439505bde12b5eeca027c62e94d825c) |
+| 3 April 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06ad7f5ac9658fd9cd655880c61aa19d26f95d7e/act/public/1998/13-fire-service-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a86cd05ec35a6730226fa4d2f6e72556fc3f95cc..af890ec0e439505bde12b5eeca027c62e94d825c) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c1fd96435dc9eb68e0a255199d38a0337643983))
-- 3 September 2007: [Fire Service Amendment Act 1986](../../../act/public/1986/18-fire-service-amendment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13b6f26c688e32e0eae793c41e2e5869b20dcb9d))
-- 3 September 2007: [Fire Service Amendment Act 1990](../../../act/public/1990/136-fire-service-amendment-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c9baf1ea20ef5bdc038e66a3852e81095470458))
+- 3 September 2007: [Fire Service Act 1975](../../../act/public/1975/42-fire-service-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93b5eec046b0e76d1cf64fa9a8cda9b249147641))
+- 3 September 2007: [Fire Service Amendment Act 1986](../../../act/public/1986/18-fire-service-amendment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7735c38da1bf21288a16070ae5cfa16ea5a6515a))
+- 3 September 2007: [Fire Service Amendment Act 1990](../../../act/public/1990/136-fire-service-amendment-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/681fb650ca8f6cf63e5395aa3e19e879999a924b))

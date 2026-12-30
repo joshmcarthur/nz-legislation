@@ -1,6 +1,6 @@
 # Fisheries (Transitional Reporting) Amendment Regulations 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d2fc0cbaf11971c0a84606acdb8a667f1ede8112/140-fisheries-transitional-reporting-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/140/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7ed568700bca02b72e50d3455dc308dc784f27f/140-fisheries-transitional-reporting-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/140/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/140** · Ended on 1 August 2020. Not on `main` · Ministry for Primary Industries
 
@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2fc0cbaf11971c0a84606acdb8a667f1ede8112/140-fisheries-transitional-reporting-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/514365bedc8cf805e44e1c3261aceedd07da5a45) |  |
-| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05f06725930ee997655d00c8ce3501d541108137/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c30565f048ca4d29937b3333fd2c33c7dd2b3d5..d2fc0cbaf11971c0a84606acdb8a667f1ede8112) |
+| 1 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7ed568700bca02b72e50d3455dc308dc784f27f/140-fisheries-transitional-reporting-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89fb484faa7274396c74230bc4604432eec12021) |  |
+| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00b799b414baf74d951fa405ae47787d11947365/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2fb253861a01c7ecd700881def6a460e8afabf74..f7ed568700bca02b72e50d3455dc308dc784f27f) |
 
 ## What this law changed (2)
 
-- 16 August 2018: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/505abdd590e22d9adab176af234d557cb5434a55))
-- 16 August 2018: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdfe45119c6b3dad875ee504234111e70326ac08))
+- 16 August 2018: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3051a6339b0a774a8ac17788cb1d9145349a1d37))
+- 16 August 2018: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1c083f6cfb2b83acf6d6185b83183676fa700f5))

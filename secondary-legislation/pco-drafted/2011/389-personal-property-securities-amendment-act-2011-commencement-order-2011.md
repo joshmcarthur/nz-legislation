@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbc97cc2658cb34ff444e1aa9698bb1a2c706bb7/secondary-legislation/pco-drafted/2011/389-personal-property-securities-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcf903119558c4bd5593f7ca46666f12f693cbda/secondary-legislation/pco-drafted/2011/389-personal-property-securities-amendment-act-2011-commencement-order-2011.md) | first version |  |

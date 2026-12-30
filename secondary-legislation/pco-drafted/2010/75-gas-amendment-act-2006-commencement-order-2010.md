@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cca273c8a5c78d1c2198858a34082e3cc1e1e911/secondary-legislation/pco-drafted/2010/75-gas-amendment-act-2006-commencement-order-2010.md) | first version |  |
+| 29 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/945f3456906b16f4d55b663337ae1e0ecac50fac/secondary-legislation/pco-drafted/2010/75-gas-amendment-act-2006-commencement-order-2010.md) | first version |  |

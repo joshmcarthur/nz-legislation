@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb49bde12079d093d94fdc067720e5a6da57f8ce/134-judicature-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/134-judicature-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/134/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3453d268e0e2d7d34f9c3f22cd1b37cb9932b0ac/134-judicature-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/134-judicature-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/134/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 134** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab43e1007370b885f44f54683dcecadb6af74c2a/act/public/1976/134-judicature-amendment-act-1976.md) | first version |  |
+| 8 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b83649a593e85ac1a6ad8e48dc1e46dac7820919/act/public/1976/134-judicature-amendment-act-1976.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))

@@ -1,6 +1,6 @@
 # Remuneration Act Repeal Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b99090635e51143cba7e00ab66554be6faa3cd27/30-remuneration-act-repeal-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/30-remuneration-act-repeal-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8142d96e1c047a21f565d1cb0ada1525f4f89e9/30-remuneration-act-repeal-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/30-remuneration-act-repeal-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/30/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 30** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec0614f24ea595064064bdb80c9f5e74fcfda07/act/public/1980/30-remuneration-act-repeal-act-1980.md) | first version |  |
+| 4 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02c9dd0746ffbea0fc6f5bbf5361e37f3298c1ae/act/public/1980/30-remuneration-act-repeal-act-1980.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38543d25fe3dde43e9d66933153564b93f58a22d))

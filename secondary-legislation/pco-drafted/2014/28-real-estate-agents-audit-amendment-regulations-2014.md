@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8465dd2b46a5549e40714c9d480655c5008e582e/secondary-legislation/pco-drafted/2014/28-real-estate-agents-audit-amendment-regulations-2014.md) | first version |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/688fbef49788bd2a53908455c329b4571a388a83/secondary-legislation/pco-drafted/2014/28-real-estate-agents-audit-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2014: [Real Estate Agents (Audit) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e90c02093b7684b92ad94dfb5855ae26bc47729))
+- 1 April 2014: [Real Estate Agents (Audit) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f263d663744cd3baeb4765ee990938ad010f3cc3))

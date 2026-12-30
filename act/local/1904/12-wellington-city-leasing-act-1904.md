@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e675aed8b850d12dc67ccad58e7b27e5ef5b52df/act/local/1904/12-wellington-city-leasing-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e675aed8b850d12dc67ccad58e7b27e5ef5b52df) |  |
-| 8 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cbc1f13526bdda5a791f078fb5b6c3d9b847fac/act/local/1904/12-wellington-city-leasing-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fce065f76d1fe8385727e7ce7ffc35dd012a95a2..c7c71698c94f2849493b6ef684adca9efd30f887) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbbaea310763ee99046babd68f8a99da63439f8e/act/local/1904/12-wellington-city-leasing-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbbaea310763ee99046babd68f8a99da63439f8e) |  |
+| 8 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b04fef2e53a10d4910618096d7dcd3efef98dca4/act/local/1904/12-wellington-city-leasing-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58e14878917dcd156d805012a87713af595e7ded..dad3837379e59e5347bb7ca3271f6a5bbb6e3e25) |

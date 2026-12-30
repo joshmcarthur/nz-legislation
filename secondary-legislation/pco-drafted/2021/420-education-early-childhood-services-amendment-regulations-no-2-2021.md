@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0950073f068494c047225dc2384c37a13426f2e9/secondary-legislation/pco-drafted/2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md) | first version |  |
+| 13 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f26441fd63e47209b035b3bcc108108d7fdf9bf/secondary-legislation/pco-drafted/2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2022: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbb5d3dfd2175a4416ea353ef3b849e24796cb38))
+- 1 June 2022: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a670caad7a76d00c6a1f6db198d6dbfb6e083b8))

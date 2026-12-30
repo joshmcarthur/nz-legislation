@@ -1,6 +1,6 @@
 # Pharmacy Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4df6cb9ed8f3af44aa96b9ce288f6a62e02e358/167-pharmacy-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/167-pharmacy-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/167/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33ddf7f37bd84a863b03184b09cd8414b4cfe726/167-pharmacy-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/167-pharmacy-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/167/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 167** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32255979b2c5b783dbb0cb0029cf87a89a7d07a6/act/public/1977/167-pharmacy-amendment-act-1977.md) | first version |  |
+| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86548eab91d4eeb2aaa5ae7a5f412f29632270a3/act/public/1977/167-pharmacy-amendment-act-1977.md) | first version |  |

@@ -1,6 +1,6 @@
 # Companies Amendment Act 1964
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96a51081b086f1b7fad72ac1404768e4440f0e52/42-companies-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/42-companies-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/61748cc8273d4a46206407baf4e9d2844fe0cdf0/42-companies-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/42-companies-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/42/en/latest/) · [All legislation](../../../README.md)
 
 **1964 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f5135f88f5366a18648b6aec711047f42eb2f0c/act/public/1964/42-companies-amendment-act-1964.md) | first version |  |
+| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bf9c71b10a2e77f231431bf4c4dc44fc341cef4/act/public/1964/42-companies-amendment-act-1964.md) | first version |  |

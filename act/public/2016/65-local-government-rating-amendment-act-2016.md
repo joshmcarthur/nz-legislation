@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69526d6082b7bae5c4a4bf9a7ab147bff45fae26/act/public/2016/65-local-government-rating-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73123ab8eaecc8551f7344c67c5b620dbb0eeb63/act/public/2016/65-local-government-rating-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f36a53f7d130809a0854e264bd45aec84356a76f))
+- 1 March 2017: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2e3d4fdd8224c8550f6ff11a52f80a9998caf6b))

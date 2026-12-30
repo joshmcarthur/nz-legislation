@@ -1,6 +1,6 @@
 # Harbours Amendment Act 1844
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1eaf944f573651a5b61af0449114c15d4e5e8942/17-harbours-amendment-act-1844.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1844/17-harbours-amendment-act-1844.md) · [Official version](https://www.legislation.govt.nz/act/public/1844/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cee27627e7acab111275a58dee00747bc58dd515/17-harbours-amendment-act-1844.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1844/17-harbours-amendment-act-1844.md) · [Official version](https://www.legislation.govt.nz/act/public/1844/17/en/latest/) · [All legislation](../../../README.md)
 
 **1844 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 July 1844 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d2a8f3e4eb5330769ee3c7c469256f4533c829/act/public/1844/17-harbours-amendment-act-1844.md) | first version |  |
+| 16 July 1844 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/236f8bb471415261166a472e39a9f6481e47ee51/act/public/1844/17-harbours-amendment-act-1844.md) | first version |  |

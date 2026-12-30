@@ -1,6 +1,6 @@
 # Takeovers Code (Vending Technologies Limited) Exemption Notice 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7217ca6ad9b8c8896eb773182742a12d9808fc14/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/361/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e70a31390ab8b70cd1e42aebf3eaf3ce108a71ed/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/361/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/361** · Ended on 6 November 2008. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7217ca6ad9b8c8896eb773182742a12d9808fc14/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65c01882979c3c12b08c0d3919bcffe03db3b137) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56c293232abb264401140435d84bc24fae3eb66/secondary-legislation/pco-drafted/2003/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4da77f6f948be61d10ff266e93470cb2ed81a778..7217ca6ad9b8c8896eb773182742a12d9808fc14) |
+| 6 November 2008 | [Regulations Revocation Order 2008](../../../secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e70a31390ab8b70cd1e42aebf3eaf3ce108a71ed/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d328962e92403cff32fda91858c53a4089be75f4) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f858dcad3ab5986782f87b17f39355991a57508/secondary-legislation/pco-drafted/2003/361-takeovers-code-vending-technologies-limited-exemption-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd076d8fb89351742f6b1ffe9b29dc61316a5f65..e70a31390ab8b70cd1e42aebf3eaf3ce108a71ed) |

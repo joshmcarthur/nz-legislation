@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b59d2fd82ea21daa65eb817fd7f19089038ebc8f/secondary-legislation/pco-drafted/2026/174-pae-ora-healthy-futures-alcohol-levy-order-2026.md) | first version |  |
+| 8 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9931c0b43973ff37961af00333bf806469a5925c/secondary-legislation/pco-drafted/2026/174-pae-ora-healthy-futures-alcohol-levy-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Pae Ora (Healthy Futures) Alcohol Levy Order 2025](../../../secondary-legislation/pco-drafted/2025/139-pae-ora-healthy-futures-alcohol-levy-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4f8747cd15941a37b4dc3a53987ae09f9ef5592))
+- 1 July 2026: [Pae Ora (Healthy Futures) Alcohol Levy Order 2025](../../../secondary-legislation/pco-drafted/2025/139-pae-ora-healthy-futures-alcohol-levy-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81f6b892e08d5d7730c0723c7ffb53b4a494b9ae))

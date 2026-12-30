@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be372364cf241561af450744412dac9f5a99542/secondary-legislation/pco-drafted/2006/187-corrections-prison-northland-region-corrections-facility-notice-2006.md) | first version |  |
+| 14 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57289bc8d8d959cef4ed60880277b294783b4463/secondary-legislation/pco-drafted/2006/187-corrections-prison-northland-region-corrections-facility-notice-2006.md) | first version |  |

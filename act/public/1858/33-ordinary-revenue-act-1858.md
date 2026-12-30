@@ -1,6 +1,6 @@
 # Ordinary Revenue Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb55557fd357597eef8d40689a33e1db98bdb19a/33-ordinary-revenue-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/33-ordinary-revenue-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b612c6cf10c7ce0bd32a2d36edcc8fdb1d9a7bf7/33-ordinary-revenue-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/33-ordinary-revenue-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/33/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c4c94940a41ae5c10f6cd99e96b7f2775340509/act/public/1858/33-ordinary-revenue-act-1858.md) | first version |  |
+| 4 August 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c56ba6060de63a4856b2a19992c5fbe054a317d/act/public/1858/33-ordinary-revenue-act-1858.md) | first version |  |

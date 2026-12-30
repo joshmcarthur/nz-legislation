@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46ae3321fb1e7260439ab58961792ec32913ef93/secondary-legislation/pco-drafted/2022/259-data-and-statistics-2023-census-order-2022.md) | first version |  |
+| 19 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57a7679a5d5b451bd158632a7b9238dd4e007ebe/secondary-legislation/pco-drafted/2022/259-data-and-statistics-2023-census-order-2022.md) | first version |  |

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Waikato Raupatu Claims Settlement Act 1995](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fef690dd7a472596208e9e039f4702f55b68ae8/act/public/1968/127-maori-purposes-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fef690dd7a472596208e9e039f4702f55b68ae8) |  |
-| 17 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce65243bbe8b2422e1e82555a11b5a2e2dd71684/act/public/1968/127-maori-purposes-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3316e8f0429820b4f4eb5c16cc59ed42ff7c059..d187fbfb0539744e4a4847860463b9ad56622e6a) |
+| 3 September 2007 | [Waikato Raupatu Claims Settlement Act 1995](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/546242c2b8f271b9ddfa0e62f1ad9515156eb7d6/act/public/1968/127-maori-purposes-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/546242c2b8f271b9ddfa0e62f1ad9515156eb7d6) |  |
+| 17 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/200899a4d54f154de4def1d575becf2c8a9fdce8/act/public/1968/127-maori-purposes-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1da3b475c5162648b4e1dbc743425d63b2e73bcc..f2c0f3f740e59434bf813eb328f23982078b193d) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f6dedf2ad984f0ca428a45aec60f1a50e3c3688))
-- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f071ac2eb7dc727a7493d796c3e911e738011c2f))
-- 3 September 2007: [Tarawera Forest Act 1967](../../../act/public/1967/45-tarawera-forest-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8894e1feffe106482582643155c1fb9e9e13113c))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02133ff2d95b665847a1db4c5ab2ec8486171245))
+- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af05af3fd05150a64e28cadd0925ec2d9d7509d8))
+- 3 September 2007: [Tarawera Forest Act 1967](../../../act/public/1967/45-tarawera-forest-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97cd3f02f15b642a2e5152e64c613dce23e7211d))

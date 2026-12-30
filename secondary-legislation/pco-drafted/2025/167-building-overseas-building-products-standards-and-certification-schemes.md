@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb9847eae5746018f22c08a4478f3bfb4bc9ed19/secondary-legislation/pco-drafted/2025/167-building-overseas-building-products-standards-and-certification-schemes.md) | first version |  |
+| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1455426dedecf3e809f85f38682d4f1b046e8031/secondary-legislation/pco-drafted/2025/167-building-overseas-building-products-standards-and-certification-schemes.md) | first version |  |

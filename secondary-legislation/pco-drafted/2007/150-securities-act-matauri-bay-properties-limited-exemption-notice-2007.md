@@ -1,6 +1,6 @@
 # Securities Act (Matauri Bay Properties Limited) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e766f2132ec02c5e52cb215aa84b2101b7497ee3/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/150/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/12a4ebd968aa2b6e0c7125840ef61096d77db34d/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/150/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/150** · Ended on 1 April 2012. Not on `main` · Securities Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e766f2132ec02c5e52cb215aa84b2101b7497ee3/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c803e2cba69df4d02b8e75fd88861c2952bd292f) |  |
-| 8 June 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4320e64962b97ff63fef429113c66a4babea5ef9/secondary-legislation/pco-drafted/2007/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02fd9c2c2d161c9a21a4f81bdd5d0d7c12c0c0db..e766f2132ec02c5e52cb215aa84b2101b7497ee3) |
+| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a4ebd968aa2b6e0c7125840ef61096d77db34d/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/010ffbf285e391a6261ad6c7ef403933d393317a) |  |
+| 8 June 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9b4c3dded86c27b179ac2cf8adc78e572cf6dfd/secondary-legislation/pco-drafted/2007/150-securities-act-matauri-bay-properties-limited-exemption-notice-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c8cd61c9e94c55c4155a7e1d35a9006499aa876..12a4ebd968aa2b6e0c7125840ef61096d77db34d) |

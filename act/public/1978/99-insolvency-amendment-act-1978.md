@@ -1,6 +1,6 @@
 # Insolvency Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a6fdae01aae287ccc634f06a157e266a263af01/99-insolvency-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/99-insolvency-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/99/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2da1d9bc5c809c5660c829b2a63d5374a0c067c5/99-insolvency-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/99-insolvency-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/99/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 99** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9044ccc14e9d8f6f9b0e15dc6850643226f6021/act/public/1978/99-insolvency-amendment-act-1978.md) | first version |  |
+| 19 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f75258172f83c17091e709bdcfe157bdb969fefb/act/public/1978/99-insolvency-amendment-act-1978.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad80791b578849dcf6c888c6d0213270655d95f4))
+- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c6c5fba31d69cf6cb347309288a6398d73b062))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e60d075f8c1585b27c72cd8a4b3895ed35797e5/secondary-legislation/pco-drafted/2002/18-human-rights-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6fc42d46a24dc863adbf7feddb3155cc26fad4c/secondary-legislation/pco-drafted/2002/18-human-rights-amendment-regulations-2002.md) | first version |  |

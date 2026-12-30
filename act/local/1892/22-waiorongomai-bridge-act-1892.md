@@ -1,6 +1,6 @@
 # Waiorongomai Bridge Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9bda01dc7900c8df623d3b1b38d5c2d3f1e6791c/22-waiorongomai-bridge-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1892/22-waiorongomai-bridge-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/local/1892/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/286873e457c97b9524f30b377933b34b255f2019/22-waiorongomai-bridge-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1892/22-waiorongomai-bridge-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/local/1892/22/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bfb1905586aa95cdefd7c80951aacb9b9fed71e/act/local/1892/22-waiorongomai-bridge-act-1892.md) | first version |  |
+| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ce80d7ffca04ee84496d40f877cf4da4488a419/act/local/1892/22-waiorongomai-bridge-act-1892.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f5739e1f85a35890d77de61843d099c3bb470c5/secondary-legislation/pco-drafted/2011/185-land-information-new-zealand-fees-and-charges-amendment-regulations-2011.md) | first version |  |
+| 23 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27624de9a8763d350b1a82dfa007d7741731f980/secondary-legislation/pco-drafted/2011/185-land-information-new-zealand-fees-and-charges-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/467238ca1b8e4e3d8e21955f4c6db4bd0be64eb9))
+- 1 July 2011: [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b2bbd46d39eea07cd3d9695fde86f6495deee62))

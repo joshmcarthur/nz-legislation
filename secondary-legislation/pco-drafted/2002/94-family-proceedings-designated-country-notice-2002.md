@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 April 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bb4192a5c764d025498973ec0cacfcac143d79c/secondary-legislation/pco-drafted/2002/94-family-proceedings-designated-country-notice-2002.md) | first version |  |
+| 12 April 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/617c1ffadb94b618ebd62dd4443aa7badc947ce1/secondary-legislation/pco-drafted/2002/94-family-proceedings-designated-country-notice-2002.md) | first version |  |

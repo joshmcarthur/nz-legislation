@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/181d4279b89966e36483245738b4a0ba2c28e082/secondary-legislation/pco-drafted/1991/47-national-provident-fund-approval-of-restructuring-proposal-order-1991.md) | first version |  |
+| 29 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af7dd6cc765526fe2947c5e1b875edd179bfff82/secondary-legislation/pco-drafted/1991/47-national-provident-fund-approval-of-restructuring-proposal-order-1991.md) | first version |  |

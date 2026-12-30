@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ea59b22c098a86a008a44af02b70e15519a0ad1/secondary-legislation/pco-drafted/2012/235-extradition-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4213311dbc51d9083a1633fbb3c704e7f37260e1/secondary-legislation/pco-drafted/2012/235-extradition-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Extradition Regulations 1999](../../../secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa9a264171463a7cd222ae326488afb18002b749))
+- 1 October 2012: [Extradition Regulations 1999](../../../secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77bbd6cd083b3ca2db76fe59fe5520b4bfb6ddb9))

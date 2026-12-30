@@ -1,6 +1,6 @@
 # Salmon and Trout Act 1867 Amendment Act 1884
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/309cc77d9840550a4a5a037c75cc61323ec4e792/47-salmon-and-trout-act-1867-amendment-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/47-salmon-and-trout-act-1867-amendment-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e2361bb72d142e44e81e6a3a2efcf0b41b0fbf78/47-salmon-and-trout-act-1867-amendment-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/47-salmon-and-trout-act-1867-amendment-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/47/en/latest/) · [All legislation](../../../README.md)
 
 **1884 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40b0a3f897a3d36a3d48794a12fce89a9ae09eb1/act/public/1884/47-salmon-and-trout-act-1867-amendment-act-1884.md) | first version |  |
+| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09765b0aeabee91b307ac0f900abd99332cfc984/act/public/1884/47-salmon-and-trout-act-1867-amendment-act-1884.md) | first version |  |

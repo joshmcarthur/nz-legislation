@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3989a134d8542a40d768550bbd18aa0cbdf2a0d/act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3989a134d8542a40d768550bbd18aa0cbdf2a0d) |  |
-| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e976417e00d961984b2953b762e95f4df8b42c9/act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/331d78971c3e3298b130b543355edd43e2587e55..072773775c3f7a3d5cca04353cc9c082488b5ddd) |
+| 9 July 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24d7b5c39a3c9cfaac8f2b363dfd79216aa4b909/act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24d7b5c39a3c9cfaac8f2b363dfd79216aa4b909) |  |
+| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/751eeecaba9873884f662773e1032c56506a1e4a/act/public/2026/42-regulatory-systems-tribunals-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1bf578b827ac3589928e247f4b8dcab9b26ce409..114895fbd3d6182ce95f67f5ef8a3aab17fbf0d8) |
 
 ## What this law changed (7)
 
-- 10 July 2026: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f62233cfc2f25ec3529423adaa6743bc73993e84))
-- 10 July 2026: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70181a994af99d7765c64213c01437f951685e95))
-- 10 July 2026: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8356f0f83af8d8654106df55108c8e65f41244d2))
-- 10 July 2026: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e3bc09f98fb015a7147d364e4bf1f09448e817d))
-- 10 July 2026: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ec30e391b16c84e33019c3276ed02bf24294979))
-- 10 July 2026: [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/275c79cc92cbb74665029e7fa551c7b16c1ac0f1))
-- 10 July 2026: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c05d1b3bd922b853c4eb38060cee95ecdb9312c6))
+- 10 July 2026: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4470e2ed2c4779d51ef724c8875485a092a65e2))
+- 10 July 2026: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45b71ba61709718e19e91292129eccf1fd53c04))
+- 10 July 2026: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b3d80601fdd597602f7656c39a584da83bad4b7))
+- 10 July 2026: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3a6a7a53fb5595bc55cc42bc53bacbf29ad4eaa))
+- 10 July 2026: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3829e5edab71310ae65737fa4cd256b44c8ac693))
+- 10 July 2026: [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e0355040d49d2b487e69dc56d58f89d13124ccb))
+- 10 July 2026: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd2781f8bdd930ffab9f41dbed324a9595070a99))

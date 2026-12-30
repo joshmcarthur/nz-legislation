@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c79ff72a3c34fdc954acb4e7aef86840e3e7f87/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c79ff72a3c34fdc954acb4e7aef86840e3e7f87) |  |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a8896be74eeca37e402c1d4b55d27d6d6a8520/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c1170e149ca1d87bb688f8a57ae19da2a634d5d..6ac91390eb715d01b07deb8caa8e1eb5bfe1bef7) |
+| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/059f70a45633277ed392d15921354483d013e7e5/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/059f70a45633277ed392d15921354483d013e7e5) |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b3624f907659f4f8b692da979818b4fd04f2cc4/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4517bc05931ec9d3664682a9bf16ee06338958fa..a7029e5361371ccd07e9036303f880ff128e51af) |
 
 ## What this law changed (1)
 
-- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a9e880054727be45222fb8c7d1aeb01bc5222cc))
+- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6796c6275cd009dc69f0099d4191ab8838650fef))

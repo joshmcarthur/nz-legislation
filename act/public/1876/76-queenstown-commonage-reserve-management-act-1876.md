@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adf492c01e9b79a09ccaabfff7050b755e105b3b/act/public/1876/76-queenstown-commonage-reserve-management-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adf492c01e9b79a09ccaabfff7050b755e105b3b) |  |
-| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9567f1421b99d0ca9ece20fed72c7bd705020046/act/public/1876/76-queenstown-commonage-reserve-management-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5828bb1e74642ecf3f252692462857bd8efd85a7..c41d706b35b14f25d719a6f6ea30c2a16ae4bb1b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d887abbe59fe2010cc3c7bc238e399fcfd99588b/act/public/1876/76-queenstown-commonage-reserve-management-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d887abbe59fe2010cc3c7bc238e399fcfd99588b) |  |
+| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3cb17c7636b3d62b313ea01b88b716004a7a14c/act/public/1876/76-queenstown-commonage-reserve-management-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f476904a11e13200a9ac9382ad9158a22e320d8..f13dbf360861a906ca8b93e86b233aeea3b0302a) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f6a28150fe85a955841670414b50c49e35f274f/secondary-legislation/pco-drafted/2012/363-marine-and-coastal-area-takutai-moana-reclamation-fees-regulations-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31feca83cb64020c58f99ba61e68b641701daf06/secondary-legislation/pco-drafted/2012/363-marine-and-coastal-area-takutai-moana-reclamation-fees-regulations-2012.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bae7bc97d3202e546e92b41105c98f03349251db/secondary-legislation/pco-drafted/2022/141-electoral-amendment-regulations-2022.md) | first version |  |
+| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8ac52690774e664bdd16765128fc592fc33c630/secondary-legislation/pco-drafted/2022/141-electoral-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2022: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00779aaab0bc8993751ce96753b81569cc70a131))
+- 1 June 2022: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd5d98f2a963e0f2f3700b2555c6c3acb7cd3951))

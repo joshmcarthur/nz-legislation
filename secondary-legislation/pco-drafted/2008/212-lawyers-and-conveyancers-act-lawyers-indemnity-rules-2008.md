@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8c2b63675737b9a0f5c762d49184f51fb4377ae/secondary-legislation/pco-drafted/2008/212-lawyers-and-conveyancers-act-lawyers-indemnity-rules-2008.md) | first version |  |
+| 18 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8c577eaf68f4219490a29433de0b1b0f8820a2e/secondary-legislation/pco-drafted/2008/212-lawyers-and-conveyancers-act-lawyers-indemnity-rules-2008.md) | first version |  |

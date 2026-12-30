@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99920eb4a9e2d0e813a9470468c23af2e6ce84c8/secondary-legislation/pco-drafted/1981/287-the-new-zealand-prison-service-medal.md) | first version |  |
+| 16 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8da102b56373f74b61a23553d2c95ab6daecd905/secondary-legislation/pco-drafted/1981/287-the-new-zealand-prison-service-medal.md) | first version |  |

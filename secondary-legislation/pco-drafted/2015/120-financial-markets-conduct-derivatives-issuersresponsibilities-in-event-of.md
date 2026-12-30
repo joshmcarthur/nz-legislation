@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Derivatives Issuers—Responsibilities in Event of Shortfall) Exemption Notice 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45ec6bc8ce14728b7cc5d8c08a8c511fe2486d7c/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/acf16fb70d014392f4d987b15f36e8c443282a8e/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/120/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/120** · Ended on 1 December 2015. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ec6bc8ce14728b7cc5d8c08a8c511fe2486d7c/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a39d280775ca4d7b9c29cb7f13d279d10af0b5d) |  |
-| 22 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cac31a55e7acc317c59e2371676b9ab6c91bd73e/secondary-legislation/pco-drafted/2015/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95e44d8872ae43f030c2c1f668d8c31115731258..45ec6bc8ce14728b7cc5d8c08a8c511fe2486d7c) |
+| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acf16fb70d014392f4d987b15f36e8c443282a8e/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74aebc80a0f881a4e757f446ab76cee2c71f69c7) |  |
+| 22 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0e265fc0cd998c6e4ae085228af4b2a5abbf54/secondary-legislation/pco-drafted/2015/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1f3ce507207f6363c534a0ab7bff14e027d1ad4..acf16fb70d014392f4d987b15f36e8c443282a8e) |

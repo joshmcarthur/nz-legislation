@@ -1,6 +1,6 @@
 # Takeovers Code (Synlait Limited) Exemption Notice 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/becd0d093d217e1d4c92ab5b0b76e81eea4e2d1a/149-takeovers-code-synlait-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/149-takeovers-code-synlait-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/149/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1bb885e8ddf6d6ba0e86dd2242161512e2fae5d1/149-takeovers-code-synlait-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/149-takeovers-code-synlait-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/149/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/149** · Ended on 1 October 2011. Not on `main` · Takeovers Panel
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/becd0d093d217e1d4c92ab5b0b76e81eea4e2d1a/149-takeovers-code-synlait-limited-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5145e3a420a36b5a4f9d9dea88078fd8cdfa237) |  |
-| 30 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e600d0de9aa417ab448fabc231313371620fdcdb/secondary-legislation/pco-drafted/2008/149-takeovers-code-synlait-limited-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c71ca1d6014299d3c69666f92fb9f61e53abe4c..becd0d093d217e1d4c92ab5b0b76e81eea4e2d1a) |
+| 1 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bb885e8ddf6d6ba0e86dd2242161512e2fae5d1/149-takeovers-code-synlait-limited-exemption-notice-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62dbc5c8afa78c3af79c9ad061ee7a5c3609d24f) |  |
+| 30 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e7f70617fb7cb9106429100a2c9c082ee227c47/secondary-legislation/pco-drafted/2008/149-takeovers-code-synlait-limited-exemption-notice-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/649285420c4b937c128e5b2ba0b7aef2bd32a958..1bb885e8ddf6d6ba0e86dd2242161512e2fae5d1) |

@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92a2d8ea9de916780b14e5dbfe9d008524eff3a5/act/public/2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfd1846e8d4bc56c43cd56a88ab7d153ada2c3c1/act/public/2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (5)
 
-- 24 November 2009: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cb6ff39d3bcaa1c47f0deebb9fd223e063452ba))
-- 24 November 2009: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba98fc9081d95a67e99eff2c90eee5c3a447bb8a))
-- 24 November 2009: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/239757bbdfa1d8c3d2a4b7e73f0ac23791e14d11))
-- 24 November 2009: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be4e7cd566c0f17cc9b266f883ef9a5890524294))
-- 24 November 2009: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73e5304960609fbf9b84a1178caaaebd363230a8))
+- 24 November 2009: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05c7458c3f726e5dd5f1422605dcca6006b1c277))
+- 24 November 2009: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed1209e17f8acbd60a7cb2c8ee9e4458f4029953))
+- 24 November 2009: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/974a71025480d9aee898eefe42764d9e34fd36eb))
+- 24 November 2009: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb28fd1a8490091d34ef7406935848458367214c))
+- 24 November 2009: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9298e96b993a093c56fb8c4adc23ba1a5aa15227))

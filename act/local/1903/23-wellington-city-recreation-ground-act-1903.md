@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/014bed44b58a6846e0ea0f498463eec18ad5249a/act/local/1903/23-wellington-city-recreation-ground-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/014bed44b58a6846e0ea0f498463eec18ad5249a) |  |
-| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26abf5b008dc7570eef006995f297137435c3f5e/act/local/1903/23-wellington-city-recreation-ground-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2124de2a490b87fa1459156b0cd727132042316b..145d89230bae5bd434ef56b8efde72b04296aa96) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26ee46df0a55adb7134d26c1e11b512f18dc0774/act/local/1903/23-wellington-city-recreation-ground-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26ee46df0a55adb7134d26c1e11b512f18dc0774) |  |
+| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07f44faca1954568a6389ebfb6f40fca82e097f2/act/local/1903/23-wellington-city-recreation-ground-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb350ace4c034437335f32c15e68643153f8be0c..af82f8dcd3dfdb498258e3c8e7111720170d6c43) |

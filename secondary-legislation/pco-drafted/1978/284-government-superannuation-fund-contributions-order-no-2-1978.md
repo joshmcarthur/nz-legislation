@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70c4a84dd15dd49e67f04f2cb4197228cd7e6157/secondary-legislation/pco-drafted/1978/284-government-superannuation-fund-contributions-order-no-2-1978.md) | first version |  |
+| 27 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffcb0b010392d15d5be4374f14b8d2b9097c0ced/secondary-legislation/pco-drafted/1978/284-government-superannuation-fund-contributions-order-no-2-1978.md) | first version |  |

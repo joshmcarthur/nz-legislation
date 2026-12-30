@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c91e66022c2f8c6adf27c9579af874be744b38f7/secondary-legislation/pco-drafted/2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8074d21536955cc84df494b34278e111ed481405/secondary-legislation/pco-drafted/2026/67-united-nations-sanctions-central-african-republic-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Central African Republic) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/090037e3aaf0362e35915cfefa3389c93c66ca71))
+- 7 May 2026: [United Nations Sanctions (Central African Republic) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4302eb7dd30aa0197d96d34bb867336c7d4a3fe))

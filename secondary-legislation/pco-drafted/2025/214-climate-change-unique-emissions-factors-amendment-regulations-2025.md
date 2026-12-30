@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e3323b64e98ea126c582bdf07cb812e3990609d/secondary-legislation/pco-drafted/2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cb382ab067e071c66e3222cb0a7b2453cc1e0b3/secondary-legislation/pco-drafted/2025/214-climate-change-unique-emissions-factors-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 December 2025: [Climate Change (Unique Emissions Factors) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb5dc8306a6c466bb66f23445a4c155bb8076d51))
-- 1 January 2026: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11500437e501b695320f906020fc666696a9f0ad))
+- 31 December 2025: [Climate Change (Unique Emissions Factors) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/351e5cebdfeadba9a602eb8af996c98672c3dc94))
+- 1 January 2026: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be364e26202cb071290dd75d9273013083f88225))

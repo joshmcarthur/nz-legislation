@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34325e8fe04048dff3af5f3c37d1102ed80d38a3/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34325e8fe04048dff3af5f3c37d1102ed80d38a3) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a23fc839ca5db551fc656408f85020211c20702/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5ee47cbd0e8e32ca893a61f7038edbc14585187..0c77c91066c8bcdfa92ae4fe13a40a7319dc747b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fff8ae9f8e036ab82e8918ab0345604f80006257/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fff8ae9f8e036ab82e8918ab0345604f80006257) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35ba8a817f2479b567091523ccfa398c068ffedb/act/public/2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f08fe7ac7612f6e7b22de2aba58c1bef3e777b03..0320345a6d75e382e7710a43ab1cb80cf31d8b78) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d21c5d27885ea95b70f4b4f105aab45d843b0ac4))
+- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6999d3b9c495b29f6b4f0f12410b7bb84b1bcd73))

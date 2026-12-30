@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/680c6c171557fecbd48d573329685df77e2f7f82/secondary-legislation/pco-drafted/1993/106-energy-companies-powerco-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8866ac5d54aff91327dc9c4d6e2ccfddbd6e3717/secondary-legislation/pco-drafted/1993/106-energy-companies-powerco-limited-vesting-order-1993.md) | first version |  |

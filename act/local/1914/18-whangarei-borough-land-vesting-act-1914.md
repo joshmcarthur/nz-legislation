@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45df205afb858d4f8c6a9bdedc077ecd0bccec49/act/local/1914/18-whangarei-borough-land-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/45df205afb858d4f8c6a9bdedc077ecd0bccec49) |  |
-| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b31f5ca8ce981484db5f9794c9887a4c46960329/act/local/1914/18-whangarei-borough-land-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d94531c298b9493a5988438b5b95598ec541fd6..5c1d04be27ee092163391126230e3505d56e5834) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b23029f36e247ae56fcb83a030d6f5c6319593e7/act/local/1914/18-whangarei-borough-land-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b23029f36e247ae56fcb83a030d6f5c6319593e7) |  |
+| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbb84e53ee3021985cf8404d1ce8b6bf4369a3ac/act/local/1914/18-whangarei-borough-land-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6db0a993c00bb7e00e1ba95bc4b012398637bf0..16eab5206a5e57dde07d73e3db965855cf9c8277) |

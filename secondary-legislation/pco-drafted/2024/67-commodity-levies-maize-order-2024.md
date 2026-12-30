@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/459bdf7e6c381ac996d0e3cc16a527a380448519/secondary-legislation/pco-drafted/2024/67-commodity-levies-maize-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/459bdf7e6c381ac996d0e3cc16a527a380448519) |  |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8f82814232603809419f8f9fe133ca4ddb0e042/secondary-legislation/pco-drafted/2024/67-commodity-levies-maize-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac60f63f3b868323254338ad54289061e6258f1e..88957a4f780b5f46faffca844e422dcf4787f9f0) |
+| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c569f13e8a225d52ef0928f23e621b77d330cbe/secondary-legislation/pco-drafted/2024/67-commodity-levies-maize-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c569f13e8a225d52ef0928f23e621b77d330cbe) |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b727c9c9262a25f692142fc00d88e0a72a33a2c1/secondary-legislation/pco-drafted/2024/67-commodity-levies-maize-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3d9481734089478130bc1cbc06a5df3ddfa6d50..416ecf2ddc8d61348c1a2f9871b174f603bf5903) |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Commodity Levies (Maize) Order 2018](../../../secondary-legislation/pco-drafted/2018/82-commodity-levies-maize-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0a3543209774b56f380d27833989e584f4b646d))
+- 1 July 2024: [Commodity Levies (Maize) Order 2018](../../../secondary-legislation/pco-drafted/2018/82-commodity-levies-maize-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b2724b8997566975521b524894b9f4e772a0dbb))

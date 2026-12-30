@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b55cfd0e092e4807807410ac5833b6e1e6d5a69/secondary-legislation/pco-drafted/2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa6d761883321a2db6b20aa7925f63ebfd55a6f/secondary-legislation/pco-drafted/2020/305-energy-efficiency-energy-using-products-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2021: [Energy Efficiency (Energy Using Products) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3bac66b9e54ea106ac28bb9441b1f91135b0e51))
+- 1 July 2021: [Energy Efficiency (Energy Using Products) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ac0d2c7d7f0ad23a9a5539e6c636191f035d386))

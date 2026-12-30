@@ -1,6 +1,6 @@
 # Fisheries (High Seas Fishing Notifications) Notice 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5793ee1debcb7a65562dc28d6b132c64898c2735/264-fisheries-high-seas-fishing-notifications-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/264-fisheries-high-seas-fishing-notifications-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/264/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee0a9532bac264364b7aa518c2eab7e804aa5dad/264-fisheries-high-seas-fishing-notifications-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/264-fisheries-high-seas-fishing-notifications-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/264/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/264** · Ended on 26 July 2012. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2012 | [Fisheries (High Seas Fishing Notifications) Notice 2012](../../../secondary-legislation/pco-drafted/2012/159-fisheries-high-seas-fishing-notifications-notice-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5793ee1debcb7a65562dc28d6b132c64898c2735/264-fisheries-high-seas-fishing-notifications-notice-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15ebfed713205067c95424709e10181eac3f9f77) |  |
-| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/925f5afaa4df651d1cae75438fe7e859d66834b2/secondary-legislation/pco-drafted/2011/264-fisheries-high-seas-fishing-notifications-notice-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee6807c56020e18a12cbedb7a7d32799d9c00aad..5793ee1debcb7a65562dc28d6b132c64898c2735) |
+| 26 July 2012 | [Fisheries (High Seas Fishing Notifications) Notice 2012](../../../secondary-legislation/pco-drafted/2012/159-fisheries-high-seas-fishing-notifications-notice-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee0a9532bac264364b7aa518c2eab7e804aa5dad/264-fisheries-high-seas-fishing-notifications-notice-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bff1e0b9aff55a0aadd40cf75240e8d1517b9ca6) |  |
+| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe7fbe68f685568912f1fece53d25a913409134d/secondary-legislation/pco-drafted/2011/264-fisheries-high-seas-fishing-notifications-notice-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b24c5a0005bddead22c2af248782fdf119628a64..ee0a9532bac264364b7aa518c2eab7e804aa5dad) |
 
 ## What this law changed (1)
 
-- 5 August 2011: [Fisheries (High Seas Fishing Notifications) Notice 2010](../../../secondary-legislation/pco-drafted/2010/104-fisheries-high-seas-fishing-notifications-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50db1527809d70c8114c9bfda429fc1bc5334924))
+- 5 August 2011: [Fisheries (High Seas Fishing Notifications) Notice 2010](../../../secondary-legislation/pco-drafted/2010/104-fisheries-high-seas-fishing-notifications-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09dc08767f651c3997467402d17744a9c0ccc875))

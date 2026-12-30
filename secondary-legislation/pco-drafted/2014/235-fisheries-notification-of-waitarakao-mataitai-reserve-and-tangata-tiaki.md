@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bc150ad55a74e476cf34e867fa8d93ceb5f3754/secondary-legislation/pco-drafted/2014/235-fisheries-notification-of-waitarakao-mataitai-reserve-and-tangata-tiaki.md) | first version |  |
+| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1645c98898503efcb89b5b010e2562164d84ab91/secondary-legislation/pco-drafted/2014/235-fisheries-notification-of-waitarakao-mataitai-reserve-and-tangata-tiaki.md) | first version |  |

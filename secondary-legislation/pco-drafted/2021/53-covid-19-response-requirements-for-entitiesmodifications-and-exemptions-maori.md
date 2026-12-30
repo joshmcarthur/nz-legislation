@@ -1,6 +1,6 @@
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b07aabc258d14d6a2242e1596c9b482c7494c80/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8cd6b70875a8496117514cf2417d0fb3b0e51324/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/53/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/53** · Ended on 1 April 2021. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b07aabc258d14d6a2242e1596c9b482c7494c80/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6eb86056de4bc968fef6ddeb581ea8ff3e58b2f4) |  |
-| 25 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2598bf58d836382c375a6c1c06bb069148564d0/secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf53da718a37cce9a33d07f6a57dbe7f2e23043d..8b07aabc258d14d6a2242e1596c9b482c7494c80) |
+| 1 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cd6b70875a8496117514cf2417d0fb3b0e51324/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78e01eea41c88cb056242c7808089a14d0841b7c) |  |
+| 25 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aea48c9fa32a1c45a2c82c163817ca2992f1e1d8/secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0974662512b1783239aeb0a8a6b61b6ab3feb367..8cd6b70875a8496117514cf2417d0fb3b0e51324) |

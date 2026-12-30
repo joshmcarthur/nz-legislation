@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1970 | Baptist Union Incorporation Amendment Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2bfa2a42c5a03fb714d0837de8968ee14370b0f/act/private/1923/2-baptist-union-incorporation-act-1923.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2bfa2a42c5a03fb714d0837de8968ee14370b0f) |  |
-| 20 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/665b1941b4640cc0c2f24e9eb570df174734e9da/act/private/1923/2-baptist-union-incorporation-act-1923.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45469a7abb5789b5bd56e2abd7a24eea84480e20..2e56457c606588d7090282fe5c26fce49bf7fb66) |
+| 1 December 1970 | Baptist Union Incorporation Amendment Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/89aa9cb2ac1948c94ebc8610f96d1d8e38108572/act/private/1923/2-baptist-union-incorporation-act-1923.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89aa9cb2ac1948c94ebc8610f96d1d8e38108572) |  |
+| 20 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd70b240359843d46dae3631c6a065a24661281b/act/private/1923/2-baptist-union-incorporation-act-1923.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41278dda03e3e430916d74f319be81a6bf8da8cb..95e8b61274a6747259e51416cdeea779acf23980) |

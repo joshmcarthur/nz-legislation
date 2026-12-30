@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08c2be32c59ce0d5561bec2de7d0298069bffb14/secondary-legislation/pco-drafted/2015/115-auditor-regulation-amendment-act-2014-commencement-order-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaa0c01cf54662c1034d6e9e0a9a8ee1a431358e/secondary-legislation/pco-drafted/2015/115-auditor-regulation-amendment-act-2014-commencement-order-2015.md) | first version |  |

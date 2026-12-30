@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e13546b94631ed7dc227b05190561313b397840/secondary-legislation/pco-drafted/2020/74-road-user-charges-amendment-regulations-2020.md) | first version |  |
+| 28 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fcbb628349981084d27d272baf3e5af54449690/secondary-legislation/pco-drafted/2020/74-road-user-charges-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d984db61d104f839a690370b3db4929a1c8bf66b))
+- 1 July 2020: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c60b789305c37edf01b738bccfb28af1e683833c))

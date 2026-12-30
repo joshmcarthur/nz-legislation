@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d83846fa51671b2928142058be86c9322101a3f0/secondary-legislation/pco-drafted/2025/61-registered-architects-amendment-rules-2025.md) | first version |  |
+| 24 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ae00f9f97d5d164398841880f7586c70680b3bb/secondary-legislation/pco-drafted/2025/61-registered-architects-amendment-rules-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca360d5d2e74c454f4fe16bd49e01befb4dd60b7))
+- 1 July 2025: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f3293caaac46955fc8c314a02e1970042099977))

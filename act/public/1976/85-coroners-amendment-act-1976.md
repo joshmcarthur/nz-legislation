@@ -1,6 +1,6 @@
 # Coroners Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/06153a471cc1aaaac73639e1b5d4ef82250731c1/85-coroners-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/85-coroners-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/85/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/165a9d7f3741dbc6e441439fc150f8a47ab72948/85-coroners-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/85-coroners-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/85/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 85** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/301d471045fecd04de9afb5561cdd720002ad1b4/act/public/1976/85-coroners-amendment-act-1976.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c51971b2e6d1f1ec1c1ff6b3f2fb1f7f421ece4c/act/public/1976/85-coroners-amendment-act-1976.md) | first version |  |

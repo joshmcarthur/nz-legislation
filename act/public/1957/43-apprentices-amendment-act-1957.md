@@ -1,6 +1,6 @@
 # Apprentices Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1843ab96bd8a0bf15e33b10f085cd0e40e170224/43-apprentices-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/43-apprentices-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5daa97a57294e60aaf6b6279a43cc73138d94b39/43-apprentices-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/43-apprentices-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/43/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ae6e736877667c864d4899defacc013579794ea/act/public/1957/43-apprentices-amendment-act-1957.md) | first version |  |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/540f36c7b83192eedf9322970231da7007b5bcbf/act/public/1957/43-apprentices-amendment-act-1957.md) | first version |  |

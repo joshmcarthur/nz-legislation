@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f00745a369ed5e54d64558f3ff89f9c5766bfdf/act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md) | first version |  |
+| 11 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcfa6b4ef9d9d6e138f1afb7e719a44bead2e981/act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 April 2024: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e680fbb5539475ad0138ae7e6e3fa7a616739691))
-- 12 April 2024: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99dd535171ab427d7a452aeebb4f0638217569cb))
+- 12 April 2024: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66e8257a9644dddc527119ebe4dbaae2c1244910))
+- 12 April 2024: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa8d4d723b363612816a1dabb5dc8a0dc9823dee))

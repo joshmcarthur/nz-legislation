@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47572860a941a5d19feade06d3436fabc0aa991f/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47572860a941a5d19feade06d3436fabc0aa991f) |  |
-| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d7e23916b1ae1b1310628ef77e1d252ea1e3623/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2267567a919b1c674c3f93895000f1c8f080ef4c..43e3668ac0892dca758b8876311eed5457e24384) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9792fefe9755d65ec09d8402bd63a47bef55e1e7/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9792fefe9755d65ec09d8402bd63a47bef55e1e7) |  |
+| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df9a2e9c0009493b4e49d68d7aec6ba1f7d01713/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12cba26d7130889d8f32bfcd965cd70de3c1ee00..6c71329d39f6c1dde5baa0822b3f48ee66f0bd22) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6429526ca6c8039688b03bae12950ef9f211345c/act/public/2010/92-wild-animal-control-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2661502ae79c4c55252f9df21e619c88b361fd7f/act/public/2010/92-wild-animal-control-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab89266d52151f4d8f7ec3146c2ecff0224007e7))
+- 7 July 2010: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed8940943a84999b4fdc7a75d67b807d26b6a44c))

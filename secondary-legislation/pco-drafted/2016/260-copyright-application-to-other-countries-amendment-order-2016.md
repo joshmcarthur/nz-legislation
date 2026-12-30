@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/769d86f872eac5de99869d40cc1ca248690566b5/secondary-legislation/pco-drafted/2016/260-copyright-application-to-other-countries-amendment-order-2016.md) | first version |  |
+| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21072cdd1eb1b5083eaeede8f765d28ed34e987b/secondary-legislation/pco-drafted/2016/260-copyright-application-to-other-countries-amendment-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2017: [Copyright (Application to Other Countries) Order 1995](../../../secondary-legislation/pco-drafted/1995/145-copyright-application-to-other-countries-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44acca60d45ab220d5d043c78d828d4f75d354cd))
+- 1 January 2017: [Copyright (Application to Other Countries) Order 1995](../../../secondary-legislation/pco-drafted/1995/145-copyright-application-to-other-countries-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b24c6300b4536818fab5cdd5ee46fe55b7872964))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1dd547b246a8ab22ccc7b9cb9989a6bb17c3da7/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b1dd547b246a8ab22ccc7b9cb9989a6bb17c3da7) |  |
-| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01759c7e0704571ad61d0ce60bc4751490b2a32e/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8966e60737eb2d10b704058149e41b7bfc41c92..0148bf46c77555e6247630e712325add1ad54ce8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38d73a6cd2b5a64a27b9e201ecc9cb6eb0458f8a/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/38d73a6cd2b5a64a27b9e201ecc9cb6eb0458f8a) |  |
+| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203bc59b3b564451148c43b6330dbc57fe298070/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e982e79790790332d6fb20acc03f1cb83daabe3..ba861b5d0ed04541e56cc822eff847d6fc28a754) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/599a0ff865a99b2f23c8c80b62c52839d5655851))
+- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81f5600b64777e8b1a9ffe2bb54ff74d1ac7839e))

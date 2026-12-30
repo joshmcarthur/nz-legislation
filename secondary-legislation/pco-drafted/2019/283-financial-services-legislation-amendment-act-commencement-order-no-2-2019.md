@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92ec29baf2014af9ca1a0706c9bcc2ad7e4cfc3b/secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md) | first version |  |
+| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0b8b5caec124905f3554a22147ea359e438d598/secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2019: [Financial Services Legislation Amendment Act 2019](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bb34c91560796863a9bf3554ed70cec9582ecac))
+- 26 November 2019: [Financial Services Legislation Amendment Act 2019](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c604e4cca63cd6ca7beabd3daa96876bd59cdebb))

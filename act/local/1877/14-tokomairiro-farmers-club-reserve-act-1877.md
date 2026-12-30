@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13449eec2fbc5a26b9237a10e38a0fb16d8141d8/act/local/1877/14-tokomairiro-farmers-club-reserve-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13449eec2fbc5a26b9237a10e38a0fb16d8141d8) |  |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9893f706a78ba7ac333cb9b11cbe768973c0e3e8/act/local/1877/14-tokomairiro-farmers-club-reserve-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84a80a214ea6675c6f1a9dbbddebaf7f417e4b40..53e14845801fccdbd018ebfe8eaae267d9f2b29d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b60200e66d189f87dc9d1f81e65e1042550d3aad/act/local/1877/14-tokomairiro-farmers-club-reserve-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b60200e66d189f87dc9d1f81e65e1042550d3aad) |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7547228f62b499bfc65daca4ee0b51c794237024/act/local/1877/14-tokomairiro-farmers-club-reserve-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2744485e7e2fedefac3a5f6623e0fcefcd2e5537..43ab66c2ae2fbe35039b8f5e57dfefdf741b8893) |

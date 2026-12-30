@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9956aaafc84ce254be798eae64635fd380dc20a7/secondary-legislation/pco-drafted/2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaa3eee74f2444f326f03a18ccb0926ac4b543ed/secondary-legislation/pco-drafted/2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2010: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4749bda1ce86c96e0dd452f9ea00db9d0518a455))
+- 29 November 2010: [Takeovers Code (Class Exemptions) Notice (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbef22958e9f15094ac4ff9bdf1725d0b6a343fd))

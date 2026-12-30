@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993f01efffd7560e20477db1496cacab411337f8/secondary-legislation/pco-drafted/2025/192-medicines-related-products-exempted-foods-amendment-regulations-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95a4a129ff2d406f7c723d88e2684a208f2a908c/secondary-legislation/pco-drafted/2025/192-medicines-related-products-exempted-foods-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Medicines (Related Products (Exempted Foods)) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/371-medicines-related-products-exempted-foods-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/634d7ed674882a47c742b3ace8adc8ab02edefaf))
+- 25 September 2025: [Medicines (Related Products (Exempted Foods)) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/371-medicines-related-products-exempted-foods-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06261655c3c9baadec2209f575ad1259487d77c7))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d29fc14ab8abcc13d890c1f267544dd3cdead1/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4d29fc14ab8abcc13d890c1f267544dd3cdead1) |  |
-| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcbf6ab47c222e13c2b05cf8ca0d009229921476/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/783b3c74932a7627552dd080ad9c5fab8eb575db..a43e81119304c24b12dd67f50b76ed70c4eb3d7c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2a9c0fec3963217cc902717a559e56a300ac19d/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2a9c0fec3963217cc902717a559e56a300ac19d) |  |
+| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18fc7e4ed6f4f1e5489e776769b0afa0ec0e7d9f/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0af166017c14bdc067b00bc3ec2521e73ebeaff1..3cc2005aa162f60199973b8573a2c71052bc7f35) |

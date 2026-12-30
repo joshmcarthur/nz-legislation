@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/705657f044ff3ea8f40123238b9ed1773dbfe2c3/act/public/2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54d0757d60982bac7b9d69c722768d941cd51d16/act/public/2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2016: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cea95fde1048518f7b5ab1129fbf0157e2761bb3))
+- 22 December 2016: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24f8eee26d1b38f945bf2fbf67b1018e24c06474))

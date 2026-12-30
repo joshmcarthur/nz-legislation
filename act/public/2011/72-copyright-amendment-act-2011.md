@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f88f8fcdf83bacfbde523df5f73ea0e330300087/act/public/2011/72-copyright-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f88f8fcdf83bacfbde523df5f73ea0e330300087) |  |
-| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5126a0b47e27456930b3c40fd94661ed488793d0/act/public/2011/72-copyright-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/435e9317fa26cf8087fa7f64da6240c0abfda9f6..c34544fbc21a66ee73fb1c6442dabf7d8b914b72) |
+| 7 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a449510756fc076c34c64195aebf3fae33a9f60/act/public/2011/72-copyright-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a449510756fc076c34c64195aebf3fae33a9f60) |  |
+| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d2565cd09d6256c1dae5d8f774194df03ccc336/act/public/2011/72-copyright-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85418dada2acd541c1787b992754cc32e1e783ed..fea44b039f7037e64b63b9cad95496ba644d21ad) |
 
 ## What this law changed (3)
 
-- 16 September 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca6524fbe5a87b01d42a093e2ad75097bafde84c))
-- 16 September 2011: [Copyright (New Technologies) Amendment Act 2008](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d03211030a05a161c8f1c4e81e8d50634dee3b49))
-- 7 October 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abdc43e84b78e19958538d37719c34357cb9b42a))
+- 16 September 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e4e53af3446c87990b4439993445b264601a5a9))
+- 16 September 2011: [Copyright (New Technologies) Amendment Act 2008](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f8487b7bd94c45948195d8e0eb78d5ad0fa964c))
+- 7 October 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15c4a45ca5f70ba5a00e818eee76be5d6774aa21))

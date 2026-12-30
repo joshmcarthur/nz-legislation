@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/617c58a89c7bd8da4a2869bf84c4b5943c566c2e/secondary-legislation/pco-drafted/2024/253-maori-reservations-amendment-regulations-2024.md) | first version |  |
+| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/590a271afe7ce2063b4b316cf7452337fee726bb/secondary-legislation/pco-drafted/2024/253-maori-reservations-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 January 2025: [Maori Reservations Regulations 1994](../../../secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aafbd77b80b52c91cb5812948148c91cf5ddbf8))
+- 9 January 2025: [Maori Reservations Regulations 1994](../../../secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/daa7e0f517e93db31f5712b49900be6ea88d7798))

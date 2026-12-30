@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17a0b5a5a20eccd227f298faa061c0e1dd1aeb7a/act/public/2001/30-takeovers-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17a0b5a5a20eccd227f298faa061c0e1dd1aeb7a) |  |
-| 14 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3a5ea186f5ade4bbf98c51fccd608548942816f/act/public/2001/30-takeovers-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae6102ee4684a976594a67eef94a0c2acbafaeca..753ab1a60b8fcb8a7aa96f1ac07c84969a2f9be2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9e3fe2a26937ee8af576f466bd65333a711739c/act/public/2001/30-takeovers-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9e3fe2a26937ee8af576f466bd65333a711739c) |  |
+| 14 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b0694160a76849bbeae69c26c40b69d82f28285/act/public/2001/30-takeovers-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/08b7d80372926973aaf97e0f670e73e32fd71230..d0ac2609d4b28f647ad5f2bd1ed89c79bc183e7a) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/463c3c9633c41c7a5d33537a5533d432dfb94124))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48b468525a767c0eb2dbc0a5dd9340a5233d3851))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6ca6ea6f975ee1967be6ff33517a5ab8f495ef))
-- 3 September 2007: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7cab23ccacd900e3fc8c18322f8bc34698c7f3f))
+- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/988e86248e1b908d2f55f3a4bc36b760f9ec1edd))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6db5a6585e626b8d916014af6b474b0572f4147e))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07575ce84e17ebe4f59359cf3e922fbb829f5751))
+- 3 September 2007: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8f902d48fca0ae174ab6ea0e70da756ddf6e75f))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06aa82d03f9f2a43292ae09a3795cf3df957e157/act/private/1968/1-tokoroa-agricultural-and-pastoral-association-empowering-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/06aa82d03f9f2a43292ae09a3795cf3df957e157) |  |
-| 5 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85eb508085a774c42e5455e299d9fbe006c07073/act/private/1968/1-tokoroa-agricultural-and-pastoral-association-empowering-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53c0747a52934d3a84fe1052c12f440d9d9b46d5..695aa812d23bdbf157c450e7532d1102acc544a4) |
+| 6 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/991b456542a8f769c317e9a8783c80a93cea91a7/act/private/1968/1-tokoroa-agricultural-and-pastoral-association-empowering-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/991b456542a8f769c317e9a8783c80a93cea91a7) |  |
+| 5 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c125c3b25a1dddabf2957c479a163b361b9ba10/act/private/1968/1-tokoroa-agricultural-and-pastoral-association-empowering-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca7b67896d20c1db0a26cc05989a549a52356da6..b3435b4c1e2ede5021a1791de64a42b3a60ea7e6) |

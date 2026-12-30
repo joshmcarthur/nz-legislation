@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0368f9c52956cd4606c6a92b22c0405cc5ccce73/act/public/2008/83-property-relationships-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0368f9c52956cd4606c6a92b22c0405cc5ccce73) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49ebd9ae8731b227cceb2575d3dea13d7d3aec8c/act/public/2008/83-property-relationships-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a97e2a6d182a45f8916f0fd44ea92b481d38b5f..44545757fe2059859df3179bfa2e553c59f9f428) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/868da704e7d4c2562603aa5cb7a4e6d7a7142537/act/public/2008/83-property-relationships-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/868da704e7d4c2562603aa5cb7a4e6d7a7142537) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e91fd4391e8ab036f64672c6954d1a806346366/act/public/2008/83-property-relationships-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9248f103322f034920306be5c410c2ed0cd4deea..647dbd337e4772720cd5d809e5b628ec2782ac1f) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ca92c28bd5bcda52f112f75ad582721ad974538))
+- 18 May 2009: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/808cf83e6e122b22a4b1252f1fe606f7e281765d))

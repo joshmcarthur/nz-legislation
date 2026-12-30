@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab421775b78072f49aab40ed71fd9eee4c6249c/secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md) | first version |  |
+| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9c145dcf353b5c5336ae72595692198d327c585/secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 August 2013: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ad3cc0e7a5b8d7ea15afb391229ea0bfb576c22))
+- 8 August 2013: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/beaef6de544da0f6e535de712e381445f88837a4))

@@ -1,6 +1,6 @@
 # Counties Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/443ad8dd51ad3234a289ec70cf419c1d5a6862c2/30-counties-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/30-counties-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c381ef71308d1442fc31c92070060fff557edd9a/30-counties-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/30-counties-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/30/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 30** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6636b9a521312b5a48cb945500189be1f4ef09/act/public/1969/30-counties-amendment-act-1969.md) | first version |  |
+| 11 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6974ba8c33a1d0d1e10681eca9d76aae7d1486fc/act/public/1969/30-counties-amendment-act-1969.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2003: [Waimakariri - Ashley Water Supply Act 1961](../../../act/public/1961/131-counties-amendment-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe16e841da67ea487a88d28edb9905514bba25b4))
+- 1 July 2003: [Waimakariri - Ashley Water Supply Act 1961](../../../act/public/1961/131-counties-amendment-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc9b7fc9237a6905f053e7cf2c774cba8e36ce6b))

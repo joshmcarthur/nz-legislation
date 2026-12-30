@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/928f8eec4de173d3b86dcdaa03399789c81a215f/secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md) | first version |  |
+| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aed5aae5499274c43699eb6a688228df0a18c9ef/secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2019: [Tribunals Powers and Procedures Legislation Act 2018](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f82ec6a806944d491124020914d36ea19b70cc04))
+- 1 May 2019: [Tribunals Powers and Procedures Legislation Act 2018](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15de3d8a192c61268c91d82c897c53881a7c6173))

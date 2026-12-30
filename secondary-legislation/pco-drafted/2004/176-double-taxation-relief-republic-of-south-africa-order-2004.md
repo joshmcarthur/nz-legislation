@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04b76cd4e8cd259474b98f6bf92b08c7773eaacc/secondary-legislation/pco-drafted/2004/176-double-taxation-relief-republic-of-south-africa-order-2004.md) | first version |  |
+| 25 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91c2d61f7a6113ea670517f8ad2d9d6d79cc2fd6/secondary-legislation/pco-drafted/2004/176-double-taxation-relief-republic-of-south-africa-order-2004.md) | first version |  |

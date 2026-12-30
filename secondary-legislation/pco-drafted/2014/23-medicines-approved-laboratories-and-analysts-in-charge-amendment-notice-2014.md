@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a07077e789461f80305d4def7ca71cdf9f59175/secondary-legislation/pco-drafted/2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md) | first version |  |
+| 5 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14aac9ca7c5321147059ffb854afb843dad30f20/secondary-legislation/pco-drafted/2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 March 2014: [Medicines (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92206131dae671debc83456eaed0b0a4b678e4fb))
+- 20 March 2014: [Medicines (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d5d430c8221a7becc50b9bdd0f348b15ff933b))

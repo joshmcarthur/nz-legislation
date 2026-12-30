@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Higher Salaries Commission Amendment Act 1988](../../../act/public/1988/24-higher-salaries-commission-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f8e8f9f3a387c612535d400a31313a55eac2e7/act/public/1985/135-higher-salaries-commission-amendment-act-no-2-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0f8e8f9f3a387c612535d400a31313a55eac2e7) |  |
-| 29 October 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a30dc1a1d9c846a681aeec284d691f7ffbdd0c7/act/public/1985/135-higher-salaries-commission-amendment-act-no-2-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/658838ca47126ee175343ba22c2ee9fff8a4d2af..538b0c04811cb45c18e2feef009fc13662161272) |
+| 3 September 2007 | [Higher Salaries Commission Amendment Act 1988](../../../act/public/1988/24-higher-salaries-commission-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9833654bf6adb7c47b0d0331e4dc8d895f0ee38c/act/public/1985/135-higher-salaries-commission-amendment-act-no-2-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9833654bf6adb7c47b0d0331e4dc8d895f0ee38c) |  |
+| 29 October 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2426e9afda0dbb1925090d30bedbe2b540b18a20/act/public/1985/135-higher-salaries-commission-amendment-act-no-2-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13d0dbf664b9c94765f07076aabd5d37547bb435..d6fd570da2dddcb5738a5680af714b2989baca1f) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))
-- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2770c6de492baccfaf72a43c8de2097dc0e6564))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38543d25fe3dde43e9d66933153564b93f58a22d))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38543d25fe3dde43e9d66933153564b93f58a22d))
+- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7d1c1d8ee6d044c85f55511b016388fb16e9b92))

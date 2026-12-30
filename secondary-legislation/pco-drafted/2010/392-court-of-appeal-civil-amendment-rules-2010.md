@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11e26b33d6c2c0adc9fed21993bc2bb9ad228ca4/secondary-legislation/pco-drafted/2010/392-court-of-appeal-civil-amendment-rules-2010.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f535930fae6542dcdbbfffe83c226cce2e2fa4a/secondary-legislation/pco-drafted/2010/392-court-of-appeal-civil-amendment-rules-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2011: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c471deb0d007e0f7e54cae59921f08dd443fa01f))
+- 1 January 2011: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a975cceb8f5997579d0c6a3e296be258a226d91))

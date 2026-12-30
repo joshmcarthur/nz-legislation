@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb3110e622a94d5f625cf3ee373bf2651a76059a/secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14b2adb6f16f9ac50f12fabb192331fdaf5ad05c/secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/492af39c69b9cfc8cf949d5a2a2f5ad072e94ee6))
+- 3 September 2007: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd3d344270c5855f04dd1f0159d88eb4c5a0c661))

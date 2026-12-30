@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc1d9f919aa576b6b7e747aff67ca9078002e590/secondary-legislation/pco-drafted/2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f3d0ace887861d99364413ada360a4f0c54ef9a/secondary-legislation/pco-drafted/2025/239-accident-compensation-ancillary-services-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 November 2025: [Accident Compensation (Ancillary Services) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bb6ea8a90009183dc42885de5e678c900622ba3))
+- 27 November 2025: [Accident Compensation (Ancillary Services) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ee73db8d4d79b1b9d72a28ed1c31fdaa7efe839))

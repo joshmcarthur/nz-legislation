@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1d7f4c32a1713892d0c574a036dcf5de1d1d497/secondary-legislation/pco-drafted/2024/266-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md) | first version |  |
+| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdf88c3bac7f979751ca7a2e912982d30c552556/secondary-legislation/pco-drafted/2024/266-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md) | first version |  |

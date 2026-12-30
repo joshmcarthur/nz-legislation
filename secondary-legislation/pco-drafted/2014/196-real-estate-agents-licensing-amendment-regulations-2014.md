@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5357603cfac4438ee5d14284b38121bda48e3c9e/secondary-legislation/pco-drafted/2014/196-real-estate-agents-licensing-amendment-regulations-2014.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba860a50b9db641a6975d44a0a641b7549e4714b/secondary-legislation/pco-drafted/2014/196-real-estate-agents-licensing-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 July 2014: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27546d294b8ae24465f6df9ab346eb95be17320a))
+- 31 July 2014: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/233d1adcd1914a62de9f5732cfbff2c508a43036))

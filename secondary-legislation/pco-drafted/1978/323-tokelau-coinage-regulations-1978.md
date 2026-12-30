@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf70285a3d4ba7d203c120f464e2351a29d33d1/secondary-legislation/pco-drafted/1978/323-tokelau-coinage-regulations-1978.md) | first version |  |
+| 22 December 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30c89f90962a80717c4cc3aea68aeffe8802a05f/secondary-legislation/pco-drafted/1978/323-tokelau-coinage-regulations-1978.md) | first version |  |

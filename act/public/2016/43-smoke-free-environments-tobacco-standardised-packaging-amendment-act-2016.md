@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02707782679322f8889aead3eae631bcd0bd4db3/act/public/2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md) | first version |  |
+| 14 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26c7df29a40f84a8bf967dfaa7f92834990f1dff/act/public/2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (3)
 
-- 14 March 2018: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff31d4ad58be59520737c2d06cb1a3a57adf025b))
-- 14 March 2018: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf9d0225d7c5812811f22498fb83b184541d25d9))
-- 14 March 2018: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f39d545d86926d6ba816b6faf95533ce8c88309b))
+- 14 March 2018: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09eaf8009bb3bc865e92fb5df78af89ee83e61ca))
+- 14 March 2018: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fb14cc504775fb9aadc7c7ca50ec70a367957e3))
+- 14 March 2018: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2449305deed670fb6e915b45e011de72b1216601))

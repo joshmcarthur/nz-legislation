@@ -1,6 +1,6 @@
 # Taxation (Annual Rates of Income Tax 1996-97) Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/41981cb25d5e27aee7d4f843409764f21b26b34e/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5ec086bfdc1ad47ff837da5489cb6714ab21af3/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/68/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 68** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56b2eb1280b68f30db12d8f70b8bf1f3bcfcb6ae/act/public/1996/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) | first version |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77e36c01a64aa28b6e8f045c6ee88e779d954d6a/act/public/1996/68-taxation-annual-rates-of-income-tax-1996-97-act-1996.md) | first version |  |

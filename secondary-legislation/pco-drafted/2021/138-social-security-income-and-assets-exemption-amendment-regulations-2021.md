@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45e2842ba5d14162f663d4253ccce76e8a9364c7/secondary-legislation/pco-drafted/2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecedc37e04b5d5879a9fc8a43de7fd1aa6dee361/secondary-legislation/pco-drafted/2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e2823efbcec8cc9eafd83cb1f0a20fea84339cf))
+- 11 June 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38969b4c32973861505ad1af01920638422aa23e))

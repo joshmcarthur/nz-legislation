@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24ccc31ed1362babfa7e646a028217aa30c8b3fe/secondary-legislation/pco-drafted/2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/712474600df61372a51e04c3b9c257e1620bba71/secondary-legislation/pco-drafted/2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/096e8285593b2eaf57cf22cfa7a77606d3aa4723))
+- 1 October 2008: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff2af1aa5a231842e0d4aee1b84bfb7371fd6edf))

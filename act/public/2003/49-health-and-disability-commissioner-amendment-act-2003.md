@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04eab3daf22f256c560637aa39786083519058d7/act/public/2003/49-health-and-disability-commissioner-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04eab3daf22f256c560637aa39786083519058d7) |  |
-| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea74326c6b1439409c5aa8efa7c680b3d5cbaeae/act/public/2003/49-health-and-disability-commissioner-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/21714b737f4a6b44914c00a0ff485a399e09f057..52002b40ddc95c06e45980657d2b1cd0e6d9f8ef) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b270548af6a365b384a76c8a7079b7d94356b99a/act/public/2003/49-health-and-disability-commissioner-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b270548af6a365b384a76c8a7079b7d94356b99a) |  |
+| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74cfc249d7f027bcc88c00ad63e8c3dade56a41b/act/public/2003/49-health-and-disability-commissioner-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7b67370eab05c28f82627e908955940ec0dc2ca..718485e101962d6d71487110b63386e209422e77) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cb99fc5f104cef822b93e0a39ef007c4784b1f9))
+- 3 September 2007: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54495d3ee60120bf705631088df3d8bb1e10b566))

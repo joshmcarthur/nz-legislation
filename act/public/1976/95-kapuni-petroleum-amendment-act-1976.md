@@ -1,6 +1,6 @@
 # Kapuni Petroleum Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0e51ae1cd48c69080c16ab79ade8ade367d1928e/95-kapuni-petroleum-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/95-kapuni-petroleum-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/95/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad7750c939ae0d7773e4be0c1ea1e1501dbe5d26/95-kapuni-petroleum-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/95-kapuni-petroleum-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/95/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 95** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d916b5fe043252b75c9179a723734cdd1755568/act/public/1976/95-kapuni-petroleum-amendment-act-1976.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9afa4eb46cc59c15efa01befa568ff9cc61910c0/act/public/1976/95-kapuni-petroleum-amendment-act-1976.md) | first version |  |

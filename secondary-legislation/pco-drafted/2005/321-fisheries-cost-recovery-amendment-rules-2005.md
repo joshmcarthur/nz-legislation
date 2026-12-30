@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d209a3c71b9efc98234684e84a0e1d5bf1ab7e1/secondary-legislation/pco-drafted/2005/321-fisheries-cost-recovery-amendment-rules-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a3f764e9887451a3884834ef009d6b1bda3af6/secondary-legislation/pco-drafted/2005/321-fisheries-cost-recovery-amendment-rules-2005.md) | first version |  |

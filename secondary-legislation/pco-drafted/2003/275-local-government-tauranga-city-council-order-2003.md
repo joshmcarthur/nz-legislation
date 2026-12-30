@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01933642633e44170f63f148525ea295785830fa/secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md) | first version |  |
+| 3 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a68bc6920af85e26aad7180f6a4bafb401d542b0/secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68d654414939abaed042157362cafee0377e46a3))
+- 3 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1499c89a9134d7aeeb65477034d822795b723fb5))

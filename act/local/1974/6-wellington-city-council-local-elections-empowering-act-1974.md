@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3891501975373a20369e4784810beb7a0b6a24c2/act/local/1974/6-wellington-city-council-local-elections-empowering-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3891501975373a20369e4784810beb7a0b6a24c2) |  |
-| 21 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5286476af27962afc2aef4aa62c6cd79a0828daa/act/local/1974/6-wellington-city-council-local-elections-empowering-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6b530fd4bdb9b65d79341d77a1bf512ce027efd..8781f7e9c09e3ed596d276f233be0913fa4b9e26) |
+| 22 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e657e450128ea672eb1e195d73f9fba35b03b13/act/local/1974/6-wellington-city-council-local-elections-empowering-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e657e450128ea672eb1e195d73f9fba35b03b13) |  |
+| 21 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/765aac882e69a3b76aa18972ede3e26ecf49bb01/act/local/1974/6-wellington-city-council-local-elections-empowering-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83a1452649a143879be562e8a19d0007e7786e10..316165f5b213cc54c1514eb2c775f882f94ad292) |

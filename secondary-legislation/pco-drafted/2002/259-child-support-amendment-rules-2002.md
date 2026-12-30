@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4bd229ec5d3282916b31b72c714c61b9aca7857/secondary-legislation/pco-drafted/2002/259-child-support-amendment-rules-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20f3a98729107d7c6eeac86b07b5a686c9c27e85/secondary-legislation/pco-drafted/2002/259-child-support-amendment-rules-2002.md) | first version |  |

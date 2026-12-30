@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba51608c80289c1acde453358052473a83b7922d/act/public/2005/62-national-parks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba51608c80289c1acde453358052473a83b7922d) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/317e762e5dcd79e5db38b32121159785e80eb594/act/public/2005/62-national-parks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0072c2b1253a89a835f1799d4dbce3ff0626e0cc..f4371c4f2c50caacadb8e4c01c909a57edf3f72b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dced26fa1d51a1975536120b816835ed6f238f06/act/public/2005/62-national-parks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dced26fa1d51a1975536120b816835ed6f238f06) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/310b0c298915c75cdfb4a69e21b9a0e11ae24910/act/public/2005/62-national-parks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/89ffbefaa12ab35854d95d466369c9b10ae539b3..bdd8bb3a70998d8632bad8b84c69c6723bfea4eb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ae5f10be04e583f8995dc5ccd6f9c3e0339db5))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05e9f8b883c254b4bc4608342272507ce2f5202f))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e94fb67607b7680fadb315806bcec2a39f8a57a7/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e94fb67607b7680fadb315806bcec2a39f8a57a7) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8167dd4d115986045e7b4e29057955c7c6c73397/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ab67d24c4c6a9878b522981e703a6e9ce60e5412..ec7956af72c84f08e1b2c2234537cd3cc713b6bd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7bfc50649cf7fb332005bd846ef3ca3e7459f57/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7bfc50649cf7fb332005bd846ef3ca3e7459f57) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ec93c87764a9b629f28ec164c5b43118254071/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f4f37752c5b97a37be7b4f44989b72f1fd647db..afff776d9a136bf15345db06d93a74059c380780) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00f4dbc2837a54b4cfa0b04a6f2b9e2877723e84))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4e48913cbf2cf4ea4c3673b3d96ab7bbcf6f73))

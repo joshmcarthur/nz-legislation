@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1fd830177b5719192f68a17d010f3d48f69ed81/secondary-legislation/pco-drafted/2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md) | first version |  |
+| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12d41662f1bc3d53c4ead02df8b24d50838c089c/secondary-legislation/pco-drafted/2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2024: [Customs and Excise (Border Processing Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3148946de8034b9ad1805b77e85929e6d2445e9))
+- 29 November 2024: [Customs and Excise (Border Processing Levy) Order 2015](../../../secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0fa9646cb10cf81c5e082d2ae8d4cd66f4feeea))

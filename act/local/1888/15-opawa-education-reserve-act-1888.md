@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39a7be3f41c9bfde05f3fd44f0c9ae71f94e58eb/act/local/1888/15-opawa-education-reserve-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39a7be3f41c9bfde05f3fd44f0c9ae71f94e58eb) |  |
-| 27 July 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bdda65fa82da7278e699f134089b55c9fee2e1f/act/local/1888/15-opawa-education-reserve-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b9d7c61590f9837ff5149a6a56e1ef5d750e85f..01449ccc996012428779114437719cd11a555eaf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/783ada14bbaccd9b4a5df496a0d9e2f6084e4ecb/act/local/1888/15-opawa-education-reserve-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/783ada14bbaccd9b4a5df496a0d9e2f6084e4ecb) |  |
+| 27 July 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b36f46e8b0a3717f8d65890104d27dfb4d2322d0/act/local/1888/15-opawa-education-reserve-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/238c15ac529aee9630de80f0d07ae268545af3a6..eea3e75e4bd46ec4d89207be5ece4cd3e4f8b14f) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8931ae9397eb863f93c24f480e9e34da0b9064e/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8931ae9397eb863f93c24f480e9e34da0b9064e) |  |
-| 11 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92dacdce60313977fa6b49d59090682e2cb6cff0/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3cfabe956ff271afd46ad2338c7e37401b6f3b9..acc935307cba22ad9f10f3e847ed89611fb611b2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67a2246f624ef83cc56868c163eab118cb8bd8a1/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67a2246f624ef83cc56868c163eab118cb8bd8a1) |  |
+| 11 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d429780381d2aad433247d31638e081d2c1c5f63/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ea8b8d616f34b4f4677d1416364b902ff2afe9d..ae2719a9eef36b85abb20c6339c7f89fc92c5b37) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Harbour Board (Reclamations) Empowering Act 1967](../../../act/local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/245eb70c8ea68b08e70cdac8598802d5b22845f6))
+- 3 September 2007: [Auckland Harbour Board (Reclamations) Empowering Act 1967](../../../act/local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a69dcf5e11af06249f3978a947168696309f8f0a))

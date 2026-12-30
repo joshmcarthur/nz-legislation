@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/868afc92d235c9c645bbd981d2b92e6e263548c6/act/public/2017/46-healthy-homes-guarantee-act-2017.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad918768abe564f9210f05e6fe5a2e32aecaaaa7/act/public/2017/46-healthy-homes-guarantee-act-2017.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 December 2017: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d37fb4ced40a963deeaa37afdd1c723912546b86))
-- 5 December 2017: [Residential Tenancies Amendment Act 2016](../../../act/public/2016/26-residential-tenancies-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cccef5e5b8318f8efd23e3bf3c87b8fe48b592ad))
-- 1 July 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7cc186b8f42969494a038218cf9b9c7f3223060))
+- 5 December 2017: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0436fdefdf2eaebf65f68a0a614dd3dd6f05fd16))
+- 5 December 2017: [Residential Tenancies Amendment Act 2016](../../../act/public/2016/26-residential-tenancies-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ec5014cd7e8a876055ce2514e0a4444330a2b3e))
+- 1 July 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7937106419edf73391b432b639d724b72d6ca91a))

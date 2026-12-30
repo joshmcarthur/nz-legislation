@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c620d3d4abbdaa9977e055d48ecff10d43ed32ed/act/public/2025/65-education-and-training-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c620d3d4abbdaa9977e055d48ecff10d43ed32ed) |  |
-| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1be003fb413ad1965ca2f58ec62dfbbf3a00a29/act/public/2025/65-education-and-training-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/043746c5a26c445a62305d2ea966ddc553cab1cd..17aa460a9bb755da4d3847fefd1c4b727ad806d9) |
+| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfb23c3e7a3f6279be4c819cbe380e4764fc21ed/act/public/2025/65-education-and-training-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cfb23c3e7a3f6279be4c819cbe380e4764fc21ed) |  |
+| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e144c0994634396878639f59a954977f25ea0d0/act/public/2025/65-education-and-training-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0dbff27f2d95452a834fb3017b6105a1ca79f79c..c81c04579e70c764b8b4ac875c2a46e167e0f234) |
 
 ## What this law changed (4)
 
-- 19 November 2025: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d85ac62321ba5203026604876817d7c6739ca9b))
-- 19 November 2025: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f9514eb4533491fd6f78da197e79ce9ba69e4b2))
-- 19 November 2025: [Teaching Council of Aotearoa New Zealand Election Rules 2018](../../../secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3118da0eb766484566df96a69b3402f953cb022e))
-- 19 November 2025: [Education (School Planning and Reporting) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1957936466837c4e4ce548533faef51624553c6d))
+- 19 November 2025: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dd9b4bc697853b1e7c0750c8a1535450805d8a0))
+- 19 November 2025: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6335f55fe8da07aa1cc4d9ea89c7421fe1b77271))
+- 19 November 2025: [Teaching Council of Aotearoa New Zealand Election Rules 2018](../../../secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f793fad166fcc56ab5a23f842dc0e8aaee448f2))
+- 19 November 2025: [Education (School Planning and Reporting) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71d6da64fbcc8fcad2cf73bffebd2999968dd0b4))

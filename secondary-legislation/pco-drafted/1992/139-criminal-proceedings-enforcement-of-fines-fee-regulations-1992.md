@@ -1,6 +1,6 @@
 # Criminal Proceedings (Enforcement of Fines) Fee Regulations 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5226c7ab5301544a379c67b65ee18bc627b2e7e/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/139/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46877c5b6f25b96026068974c969539b4d354d5a/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/139/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1992/139** · Ended on 13 February 2012. Not on `main` · Ministry of Justice
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2012 | [Criminal Proceedings (Enforcement of Fines) Fee Regulations Revocation Order 2011](../../../secondary-legislation/pco-drafted/2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5226c7ab5301544a379c67b65ee18bc627b2e7e/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d3a042ee2d3d6b1dc31f6d8ef70178b937efdb5) |  |
-| 5 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efc973a63a023bd74d4abc46d2ff6b3cecc7e52e/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58625ec05348147e11d112fe7ef5b783ca5d072c..b5226c7ab5301544a379c67b65ee18bc627b2e7e) |
+| 13 February 2012 | [Criminal Proceedings (Enforcement of Fines) Fee Regulations Revocation Order 2011](../../../secondary-legislation/pco-drafted/2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46877c5b6f25b96026068974c969539b4d354d5a/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/934d175bbf58ff7c3c4f6cbc264dc3df33cb97c4) |  |
+| 5 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2257d1bce98ae3ed5bc7b329ace43e8031852b9/secondary-legislation/pco-drafted/1992/139-criminal-proceedings-enforcement-of-fines-fee-regulations-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b22c59605045f1271b6423f49756f8ee311c16b..46877c5b6f25b96026068974c969539b4d354d5a) |

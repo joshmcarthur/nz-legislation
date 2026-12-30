@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67a4382e4ee3fb683a8d3e7f2cd4a8b28245105f/secondary-legislation/pco-drafted/1997/178-wildlife-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe7be021118008d7d6e70e3f6c3a727e64b80673/secondary-legislation/pco-drafted/1997/178-wildlife-amendment-regulations-1997.md) | first version |  |

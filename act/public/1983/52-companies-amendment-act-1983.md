@@ -1,6 +1,6 @@
 # Companies Amendment Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fc5255b7d50398ca4a79a69a49a900110bece263/52-companies-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/52-companies-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4bfb357273dd9ae20b4fa6e7b9b0b6aceaad4b3/52-companies-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/52-companies-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/52/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ddf3da513a8a4cf9142245b37ee533126f3c863/act/public/1983/52-companies-amendment-act-1983.md) | first version |  |
+| 6 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d2bf0f50bc082335c670dc58dbd35418c846ce5/act/public/1983/52-companies-amendment-act-1983.md) | first version |  |

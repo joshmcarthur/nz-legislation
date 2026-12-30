@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e41ea298dc54aa95d9e18500c71f09e114381424/act/public/2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md) | first version |  |
+| 6 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9813fa69bb38f98cc419df0df003ba9c9305c3e/act/public/2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2018: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1a99dadb6b726c1d9c3ab062bb610884742a58c))
+- 12 December 2018: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c87abdb8ba00bf45dfeaf1df8cace44aa35839db))

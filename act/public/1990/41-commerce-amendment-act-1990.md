@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Public Finance Amendment Act 1992](../../../act/public/1992/142-public-finance-amendment-act-1992.md)<br>[Layout Designs Act 1994](../../../act/public/1994/116-layout-designs-act-1994.md)<br>[Commerce Amendment Act (No. 2) 1990](../../../act/public/1990/84-commerce-amendment-act-no-2-1990.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/42736308088feaa118e5ea970c11a2b0c5cb5c64/act/public/1990/41-commerce-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42736308088feaa118e5ea970c11a2b0c5cb5c64) |  |
-| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00a2c14ec9f30b0efd5a874b0fe570dd26d865b4/act/public/1990/41-commerce-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b28e9185cf17edd33c3d3c3b392b8aa186cb158..e9737aa230e02c1b0b54c203638f5ec5e487d93b) |
+| 3 September 2007 | [Public Finance Amendment Act 1992](../../../act/public/1992/142-public-finance-amendment-act-1992.md)<br>[Layout Designs Act 1994](../../../act/public/1994/116-layout-designs-act-1994.md)<br>[Commerce Amendment Act (No. 2) 1990](../../../act/public/1990/84-commerce-amendment-act-no-2-1990.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac9c00a49487321ee6914b7e88e48151793a0715/act/public/1990/41-commerce-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac9c00a49487321ee6914b7e88e48151793a0715) |  |
+| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b346fa8371215f5cb40ac70d358c39fcbb072c1/act/public/1990/41-commerce-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0b11ceca44ae60ec61f830b919a81c6e14fc3e8..67aec1a7d6aed126a262b432203e8d4f367b450b) |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d03c769739dede0a2c99bb004159877578bc22))
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d03c769739dede0a2c99bb004159877578bc22))
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d03c769739dede0a2c99bb004159877578bc22))
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac4fad01ec5f8dd100375993251856553f35b17d))
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76ce42209dac7a5a17604dd3806a9bebd1082ef6))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/899ee48f72d43f2e010c96a9e1edeec768f29802))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6812522bc706be6cae4d506faeffb079cbf88afa))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4106d23c9884dfef63c39b593b7c2f93cf47daf5))

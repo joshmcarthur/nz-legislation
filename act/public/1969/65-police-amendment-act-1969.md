@@ -1,6 +1,6 @@
 # Police Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/76461a4f741c20414e4c27086819de1f64ea32fd/65-police-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/65-police-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/65/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a73f440d52d520bfb313a12b8ebccde118a6bd29/65-police-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/65-police-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/65/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 65** · Ended on 1 October 2008. Not on `main` · New Zealand Police
 
@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/76461a4f741c20414e4c27086819de1f64ea32fd/65-police-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1da24e7eb71f83eea062bfb9a524dc8d75d1e133) |  |
-| 3 September 2007 | [Police Amendment Act 1989](../../../act/public/1989/138-police-amendment-act-1989.md)<br>[Police Amendment Act 1978](../../../act/public/1978/32-police-amendment-act-1978.md)<br>[Labour Relations Act 1987](../../../act/public/1987/77-labour-relations-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df404d309587e3b6d46650c5df858d01243f27e6/act/public/1969/65-police-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df404d309587e3b6d46650c5df858d01243f27e6) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/21207643b3843da6e58764153a434e0e9522106b..76461a4f741c20414e4c27086819de1f64ea32fd) |
-| 22 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f7da11636d480db1b777baa4cdd4beac6520c98/act/public/1969/65-police-amendment-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/715aaaff993a5efe20168052f5e74865ef29d978..76461a4f741c20414e4c27086819de1f64ea32fd) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a73f440d52d520bfb313a12b8ebccde118a6bd29/65-police-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e61fc59e64dfc04ab847c3e65c73c2455ae57970) |  |
+| 3 September 2007 | [Police Amendment Act 1989](../../../act/public/1989/138-police-amendment-act-1989.md)<br>[Police Amendment Act 1978](../../../act/public/1978/32-police-amendment-act-1978.md)<br>[Labour Relations Act 1987](../../../act/public/1987/77-labour-relations-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c15e713c68338be3c612f2c232759bb0fd2dcdfe/act/public/1969/65-police-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c15e713c68338be3c612f2c232759bb0fd2dcdfe) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c38658ce6cd4974df27e4030a47704fb100bcab9..a73f440d52d520bfb313a12b8ebccde118a6bd29) |
+| 22 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95092fb7657eb10f7701ba5e5c732b1378d4888a/act/public/1969/65-police-amendment-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df9485257a0a5b1c61276e18adacd2782c74f770..a73f440d52d520bfb313a12b8ebccde118a6bd29) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))

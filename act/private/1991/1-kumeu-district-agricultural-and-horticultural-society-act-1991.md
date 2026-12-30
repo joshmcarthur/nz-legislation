@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/732b628e80b4d897daf66d16a34e9ebc9be3e028/act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/732b628e80b4d897daf66d16a34e9ebc9be3e028) |  |
-| 29 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0caf144ec7d5bf57deadf6447047031650a797e/act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/548c52695fcbef329323f629db8d97ff516b849c..7bb0e9f7e70f0d4bcc4dfefadfca927767efd5eb) |
+| 30 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44570c46eb04c02a29ec112fa94160beb4447d0d/act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44570c46eb04c02a29ec112fa94160beb4447d0d) |  |
+| 29 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d309f8843a001ea5e8118a9bbfa8f58186290e9/act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/47b2ba66cd275f695e2b3edef897d5f2b744f2c7..19c612215ebf13ab9a5d70eef0d04c2fabb3a75e) |

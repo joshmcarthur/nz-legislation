@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a63bbcc00307673e2db30a6fc70ac7fe7100e49e/act/public/2020/33-land-transport-rail-legislation-act-2020.md) | first version |  |
+| 30 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8306b464fef188ad7e6881a0d1166fe8532359b8/act/public/2020/33-land-transport-rail-legislation-act-2020.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 July 2020: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd4ea42dfabf83b4b58f864efcf0a70d33fd1b18))
-- 1 July 2020: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd34a3b29c124853152e19889857fbbe5d7bd5fd))
-- 1 July 2020: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6a0b69b7a2e82f0fe2e97817d1069f8376dc923))
-- 1 July 2020: [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bc1a8b377f799598102610cbdb0f4bccab9179d))
+- 1 July 2020: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a361fd055699083eeb9956156d7971779497cd6))
+- 1 July 2020: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76a187ab00586e3f98fe9eea250ced9a3afd2497))
+- 1 July 2020: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7244579f0d964d0482ff05e6647a9269918ba3a6))
+- 1 July 2020: [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83032ee9c2097fdb8b6847b8e69408f0119fda3b))

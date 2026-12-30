@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f702d6bf9e83608e56479930760fec8cf3594714/secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f84b69b733d42ce0f0922a15f3a5fced7d779696/secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2008: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e194928b7633ca98bef9e7fe6dcfdca3a219a28))
+- 1 August 2008: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/793bbebe865991c158eec28b66d89da461a4a5e4))

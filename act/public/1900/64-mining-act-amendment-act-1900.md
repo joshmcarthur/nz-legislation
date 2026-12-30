@@ -1,6 +1,6 @@
 # Mining Act Amendment Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f276a0a81f12c4de8c69185926f4a94bd271a9ea/64-mining-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/64-mining-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/64/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ab5827c569c57f1301adc2e6cc88abd14442e364/64-mining-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/64-mining-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/64/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 64** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2939f898c508a87a06ae265beb43592880adb68/act/public/1900/64-mining-act-amendment-act-1900.md) | first version |  |
+| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d216aa676256ef94c609e3fb3f24c6573652d1c/act/public/1900/64-mining-act-amendment-act-1900.md) | first version |  |

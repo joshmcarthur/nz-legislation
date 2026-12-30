@@ -1,6 +1,6 @@
 # Fisheries (Lake Ellesmere Eel Fishery) Decontrolling Order 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1d55943b1ba567c1bb3de89d4e7cc27943eb0be/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/354/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b08734c3dfab9e96cf7c0a50e610aa4b186198d4/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/354/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1997/354** · Ended on 11 July 2002. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d55943b1ba567c1bb3de89d4e7cc27943eb0be/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | first version |  |
+| 11 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b08734c3dfab9e96cf7c0a50e610aa4b186198d4/354-fisheries-lake-ellesmere-eel-fishery-decontrolling-order-1997.md) | first version |  |

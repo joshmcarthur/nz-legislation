@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc8987034804bfde8b69e75dd93ce06751f98a91/secondary-legislation/pco-drafted/2026/35-financial-markets-conduct-australian-licensees-exemption-notice-2026.md) | first version |  |
+| 17 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218a774ba2655795af17ae98e27309ba37c86bdb/secondary-legislation/pco-drafted/2026/35-financial-markets-conduct-australian-licensees-exemption-notice-2026.md) | first version |  |

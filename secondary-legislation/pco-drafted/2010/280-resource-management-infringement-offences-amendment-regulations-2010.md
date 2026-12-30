@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b33d3324a132481039aeb54bb84874a35dadd02e/secondary-legislation/pco-drafted/2010/280-resource-management-infringement-offences-amendment-regulations-2010.md) | first version |  |
+| 30 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ca2702c9f368dad3bf5a8c0c6cd76948c99628/secondary-legislation/pco-drafted/2010/280-resource-management-infringement-offences-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2010: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee787411f1221890fe68f3b7e7f13a737e579720))
+- 30 September 2010: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/120c2fdb529fa681fa2103330fcee596009789c4))

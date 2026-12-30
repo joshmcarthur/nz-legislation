@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47c69c9c1f72c31a04bc2352a44715abb50c4c22/secondary-legislation/pco-drafted/2025/115-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ded56736fb1f1a637720ba21475efdd13bcb1fda/secondary-legislation/pco-drafted/2025/115-trans-tasman-mutual-recognition-occupations-tribunal-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caaa2157a9fa144389dae9855d98fb98a7919f48))
+- 1 July 2025: [Trans-Tasman Mutual Recognition (Occupations Tribunal) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/62-trans-tasman-mutual-recognition-occupations-tribunal-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf251a50aacce89354b75b982df60c4685cfc332))

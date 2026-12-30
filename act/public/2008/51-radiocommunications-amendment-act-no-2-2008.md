@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b5306156961917a16e3dc9123227d6ece89a681/act/public/2008/51-radiocommunications-amendment-act-no-2-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6364b6809c7492d737b3e90cba05207ee5556245/act/public/2008/51-radiocommunications-amendment-act-no-2-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 July 2008: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dfc953dbf3a0409cf6bce51675ae78a323fc71a))
+- 29 July 2008: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e46948c88eb3f4a60a0b629a2ab44dc57a6605d))

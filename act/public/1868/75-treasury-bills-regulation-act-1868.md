@@ -1,6 +1,6 @@
 # Treasury Bills Regulation Act 1868
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/694797fc0049fab12eed19e95113179d0cfd6eb0/75-treasury-bills-regulation-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/75-treasury-bills-regulation-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/197bea291ebe659bb4f580508e876371350b949d/75-treasury-bills-regulation-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/75-treasury-bills-regulation-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/75/en/latest/) · [All legislation](../../../README.md)
 
 **1868 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d298eb540751bbcb1ab2a0c5174d8dc17016568/act/public/1868/75-treasury-bills-regulation-act-1868.md) | first version |  |
+| 20 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32bc5ac51d68eb6721753b1b9bff306fc9730b00/act/public/1868/75-treasury-bills-regulation-act-1868.md) | first version |  |

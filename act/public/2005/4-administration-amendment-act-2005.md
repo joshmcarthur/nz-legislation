@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d437047d95ac5d12fe2d3d1d4af694ed9c624ccc/act/public/2005/4-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d437047d95ac5d12fe2d3d1d4af694ed9c624ccc) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb3bd4cb3d32c8c70e758aa0b70e208e74e61ece/act/public/2005/4-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c347733f574b148387a3d7e53107dcd362bbfa62..4d16afe9cb85bd60f23da681f1326d170ecbd7d9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3974117d98195539e1cbff223339e6eb4aa4067/act/public/2005/4-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c3974117d98195539e1cbff223339e6eb4aa4067) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1f9fc8a3b4988b92eaa76af02240a9d56c2bf6f/act/public/2005/4-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3357020bc90c923d73264bb97a424cc46b44fb2..7bd5c3733f37b13c3a1727cf49cd0cf43f51f646) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c55c9025b1fad218e7500b720a5ac1ab55dcf0b))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce4a6d07ebb3a02f98a81e91b945399e35d6917))

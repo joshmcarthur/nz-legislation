@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbaf2406af35aca9de0230f491dae0fc435991e4/secondary-legislation/pco-drafted/2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md) | first version |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a874cbee5f321005d186b26995b78eb24327a7da/secondary-legislation/pco-drafted/2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 October 2025: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a8ae32f12f7c4ec3604ae2301cc5c1fff4bd6d4))
+- 20 October 2025: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba43bec32e1f51cc0f009c6c3f3601c5d2015a06))

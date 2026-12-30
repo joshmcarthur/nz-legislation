@@ -1,6 +1,6 @@
 # Quantity Surveyors Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c704259ea91dcbbfba616aba8ba1359e8d87aef4/102-quantity-surveyors-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/102-quantity-surveyors-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b45fe60132e5b9b55e272dae5c8e820673308647/102-quantity-surveyors-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/102-quantity-surveyors-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/102/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2921abc5ce71678466e9b95183afa8f8d3978a/act/public/1969/102-quantity-surveyors-amendment-act-1969.md) | first version |  |
+| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ca6827d014699ddeedbed503c7e7ce996c94ccf/act/public/1969/102-quantity-surveyors-amendment-act-1969.md) | first version |  |

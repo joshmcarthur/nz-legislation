@@ -1,6 +1,6 @@
 # Borough of Devonport Empowering and Endowment Act 1890
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8e6f68c8b24d638050c947ba02ce208c0eb0ff0/6-borough-of-devonport-empowering-and-endowment-act-1890.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1890/6-borough-of-devonport-empowering-and-endowment-act-1890.md) · [Official version](https://www.legislation.govt.nz/act/local/1890/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a076f1d4491abff01722c2a40efb93755c64cf72/6-borough-of-devonport-empowering-and-endowment-act-1890.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1890/6-borough-of-devonport-empowering-and-endowment-act-1890.md) · [Official version](https://www.legislation.govt.nz/act/local/1890/6/en/latest/) · [All legislation](../../../README.md)
 
 **1890 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3db22c969bfb21a8af4e1ad10a0905361ada89/act/local/1890/6-borough-of-devonport-empowering-and-endowment-act-1890.md) | first version |  |
+| 29 August 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9e02aee95650079f0c1617c64b216ee5ca0d3ce/act/local/1890/6-borough-of-devonport-empowering-and-endowment-act-1890.md) | first version |  |

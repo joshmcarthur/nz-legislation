@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5181ee5944f2a972b38450a8d5e9be26f2513ca/act/local/1905/10-petone-borough-empowering-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5181ee5944f2a972b38450a8d5e9be26f2513ca) |  |
-| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff351554bed24dddfe287121bed030dbc70392bb/act/local/1905/10-petone-borough-empowering-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0da271f133ed2a20a6cc41dd1f851bda8655b47d..d736a81b929693469d65b49409282685fa076483) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ce6cea44c79e1c839fb0595a62a1b7deda2c581/act/local/1905/10-petone-borough-empowering-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ce6cea44c79e1c839fb0595a62a1b7deda2c581) |  |
+| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea69b2bc61d3c9d51824cdccc83a9a59eedbbb6b/act/local/1905/10-petone-borough-empowering-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95da8556e1a4ca6921669b151fdfe2ada6a910ad..bdd24a83b581bfb95db1fb1425c7e5cfcd0339d6) |

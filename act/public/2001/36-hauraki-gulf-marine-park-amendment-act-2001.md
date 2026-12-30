@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/163020c84cad7e0186092345d7ab7ed251d94e3b/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/163020c84cad7e0186092345d7ab7ed251d94e3b) |  |
-| 15 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0418f2efca386df4736f5ee523a16e67b281d444/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54d485a8e8fcd52f76c9df74a0a5d59d11a6207f..869620a6887abc6ecfd30a916ebdeb0fcf5d1d05) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0c0029c074537f7988a6411ace930b3f65ef37d/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0c0029c074537f7988a6411ace930b3f65ef37d) |  |
+| 15 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fee7316f0095ee1f6a3d757a982f73db678c59a/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4cddf214bb475a4dc35b5b9bcb917b11b69f5c2..c517c185a387f677ed0d07554182c3bae7f83453) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a88ffaacc288e0a6abec1695c1db2a2b7fd1f4a6))
+- 3 September 2007: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f7c19f53e4280ed9d63ec1f05ac9eb0ebd3660d))

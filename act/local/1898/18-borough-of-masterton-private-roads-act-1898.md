@@ -1,6 +1,6 @@
 # Borough of Masterton Private Roads Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1098fe624483099bce5618f9ca7f10a218d62546/18-borough-of-masterton-private-roads-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/18-borough-of-masterton-private-roads-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/201f3ec49b94a41fdf4d6c76a2f1cb3dbfa2d20d/18-borough-of-masterton-private-roads-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/18-borough-of-masterton-private-roads-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/18/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6d7babf89d5cfef985bef4bf95f093a68ac6553/act/local/1898/18-borough-of-masterton-private-roads-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f565dea91bfc8fdf104ab5607e03d8addb4954f/act/local/1898/18-borough-of-masterton-private-roads-act-1898.md) | first version |  |

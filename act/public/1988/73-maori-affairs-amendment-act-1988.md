@@ -1,6 +1,6 @@
 # Maori Affairs Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0e6c5c7a5ddab74311e6bbb646bb8a44d1cf7e8f/73-maori-affairs-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/73-maori-affairs-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/73/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56ad4ab2da20f9556c6237e8ab9df039a9c0d6a2/73-maori-affairs-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/73-maori-affairs-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/73/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 73** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/794d0c95ba8673211f28e03b3c9054c610b53578/act/public/1988/73-maori-affairs-amendment-act-1988.md) | first version |  |
+| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a15e05e5d75f74f9ffd98502ea6992fba399f5b/act/public/1988/73-maori-affairs-amendment-act-1988.md) | first version |  |

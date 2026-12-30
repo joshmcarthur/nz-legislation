@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82a9e209dd07efe05d7c4bab0bd14d69332c8532/secondary-legislation/pco-drafted/2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md) | first version |  |
+| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/545024f934fa95290e3d43d488b10e7a3ca70ad8/secondary-legislation/pco-drafted/2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 March 2019: [Tokelau (Exclusive Economic Zone) Fishing Regulations 2012](../../../secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36edfa8401ea4707dc21769761c988f38de02a8a))
+- 28 March 2019: [Tokelau (Exclusive Economic Zone) Fishing Regulations 2012](../../../secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfc0d34660bf6bb907346974fcab7b32f1fc47d7))

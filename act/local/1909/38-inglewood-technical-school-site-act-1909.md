@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41896d96ab2d47960f23a193d61298bc9bf240d4/act/local/1909/38-inglewood-technical-school-site-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41896d96ab2d47960f23a193d61298bc9bf240d4) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71a829837a4905d9b6a0083e03f7f6a4250ac36b/act/local/1909/38-inglewood-technical-school-site-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/debcd5ab92dec8bd890aa92ba2b1f531c3ec3741..ecab4b8b62b038141221b5b81643e093c86d34f9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d865da68c47e980d1f6a3b18846ae401d35b8c5/act/local/1909/38-inglewood-technical-school-site-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d865da68c47e980d1f6a3b18846ae401d35b8c5) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f0f92b0883ec48ad8793c0492d9f0b0d6dcf43a/act/local/1909/38-inglewood-technical-school-site-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6efaa331e9af2eb8ed311e056d2ae1bcf1b15033..b796053d86b3d1f89d2a90efdb0c19e1e84dae06) |

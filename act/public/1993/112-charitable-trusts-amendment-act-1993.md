@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/90ea46bc4c659ef2ee1c408040bf05df15fa62c1/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90ea46bc4c659ef2ee1c408040bf05df15fa62c1) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25729d7361a44fb3f9c701f8c685200d890e4716/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/25729d7361a44fb3f9c701f8c685200d890e4716) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ce71e296b2177fd54b6347e312adadf66209fa5..9f6dbe8d42f57461587272420e793052faafd63f) |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4e0cd991d6f2d726fb0652b88c1faeab6c01413/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fd75a75d8ae5d90a547d131a2cf66fc9ae5d41f..9f6dbe8d42f57461587272420e793052faafd63f) |
+| 5 December 2013 | [Companies Amendment Act 2013](../../../act/public/2013/111-companies-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4976411138f4cdc1ad06a94b8385d7c26a5d7726/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4976411138f4cdc1ad06a94b8385d7c26a5d7726) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3f6309e7bd87f653b70ad4b825466f9d92e4d57/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3f6309e7bd87f653b70ad4b825466f9d92e4d57) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1eccb4617e82b787fd02dcfb72ee4e5b532ae344..fcc74b5f1a399d4170bca6c43cd9246fbe87c009) |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7aa617ab3ad8ef0316ed1c865ac6e64c36a6a06/act/public/1993/112-charitable-trusts-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0741b59b74f25d7a99570c7d4d1f0c7b6c0e5bf..fcc74b5f1a399d4170bca6c43cd9246fbe87c009) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1967d2082d48698abb4537cf0f6d8ef990626edf))
+- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0afbf98493d13de28537226dd00493a23a3c1cc0))

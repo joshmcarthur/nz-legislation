@@ -1,6 +1,6 @@
 # Student Loan Scheme Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dba13ab1358f8d026e8a51935df9b46ae63c4669/63-student-loan-scheme-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a34c4919024af5207008f0f7b314de8b67cc0f28/63-student-loan-scheme-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/63/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 63** · Ended on 1 April 2012. Not on `main` · Inland Revenue Department
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2012 | [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba13ab1358f8d026e8a51935df9b46ae63c4669/63-student-loan-scheme-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00ece2669beeefd13dd105f80e5f4e30e6d02719) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8646913930344d9fe34cea3a07ded9daffe33f65/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8646913930344d9fe34cea3a07ded9daffe33f65) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3ae27472f9338e0a5a317a1ce9960cbd35cc328..dba13ab1358f8d026e8a51935df9b46ae63c4669) |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af3b40e659bc8a1ce59fb149845ee95fed9392a9/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/751ec0a2e36fb034215987c2560ffd77e7e848ea..dba13ab1358f8d026e8a51935df9b46ae63c4669) |
+| 1 April 2012 | [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a34c4919024af5207008f0f7b314de8b67cc0f28/63-student-loan-scheme-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0c636d5e05f280c3e0873f2205aeada55400f79) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7859b218ae5278a1a7980ac7d08a10f5bc40212f/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7859b218ae5278a1a7980ac7d08a10f5bc40212f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffad1d9cea0e0e0d29fbb37877a6fafa85243ea8..a34c4919024af5207008f0f7b314de8b67cc0f28) |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26ebc35b0fc1a3f2c97d20bced858dcc6e9a1dfb/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a67bd660058b3ecb0d2066a316076cb9d1780ef7..a34c4919024af5207008f0f7b314de8b67cc0f28) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac4fad01ec5f8dd100375993251856553f35b17d))
-- 3 September 2007: [Student Loan Scheme Act 1992](../../../act/public/1992/141-student-loan-scheme-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5eb3b405159c0e7e04d1de749074a12e0e99f4bb))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6812522bc706be6cae4d506faeffb079cbf88afa))
+- 3 September 2007: [Student Loan Scheme Act 1992](../../../act/public/1992/141-student-loan-scheme-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76da6e69cb7f037c34ebad9c351692306cae0a61))

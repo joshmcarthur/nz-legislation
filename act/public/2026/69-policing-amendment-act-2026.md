@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/676923daad1e809b6e95913ec7e12070780ee075/act/public/2026/69-policing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/676923daad1e809b6e95913ec7e12070780ee075) |  |
-| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aff8939bfd6b37d30b42d45bb03015de06cc5dc/act/public/2026/69-policing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f682d7b5b8dba998e2289fdcc961385fec2d3daf..35036035e788fbfa164f555ef3a113b5d8bbb035) |
+| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c48227c46919eb0e8d4662c9ee4b9f4138346eb/act/public/2026/69-policing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c48227c46919eb0e8d4662c9ee4b9f4138346eb) |  |
+| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e440eb538fadbe0ce32e31d80d916cb5be9f0b86/act/public/2026/69-policing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13d81157213a06f98acaaabe17cf5deacda4a3dd..362f968046097cc371a5825bbb7cb3f9894cab9f) |
 
 ## What this law changed (1)
 
-- 26 September 2026: [Antisocial Road Use Legislation Amendment Act 2026](../../../act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/376ab80587cb4abc26393124626eed3b209bce11))
+- 26 September 2026: [Antisocial Road Use Legislation Amendment Act 2026](../../../act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89c78c4e7297d6f93dff4e434d7f1c9e4551dbd1))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17558ea769bfe45cf1d1770f1981768c7de2c384/act/public/2005/14-life-insurance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17558ea769bfe45cf1d1770f1981768c7de2c384) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4828ef82b222d38407206092b76612eda8b3c49d/act/public/2005/14-life-insurance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/018b2e8de12046b01f3fce0b4fc6224f889748a6..97fb5944012f7c2c3e6926496082fb35fecdc852) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85b5b0eac147f45c1a32bcb91d29b848bf34eed8/act/public/2005/14-life-insurance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85b5b0eac147f45c1a32bcb91d29b848bf34eed8) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24463393700ca6e0349e117d425c25e0cbe0cb25/act/public/2005/14-life-insurance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8346ac3d927696187e097ebdc3e15805c55baba..38e5fdb3dec4daf851f6c4877e31ea2061ce32d5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efbbfda8cebbb72d04d8239e02afefd0ff03f6d0))
+- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46f65e07567bca95f192b7e92cfef4922eaf6a4c))

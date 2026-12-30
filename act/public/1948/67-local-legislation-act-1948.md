@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1960 | Otago Central Electric Power Board Empowering Act 1959 | [text](https://github.com/joshmcarthur/nz-legislation/blob/037b6fde1ac281fac06d2fba27ca32ed8510cfc2/act/public/1948/67-local-legislation-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/037b6fde1ac281fac06d2fba27ca32ed8510cfc2) |  |
-| 2 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892d68390f5cf5165a7ccb49ceb3b43a510743d3/act/public/1948/67-local-legislation-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec3b3b6fb662ebf55f2d290004cd8b1691f45cbe..5af3732ec39705ffe6cc60fc92cabc9d81434285) |
+| 1 April 1960 | Otago Central Electric Power Board Empowering Act 1959 | [text](https://github.com/joshmcarthur/nz-legislation/blob/3591249966cc9eebd1a186e27e6e93441d626814/act/public/1948/67-local-legislation-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3591249966cc9eebd1a186e27e6e93441d626814) |  |
+| 2 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c89281fa0eec66ae3b8ab259e3ba0e68a3550f6/act/public/1948/67-local-legislation-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb8a06d1e34c0aef2afe70f96e463f402d0363e0..ed146e1a29c9c24460e7d4c5f73acfeea98c68de) |

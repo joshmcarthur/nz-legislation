@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dde4bf1af1ee3423bb1c998e1a352752e72a1686/secondary-legislation/pco-drafted/2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3422c42f26fee353f59576e2b2fb7a34ce6109a8/secondary-legislation/pco-drafted/2014/197-health-practitioners-competence-assurance-election-of-members-of-medical.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 July 2014: [Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f67501d4bdfe0848202f2341286c00eff39263b))
+- 24 July 2014: [Health Practitioners Competence Assurance (Election of Members of Medical Council of New Zealand) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/49-health-practitioners-competence-assurance-election-of-members-of-medical.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8a8927299419547555a0652d855f76e15c020d7))

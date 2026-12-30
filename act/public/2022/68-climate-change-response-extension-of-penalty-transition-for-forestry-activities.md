@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/088ac8a8d3ac2f398bd3913d321146b0424ff57e/act/public/2022/68-climate-change-response-extension-of-penalty-transition-for-forestry-activities.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de37fb1fcea6428feed52b9091ad9ff9a447974c/act/public/2022/68-climate-change-response-extension-of-penalty-transition-for-forestry-activities.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2022: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c65ddf868312aaa99c575b913d39741bf09edf6))
+- 29 November 2022: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad5ac89cbe49abc3432fd989ef0b6d51705aa659))

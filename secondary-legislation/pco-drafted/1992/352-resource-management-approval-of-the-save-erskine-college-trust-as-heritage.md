@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acc35e0bc4d498606244319485507591612d7c58/secondary-legislation/pco-drafted/1992/352-resource-management-approval-of-the-save-erskine-college-trust-as-heritage.md) | first version |  |
+| 11 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7a8771390a31eb926d302316467ec41f8a2f53b/secondary-legislation/pco-drafted/1992/352-resource-management-approval-of-the-save-erskine-college-trust-as-heritage.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5865723330d06c1a06fb3c7dfe70ed17465eee6/secondary-legislation/pco-drafted/2017/228-local-government-city-rail-link-limited-exemption-order-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5959a30e220db099169c4f7cdd137f2c05e3fb2a/secondary-legislation/pco-drafted/2017/228-local-government-city-rail-link-limited-exemption-order-2017.md) | first version |  |

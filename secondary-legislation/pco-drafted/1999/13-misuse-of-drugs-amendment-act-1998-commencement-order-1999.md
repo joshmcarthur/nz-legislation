@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7543a924e0417c03b54d9dfda5f5cd4d70b6df44/secondary-legislation/pco-drafted/1999/13-misuse-of-drugs-amendment-act-1998-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6408e3d5780c647ce7ac980808a44a3c181234c/secondary-legislation/pco-drafted/1999/13-misuse-of-drugs-amendment-act-1998-commencement-order-1999.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8694a5de8f85aa001711225c2aca0dafb0c2db2/act/private/1985/1-longley-adoption-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8694a5de8f85aa001711225c2aca0dafb0c2db2) |  |
-| 29 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91ca7cdf630c1273cd0b5b28dd98153872fee804/act/private/1985/1-longley-adoption-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e459795983cdd47aa2e243af77ca268bede7792e..d72f4a96dfc6473b54f9e62eb5b53f5c3096ea63) |
+| 29 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33c34a3876691c9de9a40e48681801dd123fd83e/act/private/1985/1-longley-adoption-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33c34a3876691c9de9a40e48681801dd123fd83e) |  |
+| 29 March 1985 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9faf92ed464f74cade67f563eaf25feee33ddf8f/act/private/1985/1-longley-adoption-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fe02e7b332edee10b228e7daee68fc798fdb705..acf9ca6c6f9b227568b2d12fd2a4160a32398b8f) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3a5ad4443e7401c75ff83529d82f4761eed8de0/act/local/1878/35-ormond-military-grants-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3a5ad4443e7401c75ff83529d82f4761eed8de0) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a506c4d4ba504a71c3295ca7edd5c6dd57c2933c/act/local/1878/35-ormond-military-grants-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7334fdce75c8948237dafa69c4afd4389c715ead..040796821123e53ab35110ff1bcecd0802e88045) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d5131b5f35536100f04fde9385ea78a8438b880/act/local/1878/35-ormond-military-grants-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d5131b5f35536100f04fde9385ea78a8438b880) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5024f33960b95b190e4104b7ee011465aeb7f7ca/act/local/1878/35-ormond-military-grants-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/556ea998fc7b70a1724633e255623b3b669c26a8..cb94d70194d455bdf31b1ac6b14f6077f69585f8) |
 
 ## What this law changed (1)
 
-- 1 July 2003: [Timaru Harbour Board Act 1876](../../../act/public/1876/97-timaru-harbour-board-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63d7c2c0eaa54b082c0882761404b7d171dbd4d1))
+- 1 July 2003: [Timaru Harbour Board Act 1876](../../../act/public/1876/97-timaru-harbour-board-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec84956d4d1e481990f0a241c4798cb0cf3bfb0b))

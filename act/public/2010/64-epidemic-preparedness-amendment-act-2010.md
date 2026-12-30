@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/913ee73185095facc2f070486180167add2cfe41/act/public/2010/64-epidemic-preparedness-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93266c6bb091b385c0ffb4edb60744a35e4d4ef9/act/public/2010/64-epidemic-preparedness-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 July 2010: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44b72e0264408d0b95977c5e7e932ba6b250db50))
-- 5 August 2013: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31256ac4b882fdb0532fdefef4d2ccdf83578c75))
+- 7 July 2010: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a749e4babfbb137ec5b182bd8d550ef60df24acc))
+- 5 August 2013: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c916ebcbf531134ed32bf66e4a7592dc5ad27483))

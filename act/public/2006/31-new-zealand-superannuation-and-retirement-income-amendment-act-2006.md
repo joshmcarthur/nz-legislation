@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e01ee83625090d6d7eb60cfb9e7d7c59aecd394/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e01ee83625090d6d7eb60cfb9e7d7c59aecd394) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b30c07a3f9aa359cd06bc5cbd50a62d562580433/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbc4ad03f25d469673814d2837628221076a5b2d..8cf8e1806062c0a94732f2809c008abc7a96f164) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/866aa6deb3a48ad53208d3ad430a845ae6cfbb00/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/866aa6deb3a48ad53208d3ad430a845ae6cfbb00) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2257ec1a52f8caac8e189162a9fa190378106366/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/424ada0c683a30a389aae5456209bcad23588348..c46b04c413eae4c8b6be3ab96e3d7f9001acdf41) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a74cb7f42710d7bbb044a8e40b3dab80a3250e9b))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e40e787fe4720a0c90e5ec29b00b896e353c1d8))

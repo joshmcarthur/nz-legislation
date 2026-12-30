@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e917ff4b0a9fd3a01f4dfe281229d6c2db70fcf2/act/public/2006/27-local-government-act-1974-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e917ff4b0a9fd3a01f4dfe281229d6c2db70fcf2) |  |
-| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93e2551e3f4eaf0cb56f8395444003a5a56ef51c/act/public/2006/27-local-government-act-1974-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28fc0a0885e0c1179f660b5e21a1e1c1b57120c8..be330389f1a5bb36f4140f4d5b36af2c05470bcf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e454d49ffefabba7de15e8608972360b0f8b09e0/act/public/2006/27-local-government-act-1974-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e454d49ffefabba7de15e8608972360b0f8b09e0) |  |
+| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/242ee02c32be1d1087b9089148d7414d8ba67fbf/act/public/2006/27-local-government-act-1974-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ed16d275855f7cdb5c85e4479677ba8b7e879a2..b8e18f612d97ce4af17f93c321dace1c87050dde) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
-- 3 September 2007: [Local Government Amendment Act 1992](../../../act/public/1992/42-local-government-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c76b55627c964b167325c923fe2f93f1f30f1d26))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fff6f2e3a508a35c78ac4eee936b6a9c59934041))
+- 3 September 2007: [Local Government Amendment Act 1992](../../../act/public/1992/42-local-government-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3df7877d5a5d1b4af341681f3c5c2ee777c8614))

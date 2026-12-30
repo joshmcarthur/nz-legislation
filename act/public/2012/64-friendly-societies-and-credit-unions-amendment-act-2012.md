@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0533b82ce141b6f24c488fbf0fed43399194aee/act/public/2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e874e85d1c6dc524cd7731c5123598dd9e6a38b1/act/public/2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 August 2012: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01beaafc16b7fa44ca109c85dc2fa3ae71500cf7))
-- 31 August 2012: [Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000](../../../secondary-legislation/pco-drafted/2000/135-friendly-societies-and-credit-unions-limit-on-shareholdings-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36cb65a3e79503c5344c975925a27c14aa37e8d7))
+- 31 August 2012: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/593a72289916284cab123dd063c693f10edd2653))
+- 31 August 2012: [Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000](../../../secondary-legislation/pco-drafted/2000/135-friendly-societies-and-credit-unions-limit-on-shareholdings-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49fced86a612674225d230779b4ef3ce9f345d32))

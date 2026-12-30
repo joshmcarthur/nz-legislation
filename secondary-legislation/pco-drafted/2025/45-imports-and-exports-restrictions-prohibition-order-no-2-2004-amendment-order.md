@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31c12698eb9290f0a78a05cd7d1c481c3ca74d3c/secondary-legislation/pco-drafted/2025/45-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2fa7a1f8f3249b425c436c85b37944c03b2d961/secondary-legislation/pco-drafted/2025/45-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | first version |  |

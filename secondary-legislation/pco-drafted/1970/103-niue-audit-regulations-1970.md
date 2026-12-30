@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95b86927552c58c14df1bec7d79e1ad38fcb8964/secondary-legislation/pco-drafted/1970/103-niue-audit-regulations-1970.md) | first version |  |
+| 1 July 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99a0a8b8c850b083dc6ab36641f9d7aa3577f63c/secondary-legislation/pco-drafted/1970/103-niue-audit-regulations-1970.md) | first version |  |

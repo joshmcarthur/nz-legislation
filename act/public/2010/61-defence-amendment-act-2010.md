@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/442152965a7d882ef67fcbdf61e9f50564ca5fb8/act/public/2010/61-defence-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c852364ec64ca45b1aea4aad52b145fad7f4b401/act/public/2010/61-defence-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d4758191cc1a8c476176aea00e2b6ddb17cd46a))
+- 7 July 2010: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43eaaeeff1d03b67a89dc8ee7574aef383835d3b))

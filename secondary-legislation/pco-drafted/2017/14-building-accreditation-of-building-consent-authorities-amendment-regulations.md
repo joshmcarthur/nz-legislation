@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1cffa855467ea35a750bc3a86bb2020e18cc144/secondary-legislation/pco-drafted/2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7256ed3f59d12eb67491e2233e486b958ce30cf/secondary-legislation/pco-drafted/2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2017: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32d19f7e0d09117a25ebd614f18ae49909cda092))
-- 1 July 2017: [Building (Registration of Building Consent Authorities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66169c2a4b25720384617f9d840b42e54f74d8f5))
-- 1 July 2017: [Building (Consent Authority Accreditation Fees) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c132f0b1b06f79ffca8a0e5ae5c0da2e28ef8a6))
+- 1 July 2017: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9050039f78cc3879f635d8f8c8ea9b8e18d903d8))
+- 1 July 2017: [Building (Registration of Building Consent Authorities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ad4768a3eb7ede9a001d150dafe6d1d5ff6e941))
+- 1 July 2017: [Building (Consent Authority Accreditation Fees) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e7312a247551de98bbff72c1d5caff457eb8099))

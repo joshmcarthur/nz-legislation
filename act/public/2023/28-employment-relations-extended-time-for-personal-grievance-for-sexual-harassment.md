@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5318942342e5d5db46be89e19e3d00799dc1bfca/act/public/2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37f7eea2cd71211b81e358f84514868821061b22/act/public/2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 June 2023: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f2994de4886d600188a2edba12598321bb6c494))
+- 13 June 2023: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0219eb60625c5e1791d832ea98f54ea46943c0c4))

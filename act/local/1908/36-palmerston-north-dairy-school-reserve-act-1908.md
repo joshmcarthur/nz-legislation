@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd136c7f00d46dbd03ead0d843ddb331e040a783/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd136c7f00d46dbd03ead0d843ddb331e040a783) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40611464fa149ce8b335584368b40c0280dca67/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/833e5c740ad55a7ecfc29878323d86ebfe64f885..8a3aa35260e9719fdaa38313832b89d2ffd82929) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a3fb235b0cb901157c38c3e9dab5fde118cbaf1/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9a3fb235b0cb901157c38c3e9dab5fde118cbaf1) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda9d94808953f64bb3f7823275ec3a01f1d0b0d/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac7845e44deab0672182530bd6bb7d47fd62be1f..e1225c3368a0395a3f181e8ec21a2ea41d405735) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1907](../../../act/public/1907/72-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1907.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1819b182c4296c576aaf64dc68b2e6ce8446ef59))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1907](../../../act/public/1907/72-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1907.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5788696ad308b153df728f9329918b02f3b65472))

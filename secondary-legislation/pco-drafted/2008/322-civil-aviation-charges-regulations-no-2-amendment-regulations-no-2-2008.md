@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a098aa125066016212e113d32e70651d43df93b3/secondary-legislation/pco-drafted/2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md) | first version |  |
+| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8288468408900669ae2cc8f00bbfc370859de303/secondary-legislation/pco-drafted/2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 October 2008: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/390ac485f8496c3157ce6a32ce39080605bd180d))
+- 23 October 2008: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ef3636f76cb3ae94328631df6959764b863eafa))

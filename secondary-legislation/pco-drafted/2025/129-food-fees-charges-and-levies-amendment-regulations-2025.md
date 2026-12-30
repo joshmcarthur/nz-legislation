@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3f8e789116040c96a61a0e13f0a615dbdb0dfd4/secondary-legislation/pco-drafted/2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3f8e789116040c96a61a0e13f0a615dbdb0dfd4) |  |
-| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a191033a67c0b4b8c66d62778d65b43523cf667/secondary-legislation/pco-drafted/2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa276b578036da3de43d456a978a9cd9cacaf587..883713a04ee5ea0fec6d474c213a0373a0683c50) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6af115ac7779e8c611c8be34e3c99e5be8608181/secondary-legislation/pco-drafted/2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6af115ac7779e8c611c8be34e3c99e5be8608181) |  |
+| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43cbab8c57d632f6f169bc62d8d10565e284815a/secondary-legislation/pco-drafted/2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fad8924225f3dd3f5155e7aad4f3d04a7be3af4d..24d044f8391fea421fc9f95f30c58cb1f7444a9a) |
 
 ## What this law changed (2)
 
-- 1 July 2025: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6f0755ebfd896dc114dbf91d052b4c714f6f4cc))
-- 1 July 2025: [Food (Fees, Charges, and Levies) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85b67d7ab61c7e50e92cdf1b12be03c0fa1709c6))
+- 1 July 2025: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e536627c3157230fe71b438b77eb3e25565c32a0))
+- 1 July 2025: [Food (Fees, Charges, and Levies) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed47d2478f2e68c953c4bb7227f85aaded3ea4ce))

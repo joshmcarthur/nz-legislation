@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdeee4933abdd0572158fd791d7a817d2ab0f65b/secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ddd3cbdb6b9f3c42552bc315d47c8b1101b53b4/secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8f3222bef6d8943b0d630a8f1152664e58a9282))
+- 30 June 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/745b3d1963555e18eeb3bbd057a9c0314cdfdccf))

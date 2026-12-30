@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c7f7cc62954d6528e9a8616634bc992e5b0def/act/public/2010/71-marriage-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4db3037ff92987806833cfd87ae0f1ee2b3cc8a5/act/public/2010/71-marriage-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c326e1918eb5cef214410151efb55b996d8cf91))
+- 7 July 2010: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/675c89fae8f58a95ac4eb0bc5ea143a47476c245))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd7bccfe042e2fa6d8568400ef895be9ee8fd36d/act/public/2015/42-films-videos-and-publications-classification-objectionable-publications.md) | first version |  |
+| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df07aca49353ab175f735cbe76a04d7354301976/act/public/2015/42-films-videos-and-publications-classification-objectionable-publications.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2015: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc91c6bd9e954f7ab6ae30ad99746d68ae00bb07))
+- 7 May 2015: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e451b2935d01bed88a617aa527bc647feea4cf1))

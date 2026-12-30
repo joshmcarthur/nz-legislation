@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/499017c9a550a170b3c0e7f59a507ff1714e93dd/act/public/2004/24-companies-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/499017c9a550a170b3c0e7f59a507ff1714e93dd) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5996d19b56d47bf8bf1420392fc53f3b994c1a0/act/public/2004/24-companies-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f81a392acae2eaef24d8b119a5fd2111b704fe4..5d6f154d5195467800d913b9df5091e8c5691778) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5acaaf9ad3c120061d545af42f3f721be1ec8f83/act/public/2004/24-companies-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5acaaf9ad3c120061d545af42f3f721be1ec8f83) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/182b59d136bd4d74b4819d33b570c36acb7621cc/act/public/2004/24-companies-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/36ac4bfe15897a1ade5495e74a02777469dd3bdb..456db91b28b0ddf8ee139475458f562e40d316e7) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b668a729baaa1b5051413b60a7748f5ef3f9c4d6))

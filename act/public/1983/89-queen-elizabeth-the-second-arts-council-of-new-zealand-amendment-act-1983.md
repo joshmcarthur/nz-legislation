@@ -1,6 +1,6 @@
 # Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf78fd7188d6f6dbe4456405923f8c398d2430cf/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a3271f64eeb23ef7b821801acd4442e1a5706812/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/89/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92065da349a63b779e3cf150bdaae9fbffcced36/act/public/1983/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) | first version |  |
+| 12 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fbf5b0127a0698357528b764ef9e54878db9cc6/act/public/1983/89-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1983.md) | first version |  |

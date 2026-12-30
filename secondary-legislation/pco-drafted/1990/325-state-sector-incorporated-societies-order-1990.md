@@ -1,6 +1,6 @@
 # State Sector (Incorporated Societies) Order 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c0701aef5920d296cd53dccea87e0e27ad9a9e8/325-state-sector-incorporated-societies-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/325/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/969f2126dedfbd05a747256830555dd444b7c736/325-state-sector-incorporated-societies-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/325/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1990/325** · Ended on 7 August 2020. Not on `main` · Public Service Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c0701aef5920d296cd53dccea87e0e27ad9a9e8/325-state-sector-incorporated-societies-order-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/978931f3a4985bf3c6de85a5f08efbaaf68bbe74) |  |
-| 26 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ef7cae3e3238f420dfbf8496bc5e03b5810241c/secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1dce8eca1aa30873824c203a052967a983cdbcac..5c0701aef5920d296cd53dccea87e0e27ad9a9e8) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/969f2126dedfbd05a747256830555dd444b7c736/325-state-sector-incorporated-societies-order-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/072e7d62329e29ee02fae67707faaf1b436d791f) |  |
+| 26 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a183b26b57c091e82ebd12b77e58d1b7f0f3756/secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e99365d5a6ef448e8977e0e692dd004575af228..969f2126dedfbd05a747256830555dd444b7c736) |

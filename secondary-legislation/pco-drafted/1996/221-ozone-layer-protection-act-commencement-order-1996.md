@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3513818c5fb7123c2d249f65a6c2df90f76fef09/secondary-legislation/pco-drafted/1996/221-ozone-layer-protection-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e79180fa389e50a6355b8d06cb76525b1a894e9/secondary-legislation/pco-drafted/1996/221-ozone-layer-protection-act-commencement-order-1996.md) | first version |  |

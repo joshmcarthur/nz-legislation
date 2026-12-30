@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ec7b148561b480c65aab0a6f25fe2cb86540cfc/secondary-legislation/pco-drafted/2004/398-marine-reserve-ulva-islandte-wharawhara-order-2004.md) | first version |  |
+| 19 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c6142d2c69fee10d92352def37b2b8662329eb0/secondary-legislation/pco-drafted/2004/398-marine-reserve-ulva-islandte-wharawhara-order-2004.md) | first version |  |

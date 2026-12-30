@@ -1,6 +1,6 @@
 # New Zealand Army Amendment Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cc0836243b340afe2a804f1865f1582a56462888/20-new-zealand-army-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/20-new-zealand-army-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6eaec5cb624c61adc2228c914889deae3f1b75f4/20-new-zealand-army-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/20-new-zealand-army-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/20/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f22a37d83b105670af2a4c00ba8c972a4d686663/act/public/1954/20-new-zealand-army-amendment-act-1954.md) | first version |  |
+| 17 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a3066c203519edd59c0edc187280760ad94322/act/public/1954/20-new-zealand-army-amendment-act-1954.md) | first version |  |

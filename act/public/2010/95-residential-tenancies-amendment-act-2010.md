@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79b8e1fc5a9371012a16fcfcdc19ffe02434915c/act/public/2010/95-residential-tenancies-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79b8e1fc5a9371012a16fcfcdc19ffe02434915c) |  |
-| 22 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4199fc13810379ddb4ea5e5025763685614d2777/act/public/2010/95-residential-tenancies-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1748620033c8bc3482b5c17e19817a5f39b712df..57336d355190a2e509d331c1d16fe6b0265fdee2) |
+| 1 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7863694fd13ec01b73bc89fbb23978787ee2e4e/act/public/2010/95-residential-tenancies-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7863694fd13ec01b73bc89fbb23978787ee2e4e) |  |
+| 22 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e6d8686b8a3dc2d5c7237454949361d8f6392e4/act/public/2010/95-residential-tenancies-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2152bc1922bf434ebab5c3f3b58ac0db4a8b229c..0ca63b124993edb1ff2d469b0754d315f9f6f07d) |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09554e9363ea452e2860aa300af671e1f27e50b6))
+- 1 October 2010: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24e7c3182067e03e41b753cffc4ec4aeca7339f6))

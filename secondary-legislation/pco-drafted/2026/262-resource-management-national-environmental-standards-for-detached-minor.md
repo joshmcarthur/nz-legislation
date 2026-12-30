@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/300782eb70e6f7765da8fde4bdb97d27437a2db8/secondary-legislation/pco-drafted/2026/262-resource-management-national-environmental-standards-for-detached-minor.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3df2c35cff3c7ca2f197f4b9f21e9730f468b45d/secondary-legislation/pco-drafted/2026/262-resource-management-national-environmental-standards-for-detached-minor.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 September 2026: [Resource Management (National Environmental Standards for Detached Minor Residential Units) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de4f8c714bb0b9a711d260a7d09f095006f24654))
+- 11 September 2026: [Resource Management (National Environmental Standards for Detached Minor Residential Units) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/315-resource-management-national-environmental-standards-for-detached-minor.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/161e01ca492c57c17b2f70afa2a893811abdbb7a))

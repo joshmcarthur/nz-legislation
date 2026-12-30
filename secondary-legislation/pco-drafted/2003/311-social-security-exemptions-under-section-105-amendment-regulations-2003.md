@@ -1,6 +1,6 @@
 # Social Security (Exemptions under Section 105) Amendment Regulations 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e6f37a48c5841bfc401d35fc27d1b42769c4e098/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/311/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb78aecdeb82237ac8006a6c127df3abfbb3f363/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/311/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/311** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 | [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6f37a48c5841bfc401d35fc27d1b42769c4e098/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bbaddec9b136b871e66e3c8561687b6cc9bba9b) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16bbb3f4a6b56da4720a966de68ca8c1197095b1/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0dbc2829a99db4a1b40aea009178fcb5fecf5e8..e6f37a48c5841bfc401d35fc27d1b42769c4e098) |
+| 26 November 2018 | [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb78aecdeb82237ac8006a6c127df3abfbb3f363/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84dbbcfb19319b77acb4ccd2f3546cd0a0f7b6fb) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd2019a05dc5fb0c103b3c6bc042a34557d9afb2/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/636a060884d020d2b3473fc02a4f7c8930d4a7f8..fb78aecdeb82237ac8006a6c127df3abfbb3f363) |

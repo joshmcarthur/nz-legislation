@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9bf8f1a34a88344e3156fe74f231c8f1a6ac9e9/act/local/1997/1-west-coast-regional-council-loan-and-rates-validation-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9bf8f1a34a88344e3156fe74f231c8f1a6ac9e9) |  |
-| 24 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/774798642dc4388cee06be292f18c09a706fda7c/act/local/1997/1-west-coast-regional-council-loan-and-rates-validation-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70eee6222529bceeaf411070e6651cd5524eaba3..27f32e90cd9d31c141a8d5c6fc1f209b9e75354a) |
+| 25 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f59441aefdd095b5d0184ec66dac459f7ef3a80/act/local/1997/1-west-coast-regional-council-loan-and-rates-validation-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f59441aefdd095b5d0184ec66dac459f7ef3a80) |  |
+| 24 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4431961cade251965aabd6527f5f4c8d94fa2e7c/act/local/1997/1-west-coast-regional-council-loan-and-rates-validation-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f0a6c82ad9b1dbb9ae4a3c49375d16862fe1bbe..3a8b6028d89c7d675221bf6daae4236c4f70a1b2) |

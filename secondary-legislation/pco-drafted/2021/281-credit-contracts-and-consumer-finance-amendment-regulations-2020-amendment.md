@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ecbc89d8efd528bb99cc3b0139e06a2ea9be3fe/secondary-legislation/pco-drafted/2021/281-credit-contracts-and-consumer-finance-amendment-regulations-2020-amendment.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf9c9f345e8b830cdce293446dd41809caa0681e/secondary-legislation/pco-drafted/2021/281-credit-contracts-and-consumer-finance-amendment-regulations-2020-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2021: [Credit Contracts and Consumer Finance Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a36bebef98fc58259df3d538782a1ebd944118ae))
+- 30 September 2021: [Credit Contracts and Consumer Finance Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c84abde9c443ff1dc6cae819834315db1bb02ce8))

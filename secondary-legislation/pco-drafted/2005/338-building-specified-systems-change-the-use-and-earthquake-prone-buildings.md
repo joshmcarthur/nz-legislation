@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af96b4da294f98d7865391d2c8cfcfc27d072e23/secondary-legislation/pco-drafted/2005/338-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d447b76cdea7e4936f962496e5ed5b561d08abb/secondary-legislation/pco-drafted/2005/338-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | first version |  |

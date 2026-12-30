@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68748c85561d5d12bac40bc272a985d615686680/secondary-legislation/pco-drafted/2022/38-biosecurity-national-kiwifruit-pathway-management-plan-order-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74718d33a94e7d38712499209089f31e5b1bd16f/secondary-legislation/pco-drafted/2022/38-biosecurity-national-kiwifruit-pathway-management-plan-order-2022.md) | first version |  |

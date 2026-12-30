@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63b11bcedcef9af1f86e7d91592058a75af2af28/act/public/2005/47-conservation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63b11bcedcef9af1f86e7d91592058a75af2af28) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d162ed3cb2da3f426edc5f52bde4bef2fb3b4c6b/act/public/2005/47-conservation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dede23df8425c4f93b5d87695d81deaa40c5680a..5f0559226b86a57c95c08ad8c9ac9e5d5d594990) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56da543519a40ecf28b366c11113af97db34db73/act/public/2005/47-conservation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56da543519a40ecf28b366c11113af97db34db73) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f3cd0e796989aaef69ed85bc0e9ecfebd90076a/act/public/2005/47-conservation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/515911f87aa0a13ad8df66af68f323a08478cedf..5078a176aee886a60df073d1a5d106b1d87f848f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2143355e00f77a9ade55162430503c53f1c8c8))

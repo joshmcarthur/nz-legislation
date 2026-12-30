@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38d43010d678bbc670e900c505fc29cb81902581/secondary-legislation/pco-drafted/1983/287-taupo-district-order-1983.md) | first version |  |
+| 22 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c34ff2ccb3d82900a2c7ed51c9135dc79c5097dd/secondary-legislation/pco-drafted/1983/287-taupo-district-order-1983.md) | first version |  |

@@ -1,6 +1,6 @@
 # United Nations Sanctions (Afghanistan) Amendment Regulations 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4d8337a41c46f2b0f119ea9b230c34ea31808d3/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/352/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9519d0cea1b64ac7b3f77bcad0b4d6eb947f6637/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/352/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/352** · Ended on 23 November 2007. Not on `main` · Ministry of Foreign Affairs
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2007 | [United Nations Sanctions (ISIL (Da’esh), Al-Qaida, and Taliban) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4d8337a41c46f2b0f119ea9b230c34ea31808d3/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de9587ace14e47ab4e215415886cb7e16a432c6f) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63cb6dc3514c9fcfc9f47a80cd40d6f624c61ece/secondary-legislation/pco-drafted/2001/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c336359dda72ce5a2f8e014ae76f45a9c3e84a69..d4d8337a41c46f2b0f119ea9b230c34ea31808d3) |
+| 23 November 2007 | [United Nations Sanctions (ISIL (Da’esh), Al-Qaida, and Taliban) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9519d0cea1b64ac7b3f77bcad0b4d6eb947f6637/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c6704a060d59c938a57cb7d21cbc18e757e6f93) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f492d5332891b5b826b53a1dbd8465da70366dd/secondary-legislation/pco-drafted/2001/352-united-nations-sanctions-afghanistan-amendment-regulations-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/951a0f85744cef5e5ac6dd925994d59ead7a9e11..9519d0cea1b64ac7b3f77bcad0b4d6eb947f6637) |

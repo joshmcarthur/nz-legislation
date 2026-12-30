@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/859172cb57651f34c2a085aff2c5e8c7503cd760/act/provincial/1869/3-manawatu-racecourse-act-1869-w.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36761e9cb9446523732aa7922a27b40365416af5/act/provincial/1869/3-manawatu-racecourse-act-1869-w.md) | first version |  |

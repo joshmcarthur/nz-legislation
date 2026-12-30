@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03b6d15eb25fb3a17705f15b2e11ee6e5c59582c/secondary-legislation/pco-drafted/2005/294-land-transport-ordering-a-vehicle-off-the-road-amendment-notice-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4bcc60fd60313dfa3c9db01219103d35fbaf180/secondary-legislation/pco-drafted/2005/294-land-transport-ordering-a-vehicle-off-the-road-amendment-notice-2005.md) | first version |  |

@@ -1,6 +1,6 @@
 # Education (Pastoral Care) Amendment Act 2019
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33392651e5c240db391076cb8b36bf603915fa1c/78-education-pastoral-care-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92f5adb040f1fafad05f9747f79a7ba70ce37e19/78-education-pastoral-care-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/78/en/latest/) · [All legislation](../../../README.md)
 
 **2019 No 78** · Ended on 1 August 2020. Not on `main` · Ministry of Education
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/33392651e5c240db391076cb8b36bf603915fa1c/78-education-pastoral-care-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6873dd5f6ed5ba8c1e5ce434f4ddce4c53edb343) |  |
-| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e99f51e08a000e96f56417aaa4020cf12e0effba/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5e8f7e11a64fac1a5fdcadbc05dcd923181e57b..33392651e5c240db391076cb8b36bf603915fa1c) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f5adb040f1fafad05f9747f79a7ba70ce37e19/78-education-pastoral-care-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7caab7445b390a035d3869b3c7691984836fc3a) |  |
+| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/801bf71f470b6b4ef57181b0704810e7898501ad/act/public/2019/78-education-pastoral-care-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/338f9f59d978d22ab3006b3e0d5cd0f3004ed0ef..92f5adb040f1fafad05f9747f79a7ba70ce37e19) |
 
 ## What this law changed (1)
 
-- 20 December 2019: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3739e0e5a776cf3d310d8466ab0295418ee597a3))
+- 20 December 2019: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/426298cb68ce5a5b2e5f4f2b722c31918fb45b47))

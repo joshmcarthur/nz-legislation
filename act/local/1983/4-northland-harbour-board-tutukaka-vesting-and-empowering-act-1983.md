@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f55dc0367881e30bb4469aeef477a59e1f53b576/act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f55dc0367881e30bb4469aeef477a59e1f53b576) |  |
-| 26 August 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/205aad869679e330d801a8b7f340c170f30b352c/act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ead0cdcaf2ea142535ff0c068e8532382d356384..98e098909b183d084315889ba95653d64b45676d) |
+| 27 August 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cec706ffb44795eb2b47e5bfa39d2a859aecb35a/act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cec706ffb44795eb2b47e5bfa39d2a859aecb35a) |  |
+| 26 August 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f928eae95f69141ba91624313ed5d5428504ffe/act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7871fa96a326bb246eaf0a45af5d8c11c5b1e3d7..6b34cd1c2a1891bff229be811faa4f15b06184b4) |

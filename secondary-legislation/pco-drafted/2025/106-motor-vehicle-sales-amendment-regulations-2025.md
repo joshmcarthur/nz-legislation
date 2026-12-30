@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03a36c9d861ddfb637f85ee56149e87197ce76c9/secondary-legislation/pco-drafted/2025/106-motor-vehicle-sales-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81c9a07809b84f48600b98069ad19fa3def05f51/secondary-legislation/pco-drafted/2025/106-motor-vehicle-sales-amendment-regulations-2025.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c854cc3cb63fdb72deb5853674147657f8e9d112/secondary-legislation/pco-drafted/2015/13-employment-relations-authority-amendment-regulations-2015.md) | first version |  |
+| 2 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc00126a2ff9d71345bf847caa5ac84b972f0425/secondary-legislation/pco-drafted/2015/13-employment-relations-authority-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 March 2015: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8be4e7121bb0156ad101b52f4b20510f16f6b7bd))
-- 28 June 2020: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/637939024b2e866ae99fb8a80f95792c7c185f5c))
+- 12 March 2015: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/980f882ee32fb1468aa2f27f197281f386310958))
+- 28 June 2020: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02d78ff16f365d938010d4b5cefdba20636c66d1))

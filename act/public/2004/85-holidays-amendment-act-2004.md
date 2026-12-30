@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4b9e700a41197d9db8397bd9f9dbc54cd48c660/act/public/2004/85-holidays-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4b9e700a41197d9db8397bd9f9dbc54cd48c660) |  |
-| 21 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f42068b79a4e81adce2b0e7b6d03c47ed333111a/act/public/2004/85-holidays-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/502f99945a5ba347d579a0b0cf39e15ee97ee22e..f81d8522a2e5098f10faeb6b980e1aa56f0a35dd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f36d55900e489b33d46bd8005b0fe5c7d5b6579/act/public/2004/85-holidays-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f36d55900e489b33d46bd8005b0fe5c7d5b6579) |  |
+| 21 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/366fa5636af41d57a1081614dab3a816e4ed5057/act/public/2004/85-holidays-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e7f0d5418d67c391cdd1f009cf8b1a5f766bddec..9b4256cd17f7a33590f6b4122f66cea51368986f) |
 
 ## What this law changed (1)
 
-- 17 May 2007: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/072a4bc57dc4787406cc5b5ebbca74d02d19bdd5))
+- 17 May 2007: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbdac9524c14916ff35c527d686728b35f746003))

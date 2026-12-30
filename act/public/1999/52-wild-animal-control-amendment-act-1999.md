@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccb837c43fb36235d6f397734a5524c0adaef021/act/public/1999/52-wild-animal-control-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccb837c43fb36235d6f397734a5524c0adaef021) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0a0f8b532afe4cb425b4d8c396cb9326fe54a8/act/public/1999/52-wild-animal-control-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/944549189ee0b19b0523a4ba3efab7380c97846c..265831d3f7a05cc8c4f6de22204ebc74881cf536) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74c8872ca70f12406777e8a56c822b5747de9c36/act/public/1999/52-wild-animal-control-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74c8872ca70f12406777e8a56c822b5747de9c36) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60819f1f521d0dbf7c8f700f5a34b64f76e54bb4/act/public/1999/52-wild-animal-control-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2a0bff04f13b76c626ea75b48c14aabad889d86..cb41753b0d389fd360c6838bdb826cf371a7e0ba) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6340d8ab2342fff52d12639d585e8e8d093d69))
+- 3 September 2007: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80c95be56678b378b3591354b7228b6f97325f77))

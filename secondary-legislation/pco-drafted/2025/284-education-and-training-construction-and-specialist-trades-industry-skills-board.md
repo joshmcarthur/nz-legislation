@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/611cfe29f17dd2ec98f9f8b6b6d0b8a9c7945be8/secondary-legislation/pco-drafted/2025/284-education-and-training-construction-and-specialist-trades-industry-skills-board.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed75c51238cc48a2b32899355fa8f76b88d411ea/secondary-legislation/pco-drafted/2025/284-education-and-training-construction-and-specialist-trades-industry-skills-board.md) | first version |  |

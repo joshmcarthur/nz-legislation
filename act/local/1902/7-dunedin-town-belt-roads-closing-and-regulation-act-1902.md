@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Dunedin Town Belt Roads Closing and Regulation Act 1902](../../../act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/63bf3c3e59b49a271a8054b531f3c1b939396669/act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63bf3c3e59b49a271a8054b531f3c1b939396669) |  |
-| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/808676f93d7cbaa16d60c6657f974566311cdf7c/act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70fb3e8882b6767a03df93de3ac747287636b454..16687751b81f1cc0a54a1b4a1aab951e4e5d59af) |
+| 3 September 2007 | [Dunedin Town Belt Roads Closing and Regulation Act 1902](../../../act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ae1c94d21e7d5411f4ffa2aa3e0b8477526d337/act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ae1c94d21e7d5411f4ffa2aa3e0b8477526d337) |  |
+| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0d797255c845fbd9aab587f074b84ea3cf37e39/act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/694e49531da8282049cbc8438423f42845a2b6e7..446a155f99c165191cfd3ee149830b1fafc15953) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Dunedin Town Belt Roads Closing and Regulation Act 1902](../../../act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63bf3c3e59b49a271a8054b531f3c1b939396669))
+- 3 September 2007: [Dunedin Town Belt Roads Closing and Regulation Act 1902](../../../act/local/1902/7-dunedin-town-belt-roads-closing-and-regulation-act-1902.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ae1c94d21e7d5411f4ffa2aa3e0b8477526d337))

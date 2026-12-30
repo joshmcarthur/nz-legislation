@@ -1,6 +1,6 @@
 # Commodity Levies (Satsuma Mandarins) Order 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c1815b1062f09469f6093dd0126adef637e988a/55-commodity-levies-satsuma-mandarins-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/55-commodity-levies-satsuma-mandarins-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d79112819378739c44c25802479a552d740d3e4d/55-commodity-levies-satsuma-mandarins-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/55-commodity-levies-satsuma-mandarins-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/55/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/55** · Ended on 28 November 2008. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2008 | [Commodity Levies (Satsuma Mandarins) Order 2008](../../../secondary-legislation/pco-drafted/2008/369-commodity-levies-satsuma-mandarins-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c1815b1062f09469f6093dd0126adef637e988a/55-commodity-levies-satsuma-mandarins-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e3d9e506bc21447669fcb3c2fb24489148228ed) |  |
-| 24 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a10e29d7b991e29a870bf060f486081f104cfc0/secondary-legislation/pco-drafted/2003/55-commodity-levies-satsuma-mandarins-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a42a54b1e166727898c7d129276afaaa5d197e09..1c1815b1062f09469f6093dd0126adef637e988a) |
+| 28 November 2008 | [Commodity Levies (Satsuma Mandarins) Order 2008](../../../secondary-legislation/pco-drafted/2008/369-commodity-levies-satsuma-mandarins-order-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d79112819378739c44c25802479a552d740d3e4d/55-commodity-levies-satsuma-mandarins-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dca70a6657d98e85c672d412aebaa19064eb6aca) |  |
+| 24 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/446546d3f9fde40fbae2e3416e12f7073bc741ad/secondary-legislation/pco-drafted/2003/55-commodity-levies-satsuma-mandarins-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/594069e03a5c64a70e9f28f3abd7c9169b076312..d79112819378739c44c25802479a552d740d3e4d) |

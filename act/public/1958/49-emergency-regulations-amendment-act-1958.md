@@ -1,6 +1,6 @@
 # Emergency Regulations Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb18d9eb245017dd94f958b71f1a0e735d52c3fb/49-emergency-regulations-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/49-emergency-regulations-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7ebe3d2d8759203cc9db45efb2aeee52778f8195/49-emergency-regulations-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/49-emergency-regulations-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/49/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e9ea87de084ded892299fe87f05a793628810f6/act/public/1958/49-emergency-regulations-amendment-act-1958.md) | first version |  |
+| 26 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90af425ddc44cf37293ffd52ff228f42a95c5e45/act/public/1958/49-emergency-regulations-amendment-act-1958.md) | first version |  |

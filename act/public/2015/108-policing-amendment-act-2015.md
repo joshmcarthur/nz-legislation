@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c31f94d3e4e95863c9c2d64fcb94c07962a73e3/act/public/2015/108-policing-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70dbfa881dd743c3a6076de1b40896e445c574b7/act/public/2015/108-policing-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/710a24f1b707711888c86e47b53568fc70271f2a))
+- 7 November 2015: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f241640f662bbd89eb7d72cc5ea5c64baa336bc0))

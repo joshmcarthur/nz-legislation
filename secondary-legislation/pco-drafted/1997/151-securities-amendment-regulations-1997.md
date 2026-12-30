@@ -1,6 +1,6 @@
 # Securities Amendment Regulations 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8eda878e18925e2c374f7c76ffe0d8a9632607ee/151-securities-amendment-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/151/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f47c490b0a194e4f9994e9aabc0e2720cfeaf19/151-securities-amendment-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/151/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1997/151** · Ended on 1 July 2010. Not on `main` · Ministry of Commerce
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2010 | [Securities Regulations 2009](../../../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eda878e18925e2c374f7c76ffe0d8a9632607ee/151-securities-amendment-regulations-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9123ee6edce80976d5bf37b68301f206a9c41134) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32ef924eb483faf72788408a79a06763dbdc133/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea8bd39fe23edf39ab20b6e5cffea03924ec5b5a..8eda878e18925e2c374f7c76ffe0d8a9632607ee) |
+| 1 July 2010 | [Securities Regulations 2009](../../../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f47c490b0a194e4f9994e9aabc0e2720cfeaf19/151-securities-amendment-regulations-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f4e4afe28f9450f24460eaf7e147d639e68f7eb) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8f13dd32a5575a0c4aa948ae90ab75bda1d66cb/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/baf7bca3bdf58c0290f63882912cd0137b192985..8f47c490b0a194e4f9994e9aabc0e2720cfeaf19) |

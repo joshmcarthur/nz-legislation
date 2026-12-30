@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/331a0f263c634e225273ba160ef8073d7f78446c/secondary-legislation/pco-drafted/2005/221-hazardous-substances-and-new-organisms-low-risk-genetic-modification-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dabd24387bc39e3728bcbb03509ab0164c7a337d/secondary-legislation/pco-drafted/2005/221-hazardous-substances-and-new-organisms-low-risk-genetic-modification-amendment.md) | first version |  |

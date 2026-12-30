@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7a98ed847f2aaabc72603dcc071c4a50cfe7df5/secondary-legislation/pco-drafted/2021/42-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md) | first version |  |
+| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f327015716afcec955bb9540c5f1fdf40ff64aa1/secondary-legislation/pco-drafted/2021/42-accident-compensation-apportioning-entitlements-for-hearing-loss-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2021: [Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bf07b999f832dbd54e6269b58d690f124fe9e1f))
+- 1 May 2021: [Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d5f13f34c208dd7a99f13654a829ab13e1a682b))

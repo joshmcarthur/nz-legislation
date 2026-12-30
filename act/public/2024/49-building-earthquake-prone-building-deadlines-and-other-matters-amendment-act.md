@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37807c0e055d456232c01eaaf01fa4b44f9a743e/act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6887172e40c5db484e9b578820e464ae9790c145/act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 November 2024: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8efdab3d4569ab83224d96d8eda27592a9b7b5a8))
-- 26 November 2024: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90b1261f7ac5d27c4abd6c2223c677d5a4d6fa4e))
+- 26 November 2024: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3640e6f64a999e6c1da5313a9c4883a4f7c9c1ee))
+- 26 November 2024: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06f2037417e73b3013f6482bf2a7b819c8f571c2))

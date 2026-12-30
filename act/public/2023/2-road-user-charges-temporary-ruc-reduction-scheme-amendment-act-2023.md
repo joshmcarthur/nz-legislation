@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/758f7fa066162c1514ed50d09df41c0688008eaf/act/public/2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md) | first version |  |
+| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3420e97f98904ded51857157ff53c1625fd4ebf/act/public/2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2023: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fa2621a029f0e1c719e3432e643a45c92a7fa8b))
+- 1 March 2023: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3643fc592fbd600a8e1763d01c24cb9ae4983db2))

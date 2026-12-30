@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b063ebbaf2c5e67102956f77604fbc90276dcd54/secondary-legislation/pco-drafted/2012/241-motor-vehicle-sales-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14793a7674232d7048f43e546d974f0839aa0c70/secondary-legislation/pco-drafted/2012/241-motor-vehicle-sales-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c7ea97017d160d0e56ecbd5662c1a633041dd8f))
+- 1 October 2012: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d4e8ecdcf565eeb18e08e22637d441139a2433c))

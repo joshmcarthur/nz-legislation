@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9acef707e84ff0754b9a3227479cc36a9c4b7609/secondary-legislation/pco-drafted/2020/48-end-of-life-choice-referendum-order-2020.md) | first version |  |
+| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40c0b755c0bc3c147c4dc74640d6280f6a39820e/secondary-legislation/pco-drafted/2020/48-end-of-life-choice-referendum-order-2020.md) | first version |  |

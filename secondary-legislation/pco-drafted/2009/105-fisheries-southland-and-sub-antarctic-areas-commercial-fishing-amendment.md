@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c0aa31ca86b876ad9c5ae5bdc2b1d3dedb6e625/secondary-legislation/pco-drafted/2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
+| 24 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4782452d9d5c6d61424bf3bed34ffcd6a1dcb3fa/secondary-legislation/pco-drafted/2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 June 2009: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0e33e94c7d8432432e6d360547629fbe5adb6f))
-- 12 May 2011: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8864dda29ba3019e6f6c3e90941c08424ced8be3))
+- 1 June 2009: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c614d050237608dd23a0674555dc5de1fa4d675d))
+- 12 May 2011: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a29f9179dcf1117db16a1d46c57187dda95fdcae))

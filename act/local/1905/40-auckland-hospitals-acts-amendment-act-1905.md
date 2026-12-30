@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Auckland Hospital Acts Amendment Act 1907 | [text](https://github.com/joshmcarthur/nz-legislation/blob/f10298fe91722a72aee6a95b145e1dd3935ac4cf/act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f10298fe91722a72aee6a95b145e1dd3935ac4cf) |  |
-| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/678ccdc28e2dd71d8cc0c7eded5f8245578e977b/act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a2f3ca0f289e4c0b7b02841f07f971a8fde573c..d86f727095c06fd4a9a5a6a9d5bd57d0fb9f3a6d) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Auckland Hospital Acts Amendment Act 1907 | [text](https://github.com/joshmcarthur/nz-legislation/blob/39c20301d0ee6ba68adc4b8715624a822e781dbf/act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39c20301d0ee6ba68adc4b8715624a822e781dbf) |  |
+| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/799d6d51e01006ea213a2535fc2349fbbb368a34/act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a81f00e9727de1610fcfc364ee53dc109810c40..4216067a6faf0cbde86e36de0999c2590c9122fa) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Hospital Reserves Act 1883](../../../act/local/1883/11-auckland-hospital-reserves-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3748ab05aa3b012ba044edd43c3ab0bd1bf27a67))
+- 3 September 2007: [Auckland Hospital Reserves Act 1883](../../../act/local/1883/11-auckland-hospital-reserves-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f12bebeb132c76a00b05117ff312f7e422916d23))

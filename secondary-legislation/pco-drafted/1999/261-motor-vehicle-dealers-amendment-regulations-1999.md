@@ -1,6 +1,6 @@
 # Motor Vehicle Dealers Amendment Regulations 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a8c8b9097c020bb6be241d3f565dcd4ae02a0a65/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/261/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be95b75f60fe0efecbefa754165740e5f8ac4318/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/261/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1999/261** · Ended on 15 December 2003. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8c8b9097c020bb6be241d3f565dcd4ae02a0a65/261-motor-vehicle-dealers-amendment-regulations-1999.md) | first version |  |
+| 15 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be95b75f60fe0efecbefa754165740e5f8ac4318/261-motor-vehicle-dealers-amendment-regulations-1999.md) | first version |  |

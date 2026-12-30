@@ -1,6 +1,6 @@
 # Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b38deedddde40f75d0b899864f1a0e4e96bd38b9/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbe6ecbfea14c8464d3238760bd3365388361ea6/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/13/en/latest/) · [All legislation](../../../README.md)
 
 **1990 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9385f325ef5be199420033dcfe9a34a001029b01/act/public/1990/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) | first version |  |
+| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db173bd260329153bd50e8282e66ca2da3a64334/act/public/1990/13-queen-elizabeth-the-second-arts-council-of-new-zealand-amendment-act-1990.md) | first version |  |

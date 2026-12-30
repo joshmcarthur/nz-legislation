@@ -1,6 +1,6 @@
 # Land and Income Tax (Annual) Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/26bd8fe93d6e0e6f42c102e6017ff9f886ba569a/13-land-and-income-tax-annual-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/13-land-and-income-tax-annual-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8aa7f295412f899ed3242c8ef0cc2a3088e5b38c/13-land-and-income-tax-annual-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/13-land-and-income-tax-annual-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/13/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21b77eed00d70871e1db097eafcbf9a9c9f3024a/act/public/1961/13-land-and-income-tax-annual-act-1961.md) | first version |  |
+| 6 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9277d9c1c096da71e717fbaefe5766edb23f67e4/act/public/1961/13-land-and-income-tax-annual-act-1961.md) | first version |  |

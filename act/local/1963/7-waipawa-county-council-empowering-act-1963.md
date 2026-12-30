@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1832d961c3e2c3db53ae2e57b5461adf6107ab8/act/local/1963/7-waipawa-county-council-empowering-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1832d961c3e2c3db53ae2e57b5461adf6107ab8) |  |
-| 30 August 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60ecc8a3a75f7a094a4113cdb08c5add30c7a6d4/act/local/1963/7-waipawa-county-council-empowering-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c98bf1225baed166aabaf3331bc7066d2d0990ef..da7fde3a69c578c23c53e66f698fe8cc204db6a8) |
+| 31 August 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21194ff25a94d18608fc9d6a2636938a5b575ef6/act/local/1963/7-waipawa-county-council-empowering-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/21194ff25a94d18608fc9d6a2636938a5b575ef6) |  |
+| 30 August 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fd38dbb0adf453442ab0b92f2120c3e360c8515/act/local/1963/7-waipawa-county-council-empowering-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a8214681b948c1f11a7c1cbb7df8aa0a8d5d492..bad2f1a93cf9238a32326f6ea0c9c7625d85dc96) |

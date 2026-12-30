@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f0bc9fe73807de6b70c4c23a0b4f2ebafd9afbf/act/public/2020/17-family-court-supporting-families-in-court-legislation-act-2020.md) | first version |  |
+| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21fea1c1889850c8df884700589c98adaff95443/act/public/2020/17-family-court-supporting-families-in-court-legislation-act-2020.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2020: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7220b9b0a71a2598deacd34a47a172910b2e1af))
-- 1 July 2020: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ff1c1d0571db4e85fb45113103d95b7f5ee37c2))
+- 1 July 2020: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0ec99a677c4895b196e6c62a2beab6cfb36a6ee))
+- 1 July 2020: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89c0424112ae1ddd3092d00f55a4e583700005ba))

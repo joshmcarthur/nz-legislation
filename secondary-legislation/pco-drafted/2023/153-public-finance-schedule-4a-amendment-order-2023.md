@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00e2e4de26ff7dcfbbe4d07d2c0856f17e19a7a0/secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6021d98627f7b8918e0ea231064379e1de0cbd2/secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2023: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/113a2b424bdb9017ba761a8ea827cda16f617f98))
+- 27 July 2023: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f54360b7db42c00f137348fb208dd05895a79b2))

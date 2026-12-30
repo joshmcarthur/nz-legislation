@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9525fd35d7afa936b1d6b62c6e04a8c012655787/act/public/2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9525fd35d7afa936b1d6b62c6e04a8c012655787) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e8fb217ed822d577e86c4dc8b742ed713e6038d/act/public/2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1e7f481fa9356e05d1b372ee2af2a5485e6b9ddf..6e697b139008a0180c08bb1d7037ac4b63e24433) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca838bb39e8eba47baec4ef4fe42dce7b710f6bf/act/public/2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca838bb39e8eba47baec4ef4fe42dce7b710f6bf) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/284ebfb2357e7d05e739c75307c1e10d75ba5206/act/public/2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f84b5a334d0dd3748bd2313290bd964bfee7aef6..4853df8edf95414d0afdb17a7a1db239a61ae789) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17b3ffad699faf2b759cfc74106b6dae61db2307))
+- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d80e568922fbdeaa8a44e82ddd4c7a8306d66683))

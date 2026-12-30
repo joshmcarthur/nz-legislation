@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f16814952ac1d0f96bb1a26590add874db98f65/secondary-legislation/pco-drafted/2020/270-marine-mammals-protection-te-waewae-bay-sanctuary-amendment-notice-2020.md) | first version |  |
+| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55347662ff4121cae7438173f112143ad4566cca/secondary-legislation/pco-drafted/2020/270-marine-mammals-protection-te-waewae-bay-sanctuary-amendment-notice-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Marine Mammals Protection (Te Waewae Bay Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/331-marine-mammals-protection-te-waewae-bay-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f51e2ba6ee7d027ee02b91463227a93264fe3c29))
+- 5 November 2020: [Marine Mammals Protection (Te Waewae Bay Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/331-marine-mammals-protection-te-waewae-bay-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f91ff21f2f4761d5c436b40970e9a218e05e6184))

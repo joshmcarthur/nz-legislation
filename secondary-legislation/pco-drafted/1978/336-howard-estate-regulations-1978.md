@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18a64d3386c84be1220577f833397bc86a960ce8/secondary-legislation/pco-drafted/1978/336-howard-estate-regulations-1978.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75607b0f89e1d888929ceb92358c32efdb429fdd/secondary-legislation/pco-drafted/1978/336-howard-estate-regulations-1978.md) | first version |  |

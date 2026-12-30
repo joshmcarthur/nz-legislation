@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52d8d5f88a903e42c58d2a29b3b4ec1a6abf184c/secondary-legislation/pco-drafted/2021/399-real-estate-agents-licensing-amendment-regulations-2021.md) | first version |  |
+| 29 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5450d9b0b6123b378d3cc89094ace74263062d9d/secondary-legislation/pco-drafted/2021/399-real-estate-agents-licensing-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2022: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6c8ae322dcec1b20f6b841eb6aa89c68956146b))
+- 1 February 2022: [Real Estate Agents (Licensing) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93ff69b0449fab41eefd7d474d3c7e5d7fc0335a))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fcda0f155139fbc6111e675f42a803c0d1bbc98/act/public/2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4fcda0f155139fbc6111e675f42a803c0d1bbc98) |  |
-| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11da16b7cb05dd370e1f422bf80fefcb315dfe7d/act/public/2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f28a04eba3a7b8637cafbcd017016becacb3377e..049cc734b161608ac6bba60ac79cf4aaaba0d06d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1a5a194aff8caf072599aff57fc00687c42d7e1/act/public/2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1a5a194aff8caf072599aff57fc00687c42d7e1) |  |
+| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da310819fd98c2c47a269609450846ba2883e7ac/act/public/2003/55-agricultural-compounds-and-veterinary-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34200e1465133b5124c38255714c8fbdf71784f4..f367a439aa64a151b71000c1b5c9ea032d7db697) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a1dad74e3d4f79da6f711633fef1fba749fb1d7))
+- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca25da61faab161eacda75f2b97919138e3053ed))

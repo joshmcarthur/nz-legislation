@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d4a85fbb3f54c3cb2b40509d9da3a5eb84cb44e/act/public/1958/107-local-legislation-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d4a85fbb3f54c3cb2b40509d9da3a5eb84cb44e) |  |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfe580b8950d972dd31a75e03209c8442fb15ea3/act/public/1958/107-local-legislation-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7512e21c07abf15abdbb202597c164e5f2ef0c57..ba8451ed1bb14bd09a96aed57d862e6ed563c970) |
+| 3 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ba707df6094d8efb8aa3217b8f1e497001bbbcc/act/public/1958/107-local-legislation-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ba707df6094d8efb8aa3217b8f1e497001bbbcc) |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86450d125965764b34761385fc290b0a1b06a2ac/act/public/1958/107-local-legislation-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0cd63035db321a5bdbc73f3e1f4befa4d6b6648e..82b5ea4fcab9e8d8b50aed1f2f5179227c683a29) |

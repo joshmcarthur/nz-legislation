@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcd61ba1e91e37b04983ea4f233f00eb50f260dc/secondary-legislation/pco-drafted/2000/13-taxation-direct-credit-refundsrebates-regulations-2000.md) | first version |  |
+| 3 March 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa248756cdd41623a9bdb9d2603952ab7c75929c/secondary-legislation/pco-drafted/2000/13-taxation-direct-credit-refundsrebates-regulations-2000.md) | first version |  |

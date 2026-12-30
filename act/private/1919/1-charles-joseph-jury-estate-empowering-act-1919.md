@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf5a87af62f235ba799e116e7b02ed5af18f29c0/act/private/1919/1-charles-joseph-jury-estate-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf5a87af62f235ba799e116e7b02ed5af18f29c0) |  |
-| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae5c46b167d713a5743d47b0cb69612ae45c300d/act/private/1919/1-charles-joseph-jury-estate-empowering-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a5ec063db577b050b9fa0b22f02108bd35194b4..2b824a2455911c8796d1af8b9371e96cd56377d1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd3c38a4a3731be54bfcb3109d9d5d423078a1d5/act/private/1919/1-charles-joseph-jury-estate-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd3c38a4a3731be54bfcb3109d9d5d423078a1d5) |  |
+| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7d1d5f3029af4879159984235d9c94375d82374/act/private/1919/1-charles-joseph-jury-estate-empowering-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1732186317053d2a2f361ee6831dfab8e48a0192..28596f7b041a1c51608230383ba0138c856620be) |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1966 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcc4d6e2a895320493133c4adcd3b1b3556e1f54/act/local/1966/18-mangawai-lands-empowering-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dcc4d6e2a895320493133c4adcd3b1b3556e1f54) |  |
-| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2589300c65c79341ec3891940228cc1848796e62/act/local/1966/18-mangawai-lands-empowering-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a98f4d3bf25992396305d9b560328cc52c00cae..859885e752154c0c547b9da86cfc22ae9c30968b) |
+| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a60f26cbbdf80b35d116b64763c12b5dc0eaf347/act/local/1966/18-mangawai-lands-empowering-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a60f26cbbdf80b35d116b64763c12b5dc0eaf347) |  |
+| 7 October 1966 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87f1969a9364f77de1d69434f004a58a0bee5a4c/act/local/1966/18-mangawai-lands-empowering-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9f259f7d139b00fbe6db5d19d114d2d503eb370..79ff6b92c9e4f9f5774fd5b0155904037cff634d) |

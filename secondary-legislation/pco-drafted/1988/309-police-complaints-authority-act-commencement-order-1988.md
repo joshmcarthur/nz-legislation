@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0b6e3cc3dea8c2780b6f7445b8530b4b5b121db/secondary-legislation/pco-drafted/1988/309-police-complaints-authority-act-commencement-order-1988.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc2d6f91e8d5cfcbdd528c48778469ba24f0baac/secondary-legislation/pco-drafted/1988/309-police-complaints-authority-act-commencement-order-1988.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd4521425191a0ae4302ac22e640f3da7a4548ce/secondary-legislation/pco-drafted/1989/59-bank-of-new-zealand-order-1989.md) | first version |  |
+| 15 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7782c35958bd95d3843cb8579a55e479a45f0e38/secondary-legislation/pco-drafted/1989/59-bank-of-new-zealand-order-1989.md) | first version |  |

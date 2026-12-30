@@ -1,6 +1,6 @@
 # Municipal Corporations Amendment Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7180a1d3991659b62390afd4f967b3fefb7f6eea/59-municipal-corporations-amendment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/59-municipal-corporations-amendment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9bd8c355a78ffe8cded42818c24bf9cda9f5be0/59-municipal-corporations-amendment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/59-municipal-corporations-amendment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/59/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a9068873b2bf731e57b5c65f503bb4c66b434a8/act/public/1902/59-municipal-corporations-amendment-act-1902.md) | first version |  |
+| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e06946e6481887c10cc84f48046b820178d10df3/act/public/1902/59-municipal-corporations-amendment-act-1902.md) | first version |  |

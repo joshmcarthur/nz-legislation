@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f73cee09b5214d4f6196f3470c7c4478458d684c/secondary-legislation/pco-drafted/2014/274-companies-act-1993-amendment-regulations-no-2-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fcab1caa88600448187eb8d7c1b24e088188333/secondary-legislation/pco-drafted/2014/274-companies-act-1993-amendment-regulations-no-2-2014.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 September 2014: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f643f90f1f5f50416b47f3cec15916e3e63f11eb))
-- 11 September 2014: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1165ffa1b0f1d80f22372e50ec3d3140b90e666))
-- 1 May 2015: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7aae3dc87b88574fcecd26ac4b6375f54b52ab70))
+- 1 September 2014: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0f37cd6758a50691dcd9d38360c931363b859a2))
+- 11 September 2014: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3256a5d69b38b213739683e50cc350828492228d))
+- 1 May 2015: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55b8f07e72ee53ce788b3f44ee1fe4cdc0814d8d))

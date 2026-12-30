@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f16489bb95eea8dd68c9fc22c010ad1861160b8c/secondary-legislation/pco-drafted/2002/153-health-and-disability-services-safety-fees-regulations-2002.md) | first version |  |
+| 14 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f109418248431f1ecc9657c809fbb991ab676c3f/secondary-legislation/pco-drafted/2002/153-health-and-disability-services-safety-fees-regulations-2002.md) | first version |  |

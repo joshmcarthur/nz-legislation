@@ -1,6 +1,6 @@
 # Securities Act (Takeovers) Exemption Notice 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4531511e96c388e3780d1da3f5a1ad1605e486d4/217-securities-act-takeovers-exemption-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/217-securities-act-takeovers-exemption-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/217/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0f24670f3747231c92f308c23361b50123551e7/217-securities-act-takeovers-exemption-notice-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/217-securities-act-takeovers-exemption-notice-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/217/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/217** · Ended on 1 April 2011. Not on `main` · Securities Commission
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2011 | [Securities Act (Takeovers) Exemption Notice 2011](../../../secondary-legislation/pco-drafted/2011/63-securities-act-takeovers-exemption-notice-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4531511e96c388e3780d1da3f5a1ad1605e486d4/217-securities-act-takeovers-exemption-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e82cbfb6ed1279bf28818ff4c7f695c53ccdde3) |  |
-| 31 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc7b9585d8e582f22436f8d88a05e5f9d2efe80/secondary-legislation/pco-drafted/2001/217-securities-act-takeovers-exemption-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3cf73cabcd46825bcf49d4f1e710588d72acb710..4531511e96c388e3780d1da3f5a1ad1605e486d4) |
+| 1 April 2011 | [Securities Act (Takeovers) Exemption Notice 2011](../../../secondary-legislation/pco-drafted/2011/63-securities-act-takeovers-exemption-notice-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0f24670f3747231c92f308c23361b50123551e7/217-securities-act-takeovers-exemption-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3518f33dbc1f749c12c78ca4296d6976cf3911f) |  |
+| 31 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6f5428b597d5e81413a04b374d658dba0f23c10/secondary-legislation/pco-drafted/2001/217-securities-act-takeovers-exemption-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/601cd2e83c272f39f9353ed234549ec6d416531d..c0f24670f3747231c92f308c23361b50123551e7) |

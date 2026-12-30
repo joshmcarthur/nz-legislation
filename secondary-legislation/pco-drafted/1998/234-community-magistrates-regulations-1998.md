@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7de816db45bb3fded5aa5299c1a2ab311c5b30d/secondary-legislation/pco-drafted/1998/234-community-magistrates-regulations-1998.md) | first version |  |
+| 21 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3e8fe6ad1378a6d86dc0eafc7b2568c3cf8cc8b/secondary-legislation/pco-drafted/1998/234-community-magistrates-regulations-1998.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ceef942571dc932e44a2dfa196d8bde725be34b/secondary-legislation/pco-drafted/2003/179-hazardous-substances-fireworks-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/580cc9bf7bb685527d189109b6f0e32dc66861c6/secondary-legislation/pco-drafted/2003/179-hazardous-substances-fireworks-amendment-regulations-2003.md) | first version |  |

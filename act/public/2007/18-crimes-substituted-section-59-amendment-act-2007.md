@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa413701fbe6de4a744b18eb28654859209b31ff/act/public/2007/18-crimes-substituted-section-59-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/071b140a235165fb92ec107f667138d337378ace/act/public/2007/18-crimes-substituted-section-59-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8cfcdf0f0c9f1c32bbad3efc7a4b0889d23d33))
-- 3 September 2007: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7542d09f49667f898da92c649e1b249f3037903))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a625a0a6d1e51d1e580884b63f3091f9cf486e37))
+- 3 September 2007: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2b0865ec6598d4061eaa3fc880de0ed45bee5e))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f2b36c045d93e585d1b41dd17b46eb87f9e332/secondary-legislation/pco-drafted/2008/88-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf7e918a92cc5a7e2647d99ff358f9ebfcacbabe/secondary-legislation/pco-drafted/2008/88-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2008.md) | first version |  |
 
 ## What this law changed (3)
 
-- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Notice 1999](../../../secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e149dbf5558400fe5438d150ed078c961a916aa))
-- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2004](../../../secondary-legislation/pco-drafted/2004/74-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/920c4afdcbc40549a33f5fadfb7563cdcb24454b))
-- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2006](../../../secondary-legislation/pco-drafted/2006/79-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f7515b33cca002b516778fabdf0940b969a7bc6))
+- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Notice 1999](../../../secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8cf22bf9e2eb92a17978b262bbb11bb181f7a61))
+- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2004](../../../secondary-legislation/pco-drafted/2004/74-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8feb3d8e2e42a7349283fc452972b80788abd9b))
+- 31 March 2008: [Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2006](../../../secondary-legislation/pco-drafted/2006/79-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaad625c2437366eafbd8ba3185bdeae2ce79099))

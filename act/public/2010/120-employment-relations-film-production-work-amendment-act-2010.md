@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae0f7e28162746c81b6329fa317a98de72632676/act/public/2010/120-employment-relations-film-production-work-amendment-act-2010.md) | first version |  |
+| 29 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccf0bc0d01089579fd5f44598c64f110202b7548/act/public/2010/120-employment-relations-film-production-work-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 October 2010: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2403933df9faacd53e2c97d4174248ed1800f561))
+- 30 October 2010: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93b983e0b11e90ee740d1e7d0b68ce56a8fbe3b7))

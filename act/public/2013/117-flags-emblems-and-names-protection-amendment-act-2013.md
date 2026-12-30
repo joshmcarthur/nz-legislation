@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2ddf02a993cf38f73ccf9e8b1748192bb5ecab8/act/public/2013/117-flags-emblems-and-names-protection-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4d82cfa069d95e94f4a195487e423bc89454919/act/public/2013/117-flags-emblems-and-names-protection-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1590663bbb0d0a036b850f7b1be27a4cc89a7678))
+- 5 December 2013: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dd1995b78eb57020aa9eed301dab9a0607b4650))

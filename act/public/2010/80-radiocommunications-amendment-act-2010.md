@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c554e2353c80ae169c5fbccab10a5029d1d667ab/act/public/2010/80-radiocommunications-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dcbbe85235ebd775e3f62d0a5fc085cb0318dcf/act/public/2010/80-radiocommunications-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26cdf2a353f86a155bbd0efb9d71b57ca100a678))
+- 7 July 2010: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6248d53426e20da2235452b928efb9573a3533d3))

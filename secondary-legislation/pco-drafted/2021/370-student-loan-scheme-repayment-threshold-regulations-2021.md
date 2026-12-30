@@ -1,6 +1,6 @@
 # Student Loan Scheme (Repayment Threshold) Regulations 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c4ab09eb65d9d337a7b956435f72bc4ded3d56b/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/370/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6b737aacdb6c88c1ab7045fc3192d4b3b935e7f/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/370/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2021/370** · Ended on 1 April 2023. Not on `main` · Inland Revenue Department
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2023 | [Student Loan Scheme (Repayment Threshold for 2023–24 Tax Year and Subsequent Tax Years) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/316-student-loan-scheme-repayment-threshold-for-202324-tax-year-and-subsequent-tax.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c4ab09eb65d9d337a7b956435f72bc4ded3d56b/370-student-loan-scheme-repayment-threshold-regulations-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/890aa45acf7b88084910b4e3517a8009b2927039) |  |
-| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19360393af546a62bfbbd806da4300fc8b196a50/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac3edca41e028abe2bf9ca1032e852862f8c250f..5c4ab09eb65d9d337a7b956435f72bc4ded3d56b) |
+| 1 April 2023 | [Student Loan Scheme (Repayment Threshold for 2023–24 Tax Year and Subsequent Tax Years) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/316-student-loan-scheme-repayment-threshold-for-202324-tax-year-and-subsequent-tax.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6b737aacdb6c88c1ab7045fc3192d4b3b935e7f/370-student-loan-scheme-repayment-threshold-regulations-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7921490354b70535c637fc2c22b2d31f81fbb53b) |  |
+| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae4e41e91fa7c4c8502644657a4fef372484a799/secondary-legislation/pco-drafted/2021/370-student-loan-scheme-repayment-threshold-regulations-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d0a7c8d43d855c17a9741857da27fd5fb5c7251..f6b737aacdb6c88c1ab7045fc3192d4b3b935e7f) |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Student Loan Scheme (Repayment Threshold) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/299-student-loan-scheme-repayment-threshold-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a19d680a30cc7366b227dd4799609ffb37eca216))
+- 1 April 2022: [Student Loan Scheme (Repayment Threshold) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/299-student-loan-scheme-repayment-threshold-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01165860327c355026c28d33d96579457856d8cd))

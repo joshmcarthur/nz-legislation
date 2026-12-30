@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c292dd30c06e68263525179ea9eb0293b9489a0/secondary-legislation/pco-drafted/2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md) | first version |  |
+| 4 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a55e6388026bb45416508ff2a0e46b4c6553fc/secondary-legislation/pco-drafted/2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2008: [Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988](../../../secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38aa94b6a0c066ecf06122b421262dfe9f392202))
+- 7 November 2008: [Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988](../../../secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c60a1db2869b8ff8cbba2f2d5645b898f9146ca6))

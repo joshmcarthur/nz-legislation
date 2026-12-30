@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59af6e30bc03bcb6fbb721680a5e9ef38ed3f1b4/secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2279e2ad2d2469bc58297aafb056648ee010f599/secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5838b1d5fb09d10fae058c2999426755ee1f839))
+- 30 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dae50e860304a0ebf30c08c905ceef487a3aae7))

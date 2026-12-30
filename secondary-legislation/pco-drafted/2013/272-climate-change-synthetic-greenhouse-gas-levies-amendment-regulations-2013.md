@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71a01ee27ff51c9c6792b731c91524a9cdb0f7dc/secondary-legislation/pco-drafted/2013/272-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2013.md) | first version |  |
+| 17 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52cd0362923da74244059532780198ef151df725/secondary-legislation/pco-drafted/2013/272-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/948a7e9b00fe650738cfc4d4c01d7eceedd33d50))
+- 1 July 2013: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce9dba90deeb7464424e9bd6ac7493d9fde7517c))

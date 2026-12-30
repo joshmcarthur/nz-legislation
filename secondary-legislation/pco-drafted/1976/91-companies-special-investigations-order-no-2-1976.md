@@ -1,6 +1,6 @@
 # Companies Special Investigations Order (No 2) 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/972b89c6ac016215dbc0142f8014f32444922ef2/91-companies-special-investigations-order-no-2-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/91-companies-special-investigations-order-no-2-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/91/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1833791f0e6f770b41ed7761db6646aeb700b942/91-companies-special-investigations-order-no-2-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/91-companies-special-investigations-order-no-2-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/91/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1976/91** · Ended on 22 March 1989. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/972b89c6ac016215dbc0142f8014f32444922ef2/91-companies-special-investigations-order-no-2-1976.md) | first version |  |
+| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1833791f0e6f770b41ed7761db6646aeb700b942/91-companies-special-investigations-order-no-2-1976.md) | first version |  |

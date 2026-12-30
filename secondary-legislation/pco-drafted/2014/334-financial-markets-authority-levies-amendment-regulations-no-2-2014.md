@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3521a0e62737c1c5f5e3d4fe4601c44ff2c903a5/secondary-legislation/pco-drafted/2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e725fe396c6a4c87232d816b13071405df09628/secondary-legislation/pco-drafted/2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 December 2014: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f7c8fc719c79236c3071691059d5c5dc3bdfd47))
-- 1 May 2015: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94f615d4007c01ac0b631052d0d8e5fd9d07202e))
+- 1 December 2014: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2896975aa9f482fe8b0f562c374f3eed5bf5cac))
+- 1 May 2015: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4242994a78245248abbb735bc7d1c2f0eca98046))

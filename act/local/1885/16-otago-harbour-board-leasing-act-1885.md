@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Otago Harbour Board Leasing Act 1885 Amendment Act 1886 | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4854e7bb5810937d48c9d3f8a748a553d4859d9/act/local/1885/16-otago-harbour-board-leasing-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4854e7bb5810937d48c9d3f8a748a553d4859d9) |  |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bb67b1d1a9b6b9cd7569cafc3f678e44b0b860b/act/local/1885/16-otago-harbour-board-leasing-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13c93780668df1fb957ccad6d674209314d4848b..abd0a3ebe22a77ba173ed1f88fc6ada7f6b16d73) |
+| 3 September 2007 | Otago Harbour Board Leasing Act 1885 Amendment Act 1886 | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f3485df9cc2baf9ee20caf71c85a25a2da7c8f7/act/local/1885/16-otago-harbour-board-leasing-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f3485df9cc2baf9ee20caf71c85a25a2da7c8f7) |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00e0eb4d5fb04e2f8f8fae404e46ba5e931ac390/act/local/1885/16-otago-harbour-board-leasing-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf20da787ee26511de71041dfcb4b8d1a731f314..15818a28b2b64b95cbf8b051d76f29a76919f39c) |

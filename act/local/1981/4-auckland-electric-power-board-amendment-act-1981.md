@@ -1,6 +1,6 @@
 # Auckland Electric Power Board Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e794eaf6989b34c909ec5aaf1a2bd08a23052888/4-auckland-electric-power-board-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1981/4-auckland-electric-power-board-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/local/1981/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/272714475a083300aab3590867612a41794d8a80/4-auckland-electric-power-board-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1981/4-auckland-electric-power-board-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/local/1981/4/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fad2cb947f2f2ff4475ec724b7251a37193adaa0/act/local/1981/4-auckland-electric-power-board-amendment-act-1981.md) | first version |  |
+| 6 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f3b786551fb7457160b3c038659cd53dd8660d4/act/local/1981/4-auckland-electric-power-board-amendment-act-1981.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac07adb57c42e3e27c53dcfc0f8b654c15d5c7aa/secondary-legislation/pco-drafted/1996/320-judicial-superannuation-determination-1996.md) | first version |  |
+| 17 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ff380d524118aaa3c7d7d41c4beeeaa535fddb4/secondary-legislation/pco-drafted/1996/320-judicial-superannuation-determination-1996.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b811282e116a427eeebd8a0ccced0b4ed5ee917))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc20c378a4d537ccc415893887aab4f08c5b16c2))

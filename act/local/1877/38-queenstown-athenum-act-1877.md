@@ -1,6 +1,6 @@
 # Queenstown Athenæum Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/916e4457909d87e7a58bf6ecd3e22caba2dcbb69/38-queenstown-athenum-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/38-queenstown-athenum-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df253a83b305ba558c7a869694e11fd60ca63e1c/38-queenstown-athenum-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/38-queenstown-athenum-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/38/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 38** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/724fe5cba0deb5809b10c8134b603c7aff32c84f/act/local/1877/38-queenstown-athenum-act-1877.md) | first version |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea7db9b326da57068438916cc169f98be13113a/act/local/1877/38-queenstown-athenum-act-1877.md) | first version |  |

@@ -1,6 +1,6 @@
 # Public Revenues Amendment Act 1912
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/accd53dbad1df4f928124632f66f04f563bef34b/28-public-revenues-amendment-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/28-public-revenues-amendment-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e623712125ab1aad51cc9b91d7a2295bccbf7369/28-public-revenues-amendment-act-1912.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1912/28-public-revenues-amendment-act-1912.md) · [Official version](https://www.legislation.govt.nz/act/public/1912/28/en/latest/) · [All legislation](../../../README.md)
 
 **1912 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cbed3fbc082e66725834f96b9d0a0de41721cb7/act/public/1912/28-public-revenues-amendment-act-1912.md) | first version |  |
+| 7 November 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b95d5f89ba9d3bebc7b91185491b2745d775d1b1/act/public/1912/28-public-revenues-amendment-act-1912.md) | first version |  |

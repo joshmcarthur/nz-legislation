@@ -1,6 +1,6 @@
 # Government Service Tribunal Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b6665a10a60654cca5c653398db2a96750fc0101/78-government-service-tribunal-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/78-government-service-tribunal-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b389a7f6c5e4f3b3e72196e3c96369fa1969d419/78-government-service-tribunal-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/78-government-service-tribunal-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/78/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 78** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb22a01b4c95d7b2ff47848bd9bb99248a99b74f/act/public/1950/78-government-service-tribunal-amendment-act-1950.md) | first version |  |
+| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdc7c04f2dc1a70d680ab60b357fab0aa0909079/act/public/1950/78-government-service-tribunal-amendment-act-1950.md) | first version |  |

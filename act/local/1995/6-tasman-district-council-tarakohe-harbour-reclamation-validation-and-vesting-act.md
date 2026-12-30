@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1995 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/448ccaa7aaf13abfffc5c410717987ebff1c7ad2/act/local/1995/6-tasman-district-council-tarakohe-harbour-reclamation-validation-and-vesting-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/448ccaa7aaf13abfffc5c410717987ebff1c7ad2) |  |
-| 19 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cbd705d68892db4b19f13eb4d21682c03da36bb/act/local/1995/6-tasman-district-council-tarakohe-harbour-reclamation-validation-and-vesting-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3497793ff9df4567e8d4ef0a8d886304e355064a..a57bad62c8a265c9ac937b77d9915ac87bfff74f) |
+| 19 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/739365c897890745f53f0ebc47fe8a3d78b86bcc/act/local/1995/6-tasman-district-council-tarakohe-harbour-reclamation-validation-and-vesting-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/739365c897890745f53f0ebc47fe8a3d78b86bcc) |  |
+| 19 December 1995 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67e55228f7ee138d1800516e0fa21d0bb6b2fc89/act/local/1995/6-tasman-district-council-tarakohe-harbour-reclamation-validation-and-vesting-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94d1f49f3522869daddd651e935bf7990c554b60..04dbbc8555a6ec7792aa46f48a53e3c339cde99b) |

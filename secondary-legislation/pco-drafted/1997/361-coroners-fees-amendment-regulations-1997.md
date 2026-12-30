@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9099783a981e7c872c0891e2c20fef2e5c8940f5/secondary-legislation/pco-drafted/1997/361-coroners-fees-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4e946604aa275f111c8d11ff7f2ab0a9dd9758/secondary-legislation/pco-drafted/1997/361-coroners-fees-amendment-regulations-1997.md) | first version |  |

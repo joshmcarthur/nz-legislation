@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0032c2ca5bb55509afc4c9f1d620f7e28941b0ca/act/public/2003/77-health-research-council-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0032c2ca5bb55509afc4c9f1d620f7e28941b0ca) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/111672add5cb5ff39e7cd614c1ef97bef7fdb39e/act/public/2003/77-health-research-council-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af03ca7e227eb32e61edeb83933bed837b962240..db63ed893ddbc44aaddd188c3b494661a117e496) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/522555403e298a0494cb7d2b4b5b273aa9ea8b68/act/public/2003/77-health-research-council-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/522555403e298a0494cb7d2b4b5b273aa9ea8b68) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83d9d66b77281b0429c1a9b3db93ddde18e8e1ff/act/public/2003/77-health-research-council-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6be06cb0eb40de4370b8809cd7c652304e1b38ff..c01e6aad3c14d047067b3b5c7784af96bce6054e) |

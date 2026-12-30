@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6825b47aa3b8379493aa910e1d8496e63ea66c5e/secondary-legislation/pco-drafted/2002/190-fisheries-receipt-of-mortgage-applications-notice-2002.md) | first version |  |
+| 21 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c87deb1da48b52080acda835eb741504aef69ad/secondary-legislation/pco-drafted/2002/190-fisheries-receipt-of-mortgage-applications-notice-2002.md) | first version |  |

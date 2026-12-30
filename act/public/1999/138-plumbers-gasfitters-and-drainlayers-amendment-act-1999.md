@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f719073c35f1237594fc44e2500315e7ba7a30a9/act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f719073c35f1237594fc44e2500315e7ba7a30a9) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f11366d16f007a394b37bbbbab7be92c007d6d3/act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b070ee95bfc7c8ed999e2888a312fc01fd048bc..1573fefe393f2c34230f5bbeab440451ecc560a2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b89fa63485f812f22c769898d761afb27b5620b/act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b89fa63485f812f22c769898d761afb27b5620b) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf2091b69dd731904d62df14c54ecf0ea6dd2739/act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a75c4b8674f60a5ab8e5c5966154fee6247fd25b..2d77b3504f465a4bd8a2257fb74009d622b3067a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Plumbers, Gasfitters, and Drainlayers Act 1976](../../../act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2a47b18b599181744c17ddd8714af9f119e379e))
+- 3 September 2007: [Plumbers, Gasfitters, and Drainlayers Act 1976](../../../act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c18d50011fdafd451c7b1ec696beb22899c9e6af))

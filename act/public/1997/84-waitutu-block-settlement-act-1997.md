@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 | [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b931e1b6dc4abe478ea87848b50c808810798528/act/public/1997/84-waitutu-block-settlement-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b931e1b6dc4abe478ea87848b50c808810798528) |  |
-| 14 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82518e194916707ddccf66e345f9683428c0e3ec/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad266ac7b9b91fc4fe93757a1a3f3d71ceb38612..90ce09b4807168f2e2fcaee75d6d4f709618119e) |
+| 1 July 2003 | [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/351e855b249cb57c3baaada123ee8c28fcdc1337/act/public/1997/84-waitutu-block-settlement-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/351e855b249cb57c3baaada123ee8c28fcdc1337) |  |
+| 14 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f251da1a4b41fc4e12f53adbffee96be5106915a/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f67e9d87b085156f08e8d87345360ee47a8f6eb7..b7a3b114c3b8f455c974245daa4aedab05b19db7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2143355e00f77a9ade55162430503c53f1c8c8))

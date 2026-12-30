@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056c3a802c9ebdde4e5d1eb3c7307b9e3a663b91/secondary-legislation/pco-drafted/2013/183-summary-proceedings-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c35eae1267b6da35c6d4b2bd52f3a4c397f729d/secondary-legislation/pco-drafted/2013/183-summary-proceedings-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 July 2013: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97842ebe41d428c895a708b09130e2df662d4422))
-- 1 July 2013: [Extradition Regulations 1999](../../../secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ead29ce17b81df3d21a41cfdb8985cc7a5a0cd4))
-- 1 July 2013: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d664d1004100a8bd1034d65a85dbab27965bcc5d))
-- 1 July 2013: [International Criminal Court Regulations 2004](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52df965154ae4d82648d026ca53b7e06e07dbc68))
+- 1 July 2013: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e60b64b012d76730783f4dc8d7b1d8a4fa4f2f6))
+- 1 July 2013: [Extradition Regulations 1999](../../../secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/396afc6c93d07aebe0242ab35ab2d98ec7ed1d2e))
+- 1 July 2013: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b5ecbd2df6508e2610a98d16f659231e70edf4c))
+- 1 July 2013: [International Criminal Court Regulations 2004](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/359e26c41b419081f4dec4cef471cce14969df5f))

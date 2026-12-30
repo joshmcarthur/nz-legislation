@@ -1,6 +1,6 @@
 # Mining Acts Compilation Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e7382c9ee3bcc975bd099df18a57e6dd00233b7/39-mining-acts-compilation-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/39-mining-acts-compilation-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/821f533182f04164b2d3d38048832abd0ec45b98/39-mining-acts-compilation-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/39-mining-acts-compilation-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/39/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/926f67c2c0c79cd6099f8f681f1399a8d80e4a07/act/public/1905/39-mining-acts-compilation-act-1905.md) | first version |  |
+| 30 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/352162f42aa56288e7c33f92fb910efd4bf47e23/act/public/1905/39-mining-acts-compilation-act-1905.md) | first version |  |

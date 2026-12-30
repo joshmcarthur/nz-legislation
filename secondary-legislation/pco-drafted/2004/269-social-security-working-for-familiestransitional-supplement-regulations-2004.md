@@ -1,6 +1,6 @@
 # Social Security (Working for Families—Transitional Supplement) Regulations 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/288c394d66515e75aeb87ca63b1165b55ae9498e/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/269/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38c6a4c8f9d2947fcc70ebe24497dc22080de4c6/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/269/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/269** · Ended on 1 July 2008. Not on `main` · Ministry of Social Development
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/288c394d66515e75aeb87ca63b1165b55ae9498e/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d48bce627bb736cb3e7143b7a318020fa2fff11) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61cb9fe0a157fc8fd9e81f43dcfdadf58b0b7997/secondary-legislation/pco-drafted/2004/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52df337278b3ee7437734783cde3fcc4b0fe9cf7..288c394d66515e75aeb87ca63b1165b55ae9498e) |
+| 1 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38c6a4c8f9d2947fcc70ebe24497dc22080de4c6/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/27fd1b5f63927f386c8d85d07d3a0e6a995b9d0e) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ab18e8473416b7b329f2f473e235bef8d890e7/secondary-legislation/pco-drafted/2004/269-social-security-working-for-familiestransitional-supplement-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1461fc8c9ad9f0811e1f579e9ec1bac6a5beab7..38c6a4c8f9d2947fcc70ebe24497dc22080de4c6) |

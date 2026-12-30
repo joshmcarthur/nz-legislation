@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d781fa156661202070cb7924fd8affd48a0ec410/act/public/1873/21-wellington-college-loan-act-1873.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d781fa156661202070cb7924fd8affd48a0ec410) |  |
-| 2 October 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d75ba36aa66de73f696b1c1eaf856dbbdee32a8d/act/public/1873/21-wellington-college-loan-act-1873.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/768d736238e554c205fa74b3280f60f962a3c919..0f3b979170f0b540e2325d7284ccdcfb5f3b77c2) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/12717b5c1ac774d03effb34667129341be8c8ff9/act/public/1873/21-wellington-college-loan-act-1873.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12717b5c1ac774d03effb34667129341be8c8ff9) |  |
+| 2 October 1873 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262dadd488917fd56d36dae685c96bfa9f8ae18b/act/public/1873/21-wellington-college-loan-act-1873.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/adf731936039a442cae5df9c24441ec2930b16b0..11e2374bf87d56f1afc9f49610b014897c4273b3) |

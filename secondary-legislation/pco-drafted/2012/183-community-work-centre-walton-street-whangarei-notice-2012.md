@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8acf0e6dee22e87972ff04215b8638d504f7d5fc/secondary-legislation/pco-drafted/2012/183-community-work-centre-walton-street-whangarei-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ded98d22d71b0f313ea5b7fbead84d99cef0ac7e/secondary-legislation/pco-drafted/2012/183-community-work-centre-walton-street-whangarei-notice-2012.md) | first version |  |

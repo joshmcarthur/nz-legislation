@@ -1,6 +1,6 @@
 # Extradition Amendment Act 1924
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bbba49d6c47d0bb2272fbdaa4e19d10fb5a4c6d/8-extradition-amendment-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/8-extradition-amendment-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9be2e9dbed473cf11b628494f6458f5fd982f4d5/8-extradition-amendment-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/8-extradition-amendment-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/8/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b270e04dd351bec22998255db9f9364433bfb3d9/act/public/1924/8-extradition-amendment-act-1924.md) | first version |  |
+| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa26177b2c338cb37bcbb900445af3f114bd3bf4/act/public/1924/8-extradition-amendment-act-1924.md) | first version |  |

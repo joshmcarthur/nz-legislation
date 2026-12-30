@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70c6993311b2205595c506a84683ae7eeb3f6711/secondary-legislation/pco-drafted/2010/183-climate-change-forestry-sector-amendment-regulations-2010.md) | first version |  |
+| 28 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5007e62780e425d222aadcf716f77b2e299db0c8/secondary-legislation/pco-drafted/2010/183-climate-change-forestry-sector-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 2 July 2010: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f8e62acc665baf15f379a62760189b333dbdad4))
-- 1 October 2010: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2bcc83f45f51209a1d866d146ff183a1f1ed1a98))
-- 19 June 2011: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/085061bd9c11408a7274125b21e68d67431194dd))
+- 2 July 2010: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0df36349aae45da23682690fde34917bb25ef755))
+- 1 October 2010: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280a12f237fd9fbc6dffe244734e16714befc21b))
+- 19 June 2011: [Climate Change (Forestry Sector) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04b78b313c6f67187131819b321579feb854fa2d))

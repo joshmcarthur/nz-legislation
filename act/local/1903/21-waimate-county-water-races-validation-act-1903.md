@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8334d146e8c953e539220dcc9293a2801c1ddb8b/act/local/1903/21-waimate-county-water-races-validation-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8334d146e8c953e539220dcc9293a2801c1ddb8b) |  |
-| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/452d4e03f9887fe682f43b0d344e4c90f7948f50/act/local/1903/21-waimate-county-water-races-validation-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f65c1045fc1c58988d285c0f8e15fd6ed7d5871d..fa1968157c5eff3b252edac3b3914c890b796dda) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c332bce9118825cc1f719efaa954e7161c3afa82/act/local/1903/21-waimate-county-water-races-validation-act-1903.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c332bce9118825cc1f719efaa954e7161c3afa82) |  |
+| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0966063250eaa8eac23ec00354c495bbfd8d50ee/act/local/1903/21-waimate-county-water-races-validation-act-1903.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8165dfdbec22de9a84b0c1fe6a775b484962accf..049c05535f6f2811aad79a6a56d2804ef47769f2) |

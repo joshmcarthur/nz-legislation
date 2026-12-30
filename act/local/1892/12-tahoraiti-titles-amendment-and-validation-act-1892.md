@@ -1,6 +1,6 @@
 # Tahoraiti Titles Amendment and Validation Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5404e7fbd07a949545eca9c029f00bc0f866b36/12-tahoraiti-titles-amendment-and-validation-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1892/12-tahoraiti-titles-amendment-and-validation-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/local/1892/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2779d34ae78ef3dafc2887d96a425885ab285bc2/12-tahoraiti-titles-amendment-and-validation-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1892/12-tahoraiti-titles-amendment-and-validation-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/local/1892/12/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a19a36721483cf5942f5da6291b4ac338002def9/act/local/1892/12-tahoraiti-titles-amendment-and-validation-act-1892.md) | first version |  |
+| 24 September 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceb1ed66c8b18c152b101a7f01d63d24bf7e6595/act/local/1892/12-tahoraiti-titles-amendment-and-validation-act-1892.md) | first version |  |

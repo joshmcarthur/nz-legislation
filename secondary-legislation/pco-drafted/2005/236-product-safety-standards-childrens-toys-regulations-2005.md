@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/590cdafd4f97f4bcf8d3f370be75cb73d8996484/secondary-legislation/pco-drafted/2005/236-product-safety-standards-childrens-toys-regulations-2005.md) | first version |  |
+| 12 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/332fca01c9edb0ca121fedf8d12a1df207e39208/secondary-legislation/pco-drafted/2005/236-product-safety-standards-childrens-toys-regulations-2005.md) | first version |  |

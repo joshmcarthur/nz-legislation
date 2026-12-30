@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8b1d81c2568dce5baa0b88dcc0bf981de19a80f/secondary-legislation/pco-drafted/2024/240-tax-administration-familyboost-tax-creditextension-of-dates-to-file-return-of.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff02c708e516bd6dbff3b5e889571c8f6744c5e/secondary-legislation/pco-drafted/2024/240-tax-administration-familyboost-tax-creditextension-of-dates-to-file-return-of.md) | first version |  |

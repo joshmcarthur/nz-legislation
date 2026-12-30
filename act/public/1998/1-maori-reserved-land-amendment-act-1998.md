@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b2cd426947b8aaef6134b141d9fdd2b845ac4f3/act/public/1998/1-maori-reserved-land-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b2cd426947b8aaef6134b141d9fdd2b845ac4f3) |  |
-| 16 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75d75be6e1e53a3af5c9b900b4ff03eac98dd5a1/act/public/1998/1-maori-reserved-land-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40ffa162b1006510f5b9da20f9eba647a654cbb2..d25fb4e233c0c170ed36621395335905fc469ffa) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0546061f086e048e69ba8a78fa8cb6f7343ed1d5/act/public/1998/1-maori-reserved-land-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0546061f086e048e69ba8a78fa8cb6f7343ed1d5) |  |
+| 16 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee40c7105d14bfdc39ace5ea723777664dd3b9e3/act/public/1998/1-maori-reserved-land-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6357507165593b78be1dec4175acf6a518e1fe5f..0494569fdb039979e90052084660b10843427df8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Reserved Land Amendment Act 1997](../../../act/public/1997/101-maori-reserved-land-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/459c16294c5271d3290287f1efc3bef27f9bf0f0))
+- 3 September 2007: [Maori Reserved Land Amendment Act 1997](../../../act/public/1997/101-maori-reserved-land-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e3a192b42977effc67a9947c5da4dd2b2c431cf))

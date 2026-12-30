@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c0922333ad30e7131ff21769b07847fd67b275e/secondary-legislation/pco-drafted/1998/232-ashburton-licensing-trust-district-abolition-of-wards-order-1998.md) | first version |  |
+| 21 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4baa8b8d8f37f38b823ed426a71b7130728fd276/secondary-legislation/pco-drafted/1998/232-ashburton-licensing-trust-district-abolition-of-wards-order-1998.md) | first version |  |

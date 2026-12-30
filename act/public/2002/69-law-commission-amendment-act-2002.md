@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/819a55806776f31999678b6c1121f60190bbd7c6/act/public/2002/69-law-commission-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/819a55806776f31999678b6c1121f60190bbd7c6) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dbf9bab7621d5c8d8dc9607a273736147a30b12/act/public/2002/69-law-commission-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0deb8e3638ee037719683d2828a375eeed66e39a..42651829ee841059b7358a188181431cc5994f96) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74371c4b7f6f0fac5fcd5ba218c23fb2c94c1404/act/public/2002/69-law-commission-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74371c4b7f6f0fac5fcd5ba218c23fb2c94c1404) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6f5b0ea816a15586db542c3580cb649be33e4e/act/public/2002/69-law-commission-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6fb89b87efb765329abb74d1101c1c8d8fee7d0..497c063df29e7521ce47eb2804c3d3a3d6fb8b63) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Law Commission Act 1985](../../../act/public/1985/151-law-commission-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebb939a55ce932c0b54e2b0e12e7b5a1d2c7dcaf))
+- 25 January 2005: [Law Commission Act 1985](../../../act/public/1985/151-law-commission-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3d125c43051356ca2cc94d664064a6b1c73403b))

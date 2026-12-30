@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8143d63c6c258c47e2be659bc2fcba5ad8f432/secondary-legislation/pco-drafted/1986/331-tokelau-amendment-act-commencement-order-1986.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7d954c8f0232d47bceb1793eba3a24b60ae008c/secondary-legislation/pco-drafted/1986/331-tokelau-amendment-act-commencement-order-1986.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a951ee756de8f08569f8883c62243c8eccb259a))
+- 3 September 2007: [Tokelau Amendment Act 1967](../../../act/public/1967/38-tokelau-islands-amendment-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0cc780a47db3e37891c7b93f07acf63905cc073))

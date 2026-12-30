@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c75a1f1a10a01cbdf14fd8ba5e527705f2ea7168/secondary-legislation/pco-drafted/2014/193-forests-payment-of-money-order-2014.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01a3e5f0c9bf169e8bc29799aab2e3adf491b855/secondary-legislation/pco-drafted/2014/193-forests-payment-of-money-order-2014.md) | first version |  |

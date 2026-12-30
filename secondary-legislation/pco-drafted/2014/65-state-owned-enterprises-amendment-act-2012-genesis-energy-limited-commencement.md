@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baa411212fe912d866a0e93a41e48f2079eaef44/secondary-legislation/pco-drafted/2014/65-state-owned-enterprises-amendment-act-2012-genesis-energy-limited-commencement.md) | first version |  |
+| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e605e672d817e37b9ce14e9c8deea069b9824ac/secondary-legislation/pco-drafted/2014/65-state-owned-enterprises-amendment-act-2012-genesis-energy-limited-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 March 2014: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/840ba05dde63a8b71012e00b924f9a7edc4d3eda))
+- 7 March 2014: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/045467b17fcf4f2de22b703c9d5781e53d3384d4))

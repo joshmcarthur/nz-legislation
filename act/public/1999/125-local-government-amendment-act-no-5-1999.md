@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a70a6d64b8a3f5784f709f9bf494702eae1582b/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a70a6d64b8a3f5784f709f9bf494702eae1582b) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/401ce299be49630f94bbd0cd0311abb8985bbc5b/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a11d211c0c1a0cda2910188397bcc77428ca688..56269cc1c422a4e249af0a8884f5804cbd04e38b) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d945871da0363116fc7de1f1baf2b8b3e3515ae6/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d945871da0363116fc7de1f1baf2b8b3e3515ae6) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/974d7faca826f4735ade2722909ae7a1373abf32/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/86b703de855251d80853816beb7c657c14029ac9..2704b70c232927f235231093daaeba6c0314d437) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fff6f2e3a508a35c78ac4eee936b6a9c59934041))

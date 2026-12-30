@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 1954 | [McKenzie Trusts Act 1954](../../../act/private/1954/1-mckenzie-trusts-act-1954.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a597e5047ee1e243e362bcec1e733ae51e90fe6f/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a597e5047ee1e243e362bcec1e733ae51e90fe6f) |  |
-| 26 September 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee29cf5283a866f9cb9ed228ebdb46bf1a6abe72/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05ab7875a313cdef9f1b6ece5549c3cfa40eb093..5eb25e39150c3a958d400b82bcefd0b32b28c3b4) |
+| 18 August 1954 | [McKenzie Trusts Act 1954](../../../act/private/1954/1-mckenzie-trusts-act-1954.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d61ca88d96863c7b13dd3c10383986094722b05/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d61ca88d96863c7b13dd3c10383986094722b05) |  |
+| 26 September 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64711cec96845d2d036eb1ea75c99b2423732471/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b617a16dfcfcd57f1e29aa8ea94e677a3c25597..6703bda30363feba2f9685aa41972272a05007b5) |

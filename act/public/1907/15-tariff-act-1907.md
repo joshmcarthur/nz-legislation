@@ -1,6 +1,6 @@
 # Tariff Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/429659f6fcf4bb9c0cee9bc5bb19ae6949b23aa6/15-tariff-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/15-tariff-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/09a5932ba77a7264c23a2257045d93e50872b198/15-tariff-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/15-tariff-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/15/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b78de992c18e5dc3c9d402757c2d94287c02c5c/act/public/1907/15-tariff-act-1907.md) | first version |  |
+| 25 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebe7bccbbfca34cb3e27ebc2f03c61e8163df4a9/act/public/1907/15-tariff-act-1907.md) | first version |  |

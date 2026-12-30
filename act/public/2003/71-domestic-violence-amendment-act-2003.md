@@ -1,6 +1,6 @@
 # Domestic Violence Amendment Act 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/178b40a1ba82df173612a601344579c66f5252ab/71-domestic-violence-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/71-domestic-violence-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a7493594960d1d7c55092c51fad24e8201a34d70/71-domestic-violence-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/71-domestic-violence-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/71/en/latest/) · [All legislation](../../../README.md)
 
 **2003 No 71** · Ended on 1 July 2019. Not on `main` · Ministry of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 | [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/178b40a1ba82df173612a601344579c66f5252ab/71-domestic-violence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/46cad5e01bacaf596af3e5838dbe7977c260ebfc) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5528e660b62bf772c9969dbf480879629f4e23f9/act/public/2003/71-domestic-violence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5528e660b62bf772c9969dbf480879629f4e23f9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5f5ef5642421413753b5d64b11a7d4d1a242d4b..178b40a1ba82df173612a601344579c66f5252ab) |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecff14ddc10928afea600665426532e5796a9e5a/act/public/2003/71-domestic-violence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ad17b1220fddba972a431a8e48b18b4609c0e9b..178b40a1ba82df173612a601344579c66f5252ab) |
+| 1 July 2019 | [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7493594960d1d7c55092c51fad24e8201a34d70/71-domestic-violence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/abb36751c36dac28f48f8cf1a30cebec480f6d8f) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e93bb872ec005459729562b6f610b309862d9182/act/public/2003/71-domestic-violence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e93bb872ec005459729562b6f610b309862d9182) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/222ee72c526f679ba23bdc6fee70d111967c2065..a7493594960d1d7c55092c51fad24e8201a34d70) |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1903c3f8686c2deb7841299015734a2eb2badde/act/public/2003/71-domestic-violence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/156ab21ef6d884921b09d04aef8dda48b0341565..a7493594960d1d7c55092c51fad24e8201a34d70) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3c1e904d40099dc558bd3ad7d60ff52c0788985))
+- 3 September 2007: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10e51baecf3caa346517d72489ae0ef43ec40868))

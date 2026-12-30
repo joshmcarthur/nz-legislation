@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/819846ff611911e3086820f2d8680168efca8002/act/public/2019/57-corrections-amendment-act-2019.md) | first version |  |
+| 28 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aeeb8339bd9c24d4038f3c0593dd550449559d00/act/public/2019/57-corrections-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (4)
 
-- 29 October 2019: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/496369821e3ef645bb8e4bec162e91e0c9fe0a0c))
-- 29 October 2019: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab6e6606ae0e9d124a9e5e7d1c41569a1b4d36dd))
-- 28 April 2020: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dbd8ff0314a29fcca7891af75860838b49893be))
-- 28 April 2020: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/389291e6d5fa89c7a44c3920ff904a873a9741b2))
+- 29 October 2019: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28cb0d9dbbbd724fd1a58f8b64723560abe4880b))
+- 29 October 2019: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85b6ffd21171ec3551c5fcb3ecc2500e84eec00d))
+- 28 April 2020: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3f7571a47bc75aa9629b5f57ff45251e78c8b34))
+- 28 April 2020: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b457430373c978bccc5d5f4b400823eccbc1506))

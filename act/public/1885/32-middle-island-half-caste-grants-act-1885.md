@@ -1,6 +1,6 @@
 # Middle Island Half-caste Grants Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/77e6ea05b13aeb21707906a52e322293d48c1717/32-middle-island-half-caste-grants-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/32-middle-island-half-caste-grants-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/331620dc3e8149e0339ff45a6cc4e3692a26f9ca/32-middle-island-half-caste-grants-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/32-middle-island-half-caste-grants-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/32/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 32** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfed1569ce9e630ec5497de66113fb5c9a2b8b4/act/public/1885/32-middle-island-half-caste-grants-act-1885.md) | first version |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e7cad871e98504ca3592bf44025c7717b442459/act/public/1885/32-middle-island-half-caste-grants-act-1885.md) | first version |  |

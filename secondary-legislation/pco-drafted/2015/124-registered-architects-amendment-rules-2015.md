@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eff2ea0b7f870973fa9a568e787ccc47725e1add/secondary-legislation/pco-drafted/2015/124-registered-architects-amendment-rules-2015.md) | first version |  |
+| 19 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbc9a1b4dba45604a241702ede31ab686b148050/secondary-legislation/pco-drafted/2015/124-registered-architects-amendment-rules-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 29 May 2015: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a19df384d9773c11e8ebd47741ca196e9d008ced))
-- 1 July 2015: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19b57ead1627d8e57eb78308b66ec0ffb8c0fc4e))
+- 29 May 2015: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80ac9b180b10534442f107960b3dd3104840c49f))
+- 1 July 2015: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/897094c3f02c2fcb709d3ab88fdb6deb9912f1b0))

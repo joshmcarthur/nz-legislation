@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98cd4b5a36f6f4ffe27205794a64a98554170e20/secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3db28b0e231a306327c94c649b198826c5b1313f/secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md) | first version |  |

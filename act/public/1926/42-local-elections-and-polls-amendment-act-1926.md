@@ -1,6 +1,6 @@
 # Local Elections and Polls Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cf624f749e2d1da7d0fe6afee3425e451bbe149b/42-local-elections-and-polls-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/42-local-elections-and-polls-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89493dabbec2ef47fbd8a85de515ba81823e5576/42-local-elections-and-polls-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/42-local-elections-and-polls-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/42/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9800907591b18478e1cb25d0093ab216233afab8/act/public/1926/42-local-elections-and-polls-amendment-act-1926.md) | first version |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22a82ef2f07bee1754f6c326de5c1f80eae515a6/act/public/1926/42-local-elections-and-polls-amendment-act-1926.md) | first version |  |

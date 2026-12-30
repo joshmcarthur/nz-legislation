@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e3187bb743fc7a81bd5406f3f516207b306add2/secondary-legislation/pco-drafted/2002/362-community-work-centre-arko-place-paraparaumu-notice-2002.md) | first version |  |
+| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cdd356489c1ff83ef5465e3828efd94f59c7636/secondary-legislation/pco-drafted/2002/362-community-work-centre-arko-place-paraparaumu-notice-2002.md) | first version |  |

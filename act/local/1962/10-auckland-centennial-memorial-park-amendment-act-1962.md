@@ -1,6 +1,6 @@
 # Auckland Centennial Memorial Park Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd8acc40059bfa82e53048f965f1a8072b4d73f7/10-auckland-centennial-memorial-park-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1962/10-auckland-centennial-memorial-park-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/local/1962/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/120f73d18ade61b6b769e33e9d5195f07a129f8d/10-auckland-centennial-memorial-park-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1962/10-auckland-centennial-memorial-park-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/local/1962/10/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf83c5adca0bb77ae8b0c02e4a7b1c498a5f3e64/act/local/1962/10-auckland-centennial-memorial-park-amendment-act-1962.md) | first version |  |
+| 26 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81e4950a846a8b526505cf9b2da9ed2a013c32ed/act/local/1962/10-auckland-centennial-memorial-park-amendment-act-1962.md) | first version |  |

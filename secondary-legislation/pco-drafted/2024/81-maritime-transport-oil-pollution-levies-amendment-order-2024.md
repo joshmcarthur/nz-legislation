@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51a333621fe3db8c24207876ab7511b456848a65/secondary-legislation/pco-drafted/2024/81-maritime-transport-oil-pollution-levies-amendment-order-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ef4dfcd89645f7741c5a9f54e7071a8cf364007/secondary-legislation/pco-drafted/2024/81-maritime-transport-oil-pollution-levies-amendment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Maritime Transport (Oil Pollution Levies) Order 2016](../../../secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7eb57b615be4c5a36f9366cc46310cda37ff4ce))
+- 1 July 2024: [Maritime Transport (Oil Pollution Levies) Order 2016](../../../secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5948de84ef9af4a8e5cd670add8dd66534c091d3))

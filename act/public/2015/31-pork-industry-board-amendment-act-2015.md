@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02b2654825a3bcabcf9c8d54543218d1697fd5d7/act/public/2015/31-pork-industry-board-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a4f73dcca8897f06ca536da7f06aca5a95b8159/act/public/2015/31-pork-industry-board-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6072817dd23518d0c61e744a35ed4e593850452))
+- 26 March 2015: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f507055c3760f89dbb9ee76a53070231fee2bfb))

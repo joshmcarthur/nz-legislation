@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/325024401e1a4365037a3fe90e4c3dec1a62a518/secondary-legislation/pco-drafted/2023/83-gambling-infringement-notices-amendment-regulations-2023.md) | first version |  |
+| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec1e0eaab314d7edfcda64c5a4337185f2acc835/secondary-legislation/pco-drafted/2023/83-gambling-infringement-notices-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 June 2023: [Gambling (Infringement Notices) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/366-gambling-infringement-notices-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94ef1d0a1affbe12283172c641c47dc7da2eb15d))
+- 15 June 2023: [Gambling (Infringement Notices) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/366-gambling-infringement-notices-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b93c583de69554fe463ba58d443af60145bbf8a))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e45835d01b28060f0b6585fb8be15fb7d7cb2fa/act/local/1989/11-waipa-district-council-kihikihi-endowment-land-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7e45835d01b28060f0b6585fb8be15fb7d7cb2fa) |  |
-| 29 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e7a95388e914fe70e1491289f1ede4be60c2c7/act/local/1989/11-waipa-district-council-kihikihi-endowment-land-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/092b00f3c2e66279efa6ba4e294c2f97c63af461..5afc4f255c179a57bb7f5a9a06bd9ce78c6c5a08) |
+| 30 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a3de420dae7d71d7c18b907b78fdbd597eae8c/act/local/1989/11-waipa-district-council-kihikihi-endowment-land-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9a3de420dae7d71d7c18b907b78fdbd597eae8c) |  |
+| 29 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b9ff9198354daf5eefeae1892ec815c5953d437/act/local/1989/11-waipa-district-council-kihikihi-endowment-land-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/335a73d52e0251fe455e25e01765054b1ed2746f..e7f469936a7a77c745de9a78c06dc8ddb40a8dba) |

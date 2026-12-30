@@ -1,6 +1,6 @@
 # Waikato Valley Authority Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce23ac3b8adea2868a91bc7f7630d6e45d35e095/108-waikato-valley-authority-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/108-waikato-valley-authority-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/108/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0b3af258d677a56638dc6637cfab068ee7fff91b/108-waikato-valley-authority-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/108-waikato-valley-authority-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/108/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 108** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86d7234522f20bbc8becba791f4ce593a513fc12/act/public/1961/108-waikato-valley-authority-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63f4cfccbb8fedbc14a80d897bcaa45193b8baff/act/public/1961/108-waikato-valley-authority-amendment-act-1961.md) | first version |  |

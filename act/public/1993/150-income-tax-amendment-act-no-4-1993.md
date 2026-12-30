@@ -1,6 +1,6 @@
 # Income Tax Amendment Act (No 4) 1993
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/351c53b12b0f34252a1b09b7431fccf2a57a52f9/150-income-tax-amendment-act-no-4-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/150-income-tax-amendment-act-no-4-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/150/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c9dd055c91ddda3aeec37013ae989ef51189390/150-income-tax-amendment-act-no-4-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/150-income-tax-amendment-act-no-4-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/150/en/latest/) · [All legislation](../../../README.md)
 
 **1993 No 150** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a67dfe13b7fe0c4232cfb6ede00f174fc9bcd66/act/public/1993/150-income-tax-amendment-act-no-4-1993.md) | first version |  |
+| 29 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3aca79f45ae53eb63e3f2cb896159f5799d08d6c/act/public/1993/150-income-tax-amendment-act-no-4-1993.md) | first version |  |

@@ -1,6 +1,6 @@
 # Gaming Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e93e192209c2825da2b73c1afd1d6e0010cb806/85-gaming-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/85-gaming-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/85/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/36e7a517ac18027e23ddb0e88330c238c1b82d80/85-gaming-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/85-gaming-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/85/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 85** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a775c88ebcde7b2258395005392a159b60b03d90/act/public/1965/85-gaming-amendment-act-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cad201b4f069b0b1d5ff2686390d432e29c74be/act/public/1965/85-gaming-amendment-act-1965.md) | first version |  |

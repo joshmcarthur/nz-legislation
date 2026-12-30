@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ded9bb94c6acb898ed3f9c34a2edfa13140f8c6e/secondary-legislation/pco-drafted/1974/45-aviation-crimes-act-commencement-order-1974.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99ffbe508e9f919758524ddba7f3c389d6508cc8/secondary-legislation/pco-drafted/1974/45-aviation-crimes-act-commencement-order-1974.md) | first version |  |

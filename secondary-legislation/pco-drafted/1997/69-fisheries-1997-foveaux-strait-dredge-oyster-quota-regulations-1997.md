@@ -1,6 +1,6 @@
 # Fisheries (1997 Foveaux Strait Dredge Oyster Quota) Regulations 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fa7d8096c0c0022eec436ca0a98ed9ef91d168ba/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ee7ccb7c41fb7cf18b2ee04766e294059b75d39/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/69/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1997/69** · Ended on 1 September 1997. Not on `main` · Ministry of Fisheries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa7d8096c0c0022eec436ca0a98ed9ef91d168ba/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ee7ccb7c41fb7cf18b2ee04766e294059b75d39/69-fisheries-1997-foveaux-strait-dredge-oyster-quota-regulations-1997.md) | first version |  |

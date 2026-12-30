@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b412e5fdc51ecaf2007a3be74e7408fb31153743/act/public/2025/31-rates-rebate-amendment-act-2025.md) | first version |  |
+| 27 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b03b93ad9b39841987ad75c1ee9484c0889c66c/act/public/2025/31-rates-rebate-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f90908b09a3408fbe6fdc98957a5d197c35fbee))
+- 1 July 2025: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9fe9bff34047f83f37c7222c4b6fb9cb47108b9))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5cbdc5586a6df7da1cef5c3e7203cb18c395274/secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md) | first version |  |
+| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b3fa8c69fa95800c295da696cb161a78551e786/secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 October 2022: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d66519a370049882a068ecf7fb3cd3d8a923cb05))
+- 6 October 2022: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7451065391732a6299573ae746a39cf1bd7add44))

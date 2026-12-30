@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5c44f65fe6d047e890e72fd2af160517d4fc913/act/public/2015/29-official-information-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11e7faf5ee4513d91efe18933798b98eb041bb79/act/public/2015/29-official-information-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a301b3cc75f5f4e49691e6e332ba4411c0c4b5a1))
+- 26 March 2015: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5fb1aceca3572a0d82567c917f20bcac539fe6c))

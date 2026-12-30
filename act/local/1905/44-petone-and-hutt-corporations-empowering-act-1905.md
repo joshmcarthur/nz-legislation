@@ -1,6 +1,6 @@
 # Petone and Hutt Corporations Empowering Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bbaeb7795b7a179f1cc9468c66805b20e874a30e/44-petone-and-hutt-corporations-empowering-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/44-petone-and-hutt-corporations-empowering-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/417c327b9d1c9572f92b7f53d5bba442ab700d90/44-petone-and-hutt-corporations-empowering-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/44-petone-and-hutt-corporations-empowering-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/44/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f0d2fe70d14e54aa7ae942f30118cb65ee7bdc/act/local/1905/44-petone-and-hutt-corporations-empowering-act-1905.md) | first version |  |
+| 30 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4208fff11b9159e94ca5c0d03c1a55d38f79ef83/act/local/1905/44-petone-and-hutt-corporations-empowering-act-1905.md) | first version |  |

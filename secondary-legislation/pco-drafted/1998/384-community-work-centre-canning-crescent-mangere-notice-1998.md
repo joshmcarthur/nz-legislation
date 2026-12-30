@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06a0a7ff2d59ff83008c2d15ea4b0bc576b5717b/secondary-legislation/pco-drafted/1998/384-community-work-centre-canning-crescent-mangere-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4115e7004f4ec2879c2d7725eab6c4f5f340c4e/secondary-legislation/pco-drafted/1998/384-community-work-centre-canning-crescent-mangere-notice-1998.md) | first version |  |

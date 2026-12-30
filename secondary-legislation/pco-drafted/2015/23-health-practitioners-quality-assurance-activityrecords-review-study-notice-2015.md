@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity—Records Review Study) Notice 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7b4437197afb12b6d800341085cfbb0690d4f67/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee0a2999d99d830540a3359d53a45ac216b6ccab/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/23/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/23** · Ended on 12 February 2020. Not on `main` · Ministry of Health
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7b4437197afb12b6d800341085cfbb0690d4f67/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5dea13d8195c06c10b1c0605b9f9ca19bfcdf02) |  |
-| 9 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d36d10ad2e8bcdb5b74d90a2bc1171e269b642/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d9ce562a8ff441d653a5f419f7a5c91a22e0756..f7b4437197afb12b6d800341085cfbb0690d4f67) |
+| 12 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee0a2999d99d830540a3359d53a45ac216b6ccab/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b83ad8e4fb483209abf2147e112be9ed0c6d845a) |  |
+| 9 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ac9fcc23611ae2b466b24e11a4d24186b228bbd/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b10e31c16a5ac722cd02c88c422dce4d8582f8d..ee0a2999d99d830540a3359d53a45ac216b6ccab) |

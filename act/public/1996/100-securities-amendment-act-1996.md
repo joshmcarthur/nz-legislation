@@ -1,6 +1,6 @@
 # Securities Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96f18a9a7e02e9549f23d6f32ec84e55254bbd7a/100-securities-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/100-securities-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/100/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1446c3832dec5924aa00f269b0e266cde059ddae/100-securities-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/100-securities-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/100/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 100** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/96f18a9a7e02e9549f23d6f32ec84e55254bbd7a/100-securities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5f1dee0f7041487629206d85062b73871345f60) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b063c2691121e21c35530ebac3beaf97ab71c8b0/act/public/1996/100-securities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b063c2691121e21c35530ebac3beaf97ab71c8b0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c97c9eec6a149fd1a16ee12fc4d28ea9861eccb..96f18a9a7e02e9549f23d6f32ec84e55254bbd7a) |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0e2e84576f5ff60f02cfa24601a1d37085fee79/act/public/1996/100-securities-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d497c0e81de8791173f4aa168612929f20d1fd12..96f18a9a7e02e9549f23d6f32ec84e55254bbd7a) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1446c3832dec5924aa00f269b0e266cde059ddae/100-securities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aba27ec8d538c3e27ee05a6dd4530f07d502402a) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/012ffb9d33af8e8a672f6b17a3fa4be330d6e9f4/act/public/1996/100-securities-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/012ffb9d33af8e8a672f6b17a3fa4be330d6e9f4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ae610b28b769a808a1cca067429ff0a7551e0a8..1446c3832dec5924aa00f269b0e266cde059ddae) |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b5612317e8bd91577b6de9bcebbb0d5c8c76d0a/act/public/1996/100-securities-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e33d51e51e939b0a6be5c4ff48ff23adab45fad0..1446c3832dec5924aa00f269b0e266cde059ddae) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/463c3c9633c41c7a5d33537a5533d432dfb94124))
-- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/240612c3a715bb5db62749d686c70b452cc3d05d))
-- 3 September 2007: [Company Law Reform (Transitional Provisions) Act 1994](../../../act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/471cca54907c441f2e4696db04c53f0e453a812f))
-- 7 July 2010: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99ff6bf8628f6be1f39fb5ffa9109cc91379acd5))
+- 3 September 2007: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/988e86248e1b908d2f55f3a4bc36b760f9ec1edd))
+- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8471c1c2c9fa9913bbfd3dac5b0ad77c9dc361ec))
+- 3 September 2007: [Company Law Reform (Transitional Provisions) Act 1994](../../../act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bc045f339c2b44a91ab9244f4d1b465f9f75094))
+- 7 July 2010: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a511e54386d87b5c753c4ccaf3cdc8098a40e41))

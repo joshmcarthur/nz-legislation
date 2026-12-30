@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/842e3af89a09c5bea9f9a1729789931157d48a7e/act/provincial/1862/14-municipal-councils-reserves-ordinance-1862-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95458b3a4b5fce1211f46ebb93f8e5f02099bf11/act/provincial/1862/14-municipal-councils-reserves-ordinance-1862-c.md) | first version |  |

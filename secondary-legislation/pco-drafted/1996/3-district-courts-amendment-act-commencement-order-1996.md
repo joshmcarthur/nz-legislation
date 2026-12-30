@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a3b161ef266350ef09bba1a21c755e11492cf88/secondary-legislation/pco-drafted/1996/3-district-courts-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2979f6d87da437318315e8e38742bca36df1cb5/secondary-legislation/pco-drafted/1996/3-district-courts-amendment-act-commencement-order-1996.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f391dcbc8f2adc49c6829a4304524f481cc3b3c/secondary-legislation/pco-drafted/1998/340-airport-authorities-nelson-airport-limited-order-1998.md) | first version |  |
+| 6 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98983522ef164e81c6d4490dec410a8d67122063/secondary-legislation/pco-drafted/1998/340-airport-authorities-nelson-airport-limited-order-1998.md) | first version |  |

@@ -1,6 +1,6 @@
 # Crimes and Misconduct (Overseas Operations) Act 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/907aaea38f645a8696608ae71178ed2220ba1442/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbf5adcaab42b4635b0ebb6222d9bc2108805f53/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/17/en/latest/) · [All legislation](../../../README.md)
 
 **2004 No 17** · Ended on 1 October 2008. Not on `main` · Ministry of Justice
 
@@ -10,6 +10,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/907aaea38f645a8696608ae71178ed2220ba1442/17-crimes-and-misconduct-overseas-operations-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa18a383754fa545436301dea44a15f57859eb12) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b355b87c4564f23b55d9cf23ecc49fea620fef1/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b355b87c4564f23b55d9cf23ecc49fea620fef1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9215a47750a6d0d713bda9439fe607709afff1db..907aaea38f645a8696608ae71178ed2220ba1442) |
-| 5 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ba88a20db7c290e1a4486cc6e7dec8b09e8b2a3/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/668f55647f7736d54e3806dd1a3d9620f042bc67..907aaea38f645a8696608ae71178ed2220ba1442) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbf5adcaab42b4635b0ebb6222d9bc2108805f53/17-crimes-and-misconduct-overseas-operations-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e107b9bdafc336945b5b4a7fb992bced8a462cd0) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ecc7e54e5c254e7476977be26fe8cc7b563eb9/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65ecc7e54e5c254e7476977be26fe8cc7b563eb9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b161bd6e831ef14840a8e847437606c99425760..fbf5adcaab42b4635b0ebb6222d9bc2108805f53) |
+| 5 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b05f98b010240411529d8377a049266475d1a5/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61c17df2df710e46f2473b68471ee2b5a882a89c..fbf5adcaab42b4635b0ebb6222d9bc2108805f53) |

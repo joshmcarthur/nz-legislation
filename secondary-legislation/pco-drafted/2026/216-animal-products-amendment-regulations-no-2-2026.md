@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08a378ee88634d77c8491bddd6182fdcf67f03ae/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/08a378ee88634d77c8491bddd6182fdcf67f03ae) |  |
-| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa933a4c35867a71142c76cf231edaca7708aa17/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/662934c0416a12da93c6688de3039096275e4588..f6ec2e08f4d4c729e7393a576cef94911ae1797a) |
+| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/244ca23ecae3ffa6b78189d1c49fff9869194883/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/244ca23ecae3ffa6b78189d1c49fff9869194883) |  |
+| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2ce575b0947554a132829723d603ca12ca5a3e2/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/994eca45e595b0cbf2197216f08add3cb84ddaf3..ec1b700c3c5224efc72a2d5c8eeba53bbc7d65c8) |
 
 ## What this law changed (2)
 
-- 6 August 2026: [Animal Products Amendment Regulations 2026](../../../secondary-legislation/pco-drafted/2026/214-animal-products-amendment-regulations-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b72066978748bd36aef672f4b18e796a9dae8782))
-- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e27edc42561b6d7b2c0b4566804ecd4483a07d3c))
+- 6 August 2026: [Animal Products Amendment Regulations 2026](../../../secondary-legislation/pco-drafted/2026/214-animal-products-amendment-regulations-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fd3bb104c4f1bf49c531f5ee886ee66566a898c))
+- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b7cf3d561eb9026f889ef74c18ff008e66fd5d1))

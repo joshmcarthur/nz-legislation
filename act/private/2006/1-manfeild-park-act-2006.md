@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58f864aea90b166948609ef9bc862806edde9d7e/act/private/2006/1-manfeild-park-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58f864aea90b166948609ef9bc862806edde9d7e) |  |
-| 16 May 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f865d091c50461565585aef81f633288007966/act/private/2006/1-manfeild-park-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e6e0ac197d2af907abbc2b957aa4a75d900b304..09db1140abda78c66bdd2b66e8dde6ecf0ec0257) |
+| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d37998cce82cbe60e1dfabe1297ead4706f9eda8/act/private/2006/1-manfeild-park-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d37998cce82cbe60e1dfabe1297ead4706f9eda8) |  |
+| 16 May 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1b7f515e7b5953c8fb49d17fc608e75205aec2b/act/private/2006/1-manfeild-park-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/059ce0be487177d8e15f61b53de41c0ea19fa63b..377bc43367fcab1fdb5564739d7c4c31d0bc66f8) |

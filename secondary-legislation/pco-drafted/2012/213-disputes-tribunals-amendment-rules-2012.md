@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9ed1f6e22a1cb48c6cdcfaf746c18c8fb31cfc0/secondary-legislation/pco-drafted/2012/213-disputes-tribunals-amendment-rules-2012.md) | first version |  |
+| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3f75a34485e79f32d8fa97f53fb5bff03c53b24/secondary-legislation/pco-drafted/2012/213-disputes-tribunals-amendment-rules-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/305b1221b8e067945310efda3928a1369231ce19))
+- 1 October 2012: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/848f3e7b73c68e7034b89ded6d3ddf26d4e58963))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d10f09d3ca87e7168b23b6c303fe6ad72528bc3/act/public/2025/46-public-works-critical-infrastructure-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d10f09d3ca87e7168b23b6c303fe6ad72528bc3) |  |
-| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c1d93c7dbf9d8a918ed0612d22f3bad73e5b0c7/act/public/2025/46-public-works-critical-infrastructure-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/936fea6d3ddd605431923d0e194c848734fc7529..c3737ccd7218133e100af1232bb3cc3b375ebf26) |
+| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f84599bea6045cbedd0a3e2c2fb035cf7d6148/act/public/2025/46-public-works-critical-infrastructure-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78f84599bea6045cbedd0a3e2c2fb035cf7d6148) |  |
+| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c1cb2833e6adcf4fa4705b684419443d48c16ec/act/public/2025/46-public-works-critical-infrastructure-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f180ea07818032a0824c045d41749dc7d09a575..e08f27974407d5dc39bb6e9a24d25d67e42d4669) |
 
 ## What this law changed (2)
 
-- 27 August 2025: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad1fbec556041dda291c61a11054f1552a1f7239))
-- 27 August 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7161feed377ff5050d7812a132b5324c7f30918))
+- 27 August 2025: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c652991b1ff97e6b8a8e06c7cfefd626f417b35a))
+- 27 August 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a2115adea6ea8da14a0f759436a295099178099))

@@ -1,6 +1,6 @@
 # Wool Marketing Corporation Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb4e9a0551ede49569b71586694ff825be5907ac/56-wool-marketing-corporation-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/56-wool-marketing-corporation-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ed15c40b6ce0c7c46711146c8777e3349c5420f/56-wool-marketing-corporation-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/56-wool-marketing-corporation-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/56/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/381db46ba4880a831ff180c60e1f9443b2cfa275/act/public/1974/56-wool-marketing-corporation-amendment-act-1974.md) | first version |  |
+| 21 October 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4aaa78653f16f42a75cf635ec449584dc9826ea/act/public/1974/56-wool-marketing-corporation-amendment-act-1974.md) | first version |  |

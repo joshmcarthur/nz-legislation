@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b05516c68a94b31f1d0d293a77907645bdbba74e/act/public/2000/8-radiocommunications-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b05516c68a94b31f1d0d293a77907645bdbba74e) |  |
-| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbaa99c03dddfc8d08eb0688c0fedbc52ef2d438/act/public/2000/8-radiocommunications-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec25b12c0f6dddd3f7b23ce20c9b0ee7f82d82c8..2d65cdbaeb4786b70df4180704852b02b291fbc8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238197fdbcd1f0dbb6bd23a7b10d46268ba40a31/act/public/2000/8-radiocommunications-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/238197fdbcd1f0dbb6bd23a7b10d46268ba40a31) |  |
+| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffba850a439c50533df6c83f17915e33fad13bcf/act/public/2000/8-radiocommunications-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d52f3f2d1bbc9d8818c54703be80a5dcf6048cd..04e8f32eb8754a882a05cdad16841b67f1a4adc9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76ce42209dac7a5a17604dd3806a9bebd1082ef6))
-- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4106d23c9884dfef63c39b593b7c2f93cf47daf5))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d79814969e89ca4a1a3daec27fe08a326e0d7358))

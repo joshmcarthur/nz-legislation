@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2012 | [Summary Proceedings Amendment Act 2011](../../../act/public/2011/32-summary-proceedings-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/03fa9284809230a263fba1e32434102608a10bd9/act/public/2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03fa9284809230a263fba1e32434102608a10bd9) |  |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e21c553d0bc4567a7da229ce05fe3b4faba18e55/act/public/2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc7e48d97398495bdc61ac9dff56f621b9f63b61..24a45189fa968e113114424926fc1c40cec4d0ff) |
+| 13 February 2012 | [Summary Proceedings Amendment Act 2011](../../../act/public/2011/32-summary-proceedings-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f87bab03c9a99e8cbd08931bf9fadf392ddebe1/act/public/2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f87bab03c9a99e8cbd08931bf9fadf392ddebe1) |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbe711d65ac1b709d269f968cce78f161a301320/act/public/2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b7b7297b1e3e2e30a060737cf19071c4f5d15718..56ebc62cb84e6f54ed620a5899bdd899998e96db) |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37377b432143dabea23ae32aad8d2c9dfe06d72a))
+- 1 December 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08314b1b1aca4f78152e4602108137c558d92c31))

@@ -1,6 +1,6 @@
 # Timaru Public Library Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/47416ce6e17882a134ffc7c15ef85390e536b7ad/19-timaru-public-library-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1906/19-timaru-public-library-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/local/1906/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c97fa3624de85c234936a2e4634c25544f0b6a7d/19-timaru-public-library-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1906/19-timaru-public-library-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/local/1906/19/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56b447a7ccb803b0d0bcedd0918412b5c03759f/act/local/1906/19-timaru-public-library-act-1906.md) | first version |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f6abcde01bd71f88b6d2c1913bd1c93768b3de7/act/local/1906/19-timaru-public-library-act-1906.md) | first version |  |

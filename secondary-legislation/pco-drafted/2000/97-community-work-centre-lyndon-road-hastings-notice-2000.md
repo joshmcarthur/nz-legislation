@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7918a2a28af8153e513f83a4914660682076fb88/secondary-legislation/pco-drafted/2000/97-community-work-centre-lyndon-road-hastings-notice-2000.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aedb5156e98ef0fcb0c788978dad8057acc13f8c/secondary-legislation/pco-drafted/2000/97-community-work-centre-lyndon-road-hastings-notice-2000.md) | first version |  |

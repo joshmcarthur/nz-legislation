@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb4b70a89b569b1dd940d946f5511fa99569232a/secondary-legislation/pco-drafted/2015/276-financial-markets-conduct-amendment-regulations-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea14d1475fede7259529ad1e52f1012db5bbefae/secondary-legislation/pco-drafted/2015/276-financial-markets-conduct-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 December 2015: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a022c2e213f05939b6c4b1792f2bf8c59f1b101))
-- 17 December 2015: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaea0be9bf8fb0615918b2e62034804d8695b68b))
-- 1 June 2016: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c157630d9f67ac619193afd4cd662834415edd89))
+- 1 December 2015: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0e37ea3a5e81d857060bafb04a08b696bc5e081))
+- 17 December 2015: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d5d56aa1510f7986068bea34ed5790a67ec2519))
+- 1 June 2016: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b484a6796dd5e90f048cb16f91a1cdd6171cce0))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09bf7ce4d68f6ef12e5977a5ba6c4ccb8d17fca4/secondary-legislation/pco-drafted/1993/15-water-conservation-rangitikei-river-order-1993.md) | first version |  |
+| 19 February 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65a1e5d58443a68b0545a406e6f047696979d478/secondary-legislation/pco-drafted/1993/15-water-conservation-rangitikei-river-order-1993.md) | first version |  |

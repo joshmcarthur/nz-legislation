@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/334a063ea09457dd428768b5daf5bdcb19668920/act/local/1882/21-ashburton-racecourse-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/334a063ea09457dd428768b5daf5bdcb19668920) |  |
-| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd674f9bc851c34d5f4421a05ded5924b91cd0a7/act/local/1882/21-ashburton-racecourse-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63797113cad5bb38607e8c4c858f1634015b98a3..414f4671a7aa7930fa2fe1852028436a0f3b2351) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/43abbe07ea7aadab66309bdef8345cc58f2d0722/act/local/1882/21-ashburton-racecourse-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43abbe07ea7aadab66309bdef8345cc58f2d0722) |  |
+| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db81e1bccea66a5aa01d5b9f16854e5a35d6ce9d/act/local/1882/21-ashburton-racecourse-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01815468b831dfd599dd4cdde8e71573eef377e8..8c5a432174901a75f383d13fbd16bf19db133bbf) |

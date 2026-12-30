@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/261f4efe0b6f3a4ef615f9b2e444c86313af1131/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/261f4efe0b6f3a4ef615f9b2e444c86313af1131) |  |
-| 11 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/632a613285251c82011c0351a225b12447ae729e/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fce44d3ca6bdf023f3c14e370eba8d0b22ddff90..cf4a462413d193698b7d8d968d141bbaee1116d9) |
+| 11 March 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/058abd426b6703929237c8f0d4b9d1ee218ff10f/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/058abd426b6703929237c8f0d4b9d1ee218ff10f) |  |
+| 11 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64269dbf905d0458c6e1d497a3ef445ef32a11af/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22e14aab146bec5551efc49cadd3d48f77d8168b..3f411bede60bb0d528766f14c614e51544d37802) |
 
 ## What this law changed (4)
 
-- 11 March 2023: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7341396cba4fdd5f59c50a1e9797e80d342a57c1))
-- 11 March 2023: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/660829e578b44fbba361a3df416edd62169ed3c5))
-- 11 March 2023: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/482074d9d4d817d6ae333425203ace40d500084d))
-- 11 March 2023: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0427a6932cdc3479cf8612463734846877b7a87))
+- 11 March 2023: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5add1399ea0e8067179891a737bb988bcb646df))
+- 11 March 2023: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2faf511f88baef08969044c6917bab5bb0e6734))
+- 11 March 2023: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d5e900089d9686f3808697124b7f6291fbc1664))
+- 11 March 2023: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1024e8fa241a31ccdb9ca59b1544e8c6d0e02216))

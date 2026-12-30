@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1966 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2638758c9b6b1b9e82e7c8661aa3dde9bb138ed5/act/local/1966/23-napier-foreshore-extension-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2638758c9b6b1b9e82e7c8661aa3dde9bb138ed5) |  |
-| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fbcf2a48cb5e48fca28e0b52113486c628dcea9/act/local/1966/23-napier-foreshore-extension-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/acbc60238f6068f01d73a4fc4b6053ddd1148a3d..223786b36833850cf950c6aff602b04dbdee728b) |
+| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf27d476d4a3e8182092b630c2054d56899a0f23/act/local/1966/23-napier-foreshore-extension-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf27d476d4a3e8182092b630c2054d56899a0f23) |  |
+| 14 October 1966 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e65ff7da6724974710c785eb35963c00b1b6d2/act/local/1966/23-napier-foreshore-extension-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c836c7972cee9df9234b5de39fbedb8f4a726cae..c1686c53f5af24658b024f07e7c32e642fa2c6c2) |

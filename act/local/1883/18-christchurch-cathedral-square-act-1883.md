@@ -1,6 +1,6 @@
 # Christchurch Cathedral Square Act 1883
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf7819cfa9b8f7fa8b247e356bc6711556ea8832/18-christchurch-cathedral-square-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1883/18-christchurch-cathedral-square-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/local/1883/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65335b097e68447e3497f2844649bef372f7289b/18-christchurch-cathedral-square-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1883/18-christchurch-cathedral-square-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/local/1883/18/en/latest/) · [All legislation](../../../README.md)
 
 **1883 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a21222fe5399a8d3289cd60a97fbffe082cba5f/act/local/1883/18-christchurch-cathedral-square-act-1883.md) | first version |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b04078a00f8c6318142df85762e7f62ab9b72ecf/act/local/1883/18-christchurch-cathedral-square-act-1883.md) | first version |  |

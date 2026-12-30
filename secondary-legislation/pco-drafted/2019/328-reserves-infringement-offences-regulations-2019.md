@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc30e4d84f9b0954be89ee0c4a0bc3dfc60590fd/secondary-legislation/pco-drafted/2019/328-reserves-infringement-offences-regulations-2019.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b259db0d5f5f8da1c1833ac5f9a8ebbd34d07607/secondary-legislation/pco-drafted/2019/328-reserves-infringement-offences-regulations-2019.md) | first version |  |

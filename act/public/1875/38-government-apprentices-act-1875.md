@@ -1,6 +1,6 @@
 # Government Apprentices Act 1875
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bde49abf2dca78e3f8dcf501ac5bd19f0e3978c6/38-government-apprentices-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/38-government-apprentices-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ddd8f59c70e68f1c111a753a4d5063739b223f5/38-government-apprentices-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/38-government-apprentices-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/38/en/latest/) · [All legislation](../../../README.md)
 
 **1875 No 38** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9e8d904c3343f7e51ca4fb2cf89affa3b1312c/act/public/1875/38-government-apprentices-act-1875.md) | first version |  |
+| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2fd929fc1771a3a8f94652d9b0637c397b5db4c/act/public/1875/38-government-apprentices-act-1875.md) | first version |  |

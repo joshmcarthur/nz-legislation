@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f12172b75958632d8e7a87d6816c393ac0f52f8c/secondary-legislation/pco-drafted/2001/126-community-work-centre-coquet-street-oamaru-notice-2001.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dee772337091a28ba895875d37d0988fd4d409d5/secondary-legislation/pco-drafted/2001/126-community-work-centre-coquet-street-oamaru-notice-2001.md) | first version |  |

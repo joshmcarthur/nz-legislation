@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc114d959089c02dc32dfed17c2b2e9cca4d77bd/secondary-legislation/pco-drafted/2020/107-employment-relations-authority-amendment-regulations-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e97be1022b4e2651c03f8d73ccf09effe25c731/secondary-legislation/pco-drafted/2020/107-employment-relations-authority-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 June 2020: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/637939024b2e866ae99fb8a80f95792c7c185f5c))
+- 28 June 2020: [Employment Relations Authority Regulations 2000](../../../secondary-legislation/pco-drafted/2000/186-employment-relations-authority-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02d78ff16f365d938010d4b5cefdba20636c66d1))

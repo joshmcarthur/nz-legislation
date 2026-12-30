@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe3545ac4285d34dfb479cf40b417b3bbdbb99bf/act/public/2010/133-public-records-amendment-act-no-2-2010.md) | first version |  |
+| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48fd192934daed0678eb838e63ec12b25c7afc47/act/public/2010/133-public-records-amendment-act-no-2-2010.md) | first version |  |
 
 ## What this law changed (6)
 
-- 1 February 2011: [Statistics Act 1975](../../../act/public/1975/1-statistics-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/857ac9b3457acce14df7448fe99358e1ff456077))
-- 1 February 2011: [Independent Police Conduct Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4136f8f8f1ec2f8336fee866798fdf84903eb5c))
-- 1 February 2011: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b5156dce44530ace619ea73b4e30208496e5bf2))
-- 1 February 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7270a83513ad8ce0897fd783399023cb783dcb1))
-- 1 February 2011: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65df2273c4aa8d30615974761dc5eac6f827f264))
-- 29 March 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/219101991f6f705c75ab83fcea5dee2147218263))
+- 1 February 2011: [Statistics Act 1975](../../../act/public/1975/1-statistics-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/daa864d65e3a049f10de0ab5897523202ae933ea))
+- 1 February 2011: [Independent Police Conduct Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84f23c87c30f7634d4102ee07a2362be6c5cc747))
+- 1 February 2011: [State Sector Act 1988](../../../act/public/1988/20-state-sector-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c5edaccb02070e5adc3e95302eec06b17409375))
+- 1 February 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7650788d660458b369cd50dcaa357bfaa028bbde))
+- 1 February 2011: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1d58da2c1ddb0249aa86626fdb6e8a587773520))
+- 29 March 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25b76f5644b90e49143cbac1d36e4a13c06db84f))

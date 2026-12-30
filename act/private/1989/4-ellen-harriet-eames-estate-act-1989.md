@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f126cef797ed98a8cc5d8ba30b83ce02c23e2110/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f126cef797ed98a8cc5d8ba30b83ce02c23e2110) |  |
-| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f115e7cc9557de982c682a084fbb99dd2ff98ec3/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/005eaa898ced8b76af2f8be8b2f2c89ee3c615db..cbe867568dfab314411d775b5169fe880a1b33cf) |
+| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89e8177367cbeb2dde731c2c5af728ddc7588ef4/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89e8177367cbeb2dde731c2c5af728ddc7588ef4) |  |
+| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da621c3bccdf0c8583d39d548d9a331e02ebb829/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/173ca81c12ecd7fde7240d7d5e1caab40727bfd2..37bffbd94380c354423c3fd4196c5a819b74aca9) |

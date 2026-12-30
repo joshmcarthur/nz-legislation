@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3acc8a577f416a2603f3893ccbcccd4d0abde78f/secondary-legislation/pco-drafted/2003/167-penal-institutions-princes-street-hawera-police-jail-notice-2003.md) | first version |  |
+| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bcf592dd94072a023bddd02452f441431b8726b/secondary-legislation/pco-drafted/2003/167-penal-institutions-princes-street-hawera-police-jail-notice-2003.md) | first version |  |

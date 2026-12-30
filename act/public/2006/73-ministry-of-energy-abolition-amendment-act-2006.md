@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/433827169de5a5ba74376572a483932a87f27da6/act/public/2006/73-ministry-of-energy-abolition-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/433827169de5a5ba74376572a483932a87f27da6) |  |
-| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db4c3d8060f4c7ecfc99588f05ca865a95b9cbf8/act/public/2006/73-ministry-of-energy-abolition-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f537318c64f94baf87fa690b6ca589f7539bcb2..8647feaad5d5891b45070ea29edb49e1a50f828b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7753608a443fdb9efa245974899fedab38626fb8/act/public/2006/73-ministry-of-energy-abolition-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7753608a443fdb9efa245974899fedab38626fb8) |  |
+| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd74812505d0497ac4c53de1fdee03b74c229c8c/act/public/2006/73-ministry-of-energy-abolition-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdd9ecec01913dd3bf97751f2ccdb189ac619855..efdcc14b4b803ff93e4049925307cb68f0d40761) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ddb74f87cabb8ffac7299d7f502e5be7ba7f081))
+- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3a3c0db354807f52ba869093f8f2d5510b8fba2))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66fed7364cc28dfa94a09804022f14b57fb2254b/secondary-legislation/pco-drafted/2026/106-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc6a438826202af71f8ee9f12e22dff777df5a4c/secondary-legislation/pco-drafted/2026/106-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008](../../../secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1328354d831a5376f810181f55fee319fcf5de4))
+- 1 July 2026: [Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008](../../../secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/359a89563edafa1eecd3d9b1394aa57f7ca6441f))

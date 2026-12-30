@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2242c9a4d27bc398015c5d2017b4496254d32f0/secondary-legislation/pco-drafted/2015/72-gas-governance-compliance-amendment-regulations-2015.md) | first version |  |
+| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/387fd0d09cb1fbd239e1a431f462c529fb155b6c/secondary-legislation/pco-drafted/2015/72-gas-governance-compliance-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 May 2015: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39130a3ebbb30a275463589d9213a6afe578d29f))
+- 14 May 2015: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed6e504bc1c36afb210b892873dafa6d122128d5))

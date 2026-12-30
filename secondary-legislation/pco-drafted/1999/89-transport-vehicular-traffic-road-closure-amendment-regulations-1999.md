@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87c3ea2b9c70ae9ad798c380058f0547e1ec7e6b/secondary-legislation/pco-drafted/1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a1d52ccc3aaefeb1e592d3f7d1b1223ab025061/secondary-legislation/pco-drafted/1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e303ba1105f1adc6ff9a499020de820a1b9070bd/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e303ba1105f1adc6ff9a499020de820a1b9070bd) |  |
-| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/991ba9e0408e736831078c41a97b24406f3ef6aa/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dbe3369d1b3f908263a68a985f0d23cd0aca0fa5..f9a98908865f32be3403204291fb35ece25094e2) |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7009de1b45b80184cd87fb89fd0ff50c1f99a202/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7009de1b45b80184cd87fb89fd0ff50c1f99a202) |  |
+| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d63e0f17f41e2c70ef6518d1ca8b60c3b16f68d/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f1bfe94abd054f066831e1eefd105ded220515e9..7e50fe689cded9325bf97500492ed98e04af7ec3) |

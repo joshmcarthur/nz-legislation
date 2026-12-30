@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8068f419b106c5cd432bb8959fd0afd7ff830dc9/secondary-legislation/pco-drafted/1980/214-double-taxation-relief-sweden-order-1980.md) | first version |  |
+| 24 October 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01eeda30770331db8f95553ed1b8ab319f9b097c/secondary-legislation/pco-drafted/1980/214-double-taxation-relief-sweden-order-1980.md) | first version |  |

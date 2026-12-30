@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53148166fb30f43051b66b6c972254a0b9555bcb/act/public/2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cac7dc9271560a3d74ed8b0a73674228980d46b3/act/public/2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20dd97c41b34d4537abba8c3975bcea578ff70b4))
+- 24 October 2012: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efa03947525e85b2017794070c3a204f36365611))

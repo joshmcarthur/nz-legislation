@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | Children, Young Persons, and Their Families Amendment Act 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6c9797538149c23c8a5a99a5d0492e2f6c8ee11/act/public/2013/76-children-young-persons-and-their-families-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6c9797538149c23c8a5a99a5d0492e2f6c8ee11) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dd4ee398f6ebb2c59a7ce0e31fb50ea7cebc85c/act/public/2013/76-children-young-persons-and-their-families-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/59235aaf1449bfe84e35ddf4b72769f606839d6c..02b219835328ba5b4658b25da50973fe6d98b070) |
+| 31 March 2014 | Children, Young Persons, and Their Families Amendment Act 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/53b6b0e1e11462f6af4a4b9fd346a6b1bac4c1f6/act/public/2013/76-children-young-persons-and-their-families-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53b6b0e1e11462f6af4a4b9fd346a6b1bac4c1f6) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b488505aab58ec62aad45bbfe3eb1fe321fb050f/act/public/2013/76-children-young-persons-and-their-families-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0f41af643d6c4ddd56e843b79348c66e09e8707..da8f68daef373ffe130c093cc904f0f017aec938) |
 
 ## What this law changed (1)
 
-- 31 March 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27ab0c229f3160fb906628094439e06b848d45ad))
+- 31 March 2014: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82936b8ffe3a66501ec66e5dff4fb2392fe3344d))

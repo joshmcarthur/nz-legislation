@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1990 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d75d2d74a02f644315f00ae073f5bb59fc08ae32/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d75d2d74a02f644315f00ae073f5bb59fc08ae32) |  |
-| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4535c51675176030e871f7123b23306418198126/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea4821d84c7779d021f58afbd359e24678acc803..166b7fc9ab2850911af7280b3eb0326edfc208f8) |
+| 1 August 1990 | [Resource Management Amendment Act 1996](../../../act/public/1996/160-resource-management-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/398bf5f3bb12d6016ee6c26b04b5c6cd00272013/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/398bf5f3bb12d6016ee6c26b04b5c6cd00272013) |  |
+| 1 August 1990 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fc14d34fd65d67555a4d9f8d2a0f8998d1f4c4a/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/65f8cf718f14989ec3908fc91a0bb346bb81206c..33e3c11ff547cde34e2dbbd29d7e1d59a6c171dd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25963ef99a5412fe592945bcdb812dc6d2c4021a))

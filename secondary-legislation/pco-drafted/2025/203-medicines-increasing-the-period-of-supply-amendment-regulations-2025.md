@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993116d7488588c8e98f657ea3b6ca8290ea4352/secondary-legislation/pco-drafted/2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c486a4c7a6f4766ac6c55efe1aabe291cb041a9/secondary-legislation/pco-drafted/2025/203-medicines-increasing-the-period-of-supply-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2026: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bcd64c33dc6b0235c2c0ea3badb7ad86b385a48))
+- 1 February 2026: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87770d8831f37444b30abb6f87d4ebe4dd742208))

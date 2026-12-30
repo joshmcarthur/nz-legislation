@@ -1,6 +1,6 @@
 # Government Railways Amendment Act (No 2) 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11b573a55436e84273b2af6ffa44a6ceefdc491b/41-government-railways-amendment-act-no-2-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/41-government-railways-amendment-act-no-2-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0fe7c404f296a644a106c8d919834e70b4c62a0/41-government-railways-amendment-act-no-2-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/41-government-railways-amendment-act-no-2-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/41/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eb12070d09416209c588a736f387f32a30bb434/act/public/1971/41-government-railways-amendment-act-no-2-1971.md) | first version |  |
+| 26 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3284d5d575a0d4211ca83c18d22e649c58d60e7e/act/public/1971/41-government-railways-amendment-act-no-2-1971.md) | first version |  |

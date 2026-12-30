@@ -1,6 +1,6 @@
 # Music Teachers Registration Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5b20ecdf0a730c4622f9578debe548ea95de09e1/74-music-teachers-registration-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/74-music-teachers-registration-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ae57ca60eb060eaf9919f5004f90d1fb48b4309/74-music-teachers-registration-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/74-music-teachers-registration-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/74/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41fce2ba4be0994b2f8e71104b8f6271bcc2b709/act/public/1955/74-music-teachers-registration-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84b83be037787a83d8c443ea54b05886081cfb63/act/public/1955/74-music-teachers-registration-amendment-act-1955.md) | first version |  |

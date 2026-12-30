@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfa0949ac85580945a7462a54c6aeaa3c31f496f/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa0949ac85580945a7462a54c6aeaa3c31f496f) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc1e5e86d8bf366812cfc4d5e94de649e284e91b/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8caffcbb939e0abc4bfa7b72864d98132841b81..11cea9bfeb940862f674f5bb120c897f8a16485c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4837e165513a6538308ee7a4bd307b9aea64cbf3/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4837e165513a6538308ee7a4bd307b9aea64cbf3) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/403d4f6772ff9fb4fbce28967b174abcd30e0e29/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/782b5bc6045e8e3b66a2cf1bb31c1cd5658d626b..65f7ad9cc3d1db48d26d7da48aff1b2478a1e946) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a41afe609e287dc88e96d023b6cea157526244b))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0672d66be3f10ca44656469517a51d83525e362d))

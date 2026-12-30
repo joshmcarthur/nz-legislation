@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1988 | [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Trustee Amendment Act 1988](../../../act/public/1988/119-trustee-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f90212f36e968debb41e42082e423defe820c46f/act/local/1964/7-taranaki-harbour-board-empowering-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f90212f36e968debb41e42082e423defe820c46f) |  |
-| 28 September 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/561c8c40287563a4b35ba52abe1eb85c658c6ac9/act/local/1964/7-taranaki-harbour-board-empowering-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99d2e80efce5cf58ae2d1112d4794c8acafb6ec9..93f92099eaf0b90b0ee8a3f597126075eb768534) |
+| 1 October 1988 | [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Trustee Amendment Act 1988](../../../act/public/1988/119-trustee-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0edb3c79c1571693f6f922589f74f1bb271f1f1c/act/local/1964/7-taranaki-harbour-board-empowering-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0edb3c79c1571693f6f922589f74f1bb271f1f1c) |  |
+| 28 September 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af6c5ba94916302c737426d65b7395658e53a613/act/local/1964/7-taranaki-harbour-board-empowering-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28b8e20d0534ac3791e74af171ac9b24d3e4f6cf..f89fd117bd80ba8743e6bdfb12f9b4f3f09410bf) |
 
 ## What this law changed (1)
 
-- 1 April 1975: [Finance Act 1931 (No 2)](../../../act/public/1931/5-finance-act-1931-no-2.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf7d172c0acba6214bb2e3dac722c46f1a72d7c4))
+- 1 April 1975: [Finance Act 1931 (No 2)](../../../act/public/1931/5-finance-act-1931-no-2.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/606ad0e7c602cd01105f4e739fc13928d2395e97))

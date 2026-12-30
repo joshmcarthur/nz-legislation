@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cd9de22e1b835ad2e49a36d725fe984e1c36822/act/public/1998/33-conservation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8cd9de22e1b835ad2e49a36d725fe984e1c36822) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31c491ec325990c89ceb31e4b5b7b18131635e42/act/public/1998/33-conservation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92380dda78bfe101c44a258058fe085b6442ec5e..cc095d7d402579eace8f75e0f5673760db85b778) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9fea0f42cec5d475be5ba20fb0e4db84b5c2de/act/public/1998/33-conservation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f9fea0f42cec5d475be5ba20fb0e4db84b5c2de) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55debd94e3ff9d3d89452f1aeb77029de05e0fe5/act/public/1998/33-conservation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f770937a11ab8368c59a62bab3128c49dc918249..647cb8e5df82dbc4e1bbcf3efe513c2a4c3f0e36) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2143355e00f77a9ade55162430503c53f1c8c8))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/059c84a6e899c3802c5da3e32f906230c72ffc49/secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6baf22398b158e9445cb1b58d6f0f6cb51ea8db8/secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md) | first version |  |

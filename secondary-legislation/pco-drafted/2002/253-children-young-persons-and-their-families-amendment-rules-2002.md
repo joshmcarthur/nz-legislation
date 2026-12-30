@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2ecc2bea2b294f0f4864c0d2beec48cf70ffb26/secondary-legislation/pco-drafted/2002/253-children-young-persons-and-their-families-amendment-rules-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/087d966fb1c9af44b2594227954e5a217ec4f58b/secondary-legislation/pco-drafted/2002/253-children-young-persons-and-their-families-amendment-rules-2002.md) | first version |  |

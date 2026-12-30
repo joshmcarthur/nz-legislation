@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d0c2c5f5d0b00f3aa10125d79f32ee649d9ed1/secondary-legislation/pco-drafted/2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md) | first version |  |
+| 9 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d76be4a273e2f0f1df8de598e477917dd0345c/secondary-legislation/pco-drafted/2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2020: [Lawyers and Conveyancers Act (Lawyers) Constitution 2008](../../../secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39f6a44dfe6e164fd4656284771234cfca181873))
+- 18 December 2020: [Lawyers and Conveyancers Act (Lawyers) Constitution 2008](../../../secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a101fb1bcc5ad6d14219e95267b9d273d4360f4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cc9137a89c999d48a4bac542697d02882ea83f9/secondary-legislation/pco-drafted/2002/38-fisheries-cost-recovery-levies-amendment-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfa0a72ebd10f432354b75cd4e96d23e48df18d/secondary-legislation/pco-drafted/2002/38-fisheries-cost-recovery-levies-amendment-order-2002.md) | first version |  |

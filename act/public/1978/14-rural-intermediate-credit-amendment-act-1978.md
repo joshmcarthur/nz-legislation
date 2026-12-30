@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ced16610092cb305b31f85147dc4b9b632db461d/act/public/1978/14-rural-intermediate-credit-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ced16610092cb305b31f85147dc4b9b632db461d) |  |
-| 10 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c44d09e526153393959d0ab76f0f2e5833d8aa6/act/public/1978/14-rural-intermediate-credit-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffc444b20246ea8d85cce54e356b144e9952b363..e47b912184fbe2fbf4f01ec2a36b4305575878e0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a661a93e4ff9d7eadc1831cbbb404fe32ecf3cff/act/public/1978/14-rural-intermediate-credit-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a661a93e4ff9d7eadc1831cbbb404fe32ecf3cff) |  |
+| 10 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bc23f6ec147b37de209bcc85a8b38d61d10aa6b/act/public/1978/14-rural-intermediate-credit-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4023c00fc30e23827e7fc0bd1c2803b34983c358..690bbee2c2fc42b0c9964a8cf60312847b85418b) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Rural Intermediate Credit Act 1927](../../../act/public/1927/45-rural-intermediate-credit-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d02a8dbc8eb32f8421309be9d2c8570e66cc381))
-- 3 September 2007: [Rural Intermediate Credit Amendment Act 1946](../../../act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c5b738559fa9915871199684b42df1cd1931143))
+- 3 September 2007: [Rural Intermediate Credit Act 1927](../../../act/public/1927/45-rural-intermediate-credit-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce8a5deb15d4a33e14c8c354e18ce85c4c24d44f))
+- 3 September 2007: [Rural Intermediate Credit Amendment Act 1946](../../../act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ba83c9b63d3fe0b24fe6f95fe2cd11899315848))

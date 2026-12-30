@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6bcc12d45520b43540691f491fdaa058ba787d8/secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69e279e4d133b74c24bc972cf9d8b2a1d215420c/secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md) | first version |  |

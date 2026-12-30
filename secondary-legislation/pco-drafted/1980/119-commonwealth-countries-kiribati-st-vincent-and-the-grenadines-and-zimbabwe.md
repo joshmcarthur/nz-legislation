@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ec52e9f5959e991863ed692e55f8d22593e535d/secondary-legislation/pco-drafted/1980/119-commonwealth-countries-kiribati-st-vincent-and-the-grenadines-and-zimbabwe.md) | first version |  |
+| 12 June 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4cabe9bd79c579e6a8461a196e9851fcc45c1a3/secondary-legislation/pco-drafted/1980/119-commonwealth-countries-kiribati-st-vincent-and-the-grenadines-and-zimbabwe.md) | first version |  |

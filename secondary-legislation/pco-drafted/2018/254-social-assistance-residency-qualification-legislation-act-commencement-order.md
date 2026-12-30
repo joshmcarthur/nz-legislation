@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a77400b114a39b0c4ba3c8e0cca94d2f32ef778/secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d7027015dec7b936a1dfa9d6e02aa0ddd9b2f31/secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 January 2019: [Social Assistance (Residency Qualification) Legislation Act 2018](../../../act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39253e90f2b0873665b05b98a4f2959ac4048143))
+- 21 January 2019: [Social Assistance (Residency Qualification) Legislation Act 2018](../../../act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47305598b12377ef9ab8265876f4aa020d7f009e))

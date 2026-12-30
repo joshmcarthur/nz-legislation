@@ -1,6 +1,6 @@
 # Canterbury Earthquake (Historic Places Act) Amendment Order 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c279f4e1b412bcf7a31c3a21c1cede17ea4aca3e/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75e1fbefb082907730bcb981b2fccec1b7baaa80/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/76/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/76** · Ended on 1 July 2011. Not on `main` · Ministry for Culture and Heritage
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Canterbury Earthquake (Historic Places Act) Order 2011](../../../secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c279f4e1b412bcf7a31c3a21c1cede17ea4aca3e/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df89499401562789c8a1863002c03e3496b7b5f9) |  |
-| 28 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57ec946f5fa4dc1409507d4286bf0fd5de44164d/secondary-legislation/pco-drafted/2011/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd6441c6849e30e41caf2d8cc3b10716bebbfad5..c279f4e1b412bcf7a31c3a21c1cede17ea4aca3e) |
+| 1 July 2011 | [Canterbury Earthquake (Historic Places Act) Order 2011](../../../secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e1fbefb082907730bcb981b2fccec1b7baaa80/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf7e8a2d2b35058ee863941489786f91224e7ea8) |  |
+| 28 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee3fc3af5310340f03feff618327b6594bc8f995/secondary-legislation/pco-drafted/2011/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49ecf1f7f569e212b973707f6098a3ac9ae8950b..75e1fbefb082907730bcb981b2fccec1b7baaa80) |
 
 ## What this law changed (1)
 
-- 1 April 2011: [Canterbury Earthquake (Historic Places Act) Order 2010](../../../secondary-legislation/pco-drafted/2010/333-canterbury-earthquake-historic-places-act-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b309c4e25e7449218a9d4116a6263550c2b8fd87))
+- 1 April 2011: [Canterbury Earthquake (Historic Places Act) Order 2010](../../../secondary-legislation/pco-drafted/2010/333-canterbury-earthquake-historic-places-act-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3226b813c0d003dc8e23519b3890616f15906ac0))

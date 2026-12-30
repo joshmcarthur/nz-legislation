@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37c282107fc78d96f07bd002dda4e922f71549b3/act/public/2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37c282107fc78d96f07bd002dda4e922f71549b3) |  |
-| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30817fc21dce3335c486ab75238bbda94e2b09ae/act/public/2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd7a6b3b6b7bac72d1d2c8f9f6be9cdb45facdd5..74d69b5dc0ffd55069513d3cab789a9ba6539851) |
+| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e497b704b89ea00279a26e74b281dcdfcc3aa4c/act/public/2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e497b704b89ea00279a26e74b281dcdfcc3aa4c) |  |
+| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4094f3783cee3d5fe5594012ed60ab63b503c40d/act/public/2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1a6fd35159b207c4c8e29863ebc8833d4882922..b501229db7ed089954366a653f9735e9052912a6) |
 
 ## What this law changed (1)
 
-- 27 August 2025: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bd55a944d3c8d6b877d2d3bd602529bbd1384bf))
+- 27 August 2025: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a59907b08620365bd0a876d02e2099aea6c07218))

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/09349bc373d8cb1509d38a22b519fbad1e6bd07f/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09349bc373d8cb1509d38a22b519fbad1e6bd07f) |  |
-| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/963c355a0053a56de335950b5a8defcd59aaf34a/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8abb8d0f4c0cca8558ac6c07e58a36e4bbfd58dc..70485cff018db5560ad5f6934eb4d5ea587f0b91) |
+| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91ebab95fd5091c10dc55e7ff64feb738e02442c/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91ebab95fd5091c10dc55e7ff64feb738e02442c) |  |
+| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb74655c2a008ec4084bb58e22ed8a723e6c35d7/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6c52a70865941fd448bed79c55295d380ce6b6e..4b0c67c1e4b4177f9f409077a0a4fb70ec7c75be) |
 
 ## What this law changed (2)
 
-- 1 February 1995: [Contributory Negligence Act 1947](../../../act/public/1947/3-contributory-negligence-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/307c8e51442a69a880a929181775b534033c4025))
-- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/679306920486471ac6cb8c2e153742e9f9a9ab70))
+- 1 February 1995: [Contributory Negligence Act 1947](../../../act/public/1947/3-contributory-negligence-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/393e76c6ba47308a7726f50ba370a7cc7d4eb2b0))
+- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/760f121c2b625dbdcb7370e3780410825110852f))

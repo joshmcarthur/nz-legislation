@@ -1,6 +1,6 @@
 # Aid to Public Works and Land Settlement Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a9b86ef3d321ae082abf06e2cd26c234f590416b/40-aid-to-public-works-and-land-settlement-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/40-aid-to-public-works-and-land-settlement-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b07441fe8ef67a1d30140f73fad4beab698f013f/40-aid-to-public-works-and-land-settlement-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/40-aid-to-public-works-and-land-settlement-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/40/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a769014093a04fdc3be4538e049808dd4d93d006/act/public/1903/40-aid-to-public-works-and-land-settlement-act-1903.md) | first version |  |
+| 12 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07dcc58bacd29e3ee86ff22c066b09ef6440530f/act/public/1903/40-aid-to-public-works-and-land-settlement-act-1903.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd211acffc7780a1e503cc08d4357f158f9e6f20/secondary-legislation/pco-drafted/2015/295-corporations-investigation-and-management-order-2015.md) | first version |  |
+| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/832849652da700e544cb1068c64b7b42e95dba36/secondary-legislation/pco-drafted/2015/295-corporations-investigation-and-management-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 December 2015: [Corporations (Investigation and Management) Order (No 3) 2010](../../../secondary-legislation/pco-drafted/2010/322-corporations-investigation-and-management-order-no-3-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b168ed2c959fa9138c6b523f8c53d0aca805f57))
+- 24 December 2015: [Corporations (Investigation and Management) Order (No 3) 2010](../../../secondary-legislation/pco-drafted/2010/322-corporations-investigation-and-management-order-no-3-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f4c2f60ae7b1757e32e252b6e7eab9c748b1510))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54488a5f0dde4659aa9741bc93c5eb92b74f4d9a/secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d9cef43d71ac8f91ea244a7bcd786b1e7c29ec/secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea2c3fae4b5f852740bff92dda48ea2e96c78e45))
+- 1 July 2023: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5f6854fa649481eec4759501a2e9759f1d2607f))

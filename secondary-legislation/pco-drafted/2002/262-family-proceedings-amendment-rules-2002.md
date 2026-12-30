@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84dc838fdaa59704c018c6f966fe92ea977d2361/secondary-legislation/pco-drafted/2002/262-family-proceedings-amendment-rules-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3296e72ec0664a270f012d2df67d412a249a78df/secondary-legislation/pco-drafted/2002/262-family-proceedings-amendment-rules-2002.md) | first version |  |

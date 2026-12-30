@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a40ae89d173eaa7620d0d2264e8d97b5adc49b7/act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a40ae89d173eaa7620d0d2264e8d97b5adc49b7) |  |
-| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c51ac4c6e0ce7abd438a89bd8f6c3acadb919d3f/act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca220eba0ce03fe070c4088ebdb3fcb055323518..29d2d269abf8826ffd374ee6d2b27813ae9e687b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c58375326a43f3edfa6d99c8eda978bb60047901/act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c58375326a43f3edfa6d99c8eda978bb60047901) |  |
+| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e671106ae10eb4768f11df2661e746dea41f8b5/act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49dec873d4ec14670a01010dc5335f9b62001d5f..93a45e3f1f3e6754a56524442d7371511e4c7317) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c31c0be011607774f64bdda5bca32fbedcd0d87/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
+| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff3c57871edbecd18e6c33a127746bcd40709c0c/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f37c7068c50bc56601df1d9d7299dbb93fa611e))
-- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a288e9c2776e989a5cd4e02357e85683656e2b7))
+- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78f123c223cd025f690387b92afc04fba8ba0899))
+- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58041127456a46788d75146f0a21ab2f7134bfd0))

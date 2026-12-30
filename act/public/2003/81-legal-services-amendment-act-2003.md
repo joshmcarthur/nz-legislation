@@ -1,6 +1,6 @@
 # Legal Services Amendment Act 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b4979cd3018e117ffe80db9d805032aed3c4471/81-legal-services-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/90243b6ca032b0b78b7ddb1c2acbd3f97edb50ef/81-legal-services-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/81/en/latest/) · [All legislation](../../../README.md)
 
 **2003 No 81** · Ended on 1 July 2011. Not on `main` · Ministry of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b4979cd3018e117ffe80db9d805032aed3c4471/81-legal-services-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c39ec87fbc1f2b63ed310cb081843252ad5bd539) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ef2470144d109c75609c788808797ec8f06fccf/act/public/2003/81-legal-services-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ef2470144d109c75609c788808797ec8f06fccf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f68ebd2091318d119087f7b2514ebdd49fdf6e95..9b4979cd3018e117ffe80db9d805032aed3c4471) |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/289cf9faa7e70c1eb660a324143d980b764468f4/act/public/2003/81-legal-services-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8231ae3e9f681600174ed9044286c26028c1a4b..9b4979cd3018e117ffe80db9d805032aed3c4471) |
+| 1 July 2011 | [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/90243b6ca032b0b78b7ddb1c2acbd3f97edb50ef/81-legal-services-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2e48e050f6edba4a7aecbfd37485a42f1a93c79) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/261821beb46933ad62963cda6ccde991075b4a4c/act/public/2003/81-legal-services-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/261821beb46933ad62963cda6ccde991075b4a4c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a1902d654b42e4d393ea0d9f1aba43b26b4cdb66..90243b6ca032b0b78b7ddb1c2acbd3f97edb50ef) |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cd19fcaa7173e0104019e5f04831dc7f6b25bf9/act/public/2003/81-legal-services-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f3528cde2c3f0c8def225b1d699c5f61916c6726..90243b6ca032b0b78b7ddb1c2acbd3f97edb50ef) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Legal Services Act 2000](../../../act/public/2000/42-legal-services-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92baf33e62f34e1ee6c1af4eff1717ec68cee7b0))
+- 3 September 2007: [Legal Services Act 2000](../../../act/public/2000/42-legal-services-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f2a3c24e21d99d88a433fe4d835b5f00586853b))

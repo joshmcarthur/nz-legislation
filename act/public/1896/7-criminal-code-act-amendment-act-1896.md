@@ -1,6 +1,6 @@
 # Criminal Code Act Amendment Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81be2c246e96179a03aae384cb19f8cf080c3570/7-criminal-code-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/7-criminal-code-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/23e70a6d95309fd050f2c86065d86d4016efa3a8/7-criminal-code-act-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/7-criminal-code-act-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/7/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44997f66a95c5bda750bd07d4f03cde38ef2eac0/act/public/1896/7-criminal-code-act-amendment-act-1896.md) | first version |  |
+| 13 August 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c02df3a4a226d21decaf796490459961eebc8abf/act/public/1896/7-criminal-code-act-amendment-act-1896.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3ecb7c60657e691f2a185840ed8838539b8e2b3/secondary-legislation/pco-drafted/1989/326-new-zealand-cadet-forces-medal-regulations-1989.md) | first version |  |
+| 3 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6071432e1fd8f78db7f3e7865025e97c87ab167/secondary-legislation/pco-drafted/1989/326-new-zealand-cadet-forces-medal-regulations-1989.md) | first version |  |

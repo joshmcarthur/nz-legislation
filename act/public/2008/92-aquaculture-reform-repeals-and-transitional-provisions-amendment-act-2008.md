@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5187f6e17b7f72c57b3d0a65a55239f359e75be/act/public/2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md) | first version |  |
+| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c51581b06c27c35a98e3fc2b7546bf7ae61a18c2/act/public/2008/92-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2008: [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ded43f35188a65b03e56cd600b14ef914811b84))
+- 28 September 2008: [Aquaculture Reform (Repeals and Transitional Provisions) Act 2004](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6002e0ce33f148d7efee5db2d356d9fe6dbe418))

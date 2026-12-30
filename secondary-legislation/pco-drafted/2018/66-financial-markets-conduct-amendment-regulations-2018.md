@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/809aa6baa45884e5687cfd9bd4153e1110ff39a5/secondary-legislation/pco-drafted/2018/66-financial-markets-conduct-amendment-regulations-2018.md) | first version |  |
+| 7 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb70ee29e9a2f0c97591c2479e5020bbbbe757be/secondary-legislation/pco-drafted/2018/66-financial-markets-conduct-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 June 2018: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/666cf1b409bdeec970c22b3ff6ae3f6922833ee5))
+- 7 June 2018: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50d416246b17c7e415c21085db1d7136f9b849f4))

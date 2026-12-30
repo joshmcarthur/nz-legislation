@@ -1,6 +1,6 @@
 # Dangerous Goods Act Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d2613a7599925fd105711004cfb7755699f9650b/34-dangerous-goods-act-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/34-dangerous-goods-act-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05da8004a9a52397679b7c29441fec2eeeb9c68f/34-dangerous-goods-act-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/34-dangerous-goods-act-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/34/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 34** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9fea863c01d351d13a96b9842fe7339e8bb89bc/act/public/1870/34-dangerous-goods-act-amendment-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5f60643a6f8cbc9516c6086da5e672e1ac12ff0/act/public/1870/34-dangerous-goods-act-amendment-act-1870.md) | first version |  |

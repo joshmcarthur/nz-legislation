@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5267196da9cef7f964819aa069357d4cdd9fd06c/secondary-legislation/pco-drafted/2010/63-horticultural-prescribed-products-persimmons-amendment-order-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bb87dbc3d89dd8bbf50be37335ed78796957db2/secondary-legislation/pco-drafted/2010/63-horticultural-prescribed-products-persimmons-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 April 2010: [Horticultural Prescribed Products (Persimmons) Order 1988](../../../secondary-legislation/pco-drafted/1988/298-horticultural-prescribed-products-persimmons-order-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9e6428dca0c29fbbe55ec6b51ad4ad256b9c6aa))
+- 22 April 2010: [Horticultural Prescribed Products (Persimmons) Order 1988](../../../secondary-legislation/pco-drafted/1988/298-horticultural-prescribed-products-persimmons-order-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4baa41f6470de468ebe417ab5a0a9a7953076881))

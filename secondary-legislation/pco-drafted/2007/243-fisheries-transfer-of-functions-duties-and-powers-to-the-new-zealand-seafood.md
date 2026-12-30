@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e1a08301cfe6c56cbe979e5a686b519299b2640/secondary-legislation/pco-drafted/2007/243-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/794873b998ea1294349cfd3558a277bf8e3afd56/secondary-legislation/pco-drafted/2007/243-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Fisheries (Transfer of Functions, Duties, and Powers to The New Zealand Seafood Industry Council Limited) Order 2006](../../../secondary-legislation/pco-drafted/2006/177-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af9ae56125935712d4000e2874184c98ac5d9ac2))
+- 1 October 2007: [Fisheries (Transfer of Functions, Duties, and Powers to The New Zealand Seafood Industry Council Limited) Order 2006](../../../secondary-legislation/pco-drafted/2006/177-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd448a510e3fb5f77c186b1814de1bcd3fd5ca1))

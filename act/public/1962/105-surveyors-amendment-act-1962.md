@@ -1,6 +1,6 @@
 # Surveyors Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11779642fbf662b18eeda31f6d0a5d8e889ebc9b/105-surveyors-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/105-surveyors-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a8b1f46e4e4a2300d33e9c5f942ad3848949c384/105-surveyors-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/105-surveyors-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/105/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93be30ead213ba5a4e5873586ba57cff5dc983b3/act/public/1962/105-surveyors-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/228f2ff86cc7b320a46ab8979f32c76b1f7bf2c6/act/public/1962/105-surveyors-amendment-act-1962.md) | first version |  |

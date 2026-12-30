@@ -1,6 +1,6 @@
 # Coal-mines Act Amendment Act 1901
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5fca410a57525089da3e4ab671478e568cf41f33/46-coal-mines-act-amendment-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/46-coal-mines-act-amendment-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb764b4699a838cb65db07f486c2200fc3b90151/46-coal-mines-act-amendment-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/46-coal-mines-act-amendment-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/46/en/latest/) · [All legislation](../../../README.md)
 
 **1901 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b4e53d0c4f74bf8fea345077118b44bf5603969/act/public/1901/46-coal-mines-act-amendment-act-1901.md) | first version |  |
+| 7 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23890bb3bf7ddcfd05dcb741f08292fa588b89f7/act/public/1901/46-coal-mines-act-amendment-act-1901.md) | first version |  |

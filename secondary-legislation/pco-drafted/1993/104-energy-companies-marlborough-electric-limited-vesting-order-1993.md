@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a6d84ba565c35d6aa3430f53e8e7d058e9a082/secondary-legislation/pco-drafted/1993/104-energy-companies-marlborough-electric-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0357618c1bb70fc7bde906bfedd4d47476ff7cf/secondary-legislation/pco-drafted/1993/104-energy-companies-marlborough-electric-limited-vesting-order-1993.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3516f1703104cac891b471bf3b00d139801b2c4b/act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3516f1703104cac891b471bf3b00d139801b2c4b) |  |
-| 20 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccb1f1ee4d6e45e572a141ceeee11288e088d942/act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f3eba86098ab86275150b4e5bdbac4f4f1cd7c8..403b0998f4ffca2e52dfcfa08c01deb8a211b61e) |
+| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29632be9e5e1c32e8ed032f040164ccf0a8bcff2/act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29632be9e5e1c32e8ed032f040164ccf0a8bcff2) |  |
+| 20 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b850453c2e98047549a0d85bc27e5047a56fe096/act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d599b5633a5b23b657590cb1baad807dd7d4b110..bf3b466a7b2e5cf69d215878a9f33597eacdd75e) |

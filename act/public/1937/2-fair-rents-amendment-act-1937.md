@@ -1,6 +1,6 @@
 # Fair Rents Amendment Act 1937
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f2d7e1372b1501192e3621ce7d76cb2c20099c2/2-fair-rents-amendment-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/2-fair-rents-amendment-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c91481d1d154b80eb25d775cbf2bc12f71b4e75b/2-fair-rents-amendment-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/2-fair-rents-amendment-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/2/en/latest/) · [All legislation](../../../README.md)
 
 **1937 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c125be8d1c89a0ee0a8456e71ecb19ecfbc166d0/act/public/1937/2-fair-rents-amendment-act-1937.md) | first version |  |
+| 30 September 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/426d8945583ba2e526d07f199306e82ebdc0e087/act/public/1937/2-fair-rents-amendment-act-1937.md) | first version |  |

@@ -1,6 +1,6 @@
 # Business Development Boards (Dissolution) Order 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/294840189dccf8cb18f19aaf015c892a0d5f0ce6/206-business-development-boards-dissolution-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/206-business-development-boards-dissolution-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/206/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/860e39a71a76a15c695ee85714c56f806cb27e45/206-business-development-boards-dissolution-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/206-business-development-boards-dissolution-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/206/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/206** · Ended on 22 October 2003. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/294840189dccf8cb18f19aaf015c892a0d5f0ce6/206-business-development-boards-dissolution-order-2003.md) | first version |  |
+| 22 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/860e39a71a76a15c695ee85714c56f806cb27e45/206-business-development-boards-dissolution-order-2003.md) | first version |  |

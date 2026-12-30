@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [State-Owned Enterprises Amendment Act 1987](../../../act/public/1987/117-state-owned-enterprises-amendment-act-1987.md)<br>[Land Amendment Act 1982](../../../act/public/1982/183-land-amendment-act-1982.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff70c1c5143a20e076eda8896060d7d3029a1388/act/public/1981/44-land-amendment-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff70c1c5143a20e076eda8896060d7d3029a1388) |  |
-| 14 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebb303888daa36d42a9d1d5030590b115fe02e7c/act/public/1981/44-land-amendment-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/735988f8a0112eb57890446d679d309775acbf7e..319f22fa94d152458b394fbed4b22cf5bea220ea) |
+| 3 September 2007 | [State-Owned Enterprises Amendment Act 1987](../../../act/public/1987/117-state-owned-enterprises-amendment-act-1987.md)<br>[Land Amendment Act 1982](../../../act/public/1982/183-land-amendment-act-1982.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be2a99c755db39f83b464dff935cdbd60212689a/act/public/1981/44-land-amendment-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be2a99c755db39f83b464dff935cdbd60212689a) |  |
+| 14 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c90ea2d0c7505612be8e897aa5a72affafb75102/act/public/1981/44-land-amendment-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7354b8131b82697ec75444401a7ae8a97929bf6..e7ad08d872279a38098e7e12156e8485b7435bdb) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e9ccdf793754ee564f69dc8f53863823ff7f64))
-- 3 September 2007: [Land Amendment Act 1977](../../../act/public/1977/51-land-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99d4c42e95d903f250df9f506b3a6333e7a64049))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16916f5ad20517ac2245a92a8ebf92aed571fe90))
+- 3 September 2007: [Land Amendment Act 1977](../../../act/public/1977/51-land-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c33e95f5549333282933275a568bf83806cd0535))

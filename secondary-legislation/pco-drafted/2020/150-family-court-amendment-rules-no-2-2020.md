@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84281ca8a7f4b0f93c45e2d7c2a751fc2cb15941/secondary-legislation/pco-drafted/2020/150-family-court-amendment-rules-no-2-2020.md) | first version |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dee7bba953ac86a7900301af4f34edbc3602bb9e/secondary-legislation/pco-drafted/2020/150-family-court-amendment-rules-no-2-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 August 2020: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16503fc99e943fd827d361c5832cda942a099d8c))
+- 13 August 2020: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97bf245ee930a184c95fad68392b09ed8d7550ab))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9121d466d6e7a5d8ae906809a82e27ccff00369a/act/public/1987/64-higher-salaries-commission-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9121d466d6e7a5d8ae906809a82e27ccff00369a) |  |
-| 30 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c5dfec5ce9eb271b458213ba0bc7af89a8b7a98/act/public/1987/64-higher-salaries-commission-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fc8a807b2097570036020ee0cf39fdec08aa4ee..6cd8af0922d8eb2af07c49b561fe6617c7bdf664) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a8025510b6c8c0e925b992952c026fffcd3ffac/act/public/1987/64-higher-salaries-commission-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9a8025510b6c8c0e925b992952c026fffcd3ffac) |  |
+| 30 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19cc2e9b63e2ed8361f9875cada9a82c41e6df22/act/public/1987/64-higher-salaries-commission-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/561391de0eb2fa03f83aa1a9ee5cad811cbebcff..02f8f1a1f8dbc7c842f95b10f1aeee1ab39e002d) |

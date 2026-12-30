@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c3b305fd535fb167f525cb188261f1374102856/secondary-legislation/pco-drafted/2010/55-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8f66ba4902274f60725cff0131e8293b8db72fb/secondary-legislation/pco-drafted/2010/55-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2010: [Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000](../../../secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e189b7657f67e3ecbd00baa5c7505582aa796744))
+- 31 March 2010: [Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000](../../../secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fb2a1c678ac97bd6092754e3738b3433de19b67))

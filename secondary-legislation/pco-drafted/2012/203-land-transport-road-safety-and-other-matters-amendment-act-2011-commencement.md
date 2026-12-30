@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c3b1fb41311826d3cecb996c30e75dea14cf2dd/secondary-legislation/pco-drafted/2012/203-land-transport-road-safety-and-other-matters-amendment-act-2011-commencement.md) | first version |  |
+| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bdc6a94332deaf241cebf6d65676135344713e4/secondary-legislation/pco-drafted/2012/203-land-transport-road-safety-and-other-matters-amendment-act-2011-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2012: [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdbdf1b3f0ffe59be3b8739a94eee28aba694c07))
+- 10 September 2012: [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b3c46080fafd8cf746487acb716baf75e732e7b))

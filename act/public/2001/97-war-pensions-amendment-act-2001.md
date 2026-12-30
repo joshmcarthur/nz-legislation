@@ -1,6 +1,6 @@
 # War Pensions Amendment Act 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c6db5ebe225281cea263640713023a2f8a3a1498/97-war-pensions-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c49a8a46533ab41bc190d97dcb030eefee989b99/97-war-pensions-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/97-war-pensions-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/97/en/latest/) · [All legislation](../../../README.md)
 
 **2001 No 97** · Ended on 7 December 2014. Not on `main` · New Zealand Defence Force
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2014 | [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6db5ebe225281cea263640713023a2f8a3a1498/97-war-pensions-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37b1feb3c33a22abcb0892da1db09815c8e10b60) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4057701881dd2eac6d04a3ebbef712a6c7d6647a/act/public/2001/97-war-pensions-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4057701881dd2eac6d04a3ebbef712a6c7d6647a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c75504e5b1398aa91667c5aca902bac0234f290f..c6db5ebe225281cea263640713023a2f8a3a1498) |
-| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83a81076d64cd8c17feccf3e88f44c3afdfe1326/act/public/2001/97-war-pensions-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/059fb9713132c0414376d8a1406f2ebe26333bde..c6db5ebe225281cea263640713023a2f8a3a1498) |
+| 7 December 2014 | [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c49a8a46533ab41bc190d97dcb030eefee989b99/97-war-pensions-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71d0ac1abba0af84a05d00b8e5f63ba6cbd79dc3) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6abe9ff9ca58dea04988df8abb5e46ee32bb5557/act/public/2001/97-war-pensions-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6abe9ff9ca58dea04988df8abb5e46ee32bb5557) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d913b820c3e2f999f4338417b59293faed13c46..c49a8a46533ab41bc190d97dcb030eefee989b99) |
+| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46cad4bec4dcf7f0481c02adfa7967845ef9563f/act/public/2001/97-war-pensions-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b616d72ef74cc86192876ca8517f65c429aa2043..c49a8a46533ab41bc190d97dcb030eefee989b99) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [War Pensions Act 1954](../../../act/public/1954/54-war-pensions-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb98be1d555333382193f2ea215ca84949253cda))
+- 3 September 2007: [War Pensions Act 1954](../../../act/public/1954/54-war-pensions-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62446651b1efc0817ed64c2cf772a667a7503fbe))

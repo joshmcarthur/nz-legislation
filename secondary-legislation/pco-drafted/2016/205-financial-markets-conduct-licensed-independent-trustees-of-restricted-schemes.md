@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Licensed Independent Trustees of Restricted Schemes) Exemption Notice 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d1439ec71f7c47bf7299dca63f0c9fc50c04f74c/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/205/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d563f2e06da36dd981f48b641dceb48344a3e418/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/205/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/205** · Ended on 16 September 2021. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1439ec71f7c47bf7299dca63f0c9fc50c04f74c/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be792ef754ddcea09846ae939493b3eca045eaeb) |  |
-| 12 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20178ee6254bb6c95c43737992cdaa647033dea3/secondary-legislation/pco-drafted/2016/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56ed7e390e2f4a18ab2f10dfe886336e523f35f9..d1439ec71f7c47bf7299dca63f0c9fc50c04f74c) |
+| 16 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d563f2e06da36dd981f48b641dceb48344a3e418/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4f19f1eb2b0f2c8a1e22e3df743e1e2089e265ba) |  |
+| 12 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e381e7d7816d9c5b1b0635cfc8e53fa9576c47e/secondary-legislation/pco-drafted/2016/205-financial-markets-conduct-licensed-independent-trustees-of-restricted-schemes.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8d4d28d6bde726d0d31b0160b57d6db321055b92..d563f2e06da36dd981f48b641dceb48344a3e418) |

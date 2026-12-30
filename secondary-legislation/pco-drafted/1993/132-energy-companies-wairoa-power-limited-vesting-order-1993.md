@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b37667452fc3a66ad470dd44c45e91980b951219/secondary-legislation/pco-drafted/1993/132-energy-companies-wairoa-power-limited-vesting-order-1993.md) | first version |  |
+| 21 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdc8d0285f9b573e99ce05be8edea45cb0db513b/secondary-legislation/pco-drafted/1993/132-energy-companies-wairoa-power-limited-vesting-order-1993.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6989434acf73c84f86cbcef75b49445a70c53913/act/public/2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md) | first version |  |
+| 16 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fbbfc7894b436f134ad9a062255346a35434c58/act/public/2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 November 2019: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/680039bb4a9b225c7b2c00ca6fbcf67d237c059e))
+- 17 November 2019: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afb2886578052dc427b3a90c2b13bdab82798b15))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee9b2c6e926bac1d990d3000d7a449e3d282c92/secondary-legislation/pco-drafted/2008/251-telecommunications-national-roaming-order-2008.md) | first version |  |
+| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c65d697ad372f5b90f0122bb1b8355ba5684590/secondary-legislation/pco-drafted/2008/251-telecommunications-national-roaming-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 September 2008: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/683b2fdd3126643bf87fd89526e6dc1e7eea29da))
+- 11 September 2008: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4c801a24d6eec0ac6b7884bd4519fd0ee1a4511))

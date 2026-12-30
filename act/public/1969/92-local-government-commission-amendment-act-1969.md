@@ -1,6 +1,6 @@
 # Local Government Commission Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a605bf867b16c18f3e6233d32fb99484aded1830/92-local-government-commission-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/92-local-government-commission-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f29f9aa1a7781ba3e01faa63ee7951425cad697/92-local-government-commission-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/92-local-government-commission-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/92/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 92** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d3011aaaf7d3879306df92a8098cbd998f4cc0a/act/public/1969/92-local-government-commission-amendment-act-1969.md) | first version |  |
+| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7877b2205bdd3304d6e7f1f868fe6fc87d0e4c86/act/public/1969/92-local-government-commission-amendment-act-1969.md) | first version |  |

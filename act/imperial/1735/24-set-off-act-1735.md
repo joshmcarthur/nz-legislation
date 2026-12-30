@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f66c922315a06345fb97bb9428ed0ee5ab3a237b/act/imperial/1735/24-set-off-act-1735.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcf232e4d8fd3f8e4ba745a211b9fa66c66520a1/act/imperial/1735/24-set-off-act-1735.md) | first version |  |

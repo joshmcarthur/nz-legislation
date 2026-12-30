@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/718bae9b7f8e3b34e1485e4b3fc08f43e0b6231d/secondary-legislation/pco-drafted/1997/176-freshwater-fisheries-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32955bdf0660c94f93e0cfebf14249050c6d211d/secondary-legislation/pco-drafted/1997/176-freshwater-fisheries-amendment-regulations-1997.md) | first version |  |

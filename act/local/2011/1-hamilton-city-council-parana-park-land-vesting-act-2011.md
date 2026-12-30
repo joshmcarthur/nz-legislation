@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0ff4dbbbc7e0539cd794cabe32099929c8eaa5b/act/local/2011/1-hamilton-city-council-parana-park-land-vesting-act-2011.md) | first version |  |
+| 5 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/393bd5162af650c64384f331b526a347a67902e1/act/local/2011/1-hamilton-city-council-parana-park-land-vesting-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 May 2011: [Hamilton City (Parana Park) Empowering Act 1958](../../../act/local/1958/8-hamilton-city-parana-park-empowering-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/983138c8e85005872a7a502dab92dad971d75a90))
+- 6 May 2011: [Hamilton City (Parana Park) Empowering Act 1958](../../../act/local/1958/8-hamilton-city-parana-park-empowering-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3525b5910ba82b1b9617e35833d1de115351db))

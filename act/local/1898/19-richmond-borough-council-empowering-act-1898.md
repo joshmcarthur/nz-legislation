@@ -1,6 +1,6 @@
 # Richmond Borough Council Empowering Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ace88d2f133fafd93ce21ea6017ddc0d97190fe1/19-richmond-borough-council-empowering-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/19-richmond-borough-council-empowering-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/97b9fadabe17f9e34d5ca6790a03afa370da0d98/19-richmond-borough-council-empowering-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/19-richmond-borough-council-empowering-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/19/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d3e2649462b09d0fb14186b685adab02ae6b052/act/local/1898/19-richmond-borough-council-empowering-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa80baa993c799389585337af23edb4f54eab08e/act/local/1898/19-richmond-borough-council-empowering-act-1898.md) | first version |  |

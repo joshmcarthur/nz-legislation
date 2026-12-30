@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3e3b108df2f9d7966d37ccf5b31a3f0ec9629ab/act/local/2025/1-auckland-harbour-board-and-takapuna-borough-council-empowering-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3e3b108df2f9d7966d37ccf5b31a3f0ec9629ab) |  |
-| 5 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9ef51f831f3c926153315de4b6a51c905233b83/act/local/2025/1-auckland-harbour-board-and-takapuna-borough-council-empowering-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/593a2825332cb0d98c285fa16a59c9db409b20fb..b0a3da10b9e05e6b5b48dd79c72d4be548ba4cea) |
+| 5 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7538869491a883c46d8dce48f5ee56debde6a0b5/act/local/2025/1-auckland-harbour-board-and-takapuna-borough-council-empowering-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7538869491a883c46d8dce48f5ee56debde6a0b5) |  |
+| 5 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7d0db67f3dd4cd8a8030d19369585ec4854275/act/local/2025/1-auckland-harbour-board-and-takapuna-borough-council-empowering-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42b52a00b897b27d73b2be60adc5ca67eaff0eaf..eebadfc99f82f3b4ae6d02f78b06a794a4adb5f0) |
 
 ## What this law changed (1)
 
-- 6 August 2025: [Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923](../../../act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56f5f54abd50c847f677d4b71dca0f5e8175daea))
+- 6 August 2025: [Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923](../../../act/local/1923/7-auckland-harbour-board-and-takapuna-borough-council-empowering-act-1923.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f94996572a2f6bab8c0ee845504f1acf45a67072))

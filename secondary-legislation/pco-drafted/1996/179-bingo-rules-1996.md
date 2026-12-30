@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e52f94354711833ead9469092f0c4b1fdd41347d/secondary-legislation/pco-drafted/1996/179-bingo-rules-1996.md) | first version |  |
+| 4 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7398c571edfab096f4118b9568a832bd045df6f2/secondary-legislation/pco-drafted/1996/179-bingo-rules-1996.md) | first version |  |

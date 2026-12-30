@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dcb8ece5f3ff810d804723201f721e923ac9fa6/act/local/1989/5-christchurch-city-old-municipal-chambers-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0dcb8ece5f3ff810d804723201f721e923ac9fa6) |  |
-| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f84c1a6fb4b1b443df06ce9e283360df1e67f282/act/local/1989/5-christchurch-city-old-municipal-chambers-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d7ff214fcdae95177b0fd7a99b4b7c29556994c..1a1fbf1cb38c942df4fc0b60a8548b7a8ba12f08) |
+| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af7b3801e6d3da6c18876b049369ea250ac848e2/act/local/1989/5-christchurch-city-old-municipal-chambers-empowering-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af7b3801e6d3da6c18876b049369ea250ac848e2) |  |
+| 13 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bc24c7b762b801319b4df842cfce4265fe385bc/act/local/1989/5-christchurch-city-old-municipal-chambers-empowering-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2200a071b7dd9f81aeaf8abd6354e53399c4bd6a..41a770d22be05d246a050f9e6ffdc26240b2ad90) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f390fc93620dad7295680c4b6c3f50e53b8f6ed/secondary-legislation/pco-drafted/2017/142-financial-reporting-levies-amendment-regulations-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb7bc136f7e9e3913d548924f2bc1f1a7e929b47/secondary-legislation/pco-drafted/2017/142-financial-reporting-levies-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Financial Reporting (Levies) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4ec1cda763ea251387c8ff89136639507d483fd))
+- 1 July 2017: [Financial Reporting (Levies) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3087e4c334ef2b4f06afbfe9b541cd2920cdab3e))

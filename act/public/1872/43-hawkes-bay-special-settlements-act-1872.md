@@ -1,6 +1,6 @@
 # Hawke's Bay Special Settlements Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0082eea8722f5d6e0e84d37495706bffd0f9b49c/43-hawkes-bay-special-settlements-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/43-hawkes-bay-special-settlements-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff89869014dc49ff22af03ce816446335a90f3dd/43-hawkes-bay-special-settlements-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/43-hawkes-bay-special-settlements-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/43/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6338383843965099663d317bb8a2525ef2ba6e9/act/public/1872/43-hawkes-bay-special-settlements-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2b1c678f8c65f371963942d91e4b4aad67e275/act/public/1872/43-hawkes-bay-special-settlements-act-1872.md) | first version |  |

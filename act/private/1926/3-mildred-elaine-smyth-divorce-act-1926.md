@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad0a094799e74e0780068b7d5d648967f6ebcadb/act/private/1926/3-mildred-elaine-smyth-divorce-act-1926.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0a094799e74e0780068b7d5d648967f6ebcadb) |  |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41d5f28034527f7b14ddbed756182566d03eb322/act/private/1926/3-mildred-elaine-smyth-divorce-act-1926.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a74a097aa04abdd7aee43f3618b585729d62e92..658e309d5b0c59677b5ed285e0ef5f333378cac2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a370a54975a5a8d8b671adcc79a53d646eee06f/act/private/1926/3-mildred-elaine-smyth-divorce-act-1926.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7a370a54975a5a8d8b671adcc79a53d646eee06f) |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebfe131aacfed29a05d909b42b725e6929de5420/act/private/1926/3-mildred-elaine-smyth-divorce-act-1926.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7cd72a4c915282e51e25ea5d49181b29f4733b4a..7bec3534d76be8e460db6f6a06dbe42661d3fe30) |

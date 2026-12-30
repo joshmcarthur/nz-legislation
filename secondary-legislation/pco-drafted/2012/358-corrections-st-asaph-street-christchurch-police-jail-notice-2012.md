@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57acd542078db0ddd81f8e0fd3dc36dd72bb535c/secondary-legislation/pco-drafted/2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md) | first version |  |
+| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adb7d29ecb5850fd67ae260d2b015f3b664e2ac7/secondary-legislation/pco-drafted/2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 January 2013: [Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001](../../../secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52b84f0d94fc3003dfbfd7b7a438b9f24ea53f37))
+- 11 January 2013: [Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001](../../../secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0feaead863ff4d1ff3f2f397f80236a1652ed48))

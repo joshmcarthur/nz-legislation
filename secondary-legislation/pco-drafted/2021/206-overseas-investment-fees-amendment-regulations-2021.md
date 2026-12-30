@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18b5906414bdda457ba2a401bb7780e3fa15cf91/secondary-legislation/pco-drafted/2021/206-overseas-investment-fees-amendment-regulations-2021.md) | first version |  |
+| 9 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20d387628c2e0b1bfe5f379aa0e3ce3da61bcba2/secondary-legislation/pco-drafted/2021/206-overseas-investment-fees-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 September 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2b24b4c9f809f6b8ff7d121acc92ea1ed476c58))
+- 13 September 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/869f5bd8821e302d84264104a617e637828c1bb7))

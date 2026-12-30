@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/048d9bc829ab68b886f57a64fed999ecec503945/secondary-legislation/pco-drafted/2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bf77fcde8054f817f7f56424a86e3e7e2ef571b/secondary-legislation/pco-drafted/2026/66-united-nations-sanctions-libya-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Libya) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8831fdcf43ee2d124156d9c1a38e67e26910b54c))
+- 7 May 2026: [United Nations Sanctions (Libya) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50384e67bd064a9a5f00635452252486db79b8c8))

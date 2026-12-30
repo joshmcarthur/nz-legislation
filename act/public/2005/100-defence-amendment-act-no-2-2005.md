@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d7134e36f746a59a5f238277b695295abdd901/act/public/2005/100-defence-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8d7134e36f746a59a5f238277b695295abdd901) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20efa17918251253db602146812c2c18d55f2e51/act/public/2005/100-defence-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/607577657ec0c72051cea240fd5b64d577bbdbd8..9c24cd603534e776cf9b17b538ff205d0fdde4c1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d304923f16dbae9f02e22c676f16c7aeaaa210e/act/public/2005/100-defence-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d304923f16dbae9f02e22c676f16c7aeaaa210e) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8840f1c53ee8adbc3cd7602dbd44ed51cfc093b/act/public/2005/100-defence-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a9602af198026382de64eb1c16059ce2caae2580..f8a807d42984674d23ea886a4ac59e3f96be9fdc) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0663eecb3ffd2489e22b7dacb6df8ae7ad5cb7))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51f1e7b3b186458e96899906b964cbc941d6d586))

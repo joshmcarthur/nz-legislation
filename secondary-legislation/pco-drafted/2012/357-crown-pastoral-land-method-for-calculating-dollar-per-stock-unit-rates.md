@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18d9cca3876c891be0f3c458571476030994de4/secondary-legislation/pco-drafted/2012/357-crown-pastoral-land-method-for-calculating-dollar-per-stock-unit-rates.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba97649b00e438515f5f0d1dfa3e7f01efff3e98/secondary-legislation/pco-drafted/2012/357-crown-pastoral-land-method-for-calculating-dollar-per-stock-unit-rates.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 January 2013: [Crown Pastoral Land (Method for Calculating Dollar-Per-Stock-Unit Rates) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/167-crown-pastoral-land-method-for-calculating-dollar-per-stock-unit-rates.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94c47b114fa65efceb7fec0a8028e02ae8b45a73))
+- 7 January 2013: [Crown Pastoral Land (Method for Calculating Dollar-Per-Stock-Unit Rates) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/167-crown-pastoral-land-method-for-calculating-dollar-per-stock-unit-rates.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88843493ac35cffb52bf086316785120c2aee820))

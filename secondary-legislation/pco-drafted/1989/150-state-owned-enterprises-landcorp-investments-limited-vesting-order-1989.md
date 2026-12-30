@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9dd2584787b4c22c788ec88e1adbd7c832d8131/secondary-legislation/pco-drafted/1989/150-state-owned-enterprises-landcorp-investments-limited-vesting-order-1989.md) | first version |  |
+| 9 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdbe861879ae86f7e226d53ffe5233a10ca31951/secondary-legislation/pco-drafted/1989/150-state-owned-enterprises-landcorp-investments-limited-vesting-order-1989.md) | first version |  |

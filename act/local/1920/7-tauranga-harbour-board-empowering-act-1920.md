@@ -1,6 +1,6 @@
 # Tauranga Harbour Board Empowering Act 1920
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bd46cff2860e3d7d3d6a8c459f9275a2d9bf1687/7-tauranga-harbour-board-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/7-tauranga-harbour-board-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b1065c4dd387ca64a1e876a3b6ae6487c6d1675/7-tauranga-harbour-board-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/7-tauranga-harbour-board-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/7/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfa1c2b749b9cbf1da8146788ccca74ecad4fea5/act/local/1920/7-tauranga-harbour-board-empowering-act-1920.md) | first version |  |
+| 6 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dc34a2e3bcbd0d88eba90c259d485fdc01d0366/act/local/1920/7-tauranga-harbour-board-empowering-act-1920.md) | first version |  |

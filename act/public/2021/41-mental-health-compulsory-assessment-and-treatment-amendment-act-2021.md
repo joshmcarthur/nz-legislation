@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33d78715a86791e9e92d02f97cd728bac4e00315/act/public/2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md) | first version |  |
+| 29 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da9da4247e947be08dab71390a09ce2322a71a17/act/public/2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 October 2021: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/085aaeed5e648bbf8dcec7a13c3b69ad427af720))
-- 29 October 2023: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b2e62d8987b81e451450d6d57704a8096fe3fa6))
+- 30 October 2021: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28c924dc73b6dbc1650f1c127796d6335fe6b6ba))
+- 29 October 2023: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4383c92725d9983368a32955cbcef1cde9f23102))

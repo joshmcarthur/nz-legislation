@@ -1,6 +1,6 @@
 # New Zealand National Airways Corporation Dissolution Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eacb5c1abbe4b59d5263a9eb5df3e2ce63bf1720/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/48/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24336c19876f96e6128c5fc3af8b756a9db72337/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/48/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 48** · Ended on 3 June 2017. Not on `main` · Ministry of Transport
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eacb5c1abbe4b59d5263a9eb5df3e2ce63bf1720/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1afa9539788c2d981ecaa62573339c7a6a673485) |  |
-| 1 December 1978 | New Zealand National Airways Corporation Dissolution Act Commencement Order 1978 | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e6a4bcda22703600549fbee7e4d80336e4d475/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40e6a4bcda22703600549fbee7e4d80336e4d475) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5ccff9f619e30de0f79157fcaca0fe8719d1dd9..eacb5c1abbe4b59d5263a9eb5df3e2ce63bf1720) |
-| 11 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41a9f992b9919b9e442f16265a9e078a78f0828d/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/392b6e356fa51f4a835421b6adfd1a2508a57c21..eacb5c1abbe4b59d5263a9eb5df3e2ce63bf1720) |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/24336c19876f96e6128c5fc3af8b756a9db72337/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68ccdf5fc1f0797d3a144cc764029b0232ac5162) |  |
+| 1 December 1978 | New Zealand National Airways Corporation Dissolution Act Commencement Order 1978 | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc6dfd3ebd132f1bbf9643f3b16c38bfe85c8478/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc6dfd3ebd132f1bbf9643f3b16c38bfe85c8478) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87577135730e18700badd3303b126cd2ea948dcb..24336c19876f96e6128c5fc3af8b756a9db72337) |
+| 11 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5f775eb8981f8c0a38b1a8d8d29a821597b675c/act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fac0b10e05d5bd203a9960adcb8d167c052d57f3..24336c19876f96e6128c5fc3af8b756a9db72337) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc63f08e79589e2c5427bf1102bb3fdf9d8ce98))
-- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc63f08e79589e2c5427bf1102bb3fdf9d8ce98))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ca9f5531d913ab6afe966a59572171da2d9e7c7))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ca9f5531d913ab6afe966a59572171da2d9e7c7))

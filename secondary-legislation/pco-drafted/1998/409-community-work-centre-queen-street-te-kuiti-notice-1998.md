@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2963bfef1f6733d49237c2c3934ba000dbaf3550/secondary-legislation/pco-drafted/1998/409-community-work-centre-queen-street-te-kuiti-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/260cce9ee0073acbf1035c567e683018878593dd/secondary-legislation/pco-drafted/1998/409-community-work-centre-queen-street-te-kuiti-notice-1998.md) | first version |  |

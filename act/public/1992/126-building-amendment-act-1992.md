@@ -1,6 +1,6 @@
 # Building Amendment Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84bedd59a186c3cac44c381f91304cc84704235d/126-building-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/126-building-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/126/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c64e41a1a2474c0a3354675d4b35cc90f040f70/126-building-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/126-building-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/126/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 126** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baa054cd79de27299539e44b498b6f28d7445223/act/public/1992/126-building-amendment-act-1992.md) | first version |  |
+| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a81965f844b17bc926fb68b978ff13a0097ec039/act/public/1992/126-building-amendment-act-1992.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7460f2c12df8584ae9d3179eb7d0e2d0806c89cb/act/public/2022/25-taxation-cost-of-living-payments-act-2022.md) | first version |  |
+| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/572370cc36962cc9ce6b3d3620b474f06a3de2ca/act/public/2022/25-taxation-cost-of-living-payments-act-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 May 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52418a68adacd30677727fdb304369520351948d))
-- 25 May 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad34a75febe5909783cdc184e664a617c2619731))
+- 25 May 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a73e5795d2fce6b9dbaba51ee3dad18c3bc2e7d7))
+- 25 May 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fed8936e672c20cdedb7e0ffde99734bafc7d45b))

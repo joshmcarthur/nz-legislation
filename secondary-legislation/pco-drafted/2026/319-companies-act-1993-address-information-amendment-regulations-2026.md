@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32e873f9afd81807d71408a1deca53df4359751/secondary-legislation/pco-drafted/2026/319-companies-act-1993-address-information-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31a4e2e2ed7d1de46ed2736f1e0ffcc688653d4f/secondary-legislation/pco-drafted/2026/319-companies-act-1993-address-information-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 November 2026: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77d8b1d0c3daf318daa832bfb59ccbae1c14088f))
+- 18 November 2026: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6913458d38fb2945cb80315d9a0a03d7fd010888))

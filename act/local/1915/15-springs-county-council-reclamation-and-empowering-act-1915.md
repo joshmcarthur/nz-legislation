@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb3be7a9253943ebe23226ba6a7269efbfceea27/act/local/1915/15-springs-county-council-reclamation-and-empowering-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb3be7a9253943ebe23226ba6a7269efbfceea27) |  |
-| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/592ff10ebecb09e4672d72c7fdcfabec9be8bfc5/act/local/1915/15-springs-county-council-reclamation-and-empowering-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f23b704d587057c94b910fc1fd00286d1e08b5ef..83c7df884df3e46b560de5ca21fcd35a09c23f09) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/888b177172095c6430db410339733eb574ced4d6/act/local/1915/15-springs-county-council-reclamation-and-empowering-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/888b177172095c6430db410339733eb574ced4d6) |  |
+| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/454f1e0cf0bf8d6cf9a3ecdafe8b0324492fc121/act/local/1915/15-springs-county-council-reclamation-and-empowering-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0398b8e7bfa21854face427e2fe8fadedb07cf63..7e8a722ed52165e9bf1d348a07e01905e9ebc222) |

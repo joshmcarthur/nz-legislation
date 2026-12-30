@@ -1,6 +1,6 @@
 # New Zealand Productivity Commission Act 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bcf4bd600299d8810cadb71f8660b345b4318d3/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5a446cb443f0b6cb1468ceba133f28c55f6c685/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/latest/) · [All legislation](../../../README.md)
 
 **2010 No 136** · Ended on 29 February 2024. Not on `main` · The Treasury
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 February 2024 | [New Zealand Productivity Commission Act Repeal Act 2024](../../../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bcf4bd600299d8810cadb71f8660b345b4318d3/136-new-zealand-productivity-commission-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed8ecf5dbec2ba7cae3ff7aac208f14495592d70) |  |
-| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc7fee1f1aecc021ea0cf1fd5e19c5600c516592/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc7fee1f1aecc021ea0cf1fd5e19c5600c516592) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcdbcb9ef61f4257c4a461b5e95b857f882ba82f..7bcf4bd600299d8810cadb71f8660b345b4318d3) |
-| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1aca94ec85ca0fb8a599e987e9838dd271515077/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e999c3928b1c6dd964007b33aa98168f28943376..7bcf4bd600299d8810cadb71f8660b345b4318d3) |
+| 29 February 2024 | [New Zealand Productivity Commission Act Repeal Act 2024](../../../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5a446cb443f0b6cb1468ceba133f28c55f6c685/136-new-zealand-productivity-commission-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d88668a810ecbff81d69aa67ef78da0f3f5397c) |  |
+| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a6686c4b2930ec1c434ff87876dcd66ff481d6a/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a6686c4b2930ec1c434ff87876dcd66ff481d6a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db7ba8c16698057b54389e2e5dad3dcfc726be5f..f5a446cb443f0b6cb1468ceba133f28c55f6c685) |
+| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74a9d8f4b57abbab46d74a486c9fd66a8a17c674/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0e94511d1878e9518510a968b7503b707d8f605..f5a446cb443f0b6cb1468ceba133f28c55f6c685) |
 
 ## What this law changed (2)
 
-- 21 December 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af53493bba1ae4632ee2d504c04f2c13ccbc06f7))
-- 21 December 2010: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bbad1a22deb22dafbd3dc494b4dbe228597406d))
+- 21 December 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b7dc1bab6da245ad8aa653b2704d1497237fbdf))
+- 21 December 2010: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01e0b11fbdbbdb578d453aa14055c72b773501c3))

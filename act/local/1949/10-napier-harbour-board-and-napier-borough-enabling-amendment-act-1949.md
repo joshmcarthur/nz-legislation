@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c7f9a300a9586f1e71b4452570dfebdd7fb86a7/act/local/1949/10-napier-harbour-board-and-napier-borough-enabling-amendment-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c7f9a300a9586f1e71b4452570dfebdd7fb86a7) |  |
-| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0b78fb8883e6eb7e6c9cf79299fadaf157ecd70/act/local/1949/10-napier-harbour-board-and-napier-borough-enabling-amendment-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e32ad724d5a912f48d2dd3b10ffa23f6c65c1ad4..a159e8d4ef24d4c3891f36ed4ee160bce940351a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70e3577654c0dc72f0e9ac94a62f6ce60a36e629/act/local/1949/10-napier-harbour-board-and-napier-borough-enabling-amendment-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70e3577654c0dc72f0e9ac94a62f6ce60a36e629) |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c0c67601354a502ca22656c31f160358d4a5d6a/act/local/1949/10-napier-harbour-board-and-napier-borough-enabling-amendment-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0859fa2d4b84faa45191ce57bb394a2655245672..fe4d8d49094722fac5ce256c9ea12f568f7d1e19) |

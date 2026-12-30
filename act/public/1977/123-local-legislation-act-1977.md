@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af30b29620715bec9a1385faa52be4395777242b/act/public/1977/123-local-legislation-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af30b29620715bec9a1385faa52be4395777242b) |  |
-| 18 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7413f1d5873d8f90b1413a4952d85632cf8eb2/act/public/1977/123-local-legislation-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa9b1736273ff7bd6aaa11a82a9f6dec36ca032d..30a4e44c91cccf58f61a4ac5d3b29c4ed8330ea1) |
+| 19 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d349195d860ac2fbeed0fe43690a3ef2cab84476/act/public/1977/123-local-legislation-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d349195d860ac2fbeed0fe43690a3ef2cab84476) |  |
+| 18 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c4d82d3fbd2213a3066be295f64ea7adc0a29f1/act/public/1977/123-local-legislation-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d3a3b060476e5c88c03a3248831c9b1c314e1bc..b41946a3602d155879e6a6f0b31032e1b93bd832) |
 
 ## What this law changed (1)
 
-- 18 January 1978: [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c489e272c8843b51c63691a71ef827d0047ed018))
+- 18 January 1978: [Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6125699c23139f9a9950747c249e2da29993df40))

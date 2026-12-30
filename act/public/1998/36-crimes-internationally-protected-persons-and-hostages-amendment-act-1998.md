@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/99dce77464efd33d21918a60a066e617cbf20142/act/public/1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99dce77464efd33d21918a60a066e617cbf20142) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84705cbaad6ff5f52b7acd07cbca6126d29f721f/act/public/1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c94abee9deb93471fec6a4c7146ed809f113523f..2e0b54c677e850d476964a78a879d0c1d2bce224) |
+| 3 September 2007 | [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b617edd74b741ca9960d8796f5a18d52f060c77e/act/public/1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b617edd74b741ca9960d8796f5a18d52f060c77e) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96d36f8453d4585e4b5e7ce69bf95cb0582a66f0/act/public/1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dda73d08890ec751821de8cc7361251b2f03aeb3..63e4d05dbf7d9784665ad4dbfe4410cb6754d1dc) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8765e314918b9b840ca5fa99d344c6229fa8a3d))
+- 3 September 2007: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81181ed9d9294d81c0c10408612c07a8fef6fe18))

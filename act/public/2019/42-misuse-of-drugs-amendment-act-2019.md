@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b047d7f853015af080198aef8d4cd4552540f242/act/public/2019/42-misuse-of-drugs-amendment-act-2019.md) | first version |  |
+| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb9a81f94de4163f5440a12c7514b851e69e74b/act/public/2019/42-misuse-of-drugs-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 13 August 2019: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf54e5a1178635a9c45aa1a550606298e3629787))
-- 13 August 2019: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d5c34feed33a854256f2c4291fafb35ce3302d7))
+- 13 August 2019: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8ebf8c867e1da13d83196627e09b2cffa288fca))
+- 13 August 2019: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6acb8987eba04f70a7010267fbf9e113ff90c06))

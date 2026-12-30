@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/692962044dbd8348f9a18fd4608322d6afe1241e/secondary-legislation/pco-drafted/2014/187-corrections-tongariro-prison-and-rangipo-prison-notice-2014.md) | first version |  |
+| 29 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e14b73670532618c27251afe975ab3b08e0b1af9/secondary-legislation/pco-drafted/2014/187-corrections-tongariro-prison-and-rangipo-prison-notice-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 July 2014: [Penal Institutions (Tongariro Prison and Rangipo Prison) Notice (No 2) 1998](../../../secondary-legislation/pco-drafted/1998/453-penal-institutions-tongariro-prison-and-rangipo-prison-notice-no-2-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53883a5b07fd3a880795a94a8a5d0702a22d0cf7))
+- 2 July 2014: [Penal Institutions (Tongariro Prison and Rangipo Prison) Notice (No 2) 1998](../../../secondary-legislation/pco-drafted/1998/453-penal-institutions-tongariro-prison-and-rangipo-prison-notice-no-2-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a052ace3179fe5e7646b7a51cfdbbd4e7c4fc83))

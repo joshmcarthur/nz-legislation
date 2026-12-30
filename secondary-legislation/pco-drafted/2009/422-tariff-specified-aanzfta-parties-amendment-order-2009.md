@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11484dd3f4c191e54191046d394c13fd9acdda24/secondary-legislation/pco-drafted/2009/422-tariff-specified-aanzfta-parties-amendment-order-2009.md) | first version |  |
+| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56b20446a857b570b0cf933beed7e20d6680cfe0/secondary-legislation/pco-drafted/2009/422-tariff-specified-aanzfta-parties-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2010: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85da8b85d5f8eab2e943b55f2415c18817da0dc9))
+- 1 January 2010: [Tariff (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8101610c32400621ecc46006dab470496b37dcb5))

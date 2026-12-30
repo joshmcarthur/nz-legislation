@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64499de1b250d2376b47d4f38c7d2fca92415e46/secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md) | first version |  |
+| 10 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b94c4352f385bf1f31ea644c263a2f98998d685b/secondary-legislation/pco-drafted/2008/61-aviation-crimes-amendment-act-2007-commencement-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 April 2008: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c33376845afaed97a6816b2c02bef6c1eb39e74))
+- 11 April 2008: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dadf60a960c08be1e7b7a371c30934046958b9ec))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0afe2dab521a19bc2730a7b333a972cf8c774428/secondary-legislation/pco-drafted/2011/173-trans-tasman-mutual-recognition-occupations-tribunal-fee-amendment-regulations.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1aedd6bc8b62ab1d4c1e309ca6e9ef4919a0561/secondary-legislation/pco-drafted/2011/173-trans-tasman-mutual-recognition-occupations-tribunal-fee-amendment-regulations.md) | first version |  |

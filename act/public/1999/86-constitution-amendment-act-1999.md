@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28a20de532a94927529cabaf53ad2f65b147a3a2/act/public/1999/86-constitution-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28a20de532a94927529cabaf53ad2f65b147a3a2) |  |
-| 3 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56513e2d2af4baadb23e0bb44bb8df8ccee70aea/act/public/1999/86-constitution-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23cff9fdc362d77233cfd25645c97516171f3cf9..a9ee339c6b7de3cf9ca0400a83c4a1b789d7755b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e005100f8b321d9ea07a1e7174cf4809f6aad20/act/public/1999/86-constitution-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e005100f8b321d9ea07a1e7174cf4809f6aad20) |  |
+| 3 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d01e5a8e1e0a68897b00f0ef3c03babb947e0c4/act/public/1999/86-constitution-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9523fcd10a6637984598a93030e9680ee7a09af..0c9cbcfcfda9d5c97107fad88d43ee0162b564d5) |
 
 ## What this law changed (1)
 
-- 17 May 2005: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef2204457b2e638a70a16807024015774d8142b7))
+- 17 May 2005: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0596097688388f01f9d0f28ff88f17d91522bf5b))

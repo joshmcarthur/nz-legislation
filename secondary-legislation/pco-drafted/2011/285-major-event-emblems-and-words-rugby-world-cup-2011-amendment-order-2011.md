@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a3de5bdd2ce8c6ec15cd340b848dbac78fa7cc/secondary-legislation/pco-drafted/2011/285-major-event-emblems-and-words-rugby-world-cup-2011-amendment-order-2011.md) | first version |  |
+| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bc4ff6358ddc4ffbfaf8c017f5d540cd784a09b/secondary-legislation/pco-drafted/2011/285-major-event-emblems-and-words-rugby-world-cup-2011-amendment-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 September 2011: [Major Event Emblems and Words (Rugby World Cup 2011) Order 2008](../../../secondary-legislation/pco-drafted/2008/250-major-event-emblems-and-words-rugby-world-cup-2011-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9c5d5e81de8144de99d95c04fcde2c0b58ac0fd))
+- 9 September 2011: [Major Event Emblems and Words (Rugby World Cup 2011) Order 2008](../../../secondary-legislation/pco-drafted/2008/250-major-event-emblems-and-words-rugby-world-cup-2011-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/111ec07e7cadd9c303f8e5bf6a058e97c0411b07))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e57e5eb7da9fbd3ae0d80cf0495f9d04ebb496e8/secondary-legislation/pco-drafted/2001/378-family-proceedings-amendment-rules-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e9088a223824d7bb8a917b7869dfb476e4bd6f0/secondary-legislation/pco-drafted/2001/378-family-proceedings-amendment-rules-2001.md) | first version |  |

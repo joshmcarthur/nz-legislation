@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92dc8453bc777e5fe615e4be105c5cdc214536a4/act/public/2014/22-land-transport-amendment-act-2014.md) | first version |  |
+| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bda96b7b075b7253ed6486fbf6deaa860f64931/act/public/2014/22-land-transport-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 April 2014: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe96593490a291a15e4933558b6152cdf06831da))
+- 23 April 2014: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dff089eda1c4cd60cf2c747a0dd7772c250f32de))

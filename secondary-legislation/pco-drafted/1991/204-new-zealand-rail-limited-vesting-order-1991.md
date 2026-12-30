@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5008fcf896d9c9c2fb978a198574f99b5924fa5/secondary-legislation/pco-drafted/1991/204-new-zealand-rail-limited-vesting-order-1991.md) | first version |  |
+| 20 September 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ca816ebcaa54aff6be41180a02ba164064bbcb/secondary-legislation/pco-drafted/1991/204-new-zealand-rail-limited-vesting-order-1991.md) | first version |  |

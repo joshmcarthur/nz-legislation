@@ -1,6 +1,6 @@
 # Commodity Levies (Maize) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/14cf9a7ad3cbeed374e945284cb15f961e773a19/206-commodity-levies-maize-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/206-commodity-levies-maize-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/206/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/799bcc3a23107291440f850b955c8db432913279/206-commodity-levies-maize-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/206-commodity-levies-maize-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/206/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/206** · Ended on 31 July 2012. Not on `main` · Ministry for Primary Industries
 
@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2012 | [Commodity Levies (Maize) Order 2012](../../../secondary-legislation/pco-drafted/2012/163-commodity-levies-maize-order-2012.md)<br>[Subordinate Legislation (Confirmation and Validation) Act 2006](../../../act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/14cf9a7ad3cbeed374e945284cb15f961e773a19/206-commodity-levies-maize-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0c7ca9c7b7322712e33dbba64cb9b55c168a322) |  |
-| 4 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f7233ef4a57e9bd99f5d43653d92ca7964fc12/secondary-legislation/pco-drafted/2006/206-commodity-levies-maize-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11cda2cb0f0014859c24e5891b1e52431b38539d..14cf9a7ad3cbeed374e945284cb15f961e773a19) |
+| 31 July 2012 | [Commodity Levies (Maize) Order 2012](../../../secondary-legislation/pco-drafted/2012/163-commodity-levies-maize-order-2012.md)<br>[Subordinate Legislation (Confirmation and Validation) Act 2006](../../../act/public/2006/80-subordinate-legislation-confirmation-and-validation-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/799bcc3a23107291440f850b955c8db432913279/206-commodity-levies-maize-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9ac68488964b959bb2c8c69da87f634449280cc) |  |
+| 4 August 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0485e2318f03b5d1ec53773774333b2a6050cfdd/secondary-legislation/pco-drafted/2006/206-commodity-levies-maize-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c38a3fa93b913d81a25558c870ca7c7e3af3ab5..799bcc3a23107291440f850b955c8db432913279) |

@@ -1,6 +1,6 @@
 # Insolvency Amendment Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81cb40f32e0d727e98df3725d504613760a4ad04/21-insolvency-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/21-insolvency-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2359ae4372d42733b94439de7f845878743aea29/21-insolvency-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/21-insolvency-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/21/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 21** · Ended on 3 December 2007. Not on `main` · Department of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/81cb40f32e0d727e98df3725d504613760a4ad04/21-insolvency-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4967e90ff3cda22ab0ed02c939f319d84cc7a3b4) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a5b44181063177e869837d9dfaba9bcef63f96/act/public/1999/21-insolvency-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3a5b44181063177e869837d9dfaba9bcef63f96) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d74bd0cefc0c6b31767be0b4a30608edde464ec5..81cb40f32e0d727e98df3725d504613760a4ad04) |
-| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/169aa421a3934c5397c20f8e71eb0541b6c2386b/act/public/1999/21-insolvency-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6b726a65868c986e22969f856cff6c424a14e70..81cb40f32e0d727e98df3725d504613760a4ad04) |
+| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2359ae4372d42733b94439de7f845878743aea29/21-insolvency-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea22a572587f2d83ffb8de326c6e5c8207d5a61d) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04a9dfaafa3f90186bb15e4cb0fbe7cb03b16569/act/public/1999/21-insolvency-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04a9dfaafa3f90186bb15e4cb0fbe7cb03b16569) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9770eb1bee67af05c75d7a7db1f9098fd89aef19..2359ae4372d42733b94439de7f845878743aea29) |
+| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95a466a49a72d52e50bf9b12fc1fa126d57f5cb6/act/public/1999/21-insolvency-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cce0f8355b79b128cf10177752d8d9916f5e89a..2359ae4372d42733b94439de7f845878743aea29) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad80791b578849dcf6c888c6d0213270655d95f4))
+- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98c6c5fba31d69cf6cb347309288a6398d73b062))

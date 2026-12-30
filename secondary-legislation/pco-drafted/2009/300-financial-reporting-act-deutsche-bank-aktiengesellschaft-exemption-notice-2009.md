@@ -1,6 +1,6 @@
 # Financial Reporting Act (Deutsche Bank Aktiengesellschaft) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6f2fe2c1126cd2326a56d2ab4e03d1d6ede92773/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/300/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbc3f1a224b34a4f1b10ded93efaa2b5bd5d0c82/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/300/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/300** · Ended on 1 October 2014. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f2fe2c1126cd2326a56d2ab4e03d1d6ede92773/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b96473463f2f0041c44044b0bf97171ff7f03b5) |  |
-| 5 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad08f4c54660c34f449bec651b3e5c41cb45385f/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f24c9e453bc0a9a3e7ccd3fbe2bb25993b8ecd0e..6f2fe2c1126cd2326a56d2ab4e03d1d6ede92773) |
+| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbc3f1a224b34a4f1b10ded93efaa2b5bd5d0c82/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/651da7302a6d12a7eb3b02ee6ace2ec063bda40a) |  |
+| 5 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/608e17892552d95edb5822b25415e5b222914af6/secondary-legislation/pco-drafted/2009/300-financial-reporting-act-deutsche-bank-aktiengesellschaft-exemption-notice-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ad28e2e47bfa5836fc69a2e1a09801356d8b696..fbc3f1a224b34a4f1b10ded93efaa2b5bd5d0c82) |

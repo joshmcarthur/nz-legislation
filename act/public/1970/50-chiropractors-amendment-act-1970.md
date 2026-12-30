@@ -1,6 +1,6 @@
 # Chiropractors Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c38f07e9a17ba1e8e9a1587cfea46d3bf896fb6/50-chiropractors-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/50-chiropractors-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8a1ea875e4231fb54954440c1fbc8c6430cb285/50-chiropractors-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/50-chiropractors-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/50/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26c028e19c981d6b70db3fcb3e51e6439d31d533/act/public/1970/50-chiropractors-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e08e5391906bfaa056eabb8c29d68c325bc32475/act/public/1970/50-chiropractors-amendment-act-1970.md) | first version |  |

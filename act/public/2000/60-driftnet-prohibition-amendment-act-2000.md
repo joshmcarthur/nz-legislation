@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4af7391ecd8d5f811c261698294e14c20900b484/act/public/2000/60-driftnet-prohibition-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4af7391ecd8d5f811c261698294e14c20900b484) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efcbca2b995a1323e55b5cb7977664938057992a/act/public/2000/60-driftnet-prohibition-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34fa6f826b7d4dde605d134216db5b1c7eb059f6..5fa5d69b192c702018c54b8d7925f664cc18ab8e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1af370db3995f5bdcc31f5dd3235408d6b05d351/act/public/2000/60-driftnet-prohibition-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1af370db3995f5bdcc31f5dd3235408d6b05d351) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031b6d063a1efbb7bc206d00a09b426d6a6484dd/act/public/2000/60-driftnet-prohibition-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1036fd01efd0d737dd410d40eeb268cb31c6a00a..0fb50a2ab6eddeffbc28647e1ce3542dd3de1ebe) |
 
 ## What this law changed (1)
 
-- 15 November 2000: [Driftnet Prohibition Act 1991](../../../act/public/1991/18-driftnet-prohibition-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fe3aedc962f406c36cd2e352c7db5f99bb0f5d9))
+- 15 November 2000: [Driftnet Prohibition Act 1991](../../../act/public/1991/18-driftnet-prohibition-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bb1dbc8144670768d49dc15ab58562b5bd4f6f4))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51adc0ac214f5e595bfc67d75e36222de98b9aaa/act/private/1961/3-thomas-adoption-discharge-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51adc0ac214f5e595bfc67d75e36222de98b9aaa) |  |
-| 24 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b094541e607cde78a2efd4964079e663a050ea4a/act/private/1961/3-thomas-adoption-discharge-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81e141925f06221abcaf4c72a1abacf6ed31415c..0665a65971dfff497834e22f09e163d1ded70400) |
+| 25 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44e4ea4dfda1f8b10afe061ef53097084b2b9693/act/private/1961/3-thomas-adoption-discharge-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44e4ea4dfda1f8b10afe061ef53097084b2b9693) |  |
+| 24 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21161ecc5e90ada15464fe76532a7c11f9813c0f/act/private/1961/3-thomas-adoption-discharge-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42f1155c2913285e34e1aefcdde5314cf1193a75..4e2bdd9e5fe6d28f0fdd5598e6d14eac60ec5f58) |

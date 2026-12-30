@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c159c204aa2fa3842be1e51f0587090c20d7c5d4/secondary-legislation/pco-drafted/2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md) | first version |  |
+| 1 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74d5327b861109f6e7df27064b4b23cdc4f0e038/secondary-legislation/pco-drafted/2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41aab67bd001745d19b1089c9e1bab7f6df40d6c))
+- 2 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a45069c45136177bbfaf8a6317be134a47cd860f))

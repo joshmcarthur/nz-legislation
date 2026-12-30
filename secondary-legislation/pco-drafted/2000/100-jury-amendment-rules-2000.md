@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f013aaad6bc1d8a97e0ded429a3b914c83efab18/secondary-legislation/pco-drafted/2000/100-jury-amendment-rules-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96ebf7896b3fbd6483310b31286d1e5c328e6d75/secondary-legislation/pco-drafted/2000/100-jury-amendment-rules-2000.md) | first version |  |

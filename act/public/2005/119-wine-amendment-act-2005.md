@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ab61293b86703c0a623ef1b94ff81d9cf9149b/act/public/2005/119-wine-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51ab61293b86703c0a623ef1b94ff81d9cf9149b) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/275e1f15d48863dc7624def351a98fa4fec82f09/act/public/2005/119-wine-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/523c7b31d5e22627181f0c6fedc7842fee864dd1..3e573a2c4b3872c534d5ce19280e167b5aec65bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/184f86d4ec1e407df30551da481db2bb268776b1/act/public/2005/119-wine-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/184f86d4ec1e407df30551da481db2bb268776b1) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/177bfc8cc6a6c99d426ba6770376b6c81921b339/act/public/2005/119-wine-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a92d945ef8a85558a168189528981d35bd80f78a..673621a39ceaf3f73722d1729f0f7e83586233ee) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c450d19f0ededb6fb065812fff80d51da6b96276))
+- 3 September 2007: [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a201e96fdcbead9f3ba3abbe69a29eedd1ea3094))

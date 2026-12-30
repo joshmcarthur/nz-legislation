@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4da5efe40019b0bc11058beb6f0bd38f2855af08/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4da5efe40019b0bc11058beb6f0bd38f2855af08) |  |
-| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d51d95e6d7bd90678654702e03988473d2cc9530/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/712fca0d243ddd3815f8d4a43737e289bd1633bb..4da83bf6b5a8f81cfc77fbaa5cea512fb9fa9a20) |
+| 26 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5871f66904a442b8bc01e566d31ca9ee477ce13a/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5871f66904a442b8bc01e566d31ca9ee477ce13a) |  |
+| 26 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c9546330381c17ccc90955e6d76d1741a201cb/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77a5ebd8f327018a2052572ccc54f5e959044123..b1a70a3459b7163033c95353c0db7ab57256ac82) |
 
 ## What this law changed (1)
 
-- 27 August 2019: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c20b64b734f2d0df4197f1012a222366cecc989))
+- 27 August 2019: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/783ca2f5728c55b1e73c5fbe8b316b7b7a97eff3))

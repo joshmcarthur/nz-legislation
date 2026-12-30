@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e303aec7e499c4f4ed09e910b16a413e41afc3f2/act/local/1893/16-otago-university-reserves-vesting-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e303aec7e499c4f4ed09e910b16a413e41afc3f2) |  |
-| 2 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f304597023fe3b8f18165e48fcf4b99721983c52/act/local/1893/16-otago-university-reserves-vesting-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd5a7e7b35da1eb03e2348336079cd9c2129fb09..b39366758657fe7df6a3fdde2ac89270af6ca36d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d0f5b1157f2294a507c059eae37248c30a3503e/act/local/1893/16-otago-university-reserves-vesting-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d0f5b1157f2294a507c059eae37248c30a3503e) |  |
+| 2 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ad8d4443cd0fc6c4d45e6c62a839f73bd3dc617/act/local/1893/16-otago-university-reserves-vesting-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c21409316dad2ae8d342127ce2405bf92eb9ad7..710cf9a3b1af983e17e51ea383a180b66f98503a) |

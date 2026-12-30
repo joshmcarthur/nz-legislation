@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7cd8f5177154a3131cad97b1f6f362ed3411d18/secondary-legislation/pco-drafted/2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a587f0f9ac3d95381398d55b3cbecd9c7b59bfa7/secondary-legislation/pco-drafted/2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md) | first version |  |

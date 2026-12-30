@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21fec1f91d59df19875ff62512701d66ce717231/secondary-legislation/pco-drafted/2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md) | first version |  |
+| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6bf03c4d3da0c5d9eaf72b176b426b4136d138e/secondary-legislation/pco-drafted/2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2015: [Financial Service Providers (Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/671efc6585b22084d5810068023b9395282f1774))
+- 6 June 2015: [Financial Service Providers (Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59aa27d4e8dcd5fde8098fa20c3e9d18a2bebb87))

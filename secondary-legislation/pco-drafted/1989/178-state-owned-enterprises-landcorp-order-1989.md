@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48523b4c228c8cdad7e90abf7ba124f0acd5cadf/secondary-legislation/pco-drafted/1989/178-state-owned-enterprises-landcorp-order-1989.md) | first version |  |
+| 12 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58ff32f85614ee3c0787c7b6bdb6d4e8228f5d57/secondary-legislation/pco-drafted/1989/178-state-owned-enterprises-landcorp-order-1989.md) | first version |  |

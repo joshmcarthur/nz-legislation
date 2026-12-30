@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd25a97a6dacbe9135b52ccd08bcb529c575061/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cd25a97a6dacbe9135b52ccd08bcb529c575061) |  |
-| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e385cb0312bcbcb42a6b3b5cfc3a1f150306eabb/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f92f07a9edbcb45b28a228c7db9fd497c2f7db63..473af34e78c7c562973a262c0683e3023ae06662) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d4e58b8bb067110316b102de0498fbb8c254655/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d4e58b8bb067110316b102de0498fbb8c254655) |  |
+| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/916f3277c804375c12323da3c3ee98fc13cf8374/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a207df5690907ef155b226ffee2831dd0f9eaae..291f23fe4465c00ae0fe67b834aa70cebb76dccb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47a8e53077440c4817fa13a871a3e172cd4a545d))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27be028c0c0c92b2190c08c9bbb28563cfcac8c))

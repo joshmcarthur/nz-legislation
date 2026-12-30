@@ -1,6 +1,6 @@
 # Mental Hospitals Reserves Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93a500e34fa8dd055d899f5451de9d201e202007/257-mental-hospitals-reserves-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/257-mental-hospitals-reserves-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/257/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ae0663e26decb3e8c6cce7940765f3cccdc74db/257-mental-hospitals-reserves-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/257-mental-hospitals-reserves-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/257/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 257** · Ended on 3 June 2017. Not on `main` · Ministry of Health
 
@@ -10,6 +10,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/93a500e34fa8dd055d899f5451de9d201e202007/257-mental-hospitals-reserves-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc5b86d2a9e56c810aecd1e2778df7cdda8da1b9) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d359ec6425a3470c5758fd79540636d7ab037e05/act/public/1908/257-mental-hospitals-reserves-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d359ec6425a3470c5758fd79540636d7ab037e05) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbf7fa1cc117d0fe215555760ebc4234a38975cd..93a500e34fa8dd055d899f5451de9d201e202007) |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f9cbe1788e08b8ac9a0cfa0000977ea3f197937/act/public/1908/257-mental-hospitals-reserves-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/798001ceb3362dab89456d50fb8c29e42b1c09fd..93a500e34fa8dd055d899f5451de9d201e202007) |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ae0663e26decb3e8c6cce7940765f3cccdc74db/257-mental-hospitals-reserves-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6d86f6ef06f84a80f9f126e3ca558cb1f18e7eb) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c7e81efdebfed39c33624be4600d9781331f847/act/public/1908/257-mental-hospitals-reserves-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c7e81efdebfed39c33624be4600d9781331f847) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3b18e8faa5b4f2dd0a10ef979e4bbb68295a6ab..1ae0663e26decb3e8c6cce7940765f3cccdc74db) |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38a09738119c6d751addb9d5beb6c8be9b2edf94/act/public/1908/257-mental-hospitals-reserves-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d95e2bd1eadf18e11486adb460b228d54fc3b45..1ae0663e26decb3e8c6cce7940765f3cccdc74db) |

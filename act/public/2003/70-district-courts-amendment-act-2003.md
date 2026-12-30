@@ -1,6 +1,6 @@
 # District Courts Amendment Act 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8cc2f4c248a9316109e18b1cc40a67dca3b30a85/70-district-courts-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/70-district-courts-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/017354db06b4bef20a055cfd1d35709769b6e831/70-district-courts-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/70-district-courts-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/70/en/latest/) · [All legislation](../../../README.md)
 
 **2003 No 70** · Ended on 1 January 2018. Not on `main` · Ministry of Justice
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cc2f4c248a9316109e18b1cc40a67dca3b30a85/70-district-courts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71592683d9b5adfe5c5d97cf31dc64f632156efb) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bf10ee4c1445cb7b108590add776b2dc3b00872/act/public/2003/70-district-courts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bf10ee4c1445cb7b108590add776b2dc3b00872) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8975f457a0bd8776bb939e4f7970425bb7d59780..8cc2f4c248a9316109e18b1cc40a67dca3b30a85) |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6cf3369fab29dc822e565fb0fd2c5014eca82d9/act/public/2003/70-district-courts-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2cdbc3bf28c85b705161cd0312caea6ff810514a..8cc2f4c248a9316109e18b1cc40a67dca3b30a85) |
+| 1 January 2018 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/017354db06b4bef20a055cfd1d35709769b6e831/70-district-courts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c52f0f73564346f175c8b7b6b68338886967d68) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4665a6e9129e174e3325a699b1c5bac94ab5379b/act/public/2003/70-district-courts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4665a6e9129e174e3325a699b1c5bac94ab5379b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e4277996934a851ae9207913a0d2be257027e4a..017354db06b4bef20a055cfd1d35709769b6e831) |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3d9e97f0c1c0cfb6ae2d69263c34f13357cfd90/act/public/2003/70-district-courts-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c8f767e478a7290ad4482bfe4ab032a05cf6390..017354db06b4bef20a055cfd1d35709769b6e831) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [District Courts Amendment Act 2002](../../../act/public/2002/63-district-courts-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d236e086176a3a2457d182729e02cec757365fe0))
+- 3 September 2007: [District Courts Amendment Act 2002](../../../act/public/2002/63-district-courts-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a42f0d5ba346b4c9953cfbb85cd06976d3597185))

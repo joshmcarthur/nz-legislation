@@ -1,6 +1,6 @@
 # Customs Orders Confirmation Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b90ca2a73c4e32201de5ef93de16c85f98dc94d/36-customs-orders-confirmation-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/36-customs-orders-confirmation-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6885ddf76fab254b02935dcce7c9c93cd14e203/36-customs-orders-confirmation-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/36-customs-orders-confirmation-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/36/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60398a94e7aad4db793e41c376c77738d58e85a4/act/public/1976/36-customs-orders-confirmation-act-1976.md) | first version |  |
+| 1 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aed3f54cef2aeedcbdeb9820ce72852da241e49a/act/public/1976/36-customs-orders-confirmation-act-1976.md) | first version |  |

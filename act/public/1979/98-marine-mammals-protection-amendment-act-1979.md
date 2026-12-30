@@ -1,6 +1,6 @@
 # Marine Mammals Protection Amendment Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9cd1249a5292525398749bdd8b5694094ff16a4a/98-marine-mammals-protection-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/98-marine-mammals-protection-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/98/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89acc7a5fda89a66abccbef3828166e7850b5d8d/98-marine-mammals-protection-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/98-marine-mammals-protection-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/98/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 98** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a73495cc6d3c17493948cd9c9c1c408d6037108/act/public/1979/98-marine-mammals-protection-amendment-act-1979.md) | first version |  |
+| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfce5609d53b9a909b1f8bc4eac11f7598dadde7/act/public/1979/98-marine-mammals-protection-amendment-act-1979.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2005: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92dcf0981af316e7ae7241dc5d98aca6b2834986))
+- 22 December 2005: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a145cf6d02f75d0a35f5b3b19299f9687980deb))

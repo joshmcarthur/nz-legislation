@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66f3390a2f1c2eb649951f3dcfad686a69222d8b/secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66cc8e773ccfc957eba197a5e659cd6cbf299053/secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2023: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c08a5e81b4098506606ae779a1dd2f249810c8a2))
+- 27 July 2023: [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97b50c2b21bc87e0d9b207358bdf7be4e971546a))

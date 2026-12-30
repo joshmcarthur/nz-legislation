@@ -1,6 +1,6 @@
 # National Endowment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9cad0e672967490dfda738e21863c1d5291a5b86/58-national-endowment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/58-national-endowment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/527939251500fa5b71d769ab6a48b2477db7ad11/58-national-endowment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/58-national-endowment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/58/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32cca5f217eccb370826f68cce3e4ee58fb265a1/act/public/1907/58-national-endowment-act-1907.md) | first version |  |
+| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0efb67b8ee5b1984b12cdaacdb8545fa412b07a1/act/public/1907/58-national-endowment-act-1907.md) | first version |  |

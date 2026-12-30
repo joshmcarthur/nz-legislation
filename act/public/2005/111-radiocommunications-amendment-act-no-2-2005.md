@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c65af017989dc010b08ffed8b7532475fee40cd/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c65af017989dc010b08ffed8b7532475fee40cd) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03c9664f7e79b4117b08b19a18d6ed4b39a6074d/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4786642ada3501dbb3c439fc56377ee0d901d9ad..2c52ebca45bbf58c5d025fdc5437c766392f8589) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/467160f2c9c385c9d3468d51bd29a05a1831d67d/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/467160f2c9c385c9d3468d51bd29a05a1831d67d) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81d782061541b3d59facebaef612638854210792/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f46723cfb148c2558af593181acdbd8e8d4244ed..aadfff2058a8430a0facfb56cf9379a41d65bcf1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76ce42209dac7a5a17604dd3806a9bebd1082ef6))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4106d23c9884dfef63c39b593b7c2f93cf47daf5))

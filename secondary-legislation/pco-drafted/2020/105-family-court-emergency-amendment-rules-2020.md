@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1176680cce2ad581da09469fa8ce25dd55bbda1/secondary-legislation/pco-drafted/2020/105-family-court-emergency-amendment-rules-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6398597b0e8dba088fa63723a232c7171710a39/secondary-legislation/pco-drafted/2020/105-family-court-emergency-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 June 2020: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3962a64de4ded50b2bd0466ad9e0690d9544cfa8))
+- 5 June 2020: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c9d73b116444d1b36f19dd2e63166208e019d5b))

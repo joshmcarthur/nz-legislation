@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04a3528d53ade125d8519edb240b31b4460d64b5/secondary-legislation/pco-drafted/2011/303-local-government-remuneration-authority-levies-amendment-regulations-2011.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f825eb380bb62ea050b816bf2ccd37f47d7991e/secondary-legislation/pco-drafted/2011/303-local-government-remuneration-authority-levies-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2011: [Local Government (Remuneration Authority Levies) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/54-local-government-remuneration-authority-levies-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7cfe25303f74d863d4596a8efd3bbf4776d88af))
+- 29 September 2011: [Local Government (Remuneration Authority Levies) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/54-local-government-remuneration-authority-levies-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e02a0941dbece49410ab394fad3312160517f4be))

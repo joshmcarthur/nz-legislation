@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c6f367d393c909938b145506500f4afeeb5df0d/act/public/2024/7-legal-services-amendment-act-2024.md) | first version |  |
+| 7 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/188b4ab842ebda1e21126df168dedd3a3b129568/act/public/2024/7-legal-services-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 March 2024: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/847aff5c0c6022b8fa797ed38659d54cfa9baeb8))
+- 21 March 2024: [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85e692a5207a600303c4e228a2f85d99b416ba49))

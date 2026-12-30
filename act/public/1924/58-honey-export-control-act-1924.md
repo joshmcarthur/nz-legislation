@@ -1,6 +1,6 @@
 # Honey-export Control Act 1924
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b033ceee01d8d617c7ac9eed49625fe481472e0/58-honey-export-control-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/58-honey-export-control-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0a474c05820c499c14c7d69bf9bed6d29705ba69/58-honey-export-control-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/58-honey-export-control-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/58/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad15e8dc9a1fbd6edba7aa06520b26bfee2acf07/act/public/1924/58-honey-export-control-act-1924.md) | first version |  |
+| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd2e9a0dae4e3ccc001363036f1c8ef2b09d478/act/public/1924/58-honey-export-control-act-1924.md) | first version |  |

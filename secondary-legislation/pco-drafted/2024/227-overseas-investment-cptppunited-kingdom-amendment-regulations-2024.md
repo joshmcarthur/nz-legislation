@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/045a5fd45c45731ada8d41c21d9d8bd84203d68e/secondary-legislation/pco-drafted/2024/227-overseas-investment-cptppunited-kingdom-amendment-regulations-2024.md) | first version |  |
+| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/858fb63fce83d45a9d2b860f36a697c2abdb0ce3/secondary-legislation/pco-drafted/2024/227-overseas-investment-cptppunited-kingdom-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2024: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a757a0b0fe1b567eca6f48cbccf9f2da145f637))
+- 15 December 2024: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd6c240d9f6693675d27da21ad0723ae37a64e49))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15c2267641b9600590a8d28d5dce11799581a80d/secondary-legislation/pco-drafted/2016/192-gambling-amendment-act-no-2-2015-commencement-order-2016.md) | first version |  |
+| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14bde55d47b8dcebacf99b111f510bf2bbfd744d/secondary-legislation/pco-drafted/2016/192-gambling-amendment-act-no-2-2015-commencement-order-2016.md) | first version |  |

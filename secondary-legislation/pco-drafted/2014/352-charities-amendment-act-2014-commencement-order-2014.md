@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7302d105121798c40d562f77077591c15e9dde90/secondary-legislation/pco-drafted/2014/352-charities-amendment-act-2014-commencement-order-2014.md) | first version |  |
+| 17 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21926c87f959f76d908bf2d1e0857fa7b796ec07/secondary-legislation/pco-drafted/2014/352-charities-amendment-act-2014-commencement-order-2014.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/578231dc384c7c07608f8c37cb3873109703d644/act/public/1876/77-cromwell-racecourse-reserve-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/578231dc384c7c07608f8c37cb3873109703d644) |  |
-| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0656bcd5d51fc5d3f95be9a29c62a0c42e86e96/act/public/1876/77-cromwell-racecourse-reserve-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30c12d5d18610b868e312d5a3519f87369a607aa..92a43cf0a49db7504165986bcb948a584d6850a3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6de3ff46b7d5ec208d245606385479ed01274b5/act/public/1876/77-cromwell-racecourse-reserve-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6de3ff46b7d5ec208d245606385479ed01274b5) |  |
+| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/debaf6b589cab82666c257d58b7bee90cbcca7cc/act/public/1876/77-cromwell-racecourse-reserve-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/511023e5132c221e390278c115b93621cd806413..0a9bc9d1fb894581210d5483399b2b349788b0a3) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33f92c5ef0885d9241edbf98ae1cd7d4064940be/act/public/2005/102-flags-emblems-and-names-protection-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33f92c5ef0885d9241edbf98ae1cd7d4064940be) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b48f4fb302e168120393a6f4dc9e7a337b748024/act/public/2005/102-flags-emblems-and-names-protection-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3149e356a0a2b0ad850e195e91e045031639f9d7..05f8a75322b17a2dc14d2151cd41e0304d2c98fe) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e342a065a55d77943cd1ef672eae039829b3e405/act/public/2005/102-flags-emblems-and-names-protection-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e342a065a55d77943cd1ef672eae039829b3e405) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbdcafeddb3f4c4d1842872f4e51f5cd6e64fed4/act/public/2005/102-flags-emblems-and-names-protection-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d207e6f718e5dee57ae45c4aa6f5605cd0ed2261..6ebf2a25bc00039c59d252358bb3ca269feffee2) |
 
 ## What this law changed (1)
 
-- 29 August 2007: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fca8e920c00f51d09018aaab4016c01a6414b2d))
+- 29 August 2007: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5851710ba8da2bbf0c44873e8797265b1b2c3b49))

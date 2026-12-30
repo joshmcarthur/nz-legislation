@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1935
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/57827ea20d13a3372f52ebc23f59b3c6c883f171/18-judicature-amendment-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/18-judicature-amendment-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20f14f291702b998b30606b13de37ad2a7640aa4/18-judicature-amendment-act-1935.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1935/18-judicature-amendment-act-1935.md) · [Official version](https://www.legislation.govt.nz/act/public/1935/18/en/latest/) · [All legislation](../../../README.md)
 
 **1935 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ccae4cb71b3d14b07b7f81f200ee4493f9ce8e8/act/public/1935/18-judicature-amendment-act-1935.md) | first version |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25b5ee397ebe1662532fba09ceeb3e1e67f15395/act/public/1935/18-judicature-amendment-act-1935.md) | first version |  |

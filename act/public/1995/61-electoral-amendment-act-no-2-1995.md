@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1071ea4188798d56a7d2db6e64aca859973b2019/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1071ea4188798d56a7d2db6e64aca859973b2019) |  |
-| 6 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0223645e6b38ed1407f1b38b19fef6aa022a7a90/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/394143d428cd3225462f3a3b52e89a839bcb0b86..6decb2dba3525af1a5fde26e9d4abd5c66e02419) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5c0224047122adc67ab520df9205c8d999870c2/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5c0224047122adc67ab520df9205c8d999870c2) |  |
+| 6 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa286b897b1a9fb9284cc7180e89b3247ea8265b/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e6bc1e74a1f99acfa1bef108b9ba85452bc34e5..dd117f9e46cb6bec5f8730efa1a908037b0f1982) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d9f915d64024cd1651e62423aa9e78bcb9592b8))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d79814969e89ca4a1a3daec27fe08a326e0d7358))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/617d5c16aff8bc00e06bc583fcc7714ca141754e))

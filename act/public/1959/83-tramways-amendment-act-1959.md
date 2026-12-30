@@ -1,6 +1,6 @@
 # Tramways Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1eba779c89d088db8a43779873a026c1fb111fe1/83-tramways-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/83-tramways-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/83/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aaae56a1aff3844cc66fbb9ba404b07f04c25cd0/83-tramways-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/83-tramways-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/83/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 83** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81296dd03c30ad714848d82cdbfc9bd8f82e760e/act/public/1959/83-tramways-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/134e341b5bfe0c0d1ce37742e7fa0591eb4a2791/act/public/1959/83-tramways-amendment-act-1959.md) | first version |  |

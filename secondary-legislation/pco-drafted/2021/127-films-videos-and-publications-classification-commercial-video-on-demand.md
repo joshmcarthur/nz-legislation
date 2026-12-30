@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b6cf5723632cf6426dda89452ea8b4165a2d967/secondary-legislation/pco-drafted/2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6bde0eb488572c42345bb986df7f5b37ab73d67/secondary-legislation/pco-drafted/2021/127-films-videos-and-publications-classification-commercial-video-on-demand.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2021: [Films, Videos, and Publications Classification Regulations 1994](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f123b3291696c4945151c5f624b48fb1a763457e))
+- 1 August 2021: [Films, Videos, and Publications Classification Regulations 1994](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da3b0719ab651de3c92d2f28e29b3903586c119f))

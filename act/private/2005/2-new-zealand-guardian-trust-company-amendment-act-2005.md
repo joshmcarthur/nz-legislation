@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de59d67bc4f92c346fc197b80b1c77ed5c156dec/act/private/2005/2-new-zealand-guardian-trust-company-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de59d67bc4f92c346fc197b80b1c77ed5c156dec) |  |
-| 16 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c52f38fd1f2bf55f4f41eceb084d24791f99921/act/private/2005/2-new-zealand-guardian-trust-company-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76580e6885a584f69fa36c6ecd1411561b962261..28b0d6cdfc984df92e0427ed17b5a3d15ed82346) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39f259c428f141014ae034dcf3ba2670732b54cb/act/private/2005/2-new-zealand-guardian-trust-company-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39f259c428f141014ae034dcf3ba2670732b54cb) |  |
+| 16 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e71e37e4eba25a9263f8a772c2def3f5feb8788/act/private/2005/2-new-zealand-guardian-trust-company-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d34fc1f8bd9380fa7f9d18a03276a153f48c2574..b3f96d081a5dcddec3803c65aad6b8f076a67356) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Guardian Trust Company Act 1982](../../../act/private/1982/3-new-zealand-guardian-trust-company-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1817deb86b45b4571bfee6d6787dd6b841106f2c))
+- 3 September 2007: [New Zealand Guardian Trust Company Act 1982](../../../act/private/1982/3-new-zealand-guardian-trust-company-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa4652d74bcb2307f3697510243e9a3f4dd22a16))

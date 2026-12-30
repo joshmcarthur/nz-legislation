@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce9a40693be073778b1765f786b60a016648937d/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce9a40693be073778b1765f786b60a016648937d) |  |
-| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6fb084a12702415d45797e2ba6715279c900e6e/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aba22e49d58143ac2e0d7638544e2fd5e37185dd..00297db93185cc3f17b198ba4694ea2eb30ffa0f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3260f8abec7822d3d1da3df09cce048a0160d879/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3260f8abec7822d3d1da3df09cce048a0160d879) |  |
+| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4546c8a3bb0e4bfe35301bc42fa193b54faf2693/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdf98e664255df7730cc46362029758107de8906..c72477ab2bd42006faaeb54d942dfb47afa38224) |

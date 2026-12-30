@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e503f777dab72ab177c06e7aafc892fbcaabf2a/secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20d492213a11aa44e6e12cb93762d956e55019b8/secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md) | first version |  |

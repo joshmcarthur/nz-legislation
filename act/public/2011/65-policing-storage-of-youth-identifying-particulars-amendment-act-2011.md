@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24e962408534ce0217d159efc1392e550abcc2bc/act/public/2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1443db16d80e6a97f0313e0f7c15f9481ae7f955/act/public/2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2011: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c37a23fe211bb034b55f08213ae215b62ba43f0c))
+- 30 August 2011: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8ea9d8e7e88cf09c97aee9aa1b8466248380376))

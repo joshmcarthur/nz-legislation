@@ -1,6 +1,6 @@
 # Volunteers Act 1881
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/788f43dbbe68fa6ab23fed22f36f7761fd25e921/24-volunteers-act-1881.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1881/24-volunteers-act-1881.md) · [Official version](https://www.legislation.govt.nz/act/public/1881/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38ff09badc2eb0ef549b88e92b168e43abad153c/24-volunteers-act-1881.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1881/24-volunteers-act-1881.md) · [Official version](https://www.legislation.govt.nz/act/public/1881/24/en/latest/) · [All legislation](../../../README.md)
 
 **1881 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36df6f38a8573473f9bad6a721e21843605ffc01/act/public/1881/24-volunteers-act-1881.md) | first version |  |
+| 23 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c105efa81230d13fa6e04c736e30e5f40b996457/act/public/1881/24-volunteers-act-1881.md) | first version |  |

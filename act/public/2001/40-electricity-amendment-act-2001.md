@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Electricity Amendment Act 2004](../../../act/public/2004/80-electricity-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/303ab183f84de654f503e5f5b099925599fb08bd/act/public/2001/40-electricity-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/303ab183f84de654f503e5f5b099925599fb08bd) |  |
-| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fdf5ffb1d0362830afaa0c50c40afba9cf5f23c/act/public/2001/40-electricity-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6b0668638e65f9e9f508bf12aa9d20278d312e1..04d829e988b41be812b1797ee2a98a0052392ce6) |
+| 3 September 2007 | [Electricity Amendment Act 2004](../../../act/public/2004/80-electricity-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fc23fbcb831415f9721344a7d5f67b9512190a7/act/public/2001/40-electricity-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fc23fbcb831415f9721344a7d5f67b9512190a7) |  |
+| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/222f396566be611970faab3fe0868c5b19f10d56/act/public/2001/40-electricity-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c652ed1e7e1c3315daf9beb97f1d34a4954b019..26622e1daf02f9aaf01e48c09dd4c10a57d55ab5) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/492af39c69b9cfc8cf949d5a2a2f5ad072e94ee6))
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50938ba859be065dce215993f169f5c144b7058d))
+- 3 September 2007: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd3d344270c5855f04dd1f0159d88eb4c5a0c661))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf2e240bc8b25bc57510f5b4ccb0b1e55625d0db))

@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/704b0250cd45bbda784bce3bfc2f604d257ab11c/77-parliamentary-annuities-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2de6e943a8741e3a94fbe1ff4926c9c4884a631/77-parliamentary-annuities-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/77/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/77** · Ended on 4 May 2012. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/704b0250cd45bbda784bce3bfc2f604d257ab11c/77-parliamentary-annuities-determination-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6576bec84b2affbcc359f7dd8a1e584ad16460f) |  |
-| 31 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/368d6a20c8dd44e6d0ed2fc47b38c54580260a7d/77-parliamentary-annuities-determination-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1d0bff943153506e5428c92c1798fadb689d698) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/368d6a20c8dd44e6d0ed2fc47b38c54580260a7d..704b0250cd45bbda784bce3bfc2f604d257ab11c) |
-| 19 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acf5f1a1f30c796c17acf0db84967ca2a2d073d3/secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/66b3a5526ef30bf99c3b61d11efd632341aa7e40..704b0250cd45bbda784bce3bfc2f604d257ab11c) |
+| 4 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2de6e943a8741e3a94fbe1ff4926c9c4884a631/77-parliamentary-annuities-determination-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78f735d838d153affc290ed045024603b087ccae) |  |
+| 31 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81f9dc4e44a0d0ccd4d481ed05199d0871ee5316/77-parliamentary-annuities-determination-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52ed24c524f9a12ed357dea5c186cf0c310e7410) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81f9dc4e44a0d0ccd4d481ed05199d0871ee5316..a2de6e943a8741e3a94fbe1ff4926c9c4884a631) |
+| 19 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eec3be22d6e40d6803d9f90c703a1a201af945a/secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0b3e221452102a9783ca377fe338ff9235ae1bd..a2de6e943a8741e3a94fbe1ff4926c9c4884a631) |

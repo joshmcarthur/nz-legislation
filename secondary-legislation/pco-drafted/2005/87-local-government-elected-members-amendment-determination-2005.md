@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e98845527dc0b8770046fab3312e9cef661b12cd/secondary-legislation/pco-drafted/2005/87-local-government-elected-members-amendment-determination-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20dd4c444ae60b6eefa10faf559dab94384ae99d/secondary-legislation/pco-drafted/2005/87-local-government-elected-members-amendment-determination-2005.md) | first version |  |

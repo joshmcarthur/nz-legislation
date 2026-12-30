@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44be3a6a6346d7314b27f267d11671a893a761a7/secondary-legislation/pco-drafted/2008/294-fisheries-notification-of-proposal-to-establish-te-wakatehaua-taiapure-local.md) | first version |  |
+| 5 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/856593c9ee342744e1fcd98b015a94fd5c575351/secondary-legislation/pco-drafted/2008/294-fisheries-notification-of-proposal-to-establish-te-wakatehaua-taiapure-local.md) | first version |  |

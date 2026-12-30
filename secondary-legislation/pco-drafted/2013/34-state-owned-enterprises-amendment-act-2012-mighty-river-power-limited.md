@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7378605414286d60c0e992632c60b8a1373c8dce/secondary-legislation/pco-drafted/2013/34-state-owned-enterprises-amendment-act-2012-mighty-river-power-limited.md) | first version |  |
+| 4 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fab6a3f6cd3090e8f77a5274fd5fa60ebb11c0b/secondary-legislation/pco-drafted/2013/34-state-owned-enterprises-amendment-act-2012-mighty-river-power-limited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 March 2013: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/397e7ea2b8082056b0d623a084c21ba216b3e370))
+- 8 March 2013: [State-Owned Enterprises Amendment Act 2012](../../../act/public/2012/44-state-owned-enterprises-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebbaad90c4db99fc71eec8fe1621a8bd2dbfaa8c))

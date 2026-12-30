@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7adb38a3fb5d3246951fdcda89fc9f2b0a695755/secondary-legislation/pco-drafted/2015/299-fisheries-notification-of-ngai-tumapuhia-a-rangi-maori-marae-committee-tangata.md) | first version |  |
+| 19 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb83adb75686c6e4f9605e3f0d9e04aa24caee34/secondary-legislation/pco-drafted/2015/299-fisheries-notification-of-ngai-tumapuhia-a-rangi-maori-marae-committee-tangata.md) | first version |  |

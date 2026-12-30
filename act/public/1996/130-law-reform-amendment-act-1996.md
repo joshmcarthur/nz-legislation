@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a38a79de48cd9991d0f49850467937a3d55671f7/act/public/1996/130-law-reform-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a38a79de48cd9991d0f49850467937a3d55671f7) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47496a9d044ad6383068e1ad255e345a78025c9f/act/public/1996/130-law-reform-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a9c1439df5b58c4650c3a078cb3cbe46ff1724c2..8ed95457ca27ad05af401fa46d99a4a118032f28) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cd28c908d1a297a114ac3e4776e0b0142155a94/act/public/1996/130-law-reform-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd28c908d1a297a114ac3e4776e0b0142155a94) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/014e085af32fcda3135ed026881f9f75b9062420/act/public/1996/130-law-reform-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdb36d0110dcd752c40fac859857f59447ee0541..eff9a14bf87006e65a81d59559609dfa8e50fde8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Law Reform Act 1936](../../../act/public/1936/31-law-reform-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56a2afb19c03a5d3c7982fe4e3e644262bc52842))
+- 3 September 2007: [Law Reform Act 1936](../../../act/public/1936/31-law-reform-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ab8cf0e50ccab49b6b029c3481da1d7e93f46dd))

@@ -1,6 +1,6 @@
 # Justices of the Peace Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eabbbe9047c9db1b3ae07211d6788876536bd445/27-justices-of-the-peace-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/27-justices-of-the-peace-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e3311a0742065d240e8aaf80628a4d09bca461db/27-justices-of-the-peace-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/27-justices-of-the-peace-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/27/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0ce2547c221341adeb6f831f02a0211fad1b5ea/act/public/1858/27-justices-of-the-peace-act-1858.md) | first version |  |
+| 8 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c747071fb5b86981687706b47fb5137d619ef1e/act/public/1858/27-justices-of-the-peace-act-1858.md) | first version |  |

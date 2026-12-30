@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f66f19d2eec2238a5e9c1ad86a9e6d98268e5efe/secondary-legislation/pco-drafted/2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md) | first version |  |
+| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40ea335ce5cfd77bf9cdd1460ebed40d621839ae/secondary-legislation/pco-drafted/2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 October 2022: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7253b2886de6a538435ba576b7e2feed2f7c4bb7))
+- 10 October 2022: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86be068465b45a58f7c3278bb046f3544d186c2c))

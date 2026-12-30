@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 | Corrections (Mothers with Babies) Amendment Act 2008 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a7a4a437705ad06e3e4b8b3385c234e999533bd/act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a7a4a437705ad06e3e4b8b3385c234e999533bd) |  |
-| 25 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25f5029fdd654e3555400ebc2ac6df5401a11e3c/act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4745a6979f186daada5152f888317823c1fa55a2..c9d9f8d4cadd4772613e2f33cb913351d6c9a2de) |
+| 19 September 2011 | Corrections (Mothers with Babies) Amendment Act 2008 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89447b46b8f47e58445c19b7abc98ad16d8921e/act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b89447b46b8f47e58445c19b7abc98ad16d8921e) |  |
+| 25 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b5b54b3196f11b69925525b30f053918a75d90e/act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbe58cc2990bf8b35496d6bdce4bb006523fc44e..29bb3e0528d0a4fbdb50100d0c71161926669148) |
 
 ## What this law changed (2)
 
-- 19 September 2011: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36b47cf3b5d40cecb754ad929194db17145a78aa))
-- 19 September 2011: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2aa6008233a85b02b0f740434867181ccaaa1ef))
+- 19 September 2011: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acabff5d2f620ac446e4868b70c629f0905052f8))
+- 19 September 2011: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd9be553f60acce5e38583fda1578a74b8ea41f9))

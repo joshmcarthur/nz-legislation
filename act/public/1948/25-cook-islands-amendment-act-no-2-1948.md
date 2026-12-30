@@ -1,6 +1,6 @@
 # Cook Islands Amendment Act (No 2) 1948
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ab7b991d1964ddd5adf05825ee04309afd20b54/25-cook-islands-amendment-act-no-2-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/25-cook-islands-amendment-act-no-2-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c186b510e5f556874e9550ecf2969898cd430e7/25-cook-islands-amendment-act-no-2-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/25-cook-islands-amendment-act-no-2-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/25/en/latest/) · [All legislation](../../../README.md)
 
 **1948 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2ed883f45252fca09f65f4969d2acbf3d8be409/act/public/1948/25-cook-islands-amendment-act-no-2-1948.md) | first version |  |
+| 29 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d70cb86ece025ce4c03ce89cbeff47defbbf43ab/act/public/1948/25-cook-islands-amendment-act-no-2-1948.md) | first version |  |

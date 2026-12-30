@@ -1,6 +1,6 @@
 # Otago Southern Trunk Railway Amendment Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff05f720bfe6886e2ef18af75446d5ec7cfbafa8/1-otago-southern-trunk-railway-amendment-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1867/1-otago-southern-trunk-railway-amendment-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/local/1867/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6cb0947c53cb9cfa3096cf4951a989e55cdbc6c/1-otago-southern-trunk-railway-amendment-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1867/1-otago-southern-trunk-railway-amendment-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/local/1867/1/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75cecd35481f513f267dea55e9bb946659261e9a/act/local/1867/1-otago-southern-trunk-railway-amendment-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f02df5d7d9cf22fde8ff52d1412ee545f7c7317d/act/local/1867/1-otago-southern-trunk-railway-amendment-act-1867.md) | first version |  |

@@ -1,6 +1,6 @@
 # Misuse of Drugs Amendment Act (No. 2) 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7caa944a77a175be2ab0cbc003d58138b4a58b22/132-misuse-of-drugs-amendment-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/132-misuse-of-drugs-amendment-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/132/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33fd6e252f8f75f4b570419a39dc4d33e0ec6057/132-misuse-of-drugs-amendment-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/132-misuse-of-drugs-amendment-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/132/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 132** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/477238208b9a2cc7cc29f786fd1572325e9646da/act/public/1979/132-misuse-of-drugs-amendment-act-no-2-1979.md) | first version |  |
+| 12 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49d286173d38d60cad5fa706323c6ba1a2c31e8a/act/public/1979/132-misuse-of-drugs-amendment-act-no-2-1979.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d30a093c2780ba1538f3db6c81084597c925bbb3))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b24461b26ce24be729ab5a48507dada27580547))

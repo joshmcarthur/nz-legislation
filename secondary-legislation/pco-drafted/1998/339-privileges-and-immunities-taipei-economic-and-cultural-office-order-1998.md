@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82590ff9ce815ce3e58b390d3e08271817d5792a/secondary-legislation/pco-drafted/1998/339-privileges-and-immunities-taipei-economic-and-cultural-office-order-1998.md) | first version |  |
+| 6 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b67acee3093aa8c29083d7e598058b9ff6bc915/secondary-legislation/pco-drafted/1998/339-privileges-and-immunities-taipei-economic-and-cultural-office-order-1998.md) | first version |  |

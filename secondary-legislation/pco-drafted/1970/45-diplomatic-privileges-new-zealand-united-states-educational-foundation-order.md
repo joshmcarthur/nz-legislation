@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e11f93a6ab79151661b99c35c43881fec7459465/secondary-legislation/pco-drafted/1970/45-diplomatic-privileges-new-zealand-united-states-educational-foundation-order.md) | first version |  |
+| 26 March 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5171446784a331762e7c57d1796fe022132345f/secondary-legislation/pco-drafted/1970/45-diplomatic-privileges-new-zealand-united-states-educational-foundation-order.md) | first version |  |

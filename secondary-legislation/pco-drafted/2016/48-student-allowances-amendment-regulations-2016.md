@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75efca7f834d680c96972dcd5f48d8352a2b34a7/secondary-legislation/pco-drafted/2016/48-student-allowances-amendment-regulations-2016.md) | first version |  |
+| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0305044ea2b5f75cf8f51b4dd1a5fc0cfcc4c289/secondary-legislation/pco-drafted/2016/48-student-allowances-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 March 2016: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1955d2edfd032febc000a6dbd5ea5e45d11fef5))
+- 28 March 2016: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bafa7895b4d33040b6829864591f99ba3a4af879))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e715ab5b9091d5057bdb66245bdde3f3da52776c/act/public/2025/66-medicines-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e715ab5b9091d5057bdb66245bdde3f3da52776c) |  |
-| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8854f634848417a394fae54a78cec656e573789/act/public/2025/66-medicines-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1660412593efff6c7004b07c4047ff9410672cb7..57c1d28a88d94c83d6f65b8c29f7528b1b23c82d) |
+| 18 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab905772e22c2971dde64fa393ec8374e1be90e7/act/public/2025/66-medicines-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab905772e22c2971dde64fa393ec8374e1be90e7) |  |
+| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d802b51a5f6ed80bd982ce6569285b66702342e0/act/public/2025/66-medicines-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7327a87fedc1991ab56821821d5339eafc71a954..c8f5951009359f956bdc08d9b694fcd22c6096ae) |
 
 ## What this law changed (2)
 
-- 19 November 2025: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac069483a655974345679c9d53d111e6acd70dd))
-- 10 July 2026: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d174795a1357e552d050bd08ccd667c6f249a37))
+- 19 November 2025: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/089a7bff2d1ebad43fcfb00629b31699c2d14ef4))
+- 10 July 2026: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf5fd406c1c8eb4db6630c761e20603094837ea9))

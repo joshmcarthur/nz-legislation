@@ -1,6 +1,6 @@
 # Private Estates Bills Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b7df8850ea02e8184ff0ab7d657447023061cfd/17-private-estates-bills-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/17-private-estates-bills-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e2f4a0c064726114a63fda898550bfabdfe4c462/17-private-estates-bills-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/17-private-estates-bills-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/17/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/999d2e0376ee693c78bd7bf428300a92ae00695e/act/public/1867/17-private-estates-bills-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f038dc409dde13a6e5f474cff2e298dfe4b49aec/act/public/1867/17-private-estates-bills-act-1867.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c861d77fd43bdec5bbe7e671244235b45dbbdc27/act/public/2011/89-evidence-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c861d77fd43bdec5bbe7e671244235b45dbbdc27) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bacaba40f166fd61bc06728bbda3ccbe6e1a5420/act/public/2011/89-evidence-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56c36d7e29a90c38883e6e15585b04450a3900f1..67497e068dd585324037095c48a9a5920617290f) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b976559e3698ec8e02cb4f93f09d564b22c7d95e/act/public/2011/89-evidence-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b976559e3698ec8e02cb4f93f09d564b22c7d95e) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b6f1fb90dc8341c631a318e316ecf925e03f9b8/act/public/2011/89-evidence-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca802cd6f77ef41f8541164e6f04a974daa10d49..e28c463096ef5873124468a9158cd673c9e52b4f) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae562ee9dbd661e84cd7f8c9d6f279575c7c044c))
+- 1 July 2013: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/275dd263d61dbe4cc9372179748ef91b92ce72ce))

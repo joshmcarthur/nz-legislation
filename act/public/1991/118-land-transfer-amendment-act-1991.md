@@ -1,6 +1,6 @@
 # Land Transfer Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7c69eb53623ade2f9fcab66ffebfac19d945b350/118-land-transfer-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/118-land-transfer-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/118/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/897cf1aa1d3447731de3027225243871311c167d/118-land-transfer-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/118-land-transfer-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/118/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 118** · Ended on 12 November 2018. Not on `main` · Ministry of Justice
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c69eb53623ade2f9fcab66ffebfac19d945b350/118-land-transfer-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c83712f8b2c5ef992113a0108fc82696971bd753) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d361292feadc1fac8935a8ad22b2e0acfa3e53e0/act/public/1991/118-land-transfer-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d361292feadc1fac8935a8ad22b2e0acfa3e53e0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7404af843d194cc7b56fcc53db86db66f011f456..7c69eb53623ade2f9fcab66ffebfac19d945b350) |
-| 9 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33ffe40f799cd4e6655fdc29c8efea4f9d3d2cad/act/public/1991/118-land-transfer-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2411b309dcc5705694bd2dddc05a593506c7894e..7c69eb53623ade2f9fcab66ffebfac19d945b350) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/897cf1aa1d3447731de3027225243871311c167d/118-land-transfer-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4df02807690ee4662b2fabf255c91c04bd6e961) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42ff16f159846b8e0ed3d1c9ed2b704580edc592/act/public/1991/118-land-transfer-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42ff16f159846b8e0ed3d1c9ed2b704580edc592) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0d6acbbd4c83f976f308892fa8c470df60368a6..897cf1aa1d3447731de3027225243871311c167d) |
+| 9 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5ff2babc44c4f62983cc3b1483ab762443ce1f4/act/public/1991/118-land-transfer-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d10f68f2e94f741c320f4f078b1bd668d52a103a..897cf1aa1d3447731de3027225243871311c167d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0ef0e5b6beac62386a0293778a674322d008f35))
-- 3 September 2007: [Land Transfer Amendment Act 1963](../../../act/public/1963/61-land-transfer-amendment-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9907112b25bc5fdabcb97253e235935966a83e02))
+- 3 September 2007: [Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4bee1ac17813728be4f77a10c271cc0dc4aba88))
+- 3 September 2007: [Land Transfer Amendment Act 1963](../../../act/public/1963/61-land-transfer-amendment-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dee99faa57425cb21ec25247e35fa87370636b5f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33b50d740a70509357d6f486f8a61ae1e56587e5/secondary-legislation/pco-drafted/2025/179-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/246a308e6ff1839f2d91ec9066bf190b125bbedc/secondary-legislation/pco-drafted/2025/179-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) | first version |  |

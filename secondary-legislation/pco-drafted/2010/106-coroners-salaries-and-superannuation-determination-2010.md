@@ -1,6 +1,6 @@
 # Coroners (Salaries and Superannuation) Determination 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/de2a197c639575347999c5421d907a95db39506e/106-coroners-salaries-and-superannuation-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/106-coroners-salaries-and-superannuation-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1c1020835c527f8ba6f09f8f6d7ed6ced23fabf/106-coroners-salaries-and-superannuation-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/106-coroners-salaries-and-superannuation-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/106/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/106** · Ended on 13 April 2012. Not on `main` · Remuneration Authority
 
@@ -8,6 +8,6 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de2a197c639575347999c5421d907a95db39506e/106-coroners-salaries-and-superannuation-determination-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aad472521789edc13d4cb200e386a5fbc495a2fc) |  |
-| 31 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8b9cd2baae494f94a7de86cfc5784fde38bd4ef/106-coroners-salaries-and-superannuation-determination-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39a0bf0e56fddd0fd265433f9d47509aabc9a876) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8b9cd2baae494f94a7de86cfc5784fde38bd4ef..de2a197c639575347999c5421d907a95db39506e) |
-| 3 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d46974b73cf9c460f2e8deea1596660948e56ce8/secondary-legislation/pco-drafted/2010/106-coroners-salaries-and-superannuation-determination-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/754de773c0df2217e14e3b24fcd6a4bacb4525e7..de2a197c639575347999c5421d907a95db39506e) |
+| 13 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c1020835c527f8ba6f09f8f6d7ed6ced23fabf/106-coroners-salaries-and-superannuation-determination-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae7e99cb1d75a81c573644dc99eb27c4a60c6aa0) |  |
+| 31 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b439ef999d2560960829eee606af7c3390c91ce6/106-coroners-salaries-and-superannuation-determination-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec3641c47379293009c3ffe5ae391198a378c8e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b439ef999d2560960829eee606af7c3390c91ce6..c1c1020835c527f8ba6f09f8f6d7ed6ced23fabf) |
+| 3 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e0f0fc1820a6a7592c93d2fe24ff85102a7607d/secondary-legislation/pco-drafted/2010/106-coroners-salaries-and-superannuation-determination-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45c1aae433fb5112faede38aa45d153b5308e5d7..c1c1020835c527f8ba6f09f8f6d7ed6ced23fabf) |

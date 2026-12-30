@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c9fa48b3e67c1f5c1d6f33a80f0013476c5a209/secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md) | first version |  |
+| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c1301565d71ef964ded2f4b28ec022494f404c0/secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/563b954b5e71d55902bb012b1db32b9c9504d968))
-- 1 July 2012: [Ombudsmen (Schedule 1) Order 2004](../../../secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fe3589d7d463b6506711a718774a0631dd5c186))
-- 1 July 2012: [Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](../../../secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/560db00302f514ab67af6264ca3fe5b7c87736f5))
+- 1 July 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f64fa24b891692dd883d9acc93ef852e9161a0d7))
+- 1 July 2012: [Ombudsmen (Schedule 1) Order 2004](../../../secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4445b04d761ea274380e6044703087a50cb49028))
+- 1 July 2012: [Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](../../../secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8badb048d8ae67cdd815d02c5dfb9cf8eab7d61))

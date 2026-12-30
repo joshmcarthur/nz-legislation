@@ -10,14 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d71176aa1655ffdae3a6c9da7ff4837efc05ca5/act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d71176aa1655ffdae3a6c9da7ff4837efc05ca5) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d556aa1be4cc7246a58077214a2233d66b932806/act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35e3950aecd5b3b48355e582e3a77c0d9de5a0fa..b80b3e0ff247adf5b65e013b1ca84e47d59d32f5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30ad1a07f0d277553598ee08e1b996160e2bb784/act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/30ad1a07f0d277553598ee08e1b996160e2bb784) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dd39257c3ab2a9bfccb3ff36e7abd504bd13930/act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffd3bf7ef524b4835d8e40568e4371d366e1555d..28bd10f9c39fe88f6e9ed37f179c7cf92ebd35d6) |
 
 ## What this law changed (6)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2589cd491af44d9d4d61763630517708d713c52e))
-- 3 September 2007: [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a06135bac0adf5c783ce72b4beece5c69d4bc332))
-- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))
-- 3 March 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1cae2220b5251c6d9b2cca64fc844d42bb19160))
-- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11a0b13f8ba768216d42746f178f32711e540ef6))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd947a182bafef30f2e81705c1fb95c26dc4f9c7))
+- 3 September 2007: [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d68d8fcc3f4a857da6ddc8434813d1eaa5ee8e2e))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02ddca5dfc86bcd960fba73d1c1f48299063e0fa))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))
+- 3 March 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9d4a5c0c9a3ae1e8a9e828473ea92254806d7b9))
+- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5b40ac53492cffabc7aaccebd9253e636b0f18c))

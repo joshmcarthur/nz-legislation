@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb1c89029eba9be29d28a43a1be5d046b5c02eaa/act/public/2002/58-bills-of-exchange-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb1c89029eba9be29d28a43a1be5d046b5c02eaa) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14f3a50101b8a64912c70e60232878207ed662de/act/public/2002/58-bills-of-exchange-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28c2e1d545f45c9a56def239baf87da991aef6dc..aaa71e1764446cc7dc681ce484299d13467b8f57) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf894d673d7d8dfa06d8ff09bed18caf7ea0fc3c/act/public/2002/58-bills-of-exchange-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf894d673d7d8dfa06d8ff09bed18caf7ea0fc3c) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28b1053227d7bc0b72ec9aea1164cb75b0a1865e/act/public/2002/58-bills-of-exchange-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5988cb941cfb75be2118e9a2162dc0241bc4b84a..c64c9caefa4cf04053b290dabcca89c680367f9e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdbf35bd5c3e919d866d5bfbe37cb8544d3d8b2a))
+- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cbe58c53db2910292fb74dee44ba417528c170b))

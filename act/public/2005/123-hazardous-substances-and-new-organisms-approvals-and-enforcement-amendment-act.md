@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/601402fa491bf6a901fdd575ea473d63f04da8d3/act/public/2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/601402fa491bf6a901fdd575ea473d63f04da8d3) |  |
-| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cab19e4d41709de53d162669d389a9dd8be6fcd9/act/public/2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0894033edce725f177d82d63b5c2367ad3b0199a..0c9b876c2eefca109055efd1c108eacf6254b937) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d57d0e38da52d535eed3ee2617823b01f882b096/act/public/2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d57d0e38da52d535eed3ee2617823b01f882b096) |  |
+| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03765b2ace8603b8834306528eedf5aefe72ea6b/act/public/2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74ec8b746dd93b5a02bb3adf5f992739b61f576d..5358d81151afd32ac7d776dd77745a0c844019fb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3c05454b9f1cebfc7759e6602194030449e445))
+- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b76d572f1b77d10addfcbe282f2a956c14b60418))

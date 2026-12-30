@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bdf277a7237f4c27456e1b22e5693f4f63ba3b1/act/local/1886/4-wellington-harbour-board-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bdf277a7237f4c27456e1b22e5693f4f63ba3b1) |  |
-| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fceeea0faeed9dc7458fe360f58ed65bc52ddc11/act/local/1886/4-wellington-harbour-board-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1a18da4eede1f651619decac004e0e21b32de7d..3eb2cc0f597fb64077115fd3efe80346b76928dd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fddb2b402dfd20ab701161606e4f9e4d3f3d426/act/local/1886/4-wellington-harbour-board-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fddb2b402dfd20ab701161606e4f9e4d3f3d426) |  |
+| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d42ab8b2cacae0885bec7659337e36cd4dc63b/act/local/1886/4-wellington-harbour-board-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/444e2c2f7e47bc8e8b2f52ac809f7f7213ad3c86..181a34fcb1c15fbf6edf2156a97c6d0fce0321d3) |

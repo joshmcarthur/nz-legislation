@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7065b17f021b859671039f0c81dde20bf1bc764/secondary-legislation/pco-drafted/2005/323-marine-reserve-horoirangi-order-2005.md) | first version |  |
+| 9 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a61782cf2ff448b9726270b92c94cd7da24c0bb7/secondary-legislation/pco-drafted/2005/323-marine-reserve-horoirangi-order-2005.md) | first version |  |

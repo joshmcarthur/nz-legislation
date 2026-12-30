@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/555a6f50dc86b8b26cb163898d517a87eb5ff4c9/secondary-legislation/pco-drafted/2008/190-lawyers-and-conveyancers-act-lawyers-fidelity-fund-regulations-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b4ead7359032f40e2307a92619d6c6eed0c96a3/secondary-legislation/pco-drafted/2008/190-lawyers-and-conveyancers-act-lawyers-fidelity-fund-regulations-2008.md) | first version |  |

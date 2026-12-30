@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76fe9f7706e4f1fa4161e871a6fe850f22a0ccbc/secondary-legislation/pco-drafted/2025/67-freedom-camping-self-contained-motor-vehiclesextension-of-period-4-regulations.md) | first version |  |
+| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74f68cf2568f994aba176ee7c698adeaa26c7ad4/secondary-legislation/pco-drafted/2025/67-freedom-camping-self-contained-motor-vehiclesextension-of-period-4-regulations.md) | first version |  |

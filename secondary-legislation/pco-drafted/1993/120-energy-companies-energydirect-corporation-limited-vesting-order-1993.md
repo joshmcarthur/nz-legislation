@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f51c32b2700cf4a1337d403f3618409768b5f38e/secondary-legislation/pco-drafted/1993/120-energy-companies-energydirect-corporation-limited-vesting-order-1993.md) | first version |  |
+| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bf435fde8b67583ffee8401522da516a8cadc80/secondary-legislation/pco-drafted/1993/120-energy-companies-energydirect-corporation-limited-vesting-order-1993.md) | first version |  |

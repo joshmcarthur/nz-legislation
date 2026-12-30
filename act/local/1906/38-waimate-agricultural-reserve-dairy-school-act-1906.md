@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c981e06297cc41973f891d95932c542fdb3bc543/act/local/1906/38-waimate-agricultural-reserve-dairy-school-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c981e06297cc41973f891d95932c542fdb3bc543) |  |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d77fa5576783a2efecb880ad55db712ec7ead159/act/local/1906/38-waimate-agricultural-reserve-dairy-school-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13e1c50d2895bfafea2b5b1b55e263f76d3edd41..c35d18d1bd2e07e150af65e3d433cdb30b58c938) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a2bc0c67b2e6b3468295c64978bfd3451b36eff/act/local/1906/38-waimate-agricultural-reserve-dairy-school-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a2bc0c67b2e6b3468295c64978bfd3451b36eff) |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5503bca79e845c782490abbbc03918581862a3a5/act/local/1906/38-waimate-agricultural-reserve-dairy-school-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44f1677ef9dba88a272068e479eb5eb4ce4f5080..0aafbdbb55f232cc0e7ea6b5a250cf0f0b4f437b) |

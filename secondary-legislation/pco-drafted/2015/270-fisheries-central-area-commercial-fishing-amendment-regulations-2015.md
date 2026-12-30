@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66dbb901437315f87709ee77494cdb069b7dc830/secondary-legislation/pco-drafted/2015/270-fisheries-central-area-commercial-fishing-amendment-regulations-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/346bbe0f42c9fed71833a7565a1db6d6a71ef917/secondary-legislation/pco-drafted/2015/270-fisheries-central-area-commercial-fishing-amendment-regulations-2015.md) | first version |  |

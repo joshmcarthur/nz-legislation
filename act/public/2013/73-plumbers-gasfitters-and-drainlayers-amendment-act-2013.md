@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d008c36f096e2a5079258257e846cabf40368137/act/public/2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md) | first version |  |
+| 13 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9608d79a40a3d08ceebf849f751881fd99bad4c3/act/public/2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2013: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af33ca22728f4ac0524350919d58a14fc56139ea))
+- 14 September 2013: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48979244b0e570568bed288281244dd3fa6263e4))

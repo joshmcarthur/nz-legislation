@@ -1,6 +1,6 @@
 # Securities Act (APN Media (NZ) Limited) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/145df388cb173acf9b16100d31b1729a71e2c536/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/398/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/843f5f97d8c72f3f9a0e7504b727dd9407f483de/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/398/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/398** · Ended on 1 April 2016. Not on `main` · Financial Markets Authority
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/145df388cb173acf9b16100d31b1729a71e2c536/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aaa2e5e111ccb74963e0eb04188cefa74215ee07) |  |
-| 2 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00be10bd74f6c500cb6df4d3c0c133c1df672e6f/secondary-legislation/pco-drafted/2010/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac5b53d7c0186a9be585674e9279f09dd20f1689..145df388cb173acf9b16100d31b1729a71e2c536) |
+| 1 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/843f5f97d8c72f3f9a0e7504b727dd9407f483de/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fdc397732f45df212fb55c49f5aea366c089f6fa) |  |
+| 2 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/590710c921bdda1f24df9ffcfe3105df239ced24/secondary-legislation/pco-drafted/2010/398-securities-act-apn-media-nz-limited-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95bd9b77632c7d2f9ad4e7676c6e8c6dcd9230e0..843f5f97d8c72f3f9a0e7504b727dd9407f483de) |

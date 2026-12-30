@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07900083bec5daf01076764de311f3a4af57a830/secondary-legislation/pco-drafted/2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37bf5fa44dc9f908bde623a23a6b13170031e970/secondary-legislation/pco-drafted/2026/120-unit-titles-unit-title-disputesfees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Unit Titles (Unit Title Disputes—Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe3e61e899645800a05e1765fcd5ee1e80112453))
+- 1 July 2026: [Unit Titles (Unit Title Disputes—Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/123-unit-titles-unit-title-disputesfees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ad2690a32fadd2456dc1a60a275c76be298f2bb))

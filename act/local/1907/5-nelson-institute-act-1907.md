@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6721a8fc5bd314a4473fbe2e388fff65d0681df1/act/local/1907/5-nelson-institute-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6721a8fc5bd314a4473fbe2e388fff65d0681df1) |  |
-| 24 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f231fd1ae0eee489f61b5fad891b4137429789/act/local/1907/5-nelson-institute-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5df441192783b14a3d13811dcb888344875283b..057939b39306f450a81234e38a793ad25dfabbb6) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4d874f27032f81c1a2e92a05795fde9bd11776b/act/local/1907/5-nelson-institute-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4d874f27032f81c1a2e92a05795fde9bd11776b) |  |
+| 24 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ac55da795b68cfde9c31ba10972c9473393d488/act/local/1907/5-nelson-institute-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5927a84a4522c360ff31d4c78ccb333965433d7..f94025c4b75f8d0041fa875756186df8a5f37f8f) |
 
 ## What this law changed (1)
 
-- 15 September 1993: [Provincial Ordinances Act 1892](../../../act/public/1892/11-provincial-ordinances-act-1892.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeba8fe896fa58b1fd92aac8b0f5c14e939ebdfb))
+- 15 September 1993: [Provincial Ordinances Act 1892](../../../act/public/1892/11-provincial-ordinances-act-1892.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd556e86e63e5af271603a5ed8947f2ca09a7532))

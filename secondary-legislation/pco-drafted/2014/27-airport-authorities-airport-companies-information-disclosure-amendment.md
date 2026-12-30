@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc255e1dc52e7c4a4db26e589e1dae2f7bc422c2/secondary-legislation/pco-drafted/2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md) | first version |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68a06ea0a5531bc01fa8f4b1ed71c4314f48aa5c/secondary-legislation/pco-drafted/2014/27-airport-authorities-airport-companies-information-disclosure-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2014: [Airport Authorities (Airport Companies Information Disclosure) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5463d8f4aca29126540113547c6386e647da951))
+- 1 April 2014: [Airport Authorities (Airport Companies Information Disclosure) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4444fbbba1c2f00688185e7ee85ad4890f199c3b))

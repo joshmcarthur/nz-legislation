@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e1dd23c2abba834a66ce31d37c0e514cafdcbfc/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e1dd23c2abba834a66ce31d37c0e514cafdcbfc) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c446f24d47c4aa101bb2b8b1172afbb4dfc4aa6e/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/408c22419cfe62ed4629ec008946da2849f7a624..6c0299cbe3ab918d57868600aeae5c24dd7b410a) |
+| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a1b34b0c269b925ee78b7fec1c63d335aee2886/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a1b34b0c269b925ee78b7fec1c63d335aee2886) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45a897fe4015e39b1f49540df8a4cde1ddc6ee93/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc9ad4da90ed1c6faac24dba969a38a51b690d10..8ef3b758c4ec4052edfc068de0d9a10b03da7613) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9a789bff9f60874d20ef28ae28fcae7cc3a627))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a0a05ca3601c1a09a81aca61bb8ec589d8b6709))

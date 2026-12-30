@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/877c2ab8dfce0ea14ecd9a63481975ce3e47a546/secondary-legislation/pco-drafted/2007/146-community-work-centre-wairau-road-takapuna-notice-2007.md) | first version |  |
+| 31 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a199e5155698568a2a239b94b2dfaff97549ac7c/secondary-legislation/pco-drafted/2007/146-community-work-centre-wairau-road-takapuna-notice-2007.md) | first version |  |

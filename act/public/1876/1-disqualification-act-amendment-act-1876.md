@@ -1,6 +1,6 @@
 # Disqualification Act Amendment Act 1876
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1b9cf0b69447d377d79b87c67bbbda8ad590f50b/1-disqualification-act-amendment-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/1-disqualification-act-amendment-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f015992111c6b48b580003e697af8ce8a57e093d/1-disqualification-act-amendment-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/1-disqualification-act-amendment-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/1/en/latest/) · [All legislation](../../../README.md)
 
 **1876 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e4bb57c54e2966d7196c82f82dab6b5806487d7/act/public/1876/1-disqualification-act-amendment-act-1876.md) | first version |  |
+| 29 June 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd5ec95df976d8a94e47a0c1596ff70f91ea8384/act/public/1876/1-disqualification-act-amendment-act-1876.md) | first version |  |

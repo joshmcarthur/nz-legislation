@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58a0f663746f31bb277e301b393398d419418794/secondary-legislation/pco-drafted/2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md) | first version |  |
+| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7e5192ccf25fa5c3f529bee42ca61303d6e4b3f/secondary-legislation/pco-drafted/2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77e8f65ffbacfaf5b5357bc759040d626d2a6137))
+- 1 April 2022: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a272dda7ca1110fcb69b34cb2af47a6bd3f8a35c))

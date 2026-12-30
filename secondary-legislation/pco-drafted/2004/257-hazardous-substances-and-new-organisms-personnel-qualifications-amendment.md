@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c6fcd8e859a8ccfef4b0b785a2fa962671bd3e/secondary-legislation/pco-drafted/2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08ab8928729b9f3cc07196e7dbef3360de39deb0/secondary-legislation/pco-drafted/2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md) | first version |  |

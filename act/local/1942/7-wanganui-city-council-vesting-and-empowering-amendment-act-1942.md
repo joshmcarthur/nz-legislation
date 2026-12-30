@@ -1,6 +1,6 @@
 # Wanganui City Council Vesting and Empowering Amendment Act 1942
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24c7654e0ec28044c3684de0c812cf84a19c9a6a/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1942/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) · [Official version](https://www.legislation.govt.nz/act/local/1942/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0903185d9d5a83992b1beff8fbb968f130b24c1/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1942/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) · [Official version](https://www.legislation.govt.nz/act/local/1942/7/en/latest/) · [All legislation](../../../README.md)
 
 **1942 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1942 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/694b5fbe5b6dc17ea9a7c0a9d8450e708940b8e2/act/local/1942/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) | first version |  |
+| 26 October 1942 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eba8e497e0816f6284bdb949fa25f19fdc8ea89b/act/local/1942/7-wanganui-city-council-vesting-and-empowering-amendment-act-1942.md) | first version |  |

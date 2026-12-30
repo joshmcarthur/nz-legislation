@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78cddb946e84ce43b57dd468357f79fd9f8901b3/secondary-legislation/pco-drafted/2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5400145c1a9d60dd3e410291e34a808f120f67b/secondary-legislation/pco-drafted/2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2023: [Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fd8473d7ae354b3dc606af849e8933a00be7fd3))
+- 13 July 2023: [Births, Deaths, Marriages, and Relationships Registration (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/185-births-deaths-and-marriages-registration-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c632609a5cc9999d9a642cf950e55aa2e3603ed))

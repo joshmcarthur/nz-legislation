@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c81a20cd3c23733f6263f0032e18f3fa449b2f18/secondary-legislation/pco-drafted/2026/305-climate-change-unique-emissions-factors-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62a79572978e05d54d3d9a52bf3dd4a5b1293815/secondary-legislation/pco-drafted/2026/305-climate-change-unique-emissions-factors-amendment-regulations-2026.md) | first version |  |

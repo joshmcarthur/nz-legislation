@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2b1063126836cdc8c8bd1a3beacfc2ac569f7a/act/local/1925/7-rawhiti-domain-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9b2b1063126836cdc8c8bd1a3beacfc2ac569f7a) |  |
-| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/274c67df41b32d53a63e7f904614e07f0b486fb5/act/local/1925/7-rawhiti-domain-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/094cf8c9db52cfc0cb04de30d596516a472a709b..b17bb4250a47f2006f92f9c0430f758fe1cbe38f) |
+| 3 September 2007 | [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c7716523d93694c3f7a6787de049b307af679ea/act/local/1925/7-rawhiti-domain-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c7716523d93694c3f7a6787de049b307af679ea) |  |
+| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c80ca37c4a5899ba13b088fb04e94472c1bf72ca/act/local/1925/7-rawhiti-domain-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a0afc15a9488c0cb9ca236d2e1d122591af7f93..a61bae5ee2fce6216845c50f9406be03303b476b) |

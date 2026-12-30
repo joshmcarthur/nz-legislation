@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7da8f5a46b99ee616e8217d25a01dbd69cbde0ce/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7da8f5a46b99ee616e8217d25a01dbd69cbde0ce) |  |
-| 17 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c36392892738a2f7cf34c01b87b0fea625141ad4/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34ba7de26fe463d3aaab1792a393cfffd11a0ea1..6fdfdf3f681ad90c3ac5bd72018c1be4813a4459) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f34f02aafc0dd3073a23d65f580002beba235142/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f34f02aafc0dd3073a23d65f580002beba235142) |  |
+| 17 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cab8236183a07ca43223319b117cad9149bc36de/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec6b9535e3b2ee7c2b0190a34f05b29799af5851..c6d3622fed3a0000a7a30a20d038c15965dab3b9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5408eb2825284cb8acaaf9176fc0d0daffc92643))
+- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee6481f115204b3af87ecefc2c66b5b3b90b378))

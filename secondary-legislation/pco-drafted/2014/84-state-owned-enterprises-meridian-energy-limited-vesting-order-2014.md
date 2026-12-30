@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2b00219425cd63482c1efe96262a80f83193062/secondary-legislation/pco-drafted/2014/84-state-owned-enterprises-meridian-energy-limited-vesting-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15feb681704bd6f4b8a924a8a783227dcf7f0387/secondary-legislation/pco-drafted/2014/84-state-owned-enterprises-meridian-energy-limited-vesting-order-2014.md) | first version |  |

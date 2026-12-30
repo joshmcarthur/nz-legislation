@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3262845835fc8a02ed3ef28041f2e0d5ba727e19/secondary-legislation/pco-drafted/1981/87-diplomatic-privileges-intelsat-order-1981.md) | first version |  |
+| 3 April 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ab6f378b168a736fe24b95f6b219ce55b661e8/secondary-legislation/pco-drafted/1981/87-diplomatic-privileges-intelsat-order-1981.md) | first version |  |

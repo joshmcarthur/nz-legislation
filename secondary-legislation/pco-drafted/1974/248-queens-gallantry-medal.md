@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 1977 | The Queen's Gallantry Medal | [text](https://github.com/joshmcarthur/nz-legislation/blob/66611da50672aaa90e0971c778743c407554a117/secondary-legislation/pco-drafted/1974/248-queens-gallantry-medal.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66611da50672aaa90e0971c778743c407554a117) |  |
-| 20 June 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0740aba9f0801e7a995e3867be3eeafbddf08d1e/secondary-legislation/pco-drafted/1974/248-queens-gallantry-medal.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8665234f7bc0211e18e3031c4b732fe0f54af82f..dd351328bd5d4c94dfdbb9978c1735637da87e16) |
+| 30 November 1977 | The Queen's Gallantry Medal | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fd400f38f7ca9cb34e70e6ba17233e8f40ad6fb/secondary-legislation/pco-drafted/1974/248-queens-gallantry-medal.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1fd400f38f7ca9cb34e70e6ba17233e8f40ad6fb) |  |
+| 20 June 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/171ff4ec85e74a8f3c7549decdc8d1b542d2c1c6/secondary-legislation/pco-drafted/1974/248-queens-gallantry-medal.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3cb73dbdcb747aa2a7ed9c229b1fe4af2133b96..e3353493109976ba4a89964b701b9e4e7293314b) |

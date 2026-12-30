@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56f1b917b007bbf42edd8e7375aa91855c28372c/act/public/2025/22-wildlife-authorisations-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56f1b917b007bbf42edd8e7375aa91855c28372c) |  |
-| 13 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7c84488cbcb33bf331e64e8a77a0ab04abe6dfb/act/public/2025/22-wildlife-authorisations-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a675f5baafb1b6ac623f4a499f039e620ce5502..e824652d79fd0e92ca115d614c45235e01ab1aee) |
+| 13 May 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6aece08338376a0f40db9ef46f381120aef1e9d/act/public/2025/22-wildlife-authorisations-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6aece08338376a0f40db9ef46f381120aef1e9d) |  |
+| 13 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a035ebff0acb7e8cd2a005a1182b5e3b5896102b/act/public/2025/22-wildlife-authorisations-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9cef7f42a966aea28ba77ff53ebfa989dfd64260..b4cc400d383ee6f191a898cfde68f7ef7c01fa5b) |
 
 ## What this law changed (1)
 
-- 14 May 2025: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ae714169d0b8e41a962c15f2e16c533a783bc5e))
+- 14 May 2025: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1784d53f0d0aae4361958ae657d3186f9ca9f97))

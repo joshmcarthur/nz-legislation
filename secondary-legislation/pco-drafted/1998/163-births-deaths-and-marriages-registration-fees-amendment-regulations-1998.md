@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67389afc30769dfd30ef0db5f27d95ff5e7dbce2/secondary-legislation/pco-drafted/1998/163-births-deaths-and-marriages-registration-fees-amendment-regulations-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d60b582fbc4377d7ce3cd2af1e29296ed744dca/secondary-legislation/pco-drafted/1998/163-births-deaths-and-marriages-registration-fees-amendment-regulations-1998.md) | first version |  |

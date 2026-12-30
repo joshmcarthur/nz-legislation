@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f1f0f191d699b57aef999ef32c3d8ee8dbbf397/act/public/1998/44-family-proceedings-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f1f0f191d699b57aef999ef32c3d8ee8dbbf397) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37d36f0113f07f5b55e115b6fc6e128b658b2c36/act/public/1998/44-family-proceedings-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c09517fd4eb677c6716291482b653e1ed757a2ac..09462795ce877748f2e3916b674b1f494a4fd81e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f8e4d434f9e6399272284293a9bc16d3aee43b5/act/public/1998/44-family-proceedings-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f8e4d434f9e6399272284293a9bc16d3aee43b5) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/269d123a386f88f1c836d776e01663d1bea568da/act/public/1998/44-family-proceedings-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b69875a2ec060498cbf8bc48d974fdc7b605473..03adcf298f6b5213674ffc6f6c76ebaf7be15b23) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81f5f7340e5b7f882652b87fa47ae178c89e32d7))

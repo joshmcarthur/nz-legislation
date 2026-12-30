@@ -1,6 +1,6 @@
 # Defence Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7879cd2263b07132e9e825ef1f66df76e9529e30/38-defence-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/38-defence-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f9e2caed435921f754a662f0d65be528f8945d7/38-defence-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/38-defence-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/38/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 38** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e18b8eb77d71588b00886eced56db45c4640a12/act/public/1907/38-defence-act-amendment-act-1907.md) | first version |  |
+| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262c0d1d9f694c53acbfd9cec48d4e4a6839501b/act/public/1907/38-defence-act-amendment-act-1907.md) | first version |  |

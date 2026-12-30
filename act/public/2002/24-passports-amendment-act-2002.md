@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9808372df66d4c027baee92ea3630466e28e38b7/act/public/2002/24-passports-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9808372df66d4c027baee92ea3630466e28e38b7) |  |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba4667db221abd66323efd0261818a9a5a65a4f4/act/public/2002/24-passports-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc2f4057ee4a087d35fe4cfd345b45601afef8f5..202ec5115dba12ccf5e10905a533ca9f18c679b8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47c67ba7f82b29955c621550230a6388d09305aa/act/public/2002/24-passports-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47c67ba7f82b29955c621550230a6388d09305aa) |  |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0263a301ee85104a80fcbfe3dc42001500acd2e/act/public/2002/24-passports-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7b07f3fd286ddabc86bc3767f575b1e28cc3eac..215c1e79587d6992dfd423de9b24544e021355a5) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
-- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74dc22fe1fe619a812caa2bb99bd5ac06a31e30d))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebab21b279703df1ba4d86058dec71d4ff45448))
+- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0807a6687792ebad876b505b1e4b9cd1fc9cd2e8))

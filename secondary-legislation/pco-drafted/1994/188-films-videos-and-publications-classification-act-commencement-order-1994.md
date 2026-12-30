@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/950849d41eaf0b79f65e1b6db8073ca7ef8c8031/secondary-legislation/pco-drafted/1994/188-films-videos-and-publications-classification-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/294e3e477f84f9fda8ae6b11390c3f214a74798a/secondary-legislation/pco-drafted/1994/188-films-videos-and-publications-classification-act-commencement-order-1994.md) | first version |  |

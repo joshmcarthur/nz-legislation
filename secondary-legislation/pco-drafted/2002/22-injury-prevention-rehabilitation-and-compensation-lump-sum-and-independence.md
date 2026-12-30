@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d173388f49fba109138662152da4e01d5f64b7f0/secondary-legislation/pco-drafted/2002/22-injury-prevention-rehabilitation-and-compensation-lump-sum-and-independence.md) | first version |  |
+| 22 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dd05e20b8d2b28edd25cae728db9ab70b057160/secondary-legislation/pco-drafted/2002/22-injury-prevention-rehabilitation-and-compensation-lump-sum-and-independence.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 January 2018 | [Medicines Amendment Act 2016 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/195-medicines-amendment-act-2016-commencement-order-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d45d8c5eae5929b161b5cf4938f0352ef8d5e58/act/public/2016/78-medicines-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d45d8c5eae5929b161b5cf4938f0352ef8d5e58) |  |
-| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb88048056fc9ade9dc7e30bba0c8c07b12c4628/act/public/2016/78-medicines-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e698e65905ba32ac2c00d1d497f2f91acc8f070c..683a1470163db75c45cda1bf97180566d91367c9) |
+| 31 January 2018 | [Medicines Amendment Act 2016 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/195-medicines-amendment-act-2016-commencement-order-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d674aadb2a8cca762918e9c2850e6aef1581a2cc/act/public/2016/78-medicines-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d674aadb2a8cca762918e9c2850e6aef1581a2cc) |  |
+| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01109bc636e9e74b591273582fb753f032522c88/act/public/2016/78-medicines-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a3ca60a5d85416072fda45e9bf191227d57eb65..8670bcdc0928123100039ab7fb3efd8a7b9de190) |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c254090844eadc7df0109527c195c80aa3d16f68))
+- 31 January 2018: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b90c5ea246afb592dac68b71f3e45a2387705f2))

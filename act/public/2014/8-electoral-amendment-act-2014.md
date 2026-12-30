@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f4fc768355b1cbf12f6320ad71b4f1b877e824f/act/public/2014/8-electoral-amendment-act-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/875aaa4983f9570588f790393720fc76f713edae/act/public/2014/8-electoral-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (5)
 
-- 25 March 2014: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89e20f44baac1f28709a685fe5fab77851c0e473))
-- 25 March 2014: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d90139a44a40d3adc73ad17e9ce33f839aa3e5c1))
-- 25 March 2014: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cedeff01149b539f8a54de58c1bc76421ab8736f))
-- 25 March 2014: [Electoral (Administration) Amendment Act 2011](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b624e47553a2540c9bd441ab3d97923138a0c06))
-- 25 March 2014: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84bd286d443dbeda28e021d188783df89a80dd44))
+- 25 March 2014: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fb123c46022a94f75ce593df75bb6e2bc94ecce))
+- 25 March 2014: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87130440af3ee497acffb99428dfc414e7fc6af8))
+- 25 March 2014: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e0c1197e280547c361fd929cf972a932494c69c))
+- 25 March 2014: [Electoral (Administration) Amendment Act 2011](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60513f4f052d2d568a38a5bdbd232c75716c2f32))
+- 25 March 2014: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75099245625f30d4fcbe2e36029f122b94300fab))

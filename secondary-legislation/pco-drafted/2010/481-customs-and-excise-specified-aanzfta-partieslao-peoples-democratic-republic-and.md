@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1675f31edcf32fb68b05e4d75a475645479512be/secondary-legislation/pco-drafted/2010/481-customs-and-excise-specified-aanzfta-partieslao-peoples-democratic-republic-and.md) | first version |  |
+| 15 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ddc120ea0507e06763952bea284bd97bad2888c/secondary-legislation/pco-drafted/2010/481-customs-and-excise-specified-aanzfta-partieslao-peoples-democratic-republic-and.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2011: [Customs and Excise (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf7e84813d09b0c29094bb66c28d99455373ee87))
-- 4 January 2011: [Customs and Excise (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82c6d75a7c336973d1b86eb208ed7e2d84aff8ed))
+- 1 January 2011: [Customs and Excise (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e35d3624c012f6f547b3831e7d53f0f178e11fe))
+- 4 January 2011: [Customs and Excise (Specified AANZFTA Parties) Order 2009](../../../secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7efce2cc496c36a6e50a6e294698d720c1809c05))

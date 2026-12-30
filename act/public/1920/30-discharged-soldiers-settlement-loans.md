@@ -1,6 +1,6 @@
 # Discharged Soldiers Settlement Loans
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3740ca6e417fd5981ac8054e698a6753bbc06883/30-discharged-soldiers-settlement-loans.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/30-discharged-soldiers-settlement-loans.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d7320dcab055a14be2f43cad87af4105bbfda2e7/30-discharged-soldiers-settlement-loans.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/30-discharged-soldiers-settlement-loans.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/30/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e99f6a11bb79085bf462ab3aa5f0d0dde1ad112/act/public/1920/30-discharged-soldiers-settlement-loans.md) | first version |  |
+| 13 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a350321a06b30d9dcfd4e401f71189b894c00e46/act/public/1920/30-discharged-soldiers-settlement-loans.md) | first version |  |

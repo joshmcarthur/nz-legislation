@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ba44c9381b9db7882d3b6f85d59c06c1b30be0/act/public/2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc4c4a19357fe0ae37dba17912ea7ba8530bbe22/act/public/2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (3)
 
-- 7 August 2020: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b0f0f272f7325395f9ded184caf49c7c55eaeed))
-- 7 August 2020: [Support Workers (Pay Equity) Settlements Act 2017](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b678afa4977bd3ee3d454164d7c54b0057b5268))
-- 7 August 2020: [Equal Pay Amendment Act 2020](../../../act/public/2020/45-equal-pay-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90800e5b73c449ff054af0bbed687bf8c5790806))
+- 7 August 2020: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccf5800cf5bd4f054b98532dc02f6edb13f3f295))
+- 7 August 2020: [Support Workers (Pay Equity) Settlements Act 2017](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d587c51e26f962e946489e5eb7f34df7d9f1f45e))
+- 7 August 2020: [Equal Pay Amendment Act 2020](../../../act/public/2020/45-equal-pay-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6efe8d366d9cbfd5837d6d58e7f0137a3ea5fe9a))

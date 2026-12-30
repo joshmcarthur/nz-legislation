@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4da167671f13efb3fcca14773991276642088d2/act/local/1896/17-oamaru-harbour-board-leasing-act-1896.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4da167671f13efb3fcca14773991276642088d2) |  |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0966b66bd52e1611d0df593b4140454589ea2f6/act/local/1896/17-oamaru-harbour-board-leasing-act-1896.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b00980abc2fe74b1f81d5ff64d5e20d7b6c6dabb..7b2dd90ed38aae6aa165e06ebcda08c733bf0f39) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ca01bc94da41163c6491f6abe1107af2f608b0/act/local/1896/17-oamaru-harbour-board-leasing-act-1896.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37ca01bc94da41163c6491f6abe1107af2f608b0) |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd07e3aa1e3216697c85d6f6f6fcb26360e38761/act/local/1896/17-oamaru-harbour-board-leasing-act-1896.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bea102a098c0080e7b4717c3181daa8efee30580..9b421968a4bcfbd8acd0bc402171dcb745a04213) |

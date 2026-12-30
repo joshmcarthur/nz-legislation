@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/394f6a462aa3bfc8785f9afee0800cdac2ada739/act/public/2021/16-medicines-amendment-act-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8bc2a27fdcb3b4977b7341d583110a31d309136/act/public/2021/16-medicines-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 May 2021: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adb66089fae3b5960ba265932cd252340114b34a))
+- 25 May 2021: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61b26dbc94af734253e1933fcd4a52cfd13ec3e8))

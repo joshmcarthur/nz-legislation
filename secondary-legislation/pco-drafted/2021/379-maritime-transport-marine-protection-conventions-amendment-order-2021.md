@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56ba27469a19708ce3e2af747df6fc0ae91541c/secondary-legislation/pco-drafted/2021/379-maritime-transport-marine-protection-conventions-amendment-order-2021.md) | first version |  |
+| 22 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ba94153615b666fd6543aefe44ebd0354412c21/secondary-legislation/pco-drafted/2021/379-maritime-transport-marine-protection-conventions-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2021: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c2be403de9724483b9056738fab4c01c4d83468))
+- 26 November 2021: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9a84ce2d662bb0fc1336bcc603bd9935e62127b))

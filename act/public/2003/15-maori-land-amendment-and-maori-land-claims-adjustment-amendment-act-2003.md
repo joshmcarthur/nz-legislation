@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d20a5ce9ecd1d26f2d3cf8e67d2bc16665cfc0fb/act/public/2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d20a5ce9ecd1d26f2d3cf8e67d2bc16665cfc0fb) |  |
-| 9 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f6ec8db0f2f7052b9ee5d2847b04509d6d6db9d/act/public/2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c25eecb1010f3cc409c177736ab2b7e028e67039..1537637d903de28d49ef1bf81123b7c1384931bd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/802fa45644954b2349c729f54fef21da4117b71e/act/public/2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/802fa45644954b2349c729f54fef21da4117b71e) |  |
+| 9 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb725ba86d5dde416f0515fca7caaf1363796401/act/public/2003/15-maori-land-amendment-and-maori-land-claims-adjustment-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a207f817c1080a1957d0a553498f87fc1fd2823..043929eea65878262cc37c8e2346c218a486d8f8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82d3aa43fc82aeada547eb7ab257df83c6aa6bcb))
+- 3 September 2007: [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68e836d97d277c34a2a2c47b88d75669a721739b))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2781cc5c6877255352110996ff08107eb7f14954/secondary-legislation/pco-drafted/2025/223-social-security-youth-money-management-amendment-regulations-2025.md) | first version |  |
+| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41cf101ac66ed0306122480fc09644e8818efe8e/secondary-legislation/pco-drafted/2025/223-social-security-youth-money-management-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 November 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f55a10b3ede774d8837a32efc883885dbb3b2afd))
+- 17 November 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f93b10d3a8dd67685f62204f6572dd3d92609ba))

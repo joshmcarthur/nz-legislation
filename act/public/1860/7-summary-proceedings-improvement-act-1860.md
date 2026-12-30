@@ -1,6 +1,6 @@
 # Summary Proceedings Improvement Act 1860
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/895c7db90213344592985d808b9f6cc7f798d6fd/7-summary-proceedings-improvement-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/7-summary-proceedings-improvement-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eea459a16d708df7a7d181fad6c57a7f9341931e/7-summary-proceedings-improvement-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/7-summary-proceedings-improvement-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/7/en/latest/) · [All legislation](../../../README.md)
 
 **1860 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ead0030706e3b2012b8f88af84e0593dfb87a60/act/public/1860/7-summary-proceedings-improvement-act-1860.md) | first version |  |
+| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4b839a61b1397888777f99817f7f514f8da9b60/act/public/1860/7-summary-proceedings-improvement-act-1860.md) | first version |  |

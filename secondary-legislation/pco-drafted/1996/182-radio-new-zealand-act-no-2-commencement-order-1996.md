@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f685ac7453e8d232b8b535e46567cd3c57a500dd/secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36ed21df9d781b5bde785f28b96c2fbf6554096a/secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md) | first version |  |

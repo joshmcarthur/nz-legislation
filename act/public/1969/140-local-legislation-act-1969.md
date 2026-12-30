@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1998 | [Selwyn Plantation Board Empowering Act 1992](../../../act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0ea29223b75b983c83a16c2a41b3c0fffeb378f/act/public/1969/140-local-legislation-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0ea29223b75b983c83a16c2a41b3c0fffeb378f) |  |
-| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/964ec57d2dec8f4d944e56f37925d71b8bc77baa/act/public/1969/140-local-legislation-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa3563ab6bb3bf4135eda65ef7358471ffae3062..63dcb5f9a4d6c682b97eaec77062eb58619ca9db) |
+| 8 October 1998 | [Selwyn Plantation Board Empowering Act 1992](../../../act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3700f2d67506ef049170279bf46bf80bd9b3c38d/act/public/1969/140-local-legislation-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3700f2d67506ef049170279bf46bf80bd9b3c38d) |  |
+| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/085509707ec7263cdef8ae08005bb50762387c74/act/public/1969/140-local-legislation-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/683192ae34c8c36e8ee374e3a0cfaae241ec364b..aa15e8ed840adac15ebc358bf6be988ac36a6572) |
 
 ## What this law changed (1)
 
-- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32124d7df1101c86d6fc24235c09197b80fe3511))
+- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b98a5e79eb93c50fce94e94efe61ac56d7f99118))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8abe617641cc663090de9a43953a6fef0d1a457c/act/local/1928/18-christchurch-hospital-amendment-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8abe617641cc663090de9a43953a6fef0d1a457c) |  |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88610a91437c10ce27b5b6ea2989b24b620d6d03/act/local/1928/18-christchurch-hospital-amendment-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ea73834e4fcf634b9ba3d54c6864d511c0898c0..c78a63fbd2e75b162c6d67bdfd390e5a074b68c8) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/762524e35670618824cd7f68deac08cc7a407a00/act/local/1928/18-christchurch-hospital-amendment-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/762524e35670618824cd7f68deac08cc7a407a00) |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baa7d3a722d73f3c4fe7ae0095a1fdfb023de98a/act/local/1928/18-christchurch-hospital-amendment-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03f30c17527d56520ece4e01c88d7ae6dd0aeffc..eab57b383e7a4408fb6ca38230b7e5a655ce2419) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ea562e7b22942af8a0699787a3b82553aa04e2))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4827530713cde6b1068f5806d1517396437d108))

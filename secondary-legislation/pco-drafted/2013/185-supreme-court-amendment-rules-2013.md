@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2acb0bf255272dc811cf3e19946146c05ab4067d/secondary-legislation/pco-drafted/2013/185-supreme-court-amendment-rules-2013.md) | first version |  |
+| 20 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8db2d3ca6edfd823887f11c3f9176d3e73169d2d/secondary-legislation/pco-drafted/2013/185-supreme-court-amendment-rules-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43ec80b58f9eab0fe4c4949794b9ac54e24e31c8))
+- 1 July 2013: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01b6d8b6fe1f389ef8bd452e216b848c647ae89d))

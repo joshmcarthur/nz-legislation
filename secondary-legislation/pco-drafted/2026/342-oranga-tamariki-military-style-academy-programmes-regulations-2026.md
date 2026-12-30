@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81b2a340c7e3e54fcd8b6a19826ecb280c1e0d18/secondary-legislation/pco-drafted/2026/342-oranga-tamariki-military-style-academy-programmes-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f51533e5efd991b8e7802da8b3edefd8b9b244d/secondary-legislation/pco-drafted/2026/342-oranga-tamariki-military-style-academy-programmes-regulations-2026.md) | first version |  |

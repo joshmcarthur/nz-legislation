@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1efcc6e66d341a47e7a83aa367033407dd97fde0/act/public/2024/41-corrections-amendment-act-2024.md) | first version |  |
+| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e05c64be1b0c15370766228b20882347502e2060/act/public/2024/41-corrections-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (6)
 
-- 1 October 2024: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5273fc1abd014cac6388805e54da2161c14199f5))
-- 1 October 2024: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d42200092cafe55cfe5d567cd2116a3020b02c9))
-- 1 October 2024: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/434d425d69052682fdb560f163606a5d811903f3))
-- 1 October 2024: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/128732618ae5db373fe0a584748e8939f7642c15))
-- 30 September 2025: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/096e76f1a9874a2e56169e559da2203ae57ee8b3))
-- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a2e200116363e6ec3c3399086904ce912321dec))
+- 1 October 2024: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d1c59b31ac7ad801a874b256823e2c61d43f31e))
+- 1 October 2024: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6046db59961860e0b9810a4cbbdc84834269ed51))
+- 1 October 2024: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b027d602f0c938dc1739b6db8ded52dfab039050))
+- 1 October 2024: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29476ccd6d448762fe6a00184f86ca9b3a5cc004))
+- 30 September 2025: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0dec0c5c56078391f1bceb99c39a3ac101b7d09))
+- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d4c5777f101a34b92454f0e6862592e0d56284f))

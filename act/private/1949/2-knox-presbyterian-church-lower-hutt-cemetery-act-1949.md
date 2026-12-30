@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b27b52bd39fdb8760cebbc4495f676ea68e234e1/act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b27b52bd39fdb8760cebbc4495f676ea68e234e1) |  |
-| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/380770ddcf762b55447aa2051b4261f571d6e17f/act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b2b208406a96b28fe9330d4e6fe49a9f40adf9f7..a085a033096ee11c9e21109babe9ddc4a42221ac) |
+| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4cff8748721afd46ea208efdc8e7ebf1b03ed41/act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4cff8748721afd46ea208efdc8e7ebf1b03ed41) |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b14640b82e0aeb8da4a40cb108decf610c290195/act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3cfbe1019ec6345f9a1cf83a093993b75ae166ae..aebc8e146d34d5f1f90775036d6388f73e87ed94) |

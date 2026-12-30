@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/530a7f13506bd4ae444b16a3187bdd45e3853c5f/secondary-legislation/pco-drafted/1968/141-the-vietnam-medal.md) | first version |  |
+| 9 August 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1457a70b753390cd693e67adbcbbeb1aef83b78/secondary-legislation/pco-drafted/1968/141-the-vietnam-medal.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcf12f45a07b14d85a99f32e63275fb782567f8b/secondary-legislation/pco-drafted/2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md) | first version |  |
+| 23 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d3fcfbec1da8bd96bc3fd0fa3fc400e332d1b3e/secondary-legislation/pco-drafted/2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Accident Compensation (Motor Vehicle Account Levies) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f286bc3c2ca3dc2368b976b6572fa99238a201b9))
+- 1 July 2026: [Accident Compensation (Motor Vehicle Account Levies) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/428c86cd6cdb0d5ff8f8b563d180dca1aad76029))

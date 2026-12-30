@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fce64f25cd88741886bd50888d6046cc75d3db15/secondary-legislation/pco-drafted/2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/984c59ee9e204db364b38ab87f43dd6f79a3578b/secondary-legislation/pco-drafted/2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9072c8b278f69bcacf5a7bbd0e818a572732760a))
+- 1 October 2007: [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8a1888661912d765552e795b7ef5a1b2651ac98))

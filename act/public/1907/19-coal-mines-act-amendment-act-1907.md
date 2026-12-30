@@ -1,6 +1,6 @@
 # Coal-mines Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/570611d791d39a50ccac13873cd919ca1399d182/19-coal-mines-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/19-coal-mines-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d3f7d6aae0ee9add4d9deb2a11d41ba35e63bdc1/19-coal-mines-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/19-coal-mines-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/19/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5c1a6572270bdb1300ed5ee6da7cddd05597902/act/public/1907/19-coal-mines-act-amendment-act-1907.md) | first version |  |
+| 26 October 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60812fe11289fc6f530508572c2e13418ac57b8c/act/public/1907/19-coal-mines-act-amendment-act-1907.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c73c84a06628f132aef629a5610cc892c861838/secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md) | first version |  |
+| 22 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ae990f6686cfbcca5589ab586e839b658b28fd7/secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 March 2016: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8f1e2c35ff06d41e951491daa6f12a442aa6370))
+- 24 March 2016: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72eea21aac105b57c8fdd080655c6f3323ee7e33))

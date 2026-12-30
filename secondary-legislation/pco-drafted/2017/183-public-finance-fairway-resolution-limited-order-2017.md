@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ca9357c6c95fd2fb123e5a28ec40ebb0dd823a2/secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d232129e1afd97de5a5fbbc424937aa7204473b9/secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 August 2017: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67d4cb97b557fdcf4da9690f9fc3d428e8968d15))
+- 11 August 2017: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08aa0bcf1da7898cc516dcd37a5ec7756abc8ca9))

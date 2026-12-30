@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7421d7b9507aa890efc04eb60c4fede1bdbd8c67/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7421d7b9507aa890efc04eb60c4fede1bdbd8c67) |  |
-| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8ac17f1f55375816c906a4292222a147479d91a/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a68098998b5ba3f6e556799d1ea9381174d92112..bf41599184386f31b8c529745bcc50405d1438e8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee7386f5806ac4e069d26a663730ae66c3bd75d7/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee7386f5806ac4e069d26a663730ae66c3bd75d7) |  |
+| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/059c24999cdb62800f45b43fb211ab2610b2273e/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb30f2378f9ffac1cefe84f51cda8039575cf41b..299db2bc59dae335c91c0625cc919f32e77a970f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d624ba3ceed10d556f9eb70cc625ebc1585bba3))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6de5c7767cd5a45a7f34c94eb76b0bac9f7966a1/act/local/1885/4-new-plymouth-exchanges-completion-act-1874-amendment-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6de5c7767cd5a45a7f34c94eb76b0bac9f7966a1) |  |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3bc8e0a8b265be1a05e84df7b4960c6aeda07cf/act/local/1885/4-new-plymouth-exchanges-completion-act-1874-amendment-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b5932d49d12f60e27b340e8982c5096b93ee821..3e1aeff2238a62d4fba2f3a21c5b6af2f2ec2661) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f601ab73156f78c68f7de65a57dca8b626e2e507/act/local/1885/4-new-plymouth-exchanges-completion-act-1874-amendment-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f601ab73156f78c68f7de65a57dca8b626e2e507) |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59cbb11c2ac21fa5b74dc8acaa547074161decf6/act/local/1885/4-new-plymouth-exchanges-completion-act-1874-amendment-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a2ad2ed6eeaa38c7f6126c7da466f6a5cd98621..1f88aa535df127e749a205d71feca24fe679a072) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Special Powers And Contracts Act 1883](../../../act/local/1883/27-special-powers-and-contracts-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31e3904e1861cf608a637708c54b3085c8ee0ccb))
+- 3 September 2007: [Special Powers And Contracts Act 1883](../../../act/local/1883/27-special-powers-and-contracts-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6554574ec649859337c3516443d7e434d6f7af1d))

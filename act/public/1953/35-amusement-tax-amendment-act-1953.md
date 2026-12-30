@@ -1,6 +1,6 @@
 # Amusement Tax Amendment Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4f2b56ff28eadd64a42aa637235d262abe18b4f/35-amusement-tax-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/35-amusement-tax-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b45dffdf61364d5da209550d531d0a920046df8e/35-amusement-tax-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/35-amusement-tax-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/35/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42e29b7addb4974d09d22cfa508cc1ec336e3bb8/act/public/1953/35-amusement-tax-amendment-act-1953.md) | first version |  |
+| 31 October 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78b449215227ff0cd4a3f1606c237f3259929701/act/public/1953/35-amusement-tax-amendment-act-1953.md) | first version |  |

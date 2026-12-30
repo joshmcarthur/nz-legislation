@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b23a2f03bd56ce90df2442c7aca208b1b8b3b89a/act/public/2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/013d10a6808210bf8ab7357868635a0770262b3c/act/public/2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b17af14b23e3e81db60e504c90c8e148c138415a))
+- 26 March 2015: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40a43bdb355dee5159a4177660390630bfcfa7a))

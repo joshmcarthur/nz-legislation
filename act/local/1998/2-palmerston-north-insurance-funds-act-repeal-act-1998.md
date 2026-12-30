@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b735a2bb96f053db5873b8442c2bdcabe8571d8f/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b735a2bb96f053db5873b8442c2bdcabe8571d8f) |  |
-| 19 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/563ac8b0128b87e689d53e58ba6db36fba2282db/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4dd89bb91a7453ace91dd637f676e4f176eb53d8..f8179b9ebe8f2326a61a7eae077010d980692b7e) |
+| 20 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59df57c7b98c1b0911d8e4521ab5fbf84ca24af1/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/59df57c7b98c1b0911d8e4521ab5fbf84ca24af1) |  |
+| 19 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3916772b44d6a957aaa9f8c7010a2389541b6f8e/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6e94c790c2c02436b9022aa1f57d613d831e297..b285e78dd8f4e22a01777525fe74a550cddcf22b) |

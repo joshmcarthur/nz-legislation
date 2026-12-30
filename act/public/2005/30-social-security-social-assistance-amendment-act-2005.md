@@ -1,6 +1,6 @@
 # Social Security (Social Assistance) Amendment Act 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd770b0f5a288bf9e1305d789253763edcc8dff2/30-social-security-social-assistance-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46fac3d5e5fc4eb0d2e085a7669163cc1e1caef9/30-social-security-social-assistance-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/30/en/latest/) · [All legislation](../../../README.md)
 
 **2005 No 30** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd770b0f5a288bf9e1305d789253763edcc8dff2/30-social-security-social-assistance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b5717e9ec883476b44ade94edaccd32a560d512) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb6509cb440c925fe40aba58db7fe0d80ffb6e21/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb6509cb440c925fe40aba58db7fe0d80ffb6e21) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa23bffe82d41c4d021f1bef50770b038ef0c503..fd770b0f5a288bf9e1305d789253763edcc8dff2) |
-| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99f82e5ef3ec879bfaa79a3876aefe4692112c52/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f1393376901be15184b12ac9d2cc5852f50a832..fd770b0f5a288bf9e1305d789253763edcc8dff2) |
+| 26 November 2018 | [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46fac3d5e5fc4eb0d2e085a7669163cc1e1caef9/30-social-security-social-assistance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/450a10cb87b32a75a437c498ab033ec67b094928) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d093e0a6fb39b06549503eead03ee008a91486fb/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d093e0a6fb39b06549503eead03ee008a91486fb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/722f6ffb3a5f99b49ae4e89cde41a08e712e4643..46fac3d5e5fc4eb0d2e085a7669163cc1e1caef9) |
+| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/820f7a01cd599fb447274f026d98e8da25495ef9/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94c7c6ce2e7baeff0c374731e18d352125ec052f..46fac3d5e5fc4eb0d2e085a7669163cc1e1caef9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc6efe08cdc54ea1e63a8b3a1104f5860c7e3b27))
-- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27183ee8c813778c8e04ef3474eb3302ea11b61))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02ddca5dfc86bcd960fba73d1c1f48299063e0fa))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/179ea572d64385a1c0ee5c28d4efc767445f7773/secondary-legislation/pco-drafted/2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md) | first version |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/081ffc965cd31532c34ba7a2a960ad70e91617bb/secondary-legislation/pco-drafted/2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 October 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de69498609534e00760be8c8742ddfeab2df4645))
-- 24 November 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f08ace32ad347a308066479d0c9d5ae216a55b4))
+- 28 October 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3c933cf54e9e86af18a3fd3fc1e498e4ead89bf))
+- 24 November 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a4dc9664691a2774b4260fbaf1c449b7d45d4d3))

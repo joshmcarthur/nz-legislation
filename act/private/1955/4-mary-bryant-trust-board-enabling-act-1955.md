@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7594f9200d4e792cc22c4efe138dc6ca1fd2ff5/act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7594f9200d4e792cc22c4efe138dc6ca1fd2ff5) |  |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a340c407be962626d51837820fbbcce6e161038b/act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b73e63003e022e4f6476019e4793e538f7b7742b..a505c545a3a137d2b9bb8f46e70311bf532c7d10) |
+| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e7bd53f41f171621d5e148a58f1fbdb731e088a/act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7e7bd53f41f171621d5e148a58f1fbdb731e088a) |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6a4c896cf14d30dc04a7761ac8e7382d134b787/act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c822ef81f5b11a1e75a12cecdbde78aae639011..b097980e4fdde5ae4d0f8a60554b5dcda5c5fb2b) |

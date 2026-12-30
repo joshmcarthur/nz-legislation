@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4313310f75e98995f9f033ee190b802ab616b3a8/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4313310f75e98995f9f033ee190b802ab616b3a8) |  |
-| 7 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a02cb0e7248d67e1ffc343481e36f3557b062204/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/21b5547fda847e7b5b18ab667e65b8c145fa9146..b3453a5d5da394568c3fdc81d48d0262c6d4b33a) |
+| 7 April 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60b160b97bdd17815bd771e7f806f3c9fefb5968/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60b160b97bdd17815bd771e7f806f3c9fefb5968) |  |
+| 7 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55dcc69145bba05de8777c1e613eb44264d48560/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c59aefb2e88d95f4ff785c945ddd66776e8e2b1..9825c2b560a23b6b2d90dfa94b9547b90732c404) |
 
 ## What this law changed (2)
 
-- 8 April 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d92636732c0a04f2cc12cefb9c630147dc47bb8))
-- 8 August 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3d450eeb3312c6ec0fef6a8cf9ad1a5b4e3da99))
+- 8 April 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1394b1c60503680b2c1a6d12f990177b76bc8d2))
+- 8 August 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5818a2d4c535883f4f0f7eca22baa93bad756f97))

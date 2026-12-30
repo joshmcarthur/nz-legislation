@@ -1,6 +1,6 @@
 # Auckland Harbour Board Loan and Empowering Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/61441efb86928df55be71224827ed51d3f4abaf7/13-auckland-harbour-board-loan-and-empowering-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1953/13-auckland-harbour-board-loan-and-empowering-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/local/1953/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/747154d6c2fea8226d085b0bcf2fdf6440764818/13-auckland-harbour-board-loan-and-empowering-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1953/13-auckland-harbour-board-loan-and-empowering-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/local/1953/13/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71cc32e37be3f10de419ae3e6b14377d7ce77e3b/act/local/1953/13-auckland-harbour-board-loan-and-empowering-act-1953.md) | first version |  |
+| 12 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f4250027efb0022ac940a7b7d9addd42de9e486/act/local/1953/13-auckland-harbour-board-loan-and-empowering-act-1953.md) | first version |  |

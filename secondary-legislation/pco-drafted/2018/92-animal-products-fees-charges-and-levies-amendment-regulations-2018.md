@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2018 | [Subordinate Legislation Confirmation Act (No 2) 2018](../../../act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cce2268ce9c0162f9b23be222a3b7d325a2c0efb/secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cce2268ce9c0162f9b23be222a3b7d325a2c0efb) |  |
-| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6fd5a21fb5ecb1f9abfff1221636686aec25e60/secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c596645330b5a62dd962ad2497c9669edd43bf29..93b8c12f57571cfca2af110059bdbddaa986e592) |
+| 19 December 2018 | [Subordinate Legislation Confirmation Act (No 2) 2018](../../../act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/063d9072a3259d13be5728a38de577add2539b80/secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/063d9072a3259d13be5728a38de577add2539b80) |  |
+| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8bfb0b094be38b333114e0801894a24aab895a1/secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/33fa7444f4595c46a8bcc222aade4de4bd0ff78c..531e40293d27c9c156b0d0973b4937cf8bb85a02) |
 
 ## What this law changed (1)
 
-- 1 July 2018: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/057a1cc269f849aeb01c9965afe525de5577cdeb))
+- 1 July 2018: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8731c42d54b7cfb5f602b47b081404aaf714c10b))

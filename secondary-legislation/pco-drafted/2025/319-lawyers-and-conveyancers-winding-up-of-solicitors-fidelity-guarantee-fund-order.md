@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a875651b02dda6450faecd9c629905efa2213b7/secondary-legislation/pco-drafted/2025/319-lawyers-and-conveyancers-winding-up-of-solicitors-fidelity-guarantee-fund-order.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1216561a470e15e0580c1de8abbbb7ec64b16925/secondary-legislation/pco-drafted/2025/319-lawyers-and-conveyancers-winding-up-of-solicitors-fidelity-guarantee-fund-order.md) | first version |  |

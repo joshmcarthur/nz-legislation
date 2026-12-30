@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/502d8811bcf2b9a28d95c146e13b45de81bb1f11/secondary-legislation/pco-drafted/2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b435c7483948f7a0f023eaacb5dc9f55af8a9dd/secondary-legislation/pco-drafted/2026/252-misuse-of-drugs-amendment-regulations-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dca223f0b888dd0e8a4eb1aba792c0b3aaa953ae))
+- 1 October 2026: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc947a65bfa71a4d255a1fb73b58c5aee6717c10))

@@ -1,6 +1,6 @@
 # Vegetables Levy Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d671748a1616d4908dec4843b560091f8ccc57b/103-vegetables-levy-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/103-vegetables-levy-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/103/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cbb201ba62163184924c7257509db8629783b718/103-vegetables-levy-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/103-vegetables-levy-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/103/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 103** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c04dd9438346d7d46cf0ad1e4e7a0383b4854718/act/public/1981/103-vegetables-levy-amendment-act-1981.md) | first version |  |
+| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d070ab8f4d5f15c2c1e96b4e80a8b2dd8577c47/act/public/1981/103-vegetables-levy-amendment-act-1981.md) | first version |  |

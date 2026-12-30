@@ -1,6 +1,6 @@
 # Licensing Amendment Act (No. 2) 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3f06a5e1bb694afb1a13027cd29555ba34e61234/90-licensing-amendment-act-no-2-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/90-licensing-amendment-act-no-2-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58e6c259ea874ac1fc436ea061d836407190adab/90-licensing-amendment-act-no-2-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/90-licensing-amendment-act-no-2-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/90/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cc84d3b96cd06bf8b8e9a3058406a6094245ca7/act/public/1953/90-licensing-amendment-act-no-2-1953.md) | first version |  |
+| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3438be494c738409f3e0f14d294cc49b080ea34/act/public/1953/90-licensing-amendment-act-no-2-1953.md) | first version |  |

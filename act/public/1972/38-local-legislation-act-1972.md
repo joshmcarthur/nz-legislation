@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0b2d49caf596dd33938b8988bd742629a6345d2/act/public/1972/38-local-legislation-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0b2d49caf596dd33938b8988bd742629a6345d2) |  |
-| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29a9ee64cbe30763a3dcce1a17105d97d963fb6c/act/public/1972/38-local-legislation-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d79b5d92c4c60d051cbfba4adfe82b43259002f7..2c92004f4b49516d7712d18fb06d4ca317e5d41a) |
+| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41ee073e0621aca79ece22c557ef19b91689b15b/act/public/1972/38-local-legislation-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41ee073e0621aca79ece22c557ef19b91689b15b) |  |
+| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff25db2569089af81e0fde8c9063adfc25ff2aa0/act/public/1972/38-local-legislation-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b1f2b9c2b6d610da3ecdf0a8655155cbb8d8ea3..5f82ca0282af14c9b4131126093504f999854d53) |
 
 ## What this law changed (2)
 
-- 13 December 1979: [Local Legislation Act 1970](../../../act/public/1970/124-local-legislation-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76dd024d646fc793d8cbd73fa0c5a191c77e324e))
-- 28 June 1991: [Local Legislation Act 1964](../../../act/public/1964/117-local-legislation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4987b0d33c33811431f61420452a1a8f98bcfb7f))
+- 13 December 1979: [Local Legislation Act 1970](../../../act/public/1970/124-local-legislation-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2693393103bf52845329e36b82a66d9d910d3e5b))
+- 28 June 1991: [Local Legislation Act 1964](../../../act/public/1964/117-local-legislation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/095bd8c6256ac9f728da6e6d3d0f3ac055e5253b))

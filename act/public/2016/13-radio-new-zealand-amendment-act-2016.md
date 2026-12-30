@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6323a69bc9eb3b7ce0fae61ee9c9ec1f0691be76/act/public/2016/13-radio-new-zealand-amendment-act-2016.md) | first version |  |
+| 1 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/831f002d74d0a88198c58772e09604a56032bb25/act/public/2016/13-radio-new-zealand-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 April 2016: [Radio New Zealand Act 1995](../../../act/public/1995/52-radio-new-zealand-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bbc8d2511f317908d86897934d8cb71eacc56da))
+- 2 April 2016: [Radio New Zealand Act 1995](../../../act/public/1995/52-radio-new-zealand-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/679c0ce121b92c1e721e64600131eefe3c5e46bc))

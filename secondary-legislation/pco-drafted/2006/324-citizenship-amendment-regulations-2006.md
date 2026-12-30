@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d57d2ea58840f98aa87e46d0a94899439d3bdfb3/secondary-legislation/pco-drafted/2006/324-citizenship-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bece4cfe0d3c3d4da614393519c98a060ca17a94/secondary-legislation/pco-drafted/2006/324-citizenship-amendment-regulations-2006.md) | first version |  |

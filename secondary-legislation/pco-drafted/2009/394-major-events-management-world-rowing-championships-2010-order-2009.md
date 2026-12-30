@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64ff07107b5d627fbd8ee152b8b5719dd66cedbf/secondary-legislation/pco-drafted/2009/394-major-events-management-world-rowing-championships-2010-order-2009.md) | first version |  |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d79ceec94d83f947f7e4e2bbf4e4269f27530bef/secondary-legislation/pco-drafted/2009/394-major-events-management-world-rowing-championships-2010-order-2009.md) | first version |  |

@@ -1,6 +1,6 @@
 # Land Act Amendment Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9cb2c3d568a381f8b6fbc2c9248b99336adcb660/42-land-act-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/42-land-act-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6d004c4cec89f9f4880ff26eb82a4053b104f568/42-land-act-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/42-land-act-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/42/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/547447264d183513e9624becb26704689f70d99c/act/public/1893/42-land-act-amendment-act-1893.md) | first version |  |
+| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c236e45300dd26c5d3e98b3859b3cfff6220031d/act/public/1893/42-land-act-amendment-act-1893.md) | first version |  |

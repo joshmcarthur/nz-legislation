@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec88c45301fb8ef4fe463a08a5f1646ff8bc9d4c/act/public/2010/60-crown-entities-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203b1fb43e228125fc56ae434b8c1eb623a020b9/act/public/2010/60-crown-entities-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a2eaf868675a080fc4ccc423c1d83c43317a0d4))
+- 7 July 2010: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edcdc5f55b285a0681405b20715dc311436b9397))

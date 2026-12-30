@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67268b9a490f0a13d63ef674f9b34185c665fcbb/act/local/1996/3-rotorua-district-council-sale-of-liquor-empowering-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67268b9a490f0a13d63ef674f9b34185c665fcbb) |  |
-| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7cc02c06b19dd168d159f384beba87b9cdf425/act/local/1996/3-rotorua-district-council-sale-of-liquor-empowering-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74e7c50624fcedfe80bdb5c0bab5c1bbd0513a77..1600452cb98de75e7811015e1430075e72e8457d) |
+| 2 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9c4c455a158fca937a3a93c383e2a4e416941d9/act/local/1996/3-rotorua-district-council-sale-of-liquor-empowering-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9c4c455a158fca937a3a93c383e2a4e416941d9) |  |
+| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/331e31d9ad87768b59215dcab6eed7c35768d4e0/act/local/1996/3-rotorua-district-council-sale-of-liquor-empowering-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/794ee5ee0f2d420a9d38597c117e9a77192feb3f..1e9c37b6a07fef2b62c461b2c93b078e4b25a519) |

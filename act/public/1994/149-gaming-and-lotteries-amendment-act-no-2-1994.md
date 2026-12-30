@@ -1,6 +1,6 @@
 # Gaming and Lotteries Amendment Act (No 2) 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0944cf883309706c0e6f8566e8ea5febe45b2af/149-gaming-and-lotteries-amendment-act-no-2-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/149-gaming-and-lotteries-amendment-act-no-2-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/149/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d8c92d3a71dc6dc8a44862d317e367f568d8fa5/149-gaming-and-lotteries-amendment-act-no-2-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/149-gaming-and-lotteries-amendment-act-no-2-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/149/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 149** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34a881259a4eaf270dd5c4163a2d0b59794ea6a2/act/public/1994/149-gaming-and-lotteries-amendment-act-no-2-1994.md) | first version |  |
+| 15 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e805d59b68691e3485b7d085b72c5900df2bf7/act/public/1994/149-gaming-and-lotteries-amendment-act-no-2-1994.md) | first version |  |

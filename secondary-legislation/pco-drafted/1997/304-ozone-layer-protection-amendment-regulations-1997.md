@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46719b80ec471eb7201cc1ac74ec7a190a412d25/secondary-legislation/pco-drafted/1997/304-ozone-layer-protection-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4571cc6dd72283284abaedb2e47ac0f2b18779e0/secondary-legislation/pco-drafted/1997/304-ozone-layer-protection-amendment-regulations-1997.md) | first version |  |

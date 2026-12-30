@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a30398648368944d722e246b1ee05d478d0923a4/act/public/2022/73-maori-purposes-act-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38d2c86e1ce3da140d4d34a198f02c1338c4fcde/act/public/2022/73-maori-purposes-act-2022.md) | first version |  |
 
 ## What this law changed (7)
 
-- 29 November 2022: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeabf42d652b883dcc3d23b21033735cdb0a7500))
-- 29 November 2022: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e60cca51ac20b3b3766ae5989633cd1b15c8122b))
-- 29 November 2022: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ad36448d1e027e842597d3ad5d7c3f909702097))
-- 29 November 2022: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21d58a2da116fc3ac575af6dc000eafb5edc2211))
-- 29 November 2022: [Rotoaira Trout Fishing Regulations 1979](../../../secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c47bdb05448c94ee3de0a86ef9cb5fb2a4b58f2))
-- 29 November 2022: [Maori Trust Boards Regulations 1985](../../../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3414325acdcec201dd8c6c08c22875433a306ba9))
-- 29 November 2022: [Maori Assembled Owners Regulations 1995](../../../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/620c9e294a07faa8073fa307cb8fd801505394e9))
+- 29 November 2022: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf57f675280ea9a0cd3c9706d79013c88e6a08ef))
+- 29 November 2022: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da6685863d618755074ce9a61260a572cde0db56))
+- 29 November 2022: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7bf383260a5b103189cdeb3b59484dc224c1bd2))
+- 29 November 2022: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f42e4f914342274a589d83a965607352f943ec7a))
+- 29 November 2022: [Rotoaira Trout Fishing Regulations 1979](../../../secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e95cd97f42b6ee212f9596304cae92188ed4f370))
+- 29 November 2022: [Maori Trust Boards Regulations 1985](../../../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8464d61fea46aea34e5a8a7591f972fcb8508266))
+- 29 November 2022: [Maori Assembled Owners Regulations 1995](../../../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f43fb8ec7ae55417198f633ca350ca207babe4e))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10762a4b5c011def264480ce68857665ebe3a89e/act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10762a4b5c011def264480ce68857665ebe3a89e) |  |
-| 14 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a10c9436c316a607d35d703ece5a4b3414f7c7b8/act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ca028a5f1d767bd823998a2b2a55b98ef2b8ef7..730c43ddc3fbd3891a0e3ee725f7050be7f6b244) |
+| 15 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76dab0830c117966befb5cf68d12d446539ec71e/act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/76dab0830c117966befb5cf68d12d446539ec71e) |  |
+| 14 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b45a0c48e7028fe425e6b827cf64104a3dc7d58/act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6de022bb7f33071a1f96d02a387fdd8ebd2c1fb0..bfe3589193a09c92c586605f939b2f6f941ff40d) |

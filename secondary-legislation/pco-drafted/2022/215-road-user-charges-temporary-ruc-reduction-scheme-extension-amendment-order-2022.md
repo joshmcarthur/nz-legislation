@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2120f5d99965bf6e4aac29b116ed2d960316c8ec/secondary-legislation/pco-drafted/2022/215-road-user-charges-temporary-ruc-reduction-scheme-extension-amendment-order-2022.md) | first version |  |
+| 18 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/025275c8d7fa27439f7dc199da3f2ac56970a2bb/secondary-legislation/pco-drafted/2022/215-road-user-charges-temporary-ruc-reduction-scheme-extension-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 July 2022: [Road User Charges (Temporary RUC Reduction Scheme Extension) Order 2022](../../../secondary-legislation/pco-drafted/2022/188-road-user-charges-temporary-ruc-reduction-scheme-extension-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145d18b0b40785bb5ef66d042e635c1d6a939048))
+- 22 July 2022: [Road User Charges (Temporary RUC Reduction Scheme Extension) Order 2022](../../../secondary-legislation/pco-drafted/2022/188-road-user-charges-temporary-ruc-reduction-scheme-extension-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd96a2b9ab16f314914c89c3e56fa8448ffb8504))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/445a85e0a69097cfc01ab3d17d53cc0f71ab70d4/secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb7886839f8d6f88762de076b7fa38463c8c9790/secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a89ab31e12131132939c1c9ab339f4dca3e431ff))
+- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56cc5463bbc43cd066cdcf3477116a5a3a09ee90))

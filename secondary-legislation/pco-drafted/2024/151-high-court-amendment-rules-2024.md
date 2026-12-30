@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99ef62886fb38b3058f0279a9591e62ed44cce65/secondary-legislation/pco-drafted/2024/151-high-court-amendment-rules-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8c12604168ddcb46556d5682b2752dd4813db03/secondary-legislation/pco-drafted/2024/151-high-court-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acaf13bb2e91caf50482fc84de7fa237ad5c4e8b))
+- 1 September 2024: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad4c03680c45be27f8abae0022a1fa61b09f079b))

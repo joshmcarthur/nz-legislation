@@ -1,6 +1,6 @@
 # Hawke's Bay Renewal of Licenses Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b83f39aa97ccfd76b787bd8836847acdb23afc27/59-hawkes-bay-renewal-of-licenses-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/59-hawkes-bay-renewal-of-licenses-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18323ce6ae490e339bfc80ff35dec8c7a79c72f0/59-hawkes-bay-renewal-of-licenses-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/59-hawkes-bay-renewal-of-licenses-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/59/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6434e59c4e08031a419e86bd23ee8cd961b3b6d2/act/public/1870/59-hawkes-bay-renewal-of-licenses-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a27caa3b95fd68a3dd168fcd6feed4eb8a360029/act/public/1870/59-hawkes-bay-renewal-of-licenses-act-1870.md) | first version |  |

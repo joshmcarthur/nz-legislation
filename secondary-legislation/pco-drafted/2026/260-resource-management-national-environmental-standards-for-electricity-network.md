@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7ab91ae3c639b0e60dcdb668cb94b940683f147/secondary-legislation/pco-drafted/2026/260-resource-management-national-environmental-standards-for-electricity-network.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5154af94c08b3ff030f0ab63abd97afc0247581/secondary-legislation/pco-drafted/2026/260-resource-management-national-environmental-standards-for-electricity-network.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 October 2026: [Resource Management (National Environmental Standards for Electricity Network Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8692c10fce3d7888c414ff02cccbbdb97dd4237))
-- 8 October 2026: [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2397ec5dca7d5c185fcf84636e2a6837c484d0d8))
+- 8 October 2026: [Resource Management (National Environmental Standards for Electricity Network Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e1916f52d4a9a63c598462f99465367af282998))
+- 8 October 2026: [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f017ac16abf47693c3ec7329396c051160c671e))

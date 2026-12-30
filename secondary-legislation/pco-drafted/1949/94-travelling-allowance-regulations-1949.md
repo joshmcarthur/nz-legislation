@@ -1,6 +1,6 @@
 # Travelling Allowance Regulations 1949
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a62f006acd81755500aa5feff8cc84bebf2c259d/94-travelling-allowance-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c085ad187f719bd1eaec0c398fe98533f3a0cac/94-travelling-allowance-regulations-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1949/94/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1949/94** · Ended on 19 December 1989. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a62f006acd81755500aa5feff8cc84bebf2c259d/94-travelling-allowance-regulations-1949.md) | first version |  |
+| 19 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c085ad187f719bd1eaec0c398fe98533f3a0cac/94-travelling-allowance-regulations-1949.md) | first version |  |

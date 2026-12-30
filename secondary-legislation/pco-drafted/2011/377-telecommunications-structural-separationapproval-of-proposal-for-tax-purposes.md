@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e674310672c8e4443994aad695e3310d5a3ad0c1/secondary-legislation/pco-drafted/2011/377-telecommunications-structural-separationapproval-of-proposal-for-tax-purposes.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bf101675dad36ae2cb205eaff9a9b6e9f93a281/secondary-legislation/pco-drafted/2011/377-telecommunications-structural-separationapproval-of-proposal-for-tax-purposes.md) | first version |  |

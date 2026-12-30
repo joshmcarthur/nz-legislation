@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bed3fab3856e0fe55fbc448543158ce728ab050/secondary-legislation/pco-drafted/2012/403-constituency-election-petition-amendment-rules-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f27333bc115ce3d19bb335d49be599ca3600d2d/secondary-legislation/pco-drafted/2012/403-constituency-election-petition-amendment-rules-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 February 2013: [Constituency Election Petition Rules 2008](../../../secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adf3ec9d487a77d33232c32c72072130f1e68e2f))
+- 4 February 2013: [Constituency Election Petition Rules 2008](../../../secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6ff8f14a7475853f314241328c88f967ed2d676))

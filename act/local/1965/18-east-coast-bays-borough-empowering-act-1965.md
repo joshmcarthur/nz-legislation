@@ -1,6 +1,6 @@
 # East Coast Bays Borough Empowering Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4ce55bd786de49e7303020434c21447ea8d2f8c/18-east-coast-bays-borough-empowering-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/18-east-coast-bays-borough-empowering-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19cbd44f90b291652a7a45b303f9351773db65b9/18-east-coast-bays-borough-empowering-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/18-east-coast-bays-borough-empowering-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/18/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81c3d14fc30f538d1eecff36b5bb3cd81374bd3a/act/local/1965/18-east-coast-bays-borough-empowering-act-1965.md) | first version |  |
+| 8 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2cad37d44c8fd6b1f0057b5b7fc069afdbb2a6c/act/local/1965/18-east-coast-bays-borough-empowering-act-1965.md) | first version |  |

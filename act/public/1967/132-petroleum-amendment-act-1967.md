@@ -1,6 +1,6 @@
 # Petroleum Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a9341336620941f9cca47a2bc4771561c246c4d/132-petroleum-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/132-petroleum-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/132/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/465d9611b90685a2b36a35a59709c99f9a8c00f3/132-petroleum-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/132-petroleum-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/132/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 132** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2685106a1208874161696cce92f6b3b4873ba4f/act/public/1967/132-petroleum-amendment-act-1967.md) | first version |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6074d2973b8074b9e1c8c24b6e6baf0e395144e/act/public/1967/132-petroleum-amendment-act-1967.md) | first version |  |

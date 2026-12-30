@@ -1,6 +1,6 @@
 # Appropriation Act 1972
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb185f95861364c484d87a842b9bef06484e2826/140-appropriation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/140-appropriation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/140/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a523539d0884ed447de14849a8710d632cf3383/140-appropriation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/140-appropriation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/140/en/latest/) · [All legislation](../../../README.md)
 
 **1972 No 140** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d79aa99bfa8c8aef9a3b8f6dc5b6338e1f5a88/act/public/1972/140-appropriation-act-1972.md) | first version |  |
+| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6ca41df00f08ed21debb51f7dccb6fac2294e5f/act/public/1972/140-appropriation-act-1972.md) | first version |  |

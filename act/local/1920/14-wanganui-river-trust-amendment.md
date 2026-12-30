@@ -1,6 +1,6 @@
 # Wanganui River Trust Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe4da5f95066ee3959fd3615006720c5239e6f62/14-wanganui-river-trust-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/14-wanganui-river-trust-amendment.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0e76f4dba4c629304db724e6d6dc550920429735/14-wanganui-river-trust-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/14-wanganui-river-trust-amendment.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/14/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60a37d504c085d3e93599f5208e6d0abde7018de/act/local/1920/14-wanganui-river-trust-amendment.md) | first version |  |
+| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97cf10e0402a3c6035ce02c92546e84e74cda2b0/act/local/1920/14-wanganui-river-trust-amendment.md) | first version |  |

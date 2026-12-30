@@ -1,6 +1,6 @@
 # Auckland Reserves Act Repeal Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a7c38dcb668aaadac22ef145ae8854baee11a12d/78-auckland-reserves-act-repeal-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/78-auckland-reserves-act-repeal-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ef0a38a9c301ef092f5129a5a812285657eb795/78-auckland-reserves-act-repeal-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/78-auckland-reserves-act-repeal-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/78/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 78** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb7abd188ba105902f9b68beff1b09cb32895cde/act/public/1866/78-auckland-reserves-act-repeal-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f54b49248dd53db26063dcda5dfaf3a0632dba89/act/public/1866/78-auckland-reserves-act-repeal-act-1866.md) | first version |  |

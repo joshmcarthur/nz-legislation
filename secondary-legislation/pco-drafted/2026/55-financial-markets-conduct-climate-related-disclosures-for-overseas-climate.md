@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d334b8cf151e9e6cd8c07423fa7d7e4928aa41a/secondary-legislation/pco-drafted/2026/55-financial-markets-conduct-climate-related-disclosures-for-overseas-climate.md) | first version |  |
+| 24 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/156a6d680630cca71daeb3aee7c01b96a3506a8a/secondary-legislation/pco-drafted/2026/55-financial-markets-conduct-climate-related-disclosures-for-overseas-climate.md) | first version |  |

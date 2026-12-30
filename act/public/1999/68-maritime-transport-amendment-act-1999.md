@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c950a0a51913a426e5a2ce98d5a76cd608f25b17/act/public/1999/68-maritime-transport-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c950a0a51913a426e5a2ce98d5a76cd608f25b17) |  |
-| 8 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41f76ffe14e534c48170bca908698556e6259af9/act/public/1999/68-maritime-transport-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/120f6fad315d7f930e18c9b2150252a89b764b33..3b7c9f0d2cb416760e441a947111692a55e77132) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c66debaaa9bd0a553669ad59025dac31e0fabf7f/act/public/1999/68-maritime-transport-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c66debaaa9bd0a553669ad59025dac31e0fabf7f) |  |
+| 8 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90df4a5b8a6c80d80e304aa8373b656d7c9d8889/act/public/1999/68-maritime-transport-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe82b641a772b6255e5a7a9a36be21cfa7eb2cc3..a7a71ae8fb558004a61ea0c5d8cd6c7eb7f9835a) |
 
 ## What this law changed (2)
 
-- 1 January 2004: [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b42a28cc5d8d5beba854ee2bcab91fabc273ca3c))
-- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d72003888361fd0928932b4ea04005cde84bccc2))
+- 1 January 2004: [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66394c7f7d64792dd91cd95da80b1ff06fd43645))
+- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8e5711ac7cbddf9339e1e4401da202c581b7c12))

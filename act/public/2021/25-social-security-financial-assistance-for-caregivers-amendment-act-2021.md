@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3f603d3c83aefa093fdef1bee5848c1522a8fee/act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md) | first version |  |
+| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9313be969306015791d25222ade4579bb6462c2f/act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2021: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8345080c812600b48699045235ae03b76a9233a))
-- 1 July 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7222a877efa7d422a883fb04963d8a48d4e16e14))
+- 1 July 2021: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a6e2c1f42e59fcd587940536428bbefacf86655))
+- 1 July 2021: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9591de53e536779c695bf3e87725ab9921e27cd2))

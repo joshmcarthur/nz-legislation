@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e02a8ddda6f6a33509c5105fc2d913771660ec2/secondary-legislation/pco-drafted/2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/578d3f002bf3a7f32ed402e832c2afe7a5c6d3ad/secondary-legislation/pco-drafted/2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 July 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d59f56e36fe58c05ce9d72491d97a9b7515f695))
+- 12 July 2023: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2f804c2b83d4f006a2eb4158d7a650d85d09f4e))

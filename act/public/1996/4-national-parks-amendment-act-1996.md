@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c1d5b42252e64d0600b6f61c04d2546def1095/act/public/1996/4-national-parks-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4c1d5b42252e64d0600b6f61c04d2546def1095) |  |
-| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91336e908962506ec114a7ef68379dd4ce36b649/act/public/1996/4-national-parks-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/261fb5ba496ed7c62d1486e5b868eff2dc1bc535..e1fe7dbea04545e892ee90cd5462c723545fa55e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15530fb1e17c3505844ce5c04e1c19e3b8789293/act/public/1996/4-national-parks-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15530fb1e17c3505844ce5c04e1c19e3b8789293) |  |
+| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1994d256a665ce69e47c7ccdc194c1a65692be0/act/public/1996/4-national-parks-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ef4620e7f8818e0197298e25106c36bbfb1b3e4..68502ae58e999e79e656382d84551f2a13a5b048) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ae5f10be04e583f8995dc5ccd6f9c3e0339db5))
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
-- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5408eb2825284cb8acaaf9176fc0d0daffc92643))
-- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ec09a9d237195e79dab97e79c55472ea980341))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05e9f8b883c254b4bc4608342272507ce2f5202f))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b2143355e00f77a9ade55162430503c53f1c8c8))
+- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee6481f115204b3af87ecefc2c66b5b3b90b378))
+- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbb571526df61e63aea3795e372b02e80ae727d6))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/148e3bee0af85d6dfc10f5b530cc535491eaab9b/secondary-legislation/pco-drafted/2026/53-governor-general-annuities-determination-2026.md) | first version |  |
+| 24 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31e1e5add00430769c7d3d5e827dac413e5c8d4a/secondary-legislation/pco-drafted/2026/53-governor-general-annuities-determination-2026.md) | first version |  |

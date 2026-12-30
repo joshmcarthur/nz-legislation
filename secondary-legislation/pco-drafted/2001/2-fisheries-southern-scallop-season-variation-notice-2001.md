@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47b0db63dcd58f7e12174eaede6f5f40d5ac7fd3/secondary-legislation/pco-drafted/2001/2-fisheries-southern-scallop-season-variation-notice-2001.md) | first version |  |
+| 11 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d77fca13becbb8b74b45511ae72ea2215985a1a0/secondary-legislation/pco-drafted/2001/2-fisheries-southern-scallop-season-variation-notice-2001.md) | first version |  |

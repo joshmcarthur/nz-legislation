@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/342e1d9f0d104567cc694cdb74dde6aca5c7b36b/secondary-legislation/pco-drafted/2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md) | first version |  |
+| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e11deab2d0b9e4917035016b83985eeea09fb222/secondary-legislation/pco-drafted/2010/131-lawyers-and-conveyancers-act-lawyers-practice-rules-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2dbce6647e6e07a8fb846cb49976b33512380eed))
+- 1 July 2010: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1314515a3f2f2ec4e60f40df5f654253eead57dc))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85db159501cd5a3dbcbc2d48f556dd8d3a411520/act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85db159501cd5a3dbcbc2d48f556dd8d3a411520) |  |
-| 19 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa8aa99a8a80e5ebf0a35124937a6833a327b9cc/act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04a94f6a58cd600d8bfcaede325af7f37ae939c2..fb1cd0792c7d7f83f4d9828017ccca98664272a0) |
+| 20 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21f2b34cef2ad68390bb55bc539b237de2dcc547/act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/21f2b34cef2ad68390bb55bc539b237de2dcc547) |  |
+| 19 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b7e7ce103e98bb4ddbf1738b77d495d84bc80fd/act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8dcc0cb6135c1ac3ee1ec154b29369c2e1fcfd3..aa2bf7e5e111ee2e4f8dc2f1d3fc0e13c130d5c9) |

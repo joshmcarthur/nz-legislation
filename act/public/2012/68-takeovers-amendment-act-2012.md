@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a04aed66d1bd189ad0bc80b4dfc042826f477c1/act/public/2012/68-takeovers-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0127268b0c81a476b3da8aef1bffb7f503a747b9/act/public/2012/68-takeovers-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (3)
 
-- 31 August 2012: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa616c2d58ea0527bdf50be3177070a5b0339fb1))
-- 31 August 2012: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a876ee8aa599f23293a74e9ab9b66d2bbe9498e))
-- 31 August 2012: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fb84c785d75d709d07b366215c3a1109d2eb57e))
+- 31 August 2012: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa4b86ea7300f95cc279826892331369177a5fea))
+- 31 August 2012: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0831c1fa620f3356c5ca4e7eeb5b5b0fe9c89f76))
+- 31 August 2012: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b9a6cdbeb968883434672d3d2fa7d7c67c7b464))

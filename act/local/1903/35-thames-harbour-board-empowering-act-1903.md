@@ -1,6 +1,6 @@
 # Thames Harbour Board Empowering Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7c938db8ee94ea9414b1e9a5956c0ac7f776d13d/35-thames-harbour-board-empowering-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/35-thames-harbour-board-empowering-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/67219e84280d80c727f6234bb5cf73f472c4afd1/35-thames-harbour-board-empowering-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/35-thames-harbour-board-empowering-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/35/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b29d2ec897dd8cfef967e8b7dcab7a27b57b9ec/act/local/1903/35-thames-harbour-board-empowering-act-1903.md) | first version |  |
+| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba55f13d1b971599caa4af99fe2d88eaea34e9eb/act/local/1903/35-thames-harbour-board-empowering-act-1903.md) | first version |  |

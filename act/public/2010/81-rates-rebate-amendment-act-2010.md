@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/455ffd5d43eaf4ef5673161072d849a006861e64/act/public/2010/81-rates-rebate-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d5a9ed9b7ec13665541692d3e2a47fcb7f15532/act/public/2010/81-rates-rebate-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb7e312a0506e596f90e66d2ecd20fe1711417fa))
+- 7 July 2010: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dbb357672c586cfc9cb032b77f9a44f82a54248))

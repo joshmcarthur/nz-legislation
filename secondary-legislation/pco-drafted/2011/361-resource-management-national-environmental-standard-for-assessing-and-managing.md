@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0296d27cce3ca0e2470f321e04e2f018710efee/secondary-legislation/pco-drafted/2011/361-resource-management-national-environmental-standard-for-assessing-and-managing.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/998d6be37eb3f666e79804ff9559eb6a8532ac65/secondary-legislation/pco-drafted/2011/361-resource-management-national-environmental-standard-for-assessing-and-managing.md) | first version |  |

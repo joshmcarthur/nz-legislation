@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1794c457045cbb69dd3d40a5d6e4384e0dad52ba/act/public/1970/77-life-insurance-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1794c457045cbb69dd3d40a5d6e4384e0dad52ba) |  |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6db7032e1761498ab4220491d539aed0851e61ef/act/public/1970/77-life-insurance-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3879850e3b1745521ced344ba97fa7f35872d780..2e3ffea32d619fabb96c02c99da206216de64bde) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e6bd973ee8fcaf936eb52924ed79e272a13c280/act/public/1970/77-life-insurance-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e6bd973ee8fcaf936eb52924ed79e272a13c280) |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e73b8fe24d1478905e28a9e45fbc9037dc0ea36f/act/public/1970/77-life-insurance-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3db431eceb5d752a74d31fb22fa01fd5d766455..7584360a59ae6c17fe8863eadd1d8abdee700209) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efbbfda8cebbb72d04d8239e02afefd0ff03f6d0))
+- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46f65e07567bca95f192b7e92cfef4922eaf6a4c))

@@ -1,6 +1,6 @@
 # Dog Nuisance Act 1849
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a95b36aee0e4801f1d6d91dfad502717545dd8e9/11-dog-nuisance-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/11-dog-nuisance-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1500580f17f6f297766db81787ea882db8f6055c/11-dog-nuisance-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/11-dog-nuisance-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/11/en/latest/) · [All legislation](../../../README.md)
 
 **1849 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/205920a7f87735b3a2022eb2065a4d61f7083f11/act/public/1849/11-dog-nuisance-act-1849.md) | first version |  |
+| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b313f215742dd4ad3fe5a32f28b32e9d0e72abe/act/public/1849/11-dog-nuisance-act-1849.md) | first version |  |

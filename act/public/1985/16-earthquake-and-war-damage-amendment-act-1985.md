@@ -1,6 +1,6 @@
 # Earthquake and War Damage Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7623169bc1d83449e519af710b37a79244f2bd02/16-earthquake-and-war-damage-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/16-earthquake-and-war-damage-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/16/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18df5792e0cb1a716824efb34e4a93adb9630678/16-earthquake-and-war-damage-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/16-earthquake-and-war-damage-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/16/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 16** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e75ef42f17d0383a2fd95299ed35ee8b1bf9d09/act/public/1985/16-earthquake-and-war-damage-amendment-act-1985.md) | first version |  |
+| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/129ff9934e51ae3f00285724a11046d576f3e98b/act/public/1985/16-earthquake-and-war-damage-amendment-act-1985.md) | first version |  |

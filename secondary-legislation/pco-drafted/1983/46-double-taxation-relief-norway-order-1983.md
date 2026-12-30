@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b25987f6671270129d99b97b9de6ebfe2cc26dc/secondary-legislation/pco-drafted/1983/46-double-taxation-relief-norway-order-1983.md) | first version |  |
+| 25 March 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e889211a500eab67005b6d2f2dc7a82019fa8c/secondary-legislation/pco-drafted/1983/46-double-taxation-relief-norway-order-1983.md) | first version |  |

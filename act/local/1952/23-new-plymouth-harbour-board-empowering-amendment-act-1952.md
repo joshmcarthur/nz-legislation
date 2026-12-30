@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Taranaki Harbour Board Act 1954<br>[Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce63f88571142b6f980d6cd6ee986b9bb00ebf1/act/local/1952/23-new-plymouth-harbour-board-empowering-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ce63f88571142b6f980d6cd6ee986b9bb00ebf1) |  |
-| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c0dbfa17a3813450479a5efd839530e43904eb9/act/local/1952/23-new-plymouth-harbour-board-empowering-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/344f850a8561ad49833be7fb48cadf40fca37796..f211e52e89aa087bd93d81ce100ab177119eaab4) |
+| 3 September 2007 | Taranaki Harbour Board Act 1954<br>[Taranaki Harbours Act 1965](../../../act/public/1965/4-taranaki-harbours-act-1965.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/505e35c3c6525af6f5db5b610953b5a2eb836874/act/local/1952/23-new-plymouth-harbour-board-empowering-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/505e35c3c6525af6f5db5b610953b5a2eb836874) |  |
+| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be410c1ce5894ff96840df3fec2cfa11b5ec1ac/act/local/1952/23-new-plymouth-harbour-board-empowering-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bdfb825a4488b90816705694643168f4cd0e3cd7..31da2858b6611bd6528aa0853ec1b219d1d25e8c) |
 
 ## What this law changed (1)
 
-- 1 September 1965: [Taranaki Harbours Board Empowering Act 1951](../../../act/local/1951/9-taranaki-harbours-board-empowering-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43ad251293d46f8fb3b54246052761880d4e3dee))
+- 1 September 1965: [Taranaki Harbours Board Empowering Act 1951](../../../act/local/1951/9-taranaki-harbours-board-empowering-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/083524d9f04752d9a70761691b05bf872c15be81))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06878b926d98195b2e6faef462d5d9e7117efeea/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/06878b926d98195b2e6faef462d5d9e7117efeea) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89b2c34f13bab79efeb1a9c75ab8bb020baf9120/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07fda6eed472cf181256a1d46a1c9688294deb66..b8e32f7bb5d3483f8255c4aeef9304c93d422193) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1889368faa26cd0392c0e8a110b3aabc00f502bb/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1889368faa26cd0392c0e8a110b3aabc00f502bb) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/772baa454b0cc9d780bf1a4bd7f8486854ea1b29/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b72ab90055400751d86e4801ae270f148eee671..46bae8e5a3dbb2d12fbc8654d327cd1e8e3d45d8) |
 
 ## What this law changed (1)
 
-- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20317f73ad1e649c4ea7c9b183f6052573fda76f))
+- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74812b2dc5809123f25db46bbe5bfe321e3ccf82))

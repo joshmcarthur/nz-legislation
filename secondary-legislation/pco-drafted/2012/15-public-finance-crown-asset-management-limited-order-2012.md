@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc5c091852b18f5db35ea19066a2b9f992c38241/secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md) | first version |  |
+| 27 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4d350d76c87d75a7110b32ec5d55207668a00a/secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 February 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b0bcf2f4d2239a6a1823aad3e39ca8c0f0fb095))
+- 29 February 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31f47592c8529fe81ad92e0f74291969ee32b7c2))

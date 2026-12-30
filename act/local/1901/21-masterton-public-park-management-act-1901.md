@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d63d843f7baaeca8031c21ec2c3553b4b70fde6a/act/local/1901/21-masterton-public-park-management-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d63d843f7baaeca8031c21ec2c3553b4b70fde6a) |  |
-| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/315eca7a95a2366fd98d0a6ce74a2440e48aaca2/act/local/1901/21-masterton-public-park-management-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e95b1e12da75b550958e61fbb4f2c5917a200cbc..0b2e1e65d00af0c098f2fc78a4222caa8626e482) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf9d8291a71cdd5fde7e87e516b5a96585adef3b/act/local/1901/21-masterton-public-park-management-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf9d8291a71cdd5fde7e87e516b5a96585adef3b) |  |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f217267e69f8abf229523d1f29407d23fad97c/act/local/1901/21-masterton-public-park-management-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a269939bccd4ab42d041d038e1e2a24bfc784da..938427dfc2edf7e7c640aff50640c06f1e6f2fcb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Greytown and Masterton Public Park and Cemetery Reserve Management Act 1875](../../../act/public/1875/56-greytown-and-masterton-public-park-and-cemetery-reserve-management-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db424aff6978e7819dec6c685b05e12ca5bf56cb))
+- 3 September 2007: [Greytown and Masterton Public Park and Cemetery Reserve Management Act 1875](../../../act/public/1875/56-greytown-and-masterton-public-park-and-cemetery-reserve-management-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7669636f939c018cc2759c4448601f608bd3dc90))

@@ -1,6 +1,6 @@
 # Fisheries Encouragement Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/100eccd9eeb459ea373a70640feb65a6ef6b78cf/9-fisheries-encouragement-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/9-fisheries-encouragement-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0acbc36887e3fdf8d723226413cdc53b31550743/9-fisheries-encouragement-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/9-fisheries-encouragement-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/9/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21669268f39c6404e664c159e9739219cbdcc4e0/act/public/1902/9-fisheries-encouragement-act-1902.md) | first version |  |
+| 26 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe832c190fe4914dba2a66e176f7953e7e9cf115/act/public/1902/9-fisheries-encouragement-act-1902.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8460fb769e6492e0255b1b6b6c3c05cb4f351808/secondary-legislation/pco-drafted/2024/122-customs-and-excise-fees-amendment-regulations-2024.md) | first version |  |
+| 10 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf403716c5dd976b92c714794dd8f7886caa731/secondary-legislation/pco-drafted/2024/122-customs-and-excise-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f74ecb2251e01a7fde5c1784d6c5d347ddeb70fb))
+- 1 July 2024: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c9751f2ecd1bc66783bec12baab9fc5b746a0d1))

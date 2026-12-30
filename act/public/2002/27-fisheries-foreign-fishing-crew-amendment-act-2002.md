@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd894f6e60ad6f3e3bb07f08d7178bfbc26cbdd5/act/public/2002/27-fisheries-foreign-fishing-crew-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd894f6e60ad6f3e3bb07f08d7178bfbc26cbdd5) |  |
-| 17 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a527f80aa8446dd9f893c04fae254f0babe61d80/act/public/2002/27-fisheries-foreign-fishing-crew-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a285b432a997534fa780e3fb3baa0735e5fc46eb..12f9de1db91f7f8bfdde7984452ccc1797af0d8b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29bb97a8f3f5d9465aed4bedfcfcfb8b3862f2b3/act/public/2002/27-fisheries-foreign-fishing-crew-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29bb97a8f3f5d9465aed4bedfcfcfb8b3862f2b3) |  |
+| 17 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82fd167b909c1ba8a9e98853657cd0c9d8139bce/act/public/2002/27-fisheries-foreign-fishing-crew-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7009326594fefde0a8f15f3f7cad77c5869a3f4b..6bd94707b99fa67cc89b9a2e8667d457a90defff) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6336423eb76b69060896465723ff6219e33da214))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2848d14a03cf9003d6998e9624261afa4055ab96))

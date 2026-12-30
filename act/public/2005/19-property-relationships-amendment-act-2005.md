@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9100e2760864b7637df49ccef307b7a9356b71f5/act/public/2005/19-property-relationships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9100e2760864b7637df49ccef307b7a9356b71f5) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a1acba03d32948559800d377e7b3bb659dcb8e4/act/public/2005/19-property-relationships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fba5285e145d6b26351102640e48b19810cb2ff2..b82e347885671dca756b03a5eb420f103d5c6c52) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a6b0eb349f838ea25ef7dc1b8057ff88cb24be0/act/public/2005/19-property-relationships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a6b0eb349f838ea25ef7dc1b8057ff88cb24be0) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f859686883b7df98134bc4b31b97c666e6d84b72/act/public/2005/19-property-relationships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fab09c6e4c0e6e0db97fbd9f1e4006aca7a14aa..f87333e0bb603beb75d8d7ff7fb237fb6cd9f035) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aa7ae85f9718c11eff28d7a41a74623ef79148d))
-- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aa7ae85f9718c11eff28d7a41a74623ef79148d))
+- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac935c3b9db12717be2e3cd55f6dede0ab75fc36))
+- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac935c3b9db12717be2e3cd55f6dede0ab75fc36))

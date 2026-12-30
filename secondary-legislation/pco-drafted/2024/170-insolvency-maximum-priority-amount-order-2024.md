@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e608fdb8d3faaad38af04bfcac757c639782b00/secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8790cb366fe70c33b1f17f5b0ea641fcdbd37a8a/secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 September 2024: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f693086363f4227f9cf2841a7fba01d6011976f))
-- 30 September 2024: [Insolvency (Maximum Priority Amount) Order 2021](../../../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dcc752b9bdd61fc05fca2bb00205310e34f64f5))
+- 30 September 2024: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c75253afd867a054b9f677b2d95d0ec1a30314b2))
+- 30 September 2024: [Insolvency (Maximum Priority Amount) Order 2021](../../../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce139eb561ec2dcc2c8deb16f6bef2050d8ae5b3))

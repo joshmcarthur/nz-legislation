@@ -1,6 +1,6 @@
 # Appropriation Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/57252046d1721ca60b445ed2935509614c6d8964/84-appropriation-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/84-appropriation-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/27dc7a327fe54812de7cfa5b5dffe63c7bff2e17/84-appropriation-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/84-appropriation-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/84/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84e1d42c3843fec88f2c676127472e80e8e67f75/act/public/1910/84-appropriation-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efde857e3b83893a25e25d106173572316b4529b/act/public/1910/84-appropriation-act-1910.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be3e64bc31b24bde8aa24403c53dc7dd496685cb/act/public/2004/66-local-government-rating-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be3e64bc31b24bde8aa24403c53dc7dd496685cb) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b87394608fb13f91e4b24088a17776efcd5bdc3/act/public/2004/66-local-government-rating-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b208c1d144a4affd47bf402385fe6411545f7aad..7273cb1ef1525a0917723114b6e4de7d3ce296ce) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b7db7a2e16d2153276899f4584e795946e3199f/act/public/2004/66-local-government-rating-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b7db7a2e16d2153276899f4584e795946e3199f) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e436549a1ab4117e7cee8f83a283642821a6bc/act/public/2004/66-local-government-rating-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b6b26f08dbfc6f27884c50ea986e1ff75d2a72d..c51ce2b61607cbfbcaefbe7a601fa3fabd48c7ec) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))
-- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c07056ba8325163e4c3ba12a84c3644ffa87404))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d624ba3ceed10d556f9eb70cc625ebc1585bba3))
+- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af646df7b85b92fc8b8a9f7d3faa1b73612dad3))

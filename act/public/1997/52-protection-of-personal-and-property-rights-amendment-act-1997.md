@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cfe21358e9f3a9dec1cb944cf5b7b10201e9d40/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfe21358e9f3a9dec1cb944cf5b7b10201e9d40) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38676440344980ce81d36c21f748cd494b1af74e/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c1c2f5ed4f0baa834c78c7830d8195274d66153..e10e4f22f26161185be24a4e618c39b61073c1c9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6e33579461ac707c58b96968ecadb5259afd28c/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6e33579461ac707c58b96968ecadb5259afd28c) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6f0ea3c20b77b6b6df30d154086b966213bcda3/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9684e865c662c989367f866805b91fac44c9de6c..c5b200f6734653fd6fbb7eaa46442f2ffb8ee834) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00f4dbc2837a54b4cfa0b04a6f2b9e2877723e84))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4e48913cbf2cf4ea4c3673b3d96ab7bbcf6f73))

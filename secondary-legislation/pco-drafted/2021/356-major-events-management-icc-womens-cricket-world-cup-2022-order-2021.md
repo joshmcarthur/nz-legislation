@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71540fb6e71102243fa6debcaa93053f17f0e1fb/secondary-legislation/pco-drafted/2021/356-major-events-management-icc-womens-cricket-world-cup-2022-order-2021.md) | first version |  |
+| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9336f9fa6ab5e540c78a33cec90a0504bcb6f2bf/secondary-legislation/pco-drafted/2021/356-major-events-management-icc-womens-cricket-world-cup-2022-order-2021.md) | first version |  |

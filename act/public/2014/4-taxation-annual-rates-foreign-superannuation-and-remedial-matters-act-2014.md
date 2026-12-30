@@ -8,21 +8,21 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffb5103e39dc6406a77ec6f51a149fc56ee380f2/act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md) | first version |  |
+| 27 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8dfb9d0f52775acde64c35824db6e39cbc2aca5/act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md) | first version |  |
 
 ## What this law changed (14)
 
-- 27 February 2014: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d68447d3bb2dcf8b18f4072c1544468ccace6fa3))
-- 27 February 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/086aaf62e38221b5e0c9df956f8f984338cf3cbe))
-- 27 February 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c70af6efc6744196c11e5701c0a6a85b63a0fed2))
-- 27 February 2014: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8146a6de1b66648eed916e1863ea8bae86a788e))
-- 27 February 2014: [Child Support Amendment Act 2013](../../../act/public/2013/12-child-support-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e13d8f3f5f924a43d806ede1c2ce6669f8b10e3e))
-- 27 February 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/883983ccdccb95a411ff64b859af39e4f18c20ab))
-- 27 February 2014: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7084d13d3bc8de119dc9acaf4eb5896c0b165995))
-- 1 April 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce404a6afa9c020d3458c76e7a28e5923edcca1d))
-- 1 April 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e65107c389081ad04ba03e6455c9d7c57dcf1ac))
-- 1 April 2014: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a71faae870de562499be956784295d004cca874))
-- 1 April 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/488e3cff88efcf284ff92c5741b6f66d969fcdd2))
-- 1 April 2014: [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8baf02bd1f4181d307bc7c8f6bc3ee7cbe7074d))
-- 1 April 2014: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28b4a7fcfebe509bb9c4b7c580b8c38a5a018a62))
-- 1 April 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b1af6bf23ffc65173613dd67bb9c5061adf7ee1))
+- 27 February 2014: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34de47adb2728552ce4789e69f7d578c7e89aaa3))
+- 27 February 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa962a280168ce0cd0096d1bfa94e2259d1cddcf))
+- 27 February 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29ab9b968243291c858c5601059abf865e907dd0))
+- 27 February 2014: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8dfc4ddaeb0f644a510545e514bca37fea274f0a))
+- 27 February 2014: [Child Support Amendment Act 2013](../../../act/public/2013/12-child-support-amendment-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80fc3529c9599824f2a4c8c3980fe25714c5934e))
+- 27 February 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/447a40e211ffbd75297390fb788a42dda17523ee))
+- 27 February 2014: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/638904a37463a092b170f0aa587a0a2513466229))
+- 1 April 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f476b23a508a312955aa523af6e76416322bf9c4))
+- 1 April 2014: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a47d25c48cbd54735261aac2af516550e98a9dce))
+- 1 April 2014: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08285da4405534d191d5751bbe932fd211c0566b))
+- 1 April 2014: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e797a791e969688ca51f5c17cdb88dc660cea115))
+- 1 April 2014: [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e70ad9435ae913f65468bc31beb0c8ec0f5557a3))
+- 1 April 2014: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e74b85f038e5d8f4e8d2e45764383bb7e63d8a3))
+- 1 April 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16b3c6a41a1e53a2c15ad4211a40d83ca338b7a5))

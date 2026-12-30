@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e707481609b625ba73098e7b86b92bece30e07d/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e707481609b625ba73098e7b86b92bece30e07d) |  |
-| 7 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ebd3b60fc25c1d94e989f7db90b6a89c45cda53/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/700cd2151d17fd8acb236501a780819bb4cf2d17..f2e06c3c71ef8adddf4ce65f0c6cde67e35d0acf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db6233c90b9b0fe3bed3f0f56b2e6896724ebd95/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db6233c90b9b0fe3bed3f0f56b2e6896724ebd95) |  |
+| 7 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01809ad409701c7ef912ff868eecc2820832146b/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d6f38ad14533e94a4d910d182510051dd096569..c0fa463dc4eac41ec23c52c1aae6514ae88104c3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce4fbc345a0153b04caa6ae78eb6e106ffb62c))

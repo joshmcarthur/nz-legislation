@@ -1,6 +1,6 @@
 # Manukau City Empowering (Rates Postponement) Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/32da7ff75066f2d825280f32eed311e2317f3913/5-manukau-city-empowering-rates-postponement-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/5-manukau-city-empowering-rates-postponement-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aedfa5f5c460ca1cd68a4bdd049ddc6c75044845/5-manukau-city-empowering-rates-postponement-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/5-manukau-city-empowering-rates-postponement-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/5/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e3b2dd85a20ece6a827ef3c92bbc6550a92cfd2/act/local/1967/5-manukau-city-empowering-rates-postponement-act-1967.md) | first version |  |
+| 17 July 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65c3f9e262a25276bc04b9c2d2e6a5afee6c2262/act/local/1967/5-manukau-city-empowering-rates-postponement-act-1967.md) | first version |  |

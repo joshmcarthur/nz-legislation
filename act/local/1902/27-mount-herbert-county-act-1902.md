@@ -1,6 +1,6 @@
 # Mount Herbert County Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9038f532f69bc596cd114fac2b75e84001401b3/27-mount-herbert-county-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/27-mount-herbert-county-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed30155fcfd874ed90b3bb4b799f34a5c8e1d455/27-mount-herbert-county-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/27-mount-herbert-county-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/27/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87579a86e462858eaae4c1a86a8c1d45d363812c/act/local/1902/27-mount-herbert-county-act-1902.md) | first version |  |
+| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb6a06224d0e53f2c00c66b055f2163377c3563e/act/local/1902/27-mount-herbert-county-act-1902.md) | first version |  |

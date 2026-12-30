@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7adcf84b4aa098963beba17a90ebda12a94b805/secondary-legislation/pco-drafted/2012/120-financial-markets-authority-fees-amendment-regulations-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6475e5b82982fdbdd86e081d74611565b0bcad1/secondary-legislation/pco-drafted/2012/120-financial-markets-authority-fees-amendment-regulations-2012.md) | first version |  |

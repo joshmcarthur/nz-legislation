@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa09bc7b08c65d2b01b8782596f1ccdc179c8cd5/secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fc31dfaeb7d02ebeb84630126e4309c513edbe1/secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2008: [Building Practitioners (Licensing Fees and Levy) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b310f414b5b28b810de21993ebd5d5b857686ec0))
+- 1 November 2008: [Building Practitioners (Licensing Fees and Levy) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/005d8823668fdcdee87f5247629a8a33f66587a5))

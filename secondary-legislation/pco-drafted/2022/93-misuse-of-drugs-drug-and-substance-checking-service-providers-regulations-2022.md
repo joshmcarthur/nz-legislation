@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9c61c489763e37dd3357f94317664c08678e7d0/secondary-legislation/pco-drafted/2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md) | first version |  |
+| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bf5590ed9c8068d87afe5ca6715031e560aa283/secondary-legislation/pco-drafted/2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 May 2022: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0113e1f068292e01e649522c777a84c0566339c))
+- 5 May 2022: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/442470da53117129c1d048d75c6eb94f642f6b31))

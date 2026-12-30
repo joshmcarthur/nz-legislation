@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a25a676d9f6936d3c045bbc30d030c4015f27c9b/act/public/1996/31-tokelau-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a25a676d9f6936d3c045bbc30d030c4015f27c9b) |  |
-| 10 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87c1343e7aa4236c9dce975687b8b83229f03f24/act/public/1996/31-tokelau-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60e9780d1de6841990ef59bbc37426c385ee97eb..d8184c47f03c971115dae16bbc5a14b9a285ccbc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc85033a87dda9e850f24c2568e02c26a8590067/act/public/1996/31-tokelau-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc85033a87dda9e850f24c2568e02c26a8590067) |  |
+| 10 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbbcc2496bc93d73135a08f52135edb41943814b/act/public/1996/31-tokelau-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04f3156caff603f1454d91dcd75a88c52eed2a47..9d02ca9c71158791e6064e54ad1d8b85d3a34be5) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f26771a110306b459b3d05c7cb4cae7f0d00c46d))
-- 3 September 2007: [Tokelau Amendment Act 1986](../../../act/public/1986/31-tokelau-amendment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91cb5c22f588e9abdf2b95cbf93199769991e887))
+- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b57edf1b710dcf69d8bd9ddd319fa3eec3971a0))
+- 3 September 2007: [Tokelau Amendment Act 1986](../../../act/public/1986/31-tokelau-amendment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3791210690797f0fc950266255e60b1cf6731af6))

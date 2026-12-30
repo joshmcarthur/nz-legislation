@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a9d27ed5cc8b3dc69c1aa1657b6449a5c1d3a9/act/public/2012/87-telecommunications-international-co-operation-amendment-act-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bc89cfe0722e8ffede614f57cc64694e79feb14/act/public/2012/87-telecommunications-international-co-operation-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddb0da55cd9fc4853b63f051eddec401794aebe9))
+- 24 October 2012: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b0aecda90aa1b0db7ef1d89fb78e48734ddef2e))

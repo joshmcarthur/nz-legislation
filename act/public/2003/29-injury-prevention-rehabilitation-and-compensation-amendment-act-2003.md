@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65a4d9fdbbf5e878db32eb7ce22c20c9a4b3c219/act/public/2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65a4d9fdbbf5e878db32eb7ce22c20c9a4b3c219) |  |
-| 27 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b2c4523c88da70e984b06b9e3b7e118f804e098/act/public/2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74448c740975a957205012991a5a044c0b3c40f7..21501fec0b99212c4062aebda7d3299f944ede0e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2296d0e7d95372e61b0beb29a8f18917713cc953/act/public/2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2296d0e7d95372e61b0beb29a8f18917713cc953) |  |
+| 27 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64e375f3bb7c90684f1634cf82d09f116b162825/act/public/2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdef2f0d365b8f3cab105b97fcb5996a67fe32ea..85db3ccbf4be6c98ec11a8d29d54aa482e1a3e65) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/271d2030abc19b026377413cf9363bf65eb5b8bb))
-- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8702f5c8efc2cda895e22cfde9475fb9adac3177))
-- 3 September 2007: [District Courts Amendment Act 2002](../../../act/public/2002/63-district-courts-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d236e086176a3a2457d182729e02cec757365fe0))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cea5e4a545cfe40c272d05f43c80701db5babe))
+- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e94ac9dc6c1eaf34dc051b941819c88f5a9f0a2c))
+- 3 September 2007: [District Courts Amendment Act 2002](../../../act/public/2002/63-district-courts-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a42f0d5ba346b4c9953cfbb85cd06976d3597185))

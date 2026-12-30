@@ -1,6 +1,6 @@
 # Waiapu County Council Empowering Act 1930
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7b242be782f56ed3db859f1b9dd8aebeb6e1a5c4/8-waiapu-county-council-empowering-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1930/8-waiapu-county-council-empowering-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/local/1930/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/089dd2d3ea6ea28d39502a674815e14c3d829338/8-waiapu-county-council-empowering-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1930/8-waiapu-county-council-empowering-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/local/1930/8/en/latest/) · [All legislation](../../../README.md)
 
 **1930 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e54c69351e909db0c816a686acad4286159e304/act/local/1930/8-waiapu-county-council-empowering-act-1930.md) | first version |  |
+| 29 September 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7223958e4559418c7b62dc0105f9d1df2f4dd5/act/local/1930/8-waiapu-county-council-empowering-act-1930.md) | first version |  |

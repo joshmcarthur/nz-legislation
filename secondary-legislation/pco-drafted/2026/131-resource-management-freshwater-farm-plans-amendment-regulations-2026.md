@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fccb79fde5bca39b79306827c0e4c2c0d159eb47/secondary-legislation/pco-drafted/2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3935c6fa457ed5ead15e82eb18b316f8fd430d28/secondary-legislation/pco-drafted/2026/131-resource-management-freshwater-farm-plans-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 May 2026: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5c1db3a5cb7f5192ea80391004e05916a44370a))
-- 26 May 2026: [Resource Management (Freshwater Farm Plans) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4eaa8026d03a926c0f8a5505cc3aa16601fa6ec))
+- 26 May 2026: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd0e71b78dbf2e3842afcf6d67c264773561ce0))
+- 26 May 2026: [Resource Management (Freshwater Farm Plans) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/113-resource-management-freshwater-farm-plans-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46b035267e834747dbd431b3b53bc1855d5785bd))

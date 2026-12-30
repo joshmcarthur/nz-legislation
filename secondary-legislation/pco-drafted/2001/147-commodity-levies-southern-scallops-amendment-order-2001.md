@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d580f8cd6014ca1f0ba135a1e722dc131e30a207/secondary-legislation/pco-drafted/2001/147-commodity-levies-southern-scallops-amendment-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f14734e4e5d66ffc217ee573cd50e4ddc60ac14c/secondary-legislation/pco-drafted/2001/147-commodity-levies-southern-scallops-amendment-order-2001.md) | first version |  |

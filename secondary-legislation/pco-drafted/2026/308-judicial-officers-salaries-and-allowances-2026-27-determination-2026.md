@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/062eed5f8a8415f5e2f93776785078f74709fee2/secondary-legislation/pco-drafted/2026/308-judicial-officers-salaries-and-allowances-2026-27-determination-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d4dc01bfb3a11405707f37431f7966b11b4dd5d/secondary-legislation/pco-drafted/2026/308-judicial-officers-salaries-and-allowances-2026-27-determination-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Judicial Officers Salaries and Allowances (2025/26) Determination 2025](../../../secondary-legislation/pco-drafted/2025/220-judicial-officers-salaries-and-allowances-2025-26-determination-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7aa24acb0647dcc95c19c7ae2e6e2c8dbadedae4))
+- 1 October 2026: [Judicial Officers Salaries and Allowances (2025/26) Determination 2025](../../../secondary-legislation/pco-drafted/2025/220-judicial-officers-salaries-and-allowances-2025-26-determination-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85614ddd03cad5955a6cae7d2fbb4259aaddfac3))

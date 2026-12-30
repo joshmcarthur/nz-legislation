@@ -1,6 +1,6 @@
 # Police Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b0d8a993adaa9f60c1487d99e82350fca420a446/157-police-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/157-police-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/157/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c063da9aaa01c1193833da24f11f6fd6d9e6e3f6/157-police-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/157-police-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/157/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 157** · Ended on 1 October 2008. Not on `main` · New Zealand Police
 
@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0d8a993adaa9f60c1487d99e82350fca420a446/157-police-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/114d614abc903d24572d8c4b83ac2ff1813e98f7) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/908527fff82002f5d64cc08d716445840fa285c8/act/public/1994/157-police-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/908527fff82002f5d64cc08d716445840fa285c8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c26f76de65b038b65eef2d90b9457065c331cb6c..b0d8a993adaa9f60c1487d99e82350fca420a446) |
-| 15 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39791a45538eae376658c5a3cfdeecfcaabf870f/act/public/1994/157-police-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b4835f4d000dc65c7aa266674539c3555d7a80c..b0d8a993adaa9f60c1487d99e82350fca420a446) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c063da9aaa01c1193833da24f11f6fd6d9e6e3f6/157-police-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20a1401c4cc0019ea38f8cd66194ef8949a599ce) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/895b4cdc0f769489ff5526d80d887dd8c90e1adc/act/public/1994/157-police-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/895b4cdc0f769489ff5526d80d887dd8c90e1adc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb32db99d02a21f00bceee9945425f14de5dc40f..c063da9aaa01c1193833da24f11f6fd6d9e6e3f6) |
+| 15 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa9622255cb5291e07e855a67ea157f4790d3b81/act/public/1994/157-police-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f443aa4575da979e884199113ba41be4329e180..c063da9aaa01c1193833da24f11f6fd6d9e6e3f6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17d52e73ddad8a80738f95d952c99691b0fd1586))

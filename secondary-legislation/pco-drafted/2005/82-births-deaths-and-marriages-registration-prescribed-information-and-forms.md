@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76551ecd3c3c37c47764c0653ca654beae32f089/secondary-legislation/pco-drafted/2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5308cbe045c2ae1ab8533d8c04b5b2dca000d779/secondary-legislation/pco-drafted/2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) | first version |  |

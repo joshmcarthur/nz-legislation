@@ -1,6 +1,6 @@
 # Social Security (Exemptions under Section 105) Amendment Regulations 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1aced9a6944e05ce0b35a717d6eea1d32b7bc84b/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/208/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1c6ba54db483ca19a032f4b369416615b612929/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/208/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/208** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 | [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1aced9a6944e05ce0b35a717d6eea1d32b7bc84b/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4235ba52e01e34549c9b0999345d131d0bac67e) |  |
-| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75f8258eb73dd4bed09198bd58f9b82bc359bdc8/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c374504c73d3ca08571d3872e11e6382e73e56b1..1aced9a6944e05ce0b35a717d6eea1d32b7bc84b) |
+| 26 November 2018 | [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1c6ba54db483ca19a032f4b369416615b612929/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/545efa28f0f619fa6f86ba114dd2fa340281df1f) |  |
+| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3bb74a9bb7a58f5366ea22a1792b768856e13b6/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82b39256a1f6a459b7f079aca92c45af6ac9ebfe..f1c6ba54db483ca19a032f4b369416615b612929) |
 
 ## What this law changed (1)
 
-- 20 August 2012: [Social Security (Exemptions under Section 105) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e381d686992b96fee43de5cabdb7d31a614a9b5))
+- 20 August 2012: [Social Security (Exemptions under Section 105) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29472821a3010f71b5d61c9fe20e358e99e9b7a7))

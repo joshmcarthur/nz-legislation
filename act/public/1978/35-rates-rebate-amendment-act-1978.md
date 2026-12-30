@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2ec233f4980f1183263d9c406f2de6a5b9ffaa1/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2ec233f4980f1183263d9c406f2de6a5b9ffaa1) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bbaa9f7be3048e8c92738da54c74ca4feec9d15/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b444323339a46d69f4acb7fbeff19ce53614e1a9..48bc86b6f85cb494987f89c0ca309a30b453c4a0) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c378f7c0b53e929e694ca76a9aa8bea4b4fc3fcd/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c378f7c0b53e929e694ca76a9aa8bea4b4fc3fcd) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54c73b05a26a54ea34e4f1d025f163b3ac1c8ee8/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5fdeb64d7f9c1b811b7c761dc4c9dcfe7ad1720..d83f07515df5a67a3e0b2b94638284558655eeb2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abe25b943772d28e52a1b7c1e3074578293dd557))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/928244660e35259a0c277a1bbfd47e2d949074c4))

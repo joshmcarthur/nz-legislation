@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/208df5973e882fecdb8e5597d2e9544777f1b797/secondary-legislation/pco-drafted/2016/10-accident-compensation-amendment-act-2015-commencement-order-2016.md) | first version |  |
+| 15 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67cd5a8bbfb6d9e997cc3dc1ecc27edeece6b239/secondary-legislation/pco-drafted/2016/10-accident-compensation-amendment-act-2015-commencement-order-2016.md) | first version |  |
 
 ## What this law changed (3)
 
-- 4 April 2016: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e77aa6751584a6e73b503ce701fdbcb9831dbae))
-- 4 July 2016: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6af0bac25e4cda1f72392506324640e13d3a4a2b))
-- 1 April 2017: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c7ba829e5703febc4be92aaab804e2b801b8b70))
+- 4 April 2016: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cf2f4545dc1c14123b1047f4a5354c9e3314386))
+- 4 July 2016: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39d6f894ac706ba06becad4dede1658795b5adb1))
+- 1 April 2017: [Accident Compensation Amendment Act 2015](../../../act/public/2015/71-accident-compensation-amendment-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cebb3315ac1c5763124f7078ca8c604d93f83c65))

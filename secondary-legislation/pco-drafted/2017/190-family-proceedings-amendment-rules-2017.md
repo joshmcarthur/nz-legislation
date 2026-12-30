@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb95d706636aeae8b09791e5058e909cbfb8bf8/secondary-legislation/pco-drafted/2017/190-family-proceedings-amendment-rules-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51b6ad94d2a28f32f119058b1e3bd155af274314/secondary-legislation/pco-drafted/2017/190-family-proceedings-amendment-rules-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2017: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f440eecf8b40900cd3719af02b29cca8473806cc))
+- 1 September 2017: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ac4c5df4949971866bc0975920ee39ed0ee44b4))

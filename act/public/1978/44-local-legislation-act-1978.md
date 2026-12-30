@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/943dbb795d2ceb7b487573eb808be59dbe302bf2/act/public/1978/44-local-legislation-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/943dbb795d2ceb7b487573eb808be59dbe302bf2) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dc94fcb9a872a8c1ad63954e10ece7a389a465d/act/public/1978/44-local-legislation-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d34d960dceeb2dfe83865101fc096f75d665f574..05f90e689b8645a1cbb4ca26fa3d4be06ea7f631) |
+| 13 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c7e0d95c7f20d1fddc7988defbdd6a33aa50285/act/public/1978/44-local-legislation-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c7e0d95c7f20d1fddc7988defbdd6a33aa50285) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9573fc3b3a1fb41867eea3ebd7cd5d057daa8498/act/public/1978/44-local-legislation-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7e3efe9755a5d06afd3c81887e751d6fd136b8d..20ccb108089075f514fbda0c104b329be8cc7e4a) |

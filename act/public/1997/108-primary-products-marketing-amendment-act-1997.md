@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ccbc86aaea2506f06b6558aa4cd75315ce62ec2/act/public/1997/108-primary-products-marketing-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ccbc86aaea2506f06b6558aa4cd75315ce62ec2) |  |
-| 17 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4a6b2b26b874939ba8b4fb7a15f4904b75a36d8/act/public/1997/108-primary-products-marketing-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d10d537b5ef8bed841b62866d69a44821b41125..60e83e5712fe3218e2ec7c58544156884c3a0e5f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95763ae6de482f67cb33a8dabc24ccff6ed6438e/act/public/1997/108-primary-products-marketing-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95763ae6de482f67cb33a8dabc24ccff6ed6438e) |  |
+| 17 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d3bb3b2c6461e4ac7bd16d7baaa10b356309ee6/act/public/1997/108-primary-products-marketing-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbada77f6c61defefd9f746a6a88566d1cccf9d2..79898c6eef42bfafe34554c20c264e75663b3054) |
 
 ## What this law changed (1)
 
-- 1 July 2001: [Primary Products Marketing Act 1953](../../../act/public/1953/10-primary-products-marketing-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37ed4f77f509e251f81ae9521cef58ce47f5ed2e))
+- 1 July 2001: [Primary Products Marketing Act 1953](../../../act/public/1953/10-primary-products-marketing-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31b3d2deb788bcae471d98f2b9f3276ee88c7daa))

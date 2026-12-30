@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21d90b439739188df3cd98885a36f264c4d101ee/secondary-legislation/pco-drafted/2021/318-tax-administration-extension-of-due-dates-order-2021.md) | first version |  |
+| 18 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3279761ec87b5d6936caea7b1309c0754440ecfb/secondary-legislation/pco-drafted/2021/318-tax-administration-extension-of-due-dates-order-2021.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/235d7e223d34a92f37145308bf1699e7bbee2dad/secondary-legislation/pco-drafted/2018/90-biosecurity-costs-amendment-regulations-2018.md) | first version |  |
+| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ea5b3e3255171417b60004bee8564c5c482588d/secondary-legislation/pco-drafted/2018/90-biosecurity-costs-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2018: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6510f8bafcfd801a96462dae4b4d8415961d7c6))
+- 1 July 2018: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20e98c3f8b52a6fb94984851bc0c866618fe0104))

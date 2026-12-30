@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36525b26ea2bd78248df9beab114c967782e8a6b/secondary-legislation/pco-drafted/2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5e8d6265bf37af8a4be1e940a386d5059d22d43/secondary-legislation/pco-drafted/2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e08aa3295410f81d9233621334c0a6e924c5b683))
+- 1 July 2025: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a6377804e17af1e5a3715d1f04d57a27c4a29c1))

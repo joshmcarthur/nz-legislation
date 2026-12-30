@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c25a0de8f2cd9ef5af5eca0527a5072bf00a442/secondary-legislation/pco-drafted/2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1de88bba6b9fdd13ba3e116b62380ef819d552d2/secondary-legislation/pco-drafted/2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2009: [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c925c569ac1e9e7c2e302256edd40ae68cda151c))
+- 11 June 2009: [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbcefb4e19465460975ffa7efe85ad755fc5b7e4))

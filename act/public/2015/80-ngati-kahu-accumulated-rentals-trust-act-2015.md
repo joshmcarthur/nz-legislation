@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd301c1eba8384175031a0b8068ad3f36c396d4a/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd301c1eba8384175031a0b8068ad3f36c396d4a) |  |
-| 22 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e53545c40c06c71f665dba52c9cb28b18984daa4/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/248790e118c08ea9df7708c3826139c50209dfa2..1d36c7828c5f0dc0cb5962100f6160b0e28fd38d) |
+| 9 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7d8e26eb3ae82b5db0263b3249b840d2e8ef43d/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7d8e26eb3ae82b5db0263b3249b840d2e8ef43d) |  |
+| 22 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d07ac95699791ee4bb69aac0fd24a32b99c906e/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b847143e91b18e990e428d77c6d14d8c3bae2d78..8ffebaea95a81d675d490f7add83b3fc25a6792a) |

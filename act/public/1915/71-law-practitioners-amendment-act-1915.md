@@ -1,6 +1,6 @@
 # Law Practitioners Amendment Act 1915
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1405804ee1cde31cd9e65549f1ea8e59e977b18/71-law-practitioners-amendment-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/71-law-practitioners-amendment-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35781e4e8431ebbc8649924b34611f9a4532fd32/71-law-practitioners-amendment-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/71-law-practitioners-amendment-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/71/en/latest/) · [All legislation](../../../README.md)
 
 **1915 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2af74985b1e4938bf770df2d5fc84ded1d0151bc/act/public/1915/71-law-practitioners-amendment-act-1915.md) | first version |  |
+| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b68538d8026501ef4376efb9752f39d183baa2c0/act/public/1915/71-law-practitioners-amendment-act-1915.md) | first version |  |

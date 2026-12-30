@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db32b2b48f1eb4a92d6aa9f2835242786692021f/act/public/2001/8-family-protection-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db32b2b48f1eb4a92d6aa9f2835242786692021f) |  |
-| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee48bbeaa5135f3c31f982cb74a25df0bbb3187f/act/public/2001/8-family-protection-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9463a470b8c81620564072abfb960438e07c33b3..cb3d6daefa91fd17af4115a589bb87c5a890e014) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ab01b5f7fc15cbe6ba2d9a9dc484548bcdce531/act/public/2001/8-family-protection-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ab01b5f7fc15cbe6ba2d9a9dc484548bcdce531) |  |
+| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98f1022afea2b99b709f99a2896429dfa4023784/act/public/2001/8-family-protection-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76b2becc3429fd55c51cd0ce1cfa730d265246a6..71c6958b32821fede3769891bd65d25b922da608) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e25cae83f7cfbfaea4a359e29c12b3273c80e5e5))
-- 3 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96c46e57b67f72b3c32ac909008e9cd18d634ba6))
+- 3 September 2007: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6257be100308e7df8e58c06a6fe743f7421278b))
+- 3 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5a32ff116c14e5610ffb6a3f3e0457498d69911))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a13a2fe965435065b85d046c922b70a1e0d63e33/act/private/2026/2-otautahi-community-housing-trust-trust-variation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a13a2fe965435065b85d046c922b70a1e0d63e33) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b40300dc84461d2cc6662fca971eae5bcafaded/act/private/2026/2-otautahi-community-housing-trust-trust-variation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df0a9736c7b561962f9f3bdfade832c5939bb9a5..9eb29a20357ab28324847e46d2b5cc4f5761f524) |
+| 12 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/854facceb19697e487d0ae35859c7293c0e4beff/act/private/2026/2-otautahi-community-housing-trust-trust-variation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/854facceb19697e487d0ae35859c7293c0e4beff) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08bf6e59be2ff22739404c571f5de434aeb7e672/act/private/2026/2-otautahi-community-housing-trust-trust-variation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a4142bf714f60510bf174749702ebe7f19cb423..f8ab9b915e263cacf66df4482c222b47ea5f4607) |

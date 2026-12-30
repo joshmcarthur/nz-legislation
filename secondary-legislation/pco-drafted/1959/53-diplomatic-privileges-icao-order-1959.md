@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3f75d3c44858d60e361aaddb7cd2a3ed4464d2c/secondary-legislation/pco-drafted/1959/53-diplomatic-privileges-icao-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dba7089d080927aff6b5efdd0f582f52cb57f5e/secondary-legislation/pco-drafted/1959/53-diplomatic-privileges-icao-order-1959.md) | first version |  |

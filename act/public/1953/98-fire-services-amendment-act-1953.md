@@ -1,6 +1,6 @@
 # Fire Services Amendment Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3660e768af12be823e6d064aee0b646a80334d15/98-fire-services-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/98-fire-services-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/98/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c21dd1efe89f745286a3e030846d6cf7b8f91d54/98-fire-services-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/98-fire-services-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/98/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 98** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f99db5d1185d598b5288d55d0a7cd4f8b591066/act/public/1953/98-fire-services-amendment-act-1953.md) | first version |  |
+| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/096301616c42656e2b665d5e096d5175564b5610/act/public/1953/98-fire-services-amendment-act-1953.md) | first version |  |

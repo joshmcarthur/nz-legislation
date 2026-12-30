@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d90f8fe6e94525691821b9e235be7635af5aea98/act/local/1888/10-wellington-corporation-and-college-land-exchange-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d90f8fe6e94525691821b9e235be7635af5aea98) |  |
-| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f710fc763d805cd784ab6dbc46168c527eed47c/act/local/1888/10-wellington-corporation-and-college-land-exchange-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c140bc8c0dafef8496caed7feaf18a2b9d7c1955..b5933aec3670b4b1cc94c2aae4cbd853ddb4393d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da00da5b5b75bee168a299cb651bb0a509b24f4d/act/local/1888/10-wellington-corporation-and-college-land-exchange-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da00da5b5b75bee168a299cb651bb0a509b24f4d) |  |
+| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae6625177f0a102e3ce428d97f8b97a35c3f9b60/act/local/1888/10-wellington-corporation-and-college-land-exchange-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81dd4e2f4e523bce1747fadf595eeb64a3d64947..ce94d0217718984f340515b632a3058b6260d53d) |

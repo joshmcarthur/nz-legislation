@@ -1,6 +1,6 @@
 # Indemnity Act 1865
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/01bc964103505873b8d48e68dd2c2bd688c47769/1-indemnity-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/1-indemnity-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/542f27a31c84609408fae3d70859c04e0aae5fc7/1-indemnity-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/1-indemnity-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/1/en/latest/) · [All legislation](../../../README.md)
 
 **1865 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d36a20462a4373f22b3de3fe5ef05cd296ce58c/act/public/1865/1-indemnity-act-1865.md) | first version |  |
+| 8 August 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3818a4de46b5e491bc6fef3a3ba7001cc20e3bb9/act/public/1865/1-indemnity-act-1865.md) | first version |  |

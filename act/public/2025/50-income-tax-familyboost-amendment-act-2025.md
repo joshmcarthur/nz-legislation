@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b854545857cd3209eaea0cb84c063f49c4584b1a/act/public/2025/50-income-tax-familyboost-amendment-act-2025.md) | first version |  |
+| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c67d5f5fe020d71f7e57c5b5c397ef27841731b/act/public/2025/50-income-tax-familyboost-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 September 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9202472672b98e1c95d121e65b7e2638d7d7422c))
+- 24 September 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/511e1186ea138c855edab6eb4f3dc7efd571894a))

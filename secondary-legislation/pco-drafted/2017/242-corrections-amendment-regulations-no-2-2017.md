@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9126481fc3e37c2e04206deb706c936a0cacddfe/secondary-legislation/pco-drafted/2017/242-corrections-amendment-regulations-no-2-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f8da370a0a15ac72e88e5181fe6e5b662b1bcd5/secondary-legislation/pco-drafted/2017/242-corrections-amendment-regulations-no-2-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 September 2017: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3dac2f33d942836cd580713c6500cf16bfac2fd1))
+- 17 September 2017: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/952465f5c1730949d3add0b2ef0b3f7481e2f78a))

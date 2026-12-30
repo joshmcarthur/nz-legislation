@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a928e8d32dd551d181ec413c8a74f57280442b18/secondary-legislation/pco-drafted/2020/27-veterans-support-abatement-amendment-regulations-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8025b8866951bb79f0d1ed0adad20401b122dc2f/secondary-legislation/pco-drafted/2020/27-veterans-support-abatement-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2020: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/100c0021cc62e54d8abf5b4cbca82a22359a67cd))
-- 1 April 2020: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/100c0021cc62e54d8abf5b4cbca82a22359a67cd))
+- 1 April 2020: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a14b0367aa2055d1c9ea6e5dd8dd946afc09cf5e))
+- 1 April 2020: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a14b0367aa2055d1c9ea6e5dd8dd946afc09cf5e))

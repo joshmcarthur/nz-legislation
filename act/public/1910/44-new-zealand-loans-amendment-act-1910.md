@@ -1,6 +1,6 @@
 # New Zealand Loans Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96685ecc57030e3f7369dac5aab260ac67047bc6/44-new-zealand-loans-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/44-new-zealand-loans-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7f52593844d65dd4546b3789caa16ad8ea1ad44/44-new-zealand-loans-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/44-new-zealand-loans-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/44/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02d9f8a695c0802a1fe6d9e20dd5f1b733b4f7f2/act/public/1910/44-new-zealand-loans-amendment-act-1910.md) | first version |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6cab0c36016e7d5bebee6b8bc9be4424264f918/act/public/1910/44-new-zealand-loans-amendment-act-1910.md) | first version |  |

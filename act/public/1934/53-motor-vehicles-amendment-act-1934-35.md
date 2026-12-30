@@ -1,6 +1,6 @@
 # Motor-vehicles Amendment Act 1934-35
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43cc0e0c687737199944197bf7cadeb9837882d9/53-motor-vehicles-amendment-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/53-motor-vehicles-amendment-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0519cfee60a2602a081327fc24d8c2df382280e2/53-motor-vehicles-amendment-act-1934-35.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/53-motor-vehicles-amendment-act-1934-35.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/53/en/latest/) · [All legislation](../../../README.md)
 
 **1934 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2eebe8968e5d802a83e3646f4b7ffcc7c90526f/act/public/1934/53-motor-vehicles-amendment-act-1934-35.md) | first version |  |
+| 5 April 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6df2cdf1a5ef198fd44127329e07231430363dbb/act/public/1934/53-motor-vehicles-amendment-act-1934-35.md) | first version |  |

@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a3cc26f1353be6ce70aabcfca3590093b6c80c/act/public/2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3a3cc26f1353be6ce70aabcfca3590093b6c80c) |  |
-| 17 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b37ad1c47ba3d304e73d54504ce8b799d962a29f/act/public/2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ec06954706aa0f72a3706df3bed03a5bd6db2c2..32a51e9cd85813ca2782e0d58c22cafdcf00f3ba) |
+| 17 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/528a4766033a789b34fdbaee5b85e68862417707/act/public/2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/528a4766033a789b34fdbaee5b85e68862417707) |  |
+| 17 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/540435a1ce475713aba89158b1441e98998f2244/act/public/2025/2-victims-of-family-violence-strengthening-legal-protections-legislation-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f3440f78f72faca7d2203a948eaed3d6f94d0298..a07522a97fb93adc7a9033beb00839ec1bd8f16f) |
 
 ## What this law changed (5)
 
-- 17 February 2026: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d94cf5393b13baa1ca1ccae0664a4c0bf80b90b))
-- 17 February 2026: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f09425a43fc729695f0236e0cce92fd256e266b4))
-- 17 February 2026: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae01e99979ecf257bc8563ee7d60ff9bd6d948db))
-- 17 February 2026: [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7621db4923181536c5827b2fdde3ab52726fca73))
-- 17 February 2026: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4062f0582922082c59de5ca77f0d3c9ef5632df))
+- 17 February 2026: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/480ffe513a274037ede0d6e9382bf3208185c5df))
+- 17 February 2026: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8dc014b2a442d8fcbe3bb2c1ef51c01b0cb58d1e))
+- 17 February 2026: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d61ba83330bc49a2d39556d5daf76dc43d9eead3))
+- 17 February 2026: [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68c7060ba477238ee503c4d3eadbdb04b9f33454))
+- 17 February 2026: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0682100c7a2727250951da288d741cbdce710a9))

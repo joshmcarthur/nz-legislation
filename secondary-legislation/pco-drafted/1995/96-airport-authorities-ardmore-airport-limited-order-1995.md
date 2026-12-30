@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/560abd69fce1ffca8052b27db8e26831f5d0d942/secondary-legislation/pco-drafted/1995/96-airport-authorities-ardmore-airport-limited-order-1995.md) | first version |  |
+| 12 May 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5524a96f2fd70807d02ce5db225565a45e57a87d/secondary-legislation/pco-drafted/1995/96-airport-authorities-ardmore-airport-limited-order-1995.md) | first version |  |

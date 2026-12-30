@@ -1,6 +1,6 @@
 # Gaming Amendment Act 1963
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/771d186e0e18ff2425c0beeb56b1e7a0f4f815e0/28-gaming-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/28-gaming-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6091044ddeb98d082883499980c7e47c0925f3d7/28-gaming-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/28-gaming-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/28/en/latest/) · [All legislation](../../../README.md)
 
 **1963 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd61f1538a9a33192c9d4791e1f60ee545b45381/act/public/1963/28-gaming-amendment-act-1963.md) | first version |  |
+| 16 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3ff5216e5bcd8fe0a9aedfdcdf3f84d3f243a4/act/public/1963/28-gaming-amendment-act-1963.md) | first version |  |

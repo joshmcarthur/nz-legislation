@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf2453aeb5dcee5ac6e24581f3c57514f03a531/secondary-legislation/pco-drafted/2021/259-telecommunications-regulated-fibre-services-regulations-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11d04618425b20c1226f23aa617e4b9dcfec80dd/secondary-legislation/pco-drafted/2021/259-telecommunications-regulated-fibre-services-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 December 2021: [Telecommunications (Regulated Fibre Service Providers) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/affacd4f5804f32be07b2c62bd3f427f3208a1c7))
+- 31 December 2021: [Telecommunications (Regulated Fibre Service Providers) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc98ab4dbd7caff4df3383fc334ce644fd96ec7e))

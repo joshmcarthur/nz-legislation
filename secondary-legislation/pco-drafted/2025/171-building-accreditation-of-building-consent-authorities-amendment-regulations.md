@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b6da03c74fcea51f9c879cb4919d3c42fed0f57/secondary-legislation/pco-drafted/2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
+| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3406b48d3d1fc89d38ca635a493e4c29f8c96b82/secondary-legislation/pco-drafted/2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 August 2025: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1abdaeb6cc96e8a25ec2670607fea7e315532e1))
+- 22 August 2025: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaaeeb78f4161a496be1e49fcd6556bc5907e4f8))

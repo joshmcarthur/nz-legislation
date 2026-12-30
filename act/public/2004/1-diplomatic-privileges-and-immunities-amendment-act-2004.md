@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39ac49134cadcddbc042a43c68daadd9eaf285a8/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39ac49134cadcddbc042a43c68daadd9eaf285a8) |  |
-| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40b582130d2d86789597d7819a3b3cd4e19f450/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/984f637d71c65b3f9599d10a480c7e9a99867aca..8a2697ae141e29cce8a04644841594a6d58c6629) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65919c3fa2015f6cee4282d0c30cf3a8da45135a/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65919c3fa2015f6cee4282d0c30cf3a8da45135a) |  |
+| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/872673976752b5897b4ac5d1671654a969c3b7ba/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c1b9f60d728839a137402a3420d23000c78acb6..9bb8c208f921d3db3aa24246581e4c63e53bf712) |
 
 ## What this law changed (2)
 
-- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d123cc5dc037d8a6ceb79537c62f237594509ac6))
-- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2228b3e44bb84f64a5d65a5dcbe1aa6e527dabd))
+- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/143831a6fd8fc4304b2c9e4cb6809551234f5fe9))
+- 3 September 2007: [Immigration Act 1987](../../../act/public/1987/74-immigration-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9eead4ae833f7dd3b143551bd7f7b8341900530))

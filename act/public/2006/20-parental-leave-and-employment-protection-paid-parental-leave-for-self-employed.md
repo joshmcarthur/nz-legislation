@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12dad2d425a7fe412257770a0d6be16864e0ff6f/act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12dad2d425a7fe412257770a0d6be16864e0ff6f) |  |
-| 16 May 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a72c51ef3bdd9df8a87c3464ff647c3b6097b4b6/act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/455d49dc506cb5b5bec46140375c7140560236c0..62fd26cde014a94a8757eedea69338ac3165b469) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c5a2ab1bfce6234a03acda1adc47662e63b6e97/act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c5a2ab1bfce6234a03acda1adc47662e63b6e97) |  |
+| 16 May 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c30cbec7015d83e39f37530c3889bbf2c970f44b/act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34bceb445797c58c97236ddbabd6183aa43f288b..227eae6cd8501f6b9b23ffad12e827a285adf348) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f46477201b36cd56f9bf8cdc657e65c12f993be6))
+- 3 September 2007: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d5fd73bb87ec4af69f4c21a6d8292ab91610365))

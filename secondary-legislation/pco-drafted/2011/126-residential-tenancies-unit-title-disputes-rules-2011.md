@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a97cc4cee1921a1c9343c2e0b3bf7fcb90d4244/secondary-legislation/pco-drafted/2011/126-residential-tenancies-unit-title-disputes-rules-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8f7a40bae214e51640488a5dc0e7e2e62777b9f/secondary-legislation/pco-drafted/2011/126-residential-tenancies-unit-title-disputes-rules-2011.md) | first version |  |

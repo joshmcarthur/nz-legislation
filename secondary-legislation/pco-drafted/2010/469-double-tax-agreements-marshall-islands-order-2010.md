@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19f212b6f35d7e1366dc65c666538747db2107ff/secondary-legislation/pco-drafted/2010/469-double-tax-agreements-marshall-islands-order-2010.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94bdb7f151daf1d4063cf1c189d56972426deb73/secondary-legislation/pco-drafted/2010/469-double-tax-agreements-marshall-islands-order-2010.md) | first version |  |

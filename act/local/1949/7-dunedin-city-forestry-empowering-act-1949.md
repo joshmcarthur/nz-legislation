@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 October 1970 | Dunedin City (Forestry) Empowering Amendment Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e9e9ddb249de59eaccfa2deed730fd842c9e781/act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e9e9ddb249de59eaccfa2deed730fd842c9e781) |  |
-| 11 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31c56bdcd18b3c59eac9287c73735a51570b109d/act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f44e1f42ee9a412638c07f96bf381e508c3c8303..650e61bc7fd5bbc1fc388560536c4acc811e401c) |
+| 5 October 1970 | Dunedin City (Forestry) Empowering Amendment Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/f521532bbf0761491e2e7e346496d768b3cddfcb/act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f521532bbf0761491e2e7e346496d768b3cddfcb) |  |
+| 11 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a6dbe2204c4b32996439c5cf7827ec1082eb2d/act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ecc3b45b4321f5193aa80135a5077f8c09c8dea..3115f57619ff39c09cda27adbde7d7f93a3d2852) |

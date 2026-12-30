@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e92e63cc77d9d57b33654051d1d8ae19a4f9b21/secondary-legislation/pco-drafted/2024/104-disputes-tribunal-amendment-rules-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e44c0d1088065859f517976e7332b170d47374/secondary-legislation/pco-drafted/2024/104-disputes-tribunal-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f61e7b78467d1941fc296a1b61c19ab7ff626534))
+- 1 July 2024: [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed7f5a0d05ed1523d6eb39f5fec8489dfdb78531))

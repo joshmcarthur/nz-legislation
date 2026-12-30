@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daea92ce761661acbea0f04ff6c07defb817d9f3/secondary-legislation/pco-drafted/2026/332-financial-markets-conduct-overseas-fmc-reporting-entities-exemption-notice-2026.md) | first version |  |
+| 22 October 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63639412e4018f203f19548829701df73f143d8e/secondary-legislation/pco-drafted/2026/332-financial-markets-conduct-overseas-fmc-reporting-entities-exemption-notice-2026.md) | first version |  |

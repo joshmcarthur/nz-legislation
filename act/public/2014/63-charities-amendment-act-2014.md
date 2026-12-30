@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2015 | Charities Amendment Act 2014 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5d4e6ee56e4861cd59d5cd116d2c69260216a74/act/public/2014/63-charities-amendment-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5d4e6ee56e4861cd59d5cd116d2c69260216a74) |  |
-| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e41f622322d5a733efee516bc3d56ba61ec9ae9a/act/public/2014/63-charities-amendment-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a50637052ed8e605b113484afa313fb758ef607..fb083cff56c58730bceebd13d7dff651bf4fadd4) |
+| 1 April 2015 | Charities Amendment Act 2014 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae766bef5b0a871af90f349d3b77b78ff0504021/act/public/2014/63-charities-amendment-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae766bef5b0a871af90f349d3b77b78ff0504021) |  |
+| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/588434f0b9e11f116e08badb7af7176f36c32584/act/public/2014/63-charities-amendment-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ddb9d4ace8bd6d1d5a079001097fda3536dab35..513b586f62a3b23774027669ccbe82a407b348a5) |
 
 ## What this law changed (1)
 
-- 1 April 2015: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d710604883d87f593c6ed90bcd48802dd180a8f4))
+- 1 April 2015: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bea567a48f54dbf6cfbaff2f3afde0a7e3babba))

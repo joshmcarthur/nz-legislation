@@ -1,6 +1,6 @@
 # Imprest Supply (Second for 2010/11) Act 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1dec6a73c9a23d531f5d8a0d6e59232f762fabaf/97-imprest-supply-second-for-2010-11-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b6b728a7683e0cb700e7ca16ed0ef45f9795c149/97-imprest-supply-second-for-2010-11-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/97/en/latest/) · [All legislation](../../../README.md)
 
 **2010 No 97** · Ended on 1 July 2011. Not on `main` · Treasury
 
@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dec6a73c9a23d531f5d8a0d6e59232f762fabaf/97-imprest-supply-second-for-2010-11-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b57e710fea06d6001c876c03ecf533caeedb3d2) |  |
-| 5 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996d9ad9dd4823ea17683e0794f6e3bb7c9ef15d/act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fa2ea747683a6b63e031e1d6f28da8141254ac2..1dec6a73c9a23d531f5d8a0d6e59232f762fabaf) |
+| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6b728a7683e0cb700e7ca16ed0ef45f9795c149/97-imprest-supply-second-for-2010-11-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4695ea0e684042d941179434f1cae1739c031d1) |  |
+| 5 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e32e6edbbc8110acaadb225e54fe6ed4d0d8a7d6/act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7284ba6735ecbde8387f7c391e55bdbe28b481e4..b6b728a7683e0cb700e7ca16ed0ef45f9795c149) |

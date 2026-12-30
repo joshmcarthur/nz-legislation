@@ -1,6 +1,6 @@
 # Housing Accords and Special Housing Areas (Schedule 1) Order 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ccae9dbfcaae30738435c130f55f327e3b90d5a/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/257/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cc0a84e642f5ed2e3fda6d82ba94bc665a3b3050/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/257/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/257** · Ended on 17 September 2021. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2021 | [Housing Accords and Special Housing Areas Act 2013](../../../act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ccae9dbfcaae30738435c130f55f327e3b90d5a/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb755195c5af938be41fa44b36b156192e4c9524) |  |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ddb18a68ab748e2efc8b2a4db8d6ac23f4d5fd9/secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3de00e0c9efb949f9f669a7008e4493c8e394906..8ccae9dbfcaae30738435c130f55f327e3b90d5a) |
+| 17 September 2021 | [Housing Accords and Special Housing Areas Act 2013](../../../act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc0a84e642f5ed2e3fda6d82ba94bc665a3b3050/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/167d8d5c76ced9c02aedb33187c6db5fedd182be) |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7df065ee3c56305b7a927c747677c8a78ccbea25/secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e532b51f02c5f4ac8ca2e9dc16ec80e9b4f5ce1..cc0a84e642f5ed2e3fda6d82ba94bc665a3b3050) |
 
 ## What this law changed (1)
 
-- 25 August 2017: [Housing Accords and Special Housing Areas Act 2013](../../../act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f06f383794d436cf8bca6a1a3f89b7790b6050e6))
+- 25 August 2017: [Housing Accords and Special Housing Areas Act 2013](../../../act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25f356cd1ad01553ce30021bd79567341a316862))

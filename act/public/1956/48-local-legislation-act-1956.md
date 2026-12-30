@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 | [Local Legislation Act 1959](../../../act/public/1959/92-local-legislation-act-1959.md)<br>[Municipal Corporations Amendment Act 1959](../../../act/public/1959/91-municipal-corporations-amendment-act-1959.md)<br>[Local Legislation Act 1957](../../../act/public/1957/107-local-legislation-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8ba545c29944a58cc43d2bf8cbb84ee8fe70227/act/public/1956/48-local-legislation-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ba545c29944a58cc43d2bf8cbb84ee8fe70227) |  |
-| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3b456232101df1b4d495713696aae8369bd1541/act/public/1956/48-local-legislation-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/060f9095f22c23ab8e553447a4ad939f5f716a39..5bc306cdb38cb589a18a78bf20a9b44aa4e45998) |
+| 22 October 1959 | [Local Legislation Act 1959](../../../act/public/1959/92-local-legislation-act-1959.md)<br>[Municipal Corporations Amendment Act 1959](../../../act/public/1959/91-municipal-corporations-amendment-act-1959.md)<br>[Local Legislation Act 1957](../../../act/public/1957/107-local-legislation-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f600c38509603e7526d3419f2346d81d03e5180/act/public/1956/48-local-legislation-act-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f600c38509603e7526d3419f2346d81d03e5180) |  |
+| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06402ce469f9507bfc7afc2247eefced4be4832b/act/public/1956/48-local-legislation-act-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1abe87a89717980ab3ff5034417869378ef24b15..3da1d5c92c2d1e5977ced37986bc87a4d0d4ed63) |
 
 ## What this law changed (2)
 
-- 31 March 1958: [Local Legislation Act 1953](../../../act/public/1953/106-local-legislation-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfd5d3fc63c3ca649507cac829f8534131e739d5))
-- 1 July 2003: [Local Legislation Act 1954](../../../act/public/1954/57-local-legislation-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea75a00fdd768a7ff2b9fcdd8c18ad6d22c50385))
+- 31 March 1958: [Local Legislation Act 1953](../../../act/public/1953/106-local-legislation-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b259418e130dabb2e7adac1378943c5f347ee011))
+- 1 July 2003: [Local Legislation Act 1954](../../../act/public/1954/57-local-legislation-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/912ee376012e2c1e3346cc609567e943c542de87))

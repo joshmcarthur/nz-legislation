@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3844439fc03f5e29b61a703c513cc9968b08ef/secondary-legislation/pco-drafted/2021/294-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1631a81e8105363562c521af0a9bcac05d211d1a/secondary-legislation/pco-drafted/2021/294-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ca3d7b6a8910fd0b4707af6ff3b023f71afa1d8))
+- 1 January 2022: [Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e70de92a7b315449f9cc858e4c85f372ccae5196))

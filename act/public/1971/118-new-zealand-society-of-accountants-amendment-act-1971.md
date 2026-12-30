@@ -1,6 +1,6 @@
 # New Zealand Society of Accountants Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00885e5a679b594d5b9b347b01ba9744fe2c7371/118-new-zealand-society-of-accountants-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/118-new-zealand-society-of-accountants-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/118/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e201ec7919006c2730eb2e5aea73edc25dd8baf4/118-new-zealand-society-of-accountants-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/118-new-zealand-society-of-accountants-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/118/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 118** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6efc78fe58dd7553089ac0262904f9e28242637d/act/public/1971/118-new-zealand-society-of-accountants-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdde86c0bb68a1d79b9d2deb9a9c878f49bb634e/act/public/1971/118-new-zealand-society-of-accountants-amendment-act-1971.md) | first version |  |

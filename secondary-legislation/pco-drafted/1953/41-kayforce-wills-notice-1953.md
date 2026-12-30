@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a455d2c93e2ae8658a809d1c6ed68108d918ba4/secondary-legislation/pco-drafted/1953/41-kayforce-wills-notice-1953.md) | first version |  |
+| 24 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6572c16c0a447ebfd6b2970ec87aa1ce1e366fdd/secondary-legislation/pco-drafted/1953/41-kayforce-wills-notice-1953.md) | first version |  |

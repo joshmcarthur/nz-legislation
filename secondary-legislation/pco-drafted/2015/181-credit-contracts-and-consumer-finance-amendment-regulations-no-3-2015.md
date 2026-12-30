@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4501aa9b1780031bc959118798cac521c9dd5923/secondary-legislation/pco-drafted/2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md) | first version |  |
+| 27 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4c39726a03f7a4ac234ee780c561de6b9eaba0/secondary-legislation/pco-drafted/2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2015: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c68cd25d4fe6a8329fea0e1c63c911548432ac3))
+- 28 August 2015: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7efc82aa7ee01ad6d50986c3c4251c0c4d1a69fe))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a7de84de6b93e0196a4d42de065eddb5cf58a1f/secondary-legislation/pco-drafted/2004/170-supreme-court-fees-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8da15eac00035958c322cfa2ece1db89fe9fccc9/secondary-legislation/pco-drafted/2004/170-supreme-court-fees-amendment-regulations-2004.md) | first version |  |

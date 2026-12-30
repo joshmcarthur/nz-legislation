@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86140adc0b5e04a8cbad6707f4b2b4b5a7b7e38c/secondary-legislation/pco-drafted/2020/158-oranga-tamariki-amendment-rules-2020.md) | first version |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba9f8eb94215a510948acd95d131f3d5e33bcdb2/secondary-legislation/pco-drafted/2020/158-oranga-tamariki-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 August 2020: [Oranga Tamariki Rules 1989](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17fd04da2e34df1485e758ddfd30dd6ace2af673))
+- 13 August 2020: [Oranga Tamariki Rules 1989](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a447c07de7bda0f237b9f1c73ef5e183be34adc9))

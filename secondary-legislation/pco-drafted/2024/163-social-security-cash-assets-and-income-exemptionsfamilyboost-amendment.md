@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0c3b49d4e24efbb2f483831680c67a6f9296266/secondary-legislation/pco-drafted/2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md) | first version |  |
+| 12 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e43aae6de48d9403eb4d4363b643d94bffe29dd/secondary-legislation/pco-drafted/2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e719c623f2e85efac4b692625cda33d5c08d187))
+- 1 October 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ca217825fc08428896501b6b9535d031b642eb0))

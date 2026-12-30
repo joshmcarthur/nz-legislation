@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/691606a64e195a144b1e7e141593cd2f7979e99d/act/local/1931/9-wellington-city-empowering-act-1931.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/691606a64e195a144b1e7e141593cd2f7979e99d) |  |
-| 11 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1934ea5c4144421f483ec4edbb3a11586af3d79a/act/local/1931/9-wellington-city-empowering-act-1931.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7abea5d7f95202145c52d61f833e8684f96b0921..fd987f3b36b709b7c7219a456ba462d435e3fb2b) |
+| 12 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8b6b26a2f5152cde66d58e93af0c2cd4a2566b5/act/local/1931/9-wellington-city-empowering-act-1931.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8b6b26a2f5152cde66d58e93af0c2cd4a2566b5) |  |
+| 11 November 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39702d15c74e97e47937b6e99f2d46012254329/act/local/1931/9-wellington-city-empowering-act-1931.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f44600e8fdf49d8ab2fb0ef7ecaebc066603eb58..99e725448819aa193b4c5e794f09f6c0ea36031d) |

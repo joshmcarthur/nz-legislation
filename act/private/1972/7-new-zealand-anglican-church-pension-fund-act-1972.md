@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3c64dff244e93d1d3128205a58a8b94116541ea/act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b3c64dff244e93d1d3128205a58a8b94116541ea) |  |
-| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01f6017b5e6eaf0a8334cb3305939b1d5f0bcf12/act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0f940f2c948d5fcf2a9ff13cbd40e46c723b329..2eac7300ee624a2fa0a139faf00b36b6f02948b3) |
+| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba0c4041576c29bba843bd6c3e9281ae681a7502/act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba0c4041576c29bba843bd6c3e9281ae681a7502) |  |
+| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2b3286660f364560cb4456aa6c3740b61c06a3d/act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2636ded63a93565a8facf18d060fa5ae9b7ade52..7657abb9ff922f4f76f8fdea2ede59cb66809b53) |

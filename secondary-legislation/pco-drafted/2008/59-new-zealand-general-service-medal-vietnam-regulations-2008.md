@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/570626510a1ea28682cb1733a0ebdf108ac6d8b6/secondary-legislation/pco-drafted/2008/59-new-zealand-general-service-medal-vietnam-regulations-2008.md) | first version |  |
+| 27 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1364df3340bc5eede87841c48deb687fc95839ae/secondary-legislation/pco-drafted/2008/59-new-zealand-general-service-medal-vietnam-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 March 2008: [New Zealand General Service Medal (Vietnam) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f91d035b489b63734c73a4ec27b3bc9056a899b))
+- 7 March 2008: [New Zealand General Service Medal (Vietnam) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f44d0fb05019080e015222fac26cb9f26217c597))

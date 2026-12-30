@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77488ce47651b13cd570ad8ed640557a7f3b4b95/act/public/2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/77488ce47651b13cd570ad8ed640557a7f3b4b95) |  |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19b380e71cd0773e2f04f61a2d16ec46393a9af3/act/public/2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4968ec43e1244af1be677eed249e3c6253efca56..b6abf5bff868628d1e2063756d9ed30761862044) |
+| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aeda0a2040b1c9f993704a984ea2ebb6a12b6b2/act/public/2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4aeda0a2040b1c9f993704a984ea2ebb6a12b6b2) |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71c0f2bb7cebbd44dbe5c85aa84a586d382a4b5b/act/public/2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e409ef08778cae0e2028779668f5b29ba1978c09..7c0f11c671146e332ceadc3f138a2204795f4eb1) |
 
 ## What this law changed (3)
 
-- 1 July 2025: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33fbc258ac61bbcb951e35bdf98c3cb2f16c4efe))
-- 1 July 2025: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1971c9714140c5cd5f16c0958af0c0c8c89ab9a9))
-- 1 July 2025: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e72e1fd2d89dfa0641242e02e0ef210ce7909ee9))
+- 1 July 2025: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7f93013287bc5260b9394223601c387d53d7a79))
+- 1 July 2025: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd0f0d8048103d5174592c39dcb5970f60b69e63))
+- 1 July 2025: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a80f2ba3c17bd383f38afdc0928412d5a6d2ba00))

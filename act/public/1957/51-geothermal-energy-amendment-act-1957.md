@@ -1,6 +1,6 @@
 # Geothermal Energy Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19055e90c55fad7c1333d6709c3f8c2ce2410827/51-geothermal-energy-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/51-geothermal-energy-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bcc21e67150443dfc3a880f59999ed2598d68d8b/51-geothermal-energy-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/51-geothermal-energy-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/51/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6362be00a202e802aaa152b67c21878c6ca20f43/act/public/1957/51-geothermal-energy-amendment-act-1957.md) | first version |  |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8bd655dc2b9cc4c86c126671d7ae6c0ca54ef0/act/public/1957/51-geothermal-energy-amendment-act-1957.md) | first version |  |

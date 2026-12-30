@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5787bf1c00cc98f701880ad53d1c70e47eabeb58/secondary-legislation/pco-drafted/2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e6006304fd467b88c14e91b37518e19ab38a009/secondary-legislation/pco-drafted/2026/70-united-nations-sanctions-lebanon-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Lebanon) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5d8046752371d3a5256dc5cd929ad870f68949e))
+- 7 May 2026: [United Nations Sanctions (Lebanon) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/262-united-nations-sanctions-lebanon-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff8853817d8840f0be7b9012818d27dc9ee744d4))

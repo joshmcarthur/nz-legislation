@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6abe6ddfce51fa757bee0faa647114065d1d402/secondary-legislation/pco-drafted/2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md) | first version |  |
+| 20 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d7f062b833aa3ded9cb8104eaf9072d0e043063/secondary-legislation/pco-drafted/2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 August 2009: [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e7805c35157a04f22d210666ed42835013b6d28))
-- 1 November 2009: [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/161b12080890cef5e831333512efc4db67256476))
+- 28 August 2009: [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5b0beac455840fe8de4b3164fabfc944ef9ba3b))
+- 1 November 2009: [Takeovers Code (Fulton Hogan Limited) Exemption Notice (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/328-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d30dfd47020c102e2548b551a79b8c72473d925))

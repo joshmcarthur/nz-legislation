@@ -1,6 +1,6 @@
 # Local Government (Regional Council Vacancies) Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bc6178dd2c5bffcd4881820cd05fab8ff4b4891/22-local-government-regional-council-vacancies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/22-local-government-regional-council-vacancies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/792542fa8016294cb97b425e6dc5ff89efa557dd/22-local-government-regional-council-vacancies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/22-local-government-regional-council-vacancies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/22/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cebdb58e5e673e006015fa4688131ab1ad67ab6/act/public/1992/22-local-government-regional-council-vacancies-act-1992.md) | first version |  |
+| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/855a31cc3217d368cd9ee29316650efe6d8de346/act/public/1992/22-local-government-regional-council-vacancies-act-1992.md) | first version |  |

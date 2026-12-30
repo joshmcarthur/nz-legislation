@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7656737dde502fc19fefc19e105bec425fc844fb/act/public/1997/82-crown-minerals-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7656737dde502fc19fefc19e105bec425fc844fb) |  |
-| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75422dc2dc95e56e29b54104fb3314cd18ef650a/act/public/1997/82-crown-minerals-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74d1d668fcac9afdadf7aecedeb79428a1050c3e..7b5d04f0e3e01764145add4fc94c2d081f978dcd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/217a92196d601ed5d4b0ba6be870150f3d1d84af/act/public/1997/82-crown-minerals-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/217a92196d601ed5d4b0ba6be870150f3d1d84af) |  |
+| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f078e536209cd3131c1fccff6939c67d3b8240/act/public/1997/82-crown-minerals-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd656adcd7536f8dbb9ad37675ebe19b8b75ba86..e7d7ccc29a4fd4dae4b10f78c70f669ee6649711) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f76f276a606e23b525b6947840e2606759de0567))
+- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29d0e0e5f5848c5338093285a4ccb00568ba671b))

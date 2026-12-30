@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6cace1a7bd3b2d50b8e7b774ee9a927178d977eb/55-judicature-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/55-judicature-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/941899e2e73897eff4aa2ce4a7a1c961aab5783a/55-judicature-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/55-judicature-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/55/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 55** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/861eb45ffa5d3bc93522db62df8155bc3db1a8f2/act/public/1978/55-judicature-amendment-act-1978.md) | first version |  |
+| 11 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0b3dbc0dbe5f291d5211602358895bb0433542/act/public/1978/55-judicature-amendment-act-1978.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))
-- 3 September 2007: [Judicature Amendment Act 1977](../../../act/public/1977/32-judicature-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52b0209b25977077279ccddb607c292c93248751))
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5820d5225c54ae4178c61abc5e014545469f5897))
+- 3 September 2007: [Judicature Amendment Act 1977](../../../act/public/1977/32-judicature-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d18ed1b1433306f487f9fc67b4ac7922c791244b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbeffe2d5aa2a9a141a465bc79d4d24a5062fb1b/secondary-legislation/pco-drafted/2024/126-climate-change-forestry-amendment-regulations-2024.md) | first version |  |
+| 24 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ba27846217d8c7a12b65c069bdf4880315d7f0c/secondary-legislation/pco-drafted/2024/126-climate-change-forestry-amendment-regulations-2024.md) | first version |  |

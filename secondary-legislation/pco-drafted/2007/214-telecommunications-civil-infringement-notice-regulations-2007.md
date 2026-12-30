@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e536f271b261f0f1dd6f78773b2945c262716d30/secondary-legislation/pco-drafted/2007/214-telecommunications-civil-infringement-notice-regulations-2007.md) | first version |  |
+| 3 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54e5e68802c0c90134088a3f7cbdb78aa9fedc8e/secondary-legislation/pco-drafted/2007/214-telecommunications-civil-infringement-notice-regulations-2007.md) | first version |  |

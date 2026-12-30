@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md)<br>[Taxation (Annual Rates of Income Tax 1998–99) Act 1998](../../../act/public/1998/109-taxation-annual-rates-of-income-tax-199899-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8b7668050a7f15b0b10cc349331bda5a9d3ff22/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f8b7668050a7f15b0b10cc349331bda5a9d3ff22) |  |
-| 14 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc4ebfe719bef829a34e06960d699028bf9276cf/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c57b721a65824916007ad9415a644e868794c3a..4fda1a31efda23a4dd005508741f5a655d64603d) |
+| 1 April 2005 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md)<br>[Taxation (Annual Rates of Income Tax 1998–99) Act 1998](../../../act/public/1998/109-taxation-annual-rates-of-income-tax-199899-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04bf16379b834f6882faf8c4fe74e4156ff73962/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04bf16379b834f6882faf8c4fe74e4156ff73962) |  |
+| 14 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2c848c94ed115a28d77cc898cad27b082708ede/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a449fc9e9f43558bb1a0bcc6207fff78df3441dc..43fa97856132fe824706a790c94436c24a24790c) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cc5fe10d7130f5576be3a902cda458ce47315))

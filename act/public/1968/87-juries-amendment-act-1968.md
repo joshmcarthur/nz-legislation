@@ -1,6 +1,6 @@
 # Juries Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/86351b1bbe62238f9b5cd39251e2a6c9bfcac624/87-juries-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/87-juries-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/87/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/297d648300e437ac53ec954961ff503095d7ee28/87-juries-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/87-juries-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/87/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 87** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9390178a8bce54f93f2a214411ff72d5fd432c5f/act/public/1968/87-juries-amendment-act-1968.md) | first version |  |
+| 13 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5ace790c05b82a07e59890d952095e48e33d468/act/public/1968/87-juries-amendment-act-1968.md) | first version |  |

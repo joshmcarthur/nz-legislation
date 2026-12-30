@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed048692bfb81d146b4dc00160507a1ebc17c3a1/secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md) | first version |  |
+| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52b2fe1dfc002dfb4f41ee6667bf2e9c4f7cc206/secondary-legislation/pco-drafted/1980/90-wildlife-sanctuary-gannet-island-order-1980.md) | first version |  |

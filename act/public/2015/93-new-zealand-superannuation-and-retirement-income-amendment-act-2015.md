@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd02ea840b85134f845620d7374f66712b89f961/act/public/2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md) | first version |  |
+| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a95c7f204314057e7b675f01f17876cadbe270c3/act/public/2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 October 2015: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26fc19178d0809d0aaafca5e0ca423bec219a0e3))
+- 23 October 2015: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af41f578c4087bdf96452942b2e8b6ed3df41996))

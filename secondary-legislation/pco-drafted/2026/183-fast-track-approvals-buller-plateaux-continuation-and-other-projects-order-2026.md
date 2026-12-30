@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeeb4fd946a358a2a72dc260977982ac2a86ce8c/secondary-legislation/pco-drafted/2026/183-fast-track-approvals-buller-plateaux-continuation-and-other-projects-order-2026.md) | first version |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ac162e0319bd55aad6b04d39625b1f18988e1b9/secondary-legislation/pco-drafted/2026/183-fast-track-approvals-buller-plateaux-continuation-and-other-projects-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6be22735d201ad5458cbb2307e11b246626177b0))
+- 26 June 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b8df8ee0359494114de10f925cad8ee52f6b92a))

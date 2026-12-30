@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24cff664a133715b0d819ceedd813092731836ee/act/imperial/1864/25-naval-prize-act-1864.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3cb84f662551c9016cc266fb5a097ff5425cd11/act/imperial/1864/25-naval-prize-act-1864.md) | first version |  |

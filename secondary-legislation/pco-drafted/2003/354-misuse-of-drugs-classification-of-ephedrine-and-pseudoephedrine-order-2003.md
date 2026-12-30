@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1575a5cfd645302aabb818d9362376a8f4a3bd00/secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md) | first version |  |
+| 15 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b7c3d5cf48c91de2b6470d4b2d08d5df90bfe6d/secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d30a093c2780ba1538f3db6c81084597c925bbb3))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b24461b26ce24be729ab5a48507dada27580547))

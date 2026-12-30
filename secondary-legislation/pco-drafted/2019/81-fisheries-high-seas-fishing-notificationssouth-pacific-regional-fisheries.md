@@ -1,6 +1,6 @@
 # Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2019
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5bb277c742bdd3e7aa528e233cd18b13a01db399/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96249b6dad9b3c7e96da23a2d805226a80c6df0c/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/81/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2019/81** · Ended on 29 April 2020. Not on `main` · Ministry for Primary Industries
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 2020 | Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2020 | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bb277c742bdd3e7aa528e233cd18b13a01db399/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f43e7a82ded1af3cb345b79db699a789d45c970) |  |
-| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/747a4e70873ed23e83c3328407ef5063ad7e2702/secondary-legislation/pco-drafted/2019/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14dd95ccc8c796c1da2a8eedb8c7bd0585b7fd17..5bb277c742bdd3e7aa528e233cd18b13a01db399) |
+| 29 April 2020 | Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2020 | [text](https://github.com/joshmcarthur/nz-legislation/blob/96249b6dad9b3c7e96da23a2d805226a80c6df0c/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc45eef81be991036d7c7637b31bc967c1652b25) |  |
+| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45647fb6e6b56ac62b8eb094b2391924b4a66f84/secondary-legislation/pco-drafted/2019/81-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78fa60bcf58123c8c256e9ddad8412fa98978867..96249b6dad9b3c7e96da23a2d805226a80c6df0c) |
 
 ## What this law changed (1)
 
-- 19 April 2019: [Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2013](../../../secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07097d32c9c518e94a4761e2923a2d8bb3f2fa34))
+- 19 April 2019: [Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2013](../../../secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96793b0ffca46acd25fdf6b62361b95f7f35d480))

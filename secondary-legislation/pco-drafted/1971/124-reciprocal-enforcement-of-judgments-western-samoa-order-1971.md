@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76790830cb8ba83c2bd6c8bfd89d61446e565c2c/secondary-legislation/pco-drafted/1971/124-reciprocal-enforcement-of-judgments-western-samoa-order-1971.md) | first version |  |
+| 8 June 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0294e0e4548a0cab1325c1094e071e67bbfd5644/secondary-legislation/pco-drafted/1971/124-reciprocal-enforcement-of-judgments-western-samoa-order-1971.md) | first version |  |

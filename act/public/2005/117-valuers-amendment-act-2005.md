@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/894cfb320327407a5d6430dba8ae5bad691a5f2a/act/public/2005/117-valuers-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/894cfb320327407a5d6430dba8ae5bad691a5f2a) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74f7208db81923b2cdfe76457340c62dca2ad89b/act/public/2005/117-valuers-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8b16567efedca60645b0618405f4fbae05eb759..88d96df246bb40ad3d616bdf0db5d0a5bd742835) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3746d0a61e684ab66ae4bb1ec7e2761f060c699a/act/public/2005/117-valuers-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3746d0a61e684ab66ae4bb1ec7e2761f060c699a) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9593f8d8b483f1f86670fa40b546520a3785cfad/act/public/2005/117-valuers-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3e2eb3bdacfa878ca7df899d553e27329cf775a..672ea31184cedd7ee013bb3e9faed7299cb171a9) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89382ea186e68bcf160e05a3cdfa870dfc3e2adc))
+- 15 December 2005: [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8973480204269d1264bec502711b8098b4d767f4))

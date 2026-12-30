@@ -1,6 +1,6 @@
 # Imprest Supply Act 1930 (No 2)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2ff96c4fa6e8dbf79614572ad57005829db5efeb/3-imprest-supply-act-1930-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/3-imprest-supply-act-1930-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0074ace00b7fce59bce30f50f965e7590da2b3f/3-imprest-supply-act-1930-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/3-imprest-supply-act-1930-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/3/en/latest/) · [All legislation](../../../README.md)
 
 **1930 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c68eee60bbcbbf08c97a58447e9883348083248/act/public/1930/3-imprest-supply-act-1930-no-2.md) | first version |  |
+| 31 July 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08dee4ef66dcc51bc4842b0ea167c8fd564560af/act/public/1930/3-imprest-supply-act-1930-no-2.md) | first version |  |

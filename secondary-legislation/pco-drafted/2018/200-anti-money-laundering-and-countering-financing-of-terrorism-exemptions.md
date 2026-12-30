@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 | [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee86e51dacccc812e4cb8109166e59aec8e933b2/secondary-legislation/pco-drafted/2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee86e51dacccc812e4cb8109166e59aec8e933b2) |  |
-| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a341924a61825520993af20695af845d70f1b510/secondary-legislation/pco-drafted/2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a86105860202578ed826b8d44c49f5080184de3..7a2ce35c089382b15404f0a876d5614f263ef153) |
+| 1 July 2019 | [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84d58c389b661751bf3643e0067f65ba9355b4c4/secondary-legislation/pco-drafted/2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84d58c389b661751bf3643e0067f65ba9355b4c4) |  |
+| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9e71bbebeabf20c647bc450ca0ea047634f9a58/secondary-legislation/pco-drafted/2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ce1cbf06538b9cae9f09a12f71a7aa5da45b26b..be0bb5114174e1aef0bdcca441db701b9c222ac9) |
 
 ## What this law changed (1)
 
-- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/799f2d2cd6e5f251937643eec8781016937e5049))
+- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec9a55a37481c988ad4832c333b6f85583347ec7))

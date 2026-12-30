@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc6485d901e0be7bb9be0bc073ef441465b930e8/secondary-legislation/pco-drafted/2012/177-community-work-centre-haszard-street-waihi-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98873e84cbaeeed1dfaa222130fe569164b1841e/secondary-legislation/pco-drafted/2012/177-community-work-centre-haszard-street-waihi-notice-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2012: [Community Work Centre (Kenny Street (Waihi)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/233-community-work-centre-kenny-street-waihi-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed314aa3d4abe851e710f6832848838f8586cdf3))
+- 13 July 2012: [Community Work Centre (Kenny Street (Waihi)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/233-community-work-centre-kenny-street-waihi-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa642892139f87d4f5f182ca7bc7fff632a11ec4))

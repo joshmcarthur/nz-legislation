@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e529e952556e59b7dbf23c24e8f59dc67e75bf8/secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3d877dd2ad0c84c8f71aae46e4cf698c3261b8d/secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Environmental Protection Authority Act 2011](../../../act/public/2011/14-environmental-protection-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d04c5acffa0369fdd9979b9f6317cee1b212050))
+- 1 July 2011: [Environmental Protection Authority Act 2011](../../../act/public/2011/14-environmental-protection-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22d0e9b54b063f1bf264a99ee9e68c74c004c2d7))

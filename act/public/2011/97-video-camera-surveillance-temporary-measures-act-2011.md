@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd241c6248464c737c1d3ecf909abbc904833acf/act/public/2011/97-video-camera-surveillance-temporary-measures-act-2011.md) | first version |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3f64764e10faa7472133efd70c1311343a47f95/act/public/2011/97-video-camera-surveillance-temporary-measures-act-2011.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/781a07c8057ca6ba7d7a6b5995141d23ed512664/secondary-legislation/pco-drafted/1981/108-double-taxation-relief-denmark-order-1981.md) | first version |  |
+| 10 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff68271b122595dc58a96b040294e3e47da7eaf3/secondary-legislation/pco-drafted/1981/108-double-taxation-relief-denmark-order-1981.md) | first version |  |
