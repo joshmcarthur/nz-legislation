@@ -3,6 +3,7 @@ name = "nzleg"
 version = "0.1.0"
 description = "Keeps New Zealand legislation as git history"
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = ["lxml>=5"]
 
 [dependency-groups]
