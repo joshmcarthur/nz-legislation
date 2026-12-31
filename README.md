@@ -106,10 +106,6 @@ To check a folder of XML files for lost words:
 NZLEG_CORPUS=path/to/xml uv run pytest -k corpus
 ```
 
-## Decisions
-
-The reasons behind the design are in git-lore: `git show refs/lore/legislation-as-git:decisions.md`.
-
 ## Licence
 
 The program has an [MIT licence](LICENSE). The legislation itself has no copyright.
