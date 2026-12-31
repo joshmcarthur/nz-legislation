@@ -280,7 +280,7 @@ There's one copy of each image name per law. If the source replaced a picture bu
 
 ### What GitHub leaves out
 
-GitHub may show a very large law, such as the Income Tax Act 2007, as plain text, and it cuts off very large diffs. Git on your own computer does neither.
+GitHub doesn't show files of more than about 2 MB. That hides four laws: the Income Tax Act 2007, the Tax Administration Act 1994, the Resource Management Act 1991 and the Education and Training Act 2020. Use **View raw** on the file's page, or read them on your own computer. GitHub also cuts off very large diffs, which git on your computer doesn't do.
 
 ### What isn't here
 
