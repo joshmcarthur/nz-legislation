@@ -1,0 +1,36 @@
+# Runs the job when it starts, and then each day at 05:23 New Zealand time. See README.md.
+services:
+  updater:
+    build:
+      context: .
+      args:
+        CODE_COMMIT: ${CODE_COMMIT:-}
+    image: nzleg
+    init: true
+    restart: unless-stopped
+    environment:
+      TZ: Pacific/Auckland
+    env_file: .env
+    secrets:
+      - source: deploy_key
+        target: /run/deploy_key
+    volumes:
+      - data:/data
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        while true; do
+          echo "$$(date) start"
+          status=0
+          sh /usr/local/bin/job update --recheck 300 || status=$$?
+          next=$$(date -d 'tomorrow 05:23' +%s)
+          echo "$$(date) exit $$status, next run $$(date -d "@$$next")"
+          sleep $$((next - $$(date +%s)))
+        done
+
+secrets:
+  deploy_key:
+    file: ./deploy_key
+
+volumes:
+  data:

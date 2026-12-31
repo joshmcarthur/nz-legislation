@@ -35,50 +35,47 @@ If the site doesn't have an image, the text shows `[Image: …]` in its place. E
 
 ## The scheduled job
 
-The container does one update, pushes it and exits, so any scheduler can start it. The steps below are for a Linux host with Docker, and they need root because the secrets go in `/etc/nzleg`.
+`compose.yml` runs the job on a host with Docker Compose. Its one container does an update as soon as it starts and then every day at 05:23 New Zealand time, so the host doesn't need cron. Each update fetches what's new, builds it and pushes it.
 
 Push the repository to GitHub before you start. If the job finds an empty one, it begins the whole download again, which takes days.
 
-1. Make a deploy key, which gives access to this repository only.
+1. Clone this branch.
 
    ```bash
-   install -d -m 755 /etc/nzleg
-   ssh-keygen -t ed25519 -N '' -C nzleg -f /etc/nzleg/deploy_key
-   chown 1000 /etc/nzleg/deploy_key
+   git clone -b code --single-branch https://github.com/joshmcarthur/nz-legislation.git nzleg
+   cd nzleg
    ```
 
-   The `chown` is there because the program runs as user 1000 in the container, and SSH needs that user to own the private key. On GitHub, add the contents of `/etc/nzleg/deploy_key.pub` under Settings → Deploy keys and tick "Allow write access".
+2. Make a deploy key, which gives access to this repository only.
 
-2. Put these settings in `/etc/nzleg/env`, then run `chmod 600` on it.
+   ```bash
+   ssh-keygen -t ecdsa -b 384 -N '' -C nzleg -f deploy_key
+   ```
+
+   On GitHub, add the contents of `deploy_key.pub` under Settings → Deploy keys and tick "Allow write access". The program runs as user 1000 in the container, and SSH needs that user to own the private key. If `id -u` gives you another number, run `sudo chown 1000 deploy_key`.
+
+3. Put these settings in a file called `.env`, then run `chmod 600 .env`.
 
    ```
    LEGISLATION_API_KEY=your-key
    REMOTE=git@github.com:joshmcarthur/nz-legislation.git
    ```
 
-3. Build the image from a checkout of this branch. The job doesn't update itself, so you'll need to do this again whenever the program changes.
+4. Build it and start it.
 
    ```bash
-   docker build --build-arg CODE_COMMIT="$(git rev-parse HEAD)" -t nzleg .
+   CODE_COMMIT=$(git rev-parse HEAD) docker compose up -d --build
    ```
 
-4. Run it once by hand and check that it ends without an error. This first run clones the repository to the `nzleg` volume (allow a few gigabytes), and later runs only fetch what changed.
+5. Follow the first run with `docker compose logs -f`. It clones the repository to a volume (allow a few gigabytes), and later runs only fetch what changed. It worked if you see `exit 0` and the time of the next run.
 
-   ```bash
-   docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg
-   ```
+The job doesn't update itself. When the program changes, run `git pull` and then step 4 again.
 
-5. Add a daily run in `/etc/cron.d/nzleg`. The time is in the host's time zone, and the fixed `--name` stops a second job from starting while one is still running.
+A run that fails is in the logs with its exit code, and the container tries again the next day. Restarting the container also starts a run, which does no harm. You don't lose anything if the host is off for a few days, because the next run collects every version it missed.
 
-   ```
-   23 5 * * * root docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg >> /var/log/nzleg.log 2>&1 && curl -fsS -o /dev/null https://monitor.example/your-check
-   ```
+In a trial with four cores, the first run took nine minutes and used up to 2.3 GB of memory. Most of that time goes on listing the laws from the API, which every run has to do.
 
-The `curl` at the end is optional. It tells a monitoring service that the run worked, so the service can warn you when the requests stop. You don't lose anything if the host is off for a few days, because the next run collects every version it missed.
-
-In a trial with two cores, a run took under three minutes and 1.5 GB of memory.
-
-If you'd rather use a token than a deploy key, set `REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git` and leave out the `deploy_key` mount. Give the token write access to this repository's contents and nothing else.
+If you'd rather use a token than a deploy key, set `REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git` and take both `secrets` parts out of `compose.yml`. Give the token write access to this repository's contents and nothing else.
 
 ### If the site blocks the job
 

@@ -1,4 +1,5 @@
 .git
 .venv
 .env
+deploy_key*
 **/__pycache__
